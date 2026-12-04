@@ -1,11 +1,11 @@
-# Chapter 2 — The Deal
+# Chapter 2 — You Sell Time
 
 
 It was a quiet night, the kind that no longer sat well with Farid. He'd spent ten days staring at the same line in the black notebook, Walter Doyle, six hundred dollars, March, without anything new appearing to write beneath it. Doyle hadn't shown up at the docks since, or at Foss's tavern, or in the room he rented above the bakery on Ainsley Street. Farid had sent word around twice. No one knew anything, or no one wanted to know anything, which came to the same thing. He closed out the register slower than usual that night, without quite admitting to himself that he'd spent the last half hour doing nothing but turning that number over.
 
 The bell kept ringing a second longer than it should have, as if the air in the shop couldn't quite let it go.
 
-Farid didn't look up from the register right away. It was a calculated slight, the same one he used on anyone who walked in just before closing: let a moment pass, finish counting the drawer, and let whoever it was feel unwelcome enough to decide on their own whether staying was worth it. It worked on drunks, on teenagers who wandered in to look without buying, on collectors from other businesses who sometimes got the wrong door.
+Farid didn't look up from the register right away. It was a calculated slight, the same one he used on anyone who walked in just before closing, let a moment pass, finish counting the drawer, and let whoever it was feel unwelcome enough to decide on their own whether staying was worth it. It worked on drunks, on teenagers who wandered in to look without buying, on collectors from other businesses who sometimes got the wrong door.
 
 It didn't work that night.
 
@@ -13,9 +13,9 @@ It didn't work that night.
 
 "I know," the man answered. "That's why I came now."
 
-Something in the tone made him look up. It wasn't the line, any drunk trying to sound clever could manage something similar, it was the way he said it: no urgency, none of the faint pleading Farid recognized by heart in anyone who needed something from him outside business hours. The man talked as if the hours were, if anything, Farid's problem, not his.
+Something in the tone made him look up. It wasn't the line, any drunk trying to sound clever could manage something similar, it was the way he said it, no urgency, none of the faint pleading Farid recognized by heart in anyone who needed something from him outside business hours. The man talked as if the hours were, if anything, Farid's problem, not his.
 
-He stood just inside the door, without having taken a single step closer to the counter. Farid tried to fix the details with the same reflex he used to appraise a watch: age, clothes, the quality of the fabric, anything that would tell him how much of a hurry the man was in. He put him at his early twenties, maybe thirty with luck, with features that never quite settled on any one place on the map, something Asian surfacing in the cheekbones and vanishing again under something paler. His English sounded local for a whole sentence and foreign in the next, and Farid couldn't have said from where. The coat was dark, good without being showy, the kind he'd have approved of on a customer himself.
+He stood just inside the door, without having taken a single step closer to the counter. Farid tried to fix the details with the same reflex he used to appraise a watch, age, clothes, the quality of the fabric, anything that would tell him how much of a hurry the man was in. He put him at his early twenties, maybe thirty with luck, with features that never quite settled on any one place on the map, something Asian surfacing in the cheekbones and vanishing again under something paler. His English sounded local for a whole sentence and foreign in the next, and Farid couldn't have said from where. The coat was dark, good without being showy, the kind he'd have approved of on a customer himself.
 
 The face, though, kept slipping away from him. It wasn't that it was plain or forgettable. It was, rather, that every time Farid thought he'd fixed it in place, something shifted an inch and he had to start over, like looking at a photograph through running water. He had, briefly, the absurd suspicion that it wasn't his own eyes failing him, that someone, somewhere behind that face, was deciding in real time how much of it was worth letting him see. Years later, when he tried to describe it, he'd never get past "calm" and "younger than he moved, older than he sounded." Even that, in time, he'd stop being sure was true, or something he'd invented just to have an answer ready.
 
@@ -33,7 +33,7 @@ Farid had heard that line before, from people trying to sell him stolen watches 
 
 "You have a black notebook," the man said, "that you carry home every night tucked in your coat pocket. There's a name in it that hasn't turned up anywhere it always used to, for ten days now. Six hundred dollars, since March. Walter Doyle. You already sent word around twice, and both times it came back empty. Am I wrong about any of that?"
 
-Farid felt, for the first time in years, the kind of cold his father used to describe without quite naming it: the one that arrives when someone knows something they had no way of knowing. He hadn't told anyone. The notebook slept with him, literally, some nights. There was no employee, no customer, not one single person in Breakwater who could have pieced together those facts, the exact name, the exact figure, the exact ten days, and handed them to a stranger.
+Farid felt, for the first time in years, the kind of cold his father used to describe without quite naming it, the one that arrives when someone knows something they had no way of knowing. He hadn't told anyone. The notebook slept with him, literally, some nights. There was no employee, no customer, not one single person in Breakwater who could have pieced together those facts, the exact name, the exact figure, the exact ten days, and handed them to a stranger.
 
 He didn't ask who the man was. He'd spent eighteen years learning that the question never got anyone anywhere useful, people lied better about who they were than about anything else.
 
@@ -63,9 +63,9 @@ He'd addressed him that way without Farid ever giving him the surname, though th
 
 "Because I need you to keep using it, Mr. Yamal, not scare you off the first time and leave the notebook shut in a drawer." Something in the man's voice shifted, barely, for the first time since he'd walked in, lower, less rehearsed, almost tired. "Ten percent of something that used to be zero is already the best deal you've had in years. And honestly, a lot of small accounts spread out over time serve me better than one big account you stop touching out of fear the first time. I have my own debts to see to, and calibrated this way, this is the cleanest way I've found to do it."
 
-He should have thrown him out of the shop right then. He even thought about it: his hand already drifting slowly toward the drawer where he kept, without ever telling anyone, something more persuasive than a calculator. But the man wasn't frightening the way a thief was frightening, or a thug sent by another moneylender. He carried the same kind of calm a doctor carries when he already knows the diagnosis before asking the question, and Farid, who'd spent half his life being that same kind of person for other people, recognized the gesture before he recognized the danger.
+He should have thrown him out of the shop right then. He even thought about it, his hand already drifting slowly toward the drawer where he kept, without ever telling anyone, something more persuasive than a calculator. But the man wasn't frightening the way a thief was frightening, or a thug sent by another moneylender. He carried the same kind of calm a doctor carries when he already knows the diagnosis before asking the question, and Farid, who'd spent half his life being that same kind of person for other people, recognized the gesture before he recognized the danger.
 
-His father had told him one more thing, only once, that Farid hadn't remembered again until this exact moment: *never owe anything to anyone whose face you can't describe afterward.* He'd said it in passing, about a traveling buyer who came and went from the harbor with no pattern, and Farid had filed it away back then as one more of his father's oddities, not a warning. Now, with the pen still capped and the man waiting with no visible impatience, he finally understood what he'd meant, and understood, too, that it was too late for that understanding to do him any good.
+His father had told him one more thing, only once, that Farid hadn't remembered again until this exact moment, *never owe anything to anyone whose face you can't describe afterward.* He'd said it in passing, about a traveling buyer who came and went from the harbor with no pattern, and Farid had filed it away back then as one more of his father's oddities, not a warning. Now, with the pen still capped and the man waiting with no visible impatience, he finally understood what he'd meant, and understood, too, that it was too late for that understanding to do him any good.
 
 "Why me?" he asked instead, because that was the question he actually wanted to ask.
 
@@ -95,7 +95,7 @@ He didn't lock up until well past midnight. He sat that extra while behind the c
 
 He fell asleep believing that. He almost managed it.
 
-The following two days passed with exactly the normalcy Farid needed to keep believing it. He opened the shop on time, appraised the usual things, haggled over the price of a fur coat with a woman who swore it had belonged to her mother. No one mentioned the man in the dark coat. No one seemed to notice anything different about Farid, and neither did he, except for one small detail he registered only halfway: those two nights, the notebook weighed nothing at all in his pocket, as if something inside it had stopped needing to be carried with care.
+The following two days passed with exactly the normalcy Farid needed to keep believing it. He opened the shop on time, appraised the usual things, haggled over the price of a fur coat with a woman who swore it had belonged to her mother. No one mentioned the man in the dark coat. No one seemed to notice anything different about Farid, and neither did he, except for one small detail he registered only halfway, those two nights, the notebook weighed nothing at all in his pocket, as if something inside it had stopped needing to be carried with care.
 
 Three days later, a neighbor who'd gone up to Doyle's room above the bakery, indulging a curiosity that wasn't his business, found the door unlocked and the room empty, as if the tenant had stepped out to run a quick errand and simply never remembered to come back for the rest of his things. No one in Breakwater ever saw him again, not alive, and not in any other form Farid cared to name.
 
@@ -103,6 +103,6 @@ That same morning, before opening the shop, Farid checked the notebook out of ha
 
 When he reconciled the numbers that afternoon, the figure he was owed to add to the register wasn't the full six hundred dollars, it was five hundred forty, not a dollar more, as if the remaining sixty had evaporated on their own somewhere between one page and the next, the exact same way Doyle himself had evaporated from his room above the bakery. He wrote it off as a miscalculation, as tiredness, and moved on.
 
-What he felt instead was something far more dangerous: that he'd finally been right all along. That he'd spent eighteen years collecting well, with precision, without cruelty, and that someone, somewhere, had finally handed him a tool worthy of his own talent.
+What he felt instead was something far more dangerous, that he'd finally been right all along. That he'd spent eighteen years collecting well, with precision, without cruelty, and that someone, somewhere, had finally handed him a tool worthy of his own talent.
 
 It would take him years to learn that feeling, the feeling of finally being right about himself, was exactly the price the man had charged him that night, before Farid even knew he was paying.

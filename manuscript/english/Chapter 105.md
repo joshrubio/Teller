@@ -1,4 +1,4 @@
-# Chapter 105 — Dead Weight, Again
+# Chapter 105 — That's Not Sustainable
 
 ---
 
@@ -6,19 +6,19 @@ Riku had spent several days counting the hours Oliver slept without telling anyo
 
 It wasn't just the sleep. It was everything else around the sleep. Oliver showed up late to meals or didn't show up at all, and when he did he ate fast, without conversation, his gaze fixed on a point that wasn't on the table. He had new bruises every few days, in places that didn't match any scheduled exercise, knuckles, forearm, once the jaw, as if he were fighting something only he could see. And when someone spoke to him, he answered with exactly enough courtesy to end the conversation sooner, not the kind that invited it to continue.
 
-Riku knew what was happening, in the broad sense: Oliver trained at night, alone, something that had started the night of the evaluation with Maren and Anka. What he didn't know was how to name the other part, the one that had nothing to do with the Registry, or with any specific Domain, but with the face Oliver wore when he thought no one was looking. Riku recognized it without being able to fully describe it. It was the same face he himself had worn for weeks after the fight club, before anyone taught him to call it something else.
+Riku knew what was happening, in the broad sense. Oliver trained at night, alone, something that had started the night of the evaluation with Maren and Anka. What he didn't know was how to name the other part, the one that had nothing to do with the Registry, or with any specific Domain, but with the face Oliver wore when he thought no one was looking. Riku recognized it without being able to fully describe it. It was the same face he himself had worn for weeks after the fight club, before anyone taught him to call it something else.
 
-He had thought about telling someone else, Pier, Asha, even Maren, and each time he had stopped himself at the last moment, unable to find a sentence that didn't sound like an accusation or an exaggeration. "Oliver is training too much" didn't capture anything real. What was real was harder to say out loud: that Oliver had spent days now with the look of someone who had decided that resting was just one more form of waste, and that no one around him knew how to argue him out of it without sounding like they were asking him to fail all over again.
+He had thought about telling someone else, Pier, Asha, even Maren, and each time he had stopped himself at the last moment, unable to find a sentence that didn't sound like an accusation or an exaggeration. "Oliver is training too much" didn't capture anything real. What was real was harder to say out loud, that Oliver had spent days now with the look of someone who had decided that resting was just one more form of waste, and that no one around him knew how to argue him out of it without sounding like they were asking him to fail all over again.
 
 Once, crossing the east wing hallway at dawn on his way to the bathroom, Riku had seen him from a distance, a silhouette going down the stairs toward the secondary training rooms, barefoot, turning on no more light than he needed. He hadn't followed. He'd stayed in his own doorway, listening to the footsteps recede, feeling that following would have been an intrusion Oliver hadn't asked for and probably wouldn't have thanked him for.
 
 ---
 
-The order arrived stuck to the door, same as always: dead lift, full repetition, the whole center at once.
+The order arrived stuck to the door, same as always, dead lift, full repetition, the whole center at once.
 
 The esplanade by the east wall, when they got there, was already fuller than Riku remembered from the first time, the artificial slope with the cones already set out, sandbags stacked in double rows, and candidates in gray uniforms stretching alongside those in regular training clothes, the same space shared without announcement between groups that normally crossed paths only at a distance. Riku recognized, without meaning to, Dax's broad back near the north end, and further off, the orderly line of Johanna's group, each stretching at their own pace but all finishing almost to the second.
 
-"Same exercise as the first time," Reber said, not needing to raise his voice much for everyone to hear. "No Domain. Sprints, then sandbags, up and down, no announced limit. This time with a reference point: you'll know how many reps you completed the first time, and how many you complete today."
+"Same exercise as the first time," Reber said, not needing to raise his voice much for everyone to hear. "No Domain. Sprints, then sandbags, up and down, no announced limit. This time with a reference point, you'll know how many reps you completed the first time, and how many you complete today."
 
 He gave no further instructions. No one needed them.
 
@@ -108,15 +108,15 @@ He paused, briefly, letting the sentence settle before going on.
 
 Reber gave no details about what kind of evaluation, or what margin of error would be tolerated, or what happened to whoever didn't rank, he only made clear, through the very absence of those details, that the vagueness wasn't carelessness. It was the way the institution protected information until it was needed.
 
-A different kind of silence moved through the courtyard, not the nervous silence of one more test, but something with real weight behind it, the sense that the countdown that had spent days being abstract had just become a concrete date, with a name and everything: the day after tomorrow. Riku glanced sideways at Oliver, two rows over, and saw that he was one of the few people in the whole courtyard who hadn't reacted at all, as if he'd already spent days operating under his own version, more urgent, of the same countdown.
+A different kind of silence moved through the courtyard, not the nervous silence of one more test, but something with real weight behind it, the sense that the countdown that had spent days being abstract had just become a concrete date, with a name and everything, the day after tomorrow. Riku glanced sideways at Oliver, two rows over, and saw that he was one of the few people in the whole courtyard who hadn't reacted at all, as if he'd already spent days operating under his own version, more urgent, of the same countdown.
 
 "The Board updates this afternoon with the dead lift results," Reber added, before stepping down from the platform. "Look it over carefully. It's the last lab snapshot you're going to see."
 
 ---
 
-The Board was projected in the dining hall that same afternoon, the whole list scrolling on the screen while the Valais group crowded in to see it up close. Asha #27→#24 (+3). Dara #142→#134 (+8). Nadia #170→#162 (+8). Riku found his own name, #158→#150 (+8), and felt the usual flash of satisfaction before looking for the name he actually wanted to see.
+The Board was projected in the dining hall that same afternoon, the whole list scrolling on the screen while the Valais group crowded in to see it up close. Asha #27→#24, +3. Dara #142→#134, +8. Nadia #170→#162, +8. Riku found his own name, #158→#150, +8, and felt the usual flash of satisfaction before looking for the name he actually wanted to see.
 
-Oliver #68→#45 (+23).
+Oliver #68→#45, +23.
 
 Three spots below Pier. The biggest jump of the whole group, again, the same pattern that had been repeating since Val Tremola, Oliver breaking his own ceiling every time the personal cost was higher than reasonable.
 

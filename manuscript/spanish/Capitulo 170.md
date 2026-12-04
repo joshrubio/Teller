@@ -1,6 +1,6 @@
-Capítulo 170 — Lo que no se puede frenar
+Capítulo 170 — Si lo suelta, se muere
 
-*18 de julio, 05:00 — barco de mando, doce millas al sur*
+*18 de julio, 05:00, barco de mando, doce millas al sur*
 
 Taeho miró el reloj a las cuatro y cincuenta y nueve.
 
@@ -8,43 +8,43 @@ Lo miró sin disimulo, con la carpeta apretada contra el pecho y la camisa sin u
 
 Su hermano estaba donde llevaba una hora, de espaldas, con el uniforme abrochado hasta el cuello. La isla era una sombra baja sobre un cielo que empezaba a ser menos negro. Cinco minutos antes el mar se había movido una vez, sin viento, una ondulación larga que levantó el barco un palmo y lo dejó donde estaba, y ninguno de los dos había dicho nada.
 
-—Son las cinco —dijo Taeho.
+-Son las cinco -dijo Taeho.
 
 Ji-ho no se movió.
 
 Pesó el aire. Taeho lo vio hacerlo, aunque no habría sabido explicar cómo. Un parpadeo muy lento, los dedos de la mano izquierda apenas abiertos, la única que le quedaba. Tardó un poco más que las otras veces.
 
-—Gracias —dijo.
+-Gracias -dijo.
 
-—¿Qué pesa?
+-¿Qué pesa?
 
-—Esta vez me ha salido a la primera.
+-Esta vez me ha salido a la primera.
 
 No dijo el número. Taeho no preguntó. Había aprendido en cuarenta años que su hermano no daba un dato hasta que ya no servía, y que insistir solo lo hacía callar más tiempo.
 
 Ji-ho se llevó la mano al bolsillo del pecho, donde llevaba el libro, y la dejó allí un momento. Después se volvió. Era la primera vez en toda la noche que miraba a Taeho de frente.
 
-—Tengo que ir a hacer una cosa.
+-Tengo que ir a hacer una cosa.
 
-—¿Adónde?
+-¿Adónde?
 
-—A un sitio pequeño. Dura poco.
+-A un sitio pequeño. Dura poco.
 
-—¿Y después?
+-¿Y después?
 
-—Esperar. —Lo dijo sin tristeza, como se da una dirección—. A las siete y veinte, dime la hora otra vez.
+-Esperar. -Lo dijo sin tristeza, como se da una dirección-. A las siete y veinte, dime la hora otra vez.
 
 Taeho no preguntó por qué las siete y veinte. Tampoco preguntó por qué ahora, ni por qué solo. Tenía una cosa que decirle desde hacía quince años y otra, más pequeña, desde el helicóptero, y comprendió que ninguna cabía en el tiempo que quedaba hasta el motor.
 
-—Te llamaré por radio.
+-Te llamaré por radio.
 
-—Sí.
+-Sí.
 
-—Contesta.
+-Contesta.
 
 Ji-ho sonrió. Fue un gesto muy corto, de la comisura, de los que Taeho no le veía desde Incheon.
 
-—Si puedo.
+-Si puedo.
 
 El helicóptero esperaba en la cubierta con las palas quietas. Los marineros se pusieron firmes al paso de Ji-ho, como a las tres y cincuenta, y él no los miró. Subió con la mano izquierda en el marco, sin ayuda. El motor arrancó con un ruido que se tragó el mar, y Taeho se quedó en la baranda hasta que la luz roja del cielo se hizo pequeña hacia el este.
 
@@ -52,7 +52,7 @@ Luego miró otra vez el reloj. Las cinco y cuatro. No pensaba olvidarlo.
 
 ---
 
-*18 de julio, 05:20 — ladera sur de la cuenca*
+*18 de julio, 05:20, ladera sur de la cuenca*
 
 Calloway miró la hora una sola vez, porque era lo único inglés que le habían dejado, y volvió a guardarse la muñeca en la manga. Las cinco y veinte. El joven había levantado la mano derecha a diez pasos y todavía no la había bajado.
 
@@ -60,7 +60,7 @@ No era una cortina. Lo supo por el silencio. El aire se quedó quieto sobre la l
 
 *No apunta a donde estamos*, pensó. *Apunta a donde cuenta, y cuenta todo lo que ve.*
 
-—Padre —dijo, por el Coro.
+-Padre -dijo, por el Coro.
 
 Conti ya se había movido.
 
@@ -74,17 +74,17 @@ El golpe pasó por encima, por los lados y por debajo, un cuerpo de aire y piedr
 
 Había polvo. Había moscas, otra vez, cayendo sobre sus piernas como arena. Había un trozo de monte entero que bajaba despacio hacia la cuenca arrancando los helechos de raíz.
 
-—Marit.
+-Marit.
 
 Solheim estaba a seis pasos, de lado, sobre la roca rota. Tenía la mano derecha abierta delante de la cara, la que usaba para pedir la nota, y el costado izquierdo ya no tenía la forma de un costado. Había recibido el golpe en el medio salto, con medio cuerpo en el sitio de antes y medio en el de después. Escupió sangre muy clara.
 
-—No oigo —dijo—. Edmund. No oigo nada.
+-No oigo -dijo-. Edmund. No oigo nada.
 
-—Lo sé.
+-Lo sé.
 
-—Sin oír no sirvo.
+-Sin oír no sirvo.
 
-—Lo sé. Estate quieta.
+-Lo sé. Estate quieta.
 
 Conti estaba de rodillas junto a ella, con las dos manos sobre el chaleco rasgado, sin apartarlas, aunque no servía de nada.
 
@@ -92,15 +92,15 @@ Se puso de pie. No fue una decisión. Fue una pierna, y la otra.
 
 El joven estaba a diez pasos, descalzo sobre la única roca que había quedado entera, con la camisa rota hasta la cintura y las moscas esperando detrás. Miraba a Solheim. En la cara tenía un gesto que Calloway no esperaba y que le dolió más que el golpe. Parecía que lo sentía.
 
-—Perdona —dijo—. Estabas donde caía.
+-Perdona -dijo-. Estabas donde caía.
 
-—No le hables —dijo Calloway.
+-No le hables -dijo Calloway.
 
 Abrió la mano. Salió una lanza. Una sola, delgada, de luz casi blanca, que le tembló en los dedos al nacer y recorrió los diez pasos sin sonido. El joven no se molestó en apartarla. Le dio en el pecho y entró hasta la mitad, y el joven se quedó mirándola un momento, con la sangre bajándole por la camisa. La sacó con dos dedos. El agujero se cerró despacio, mientras los pedazos de luz de la lanza caían sobre la roca con un tintineo de vidrio fino.
 
-—Eres bueno —dijo él, con interés—. Te lo digo en serio. Nadie me había enseñado la luz.
+-Eres bueno -dijo él, con interés-. Te lo digo en serio. Nadie me había enseñado la luz.
 
-—Cállate.
+-Cállate.
 
 Abrió la otra mano y no salió nada.
 
@@ -108,19 +108,19 @@ Probó otra vez. Seguía sin salir nada. Había gastado esa noche más Odem que 
 
 El joven bajó hacia él sin prisa. No levantó la mano. Se detuvo a un paso, y las moscas cubrieron a Calloway hasta las rodillas, muy suaves, con un cosquilleo de patas que no pesaba nada.
 
-—No te voy a hacer daño —dijo el joven.
+-No te voy a hacer daño -dijo el joven.
 
-—Ya me lo has hecho.
+-Ya me lo has hecho.
 
-—Tienes razón. —Lo pensó—. Pero a ti no. A ti no te lo voy a hacer.
+-Tienes razón. -Lo pensó-. Pero a ti no. A ti no te lo voy a hacer.
 
 Calloway comprendió que lo decía en serio y que eso era lo peor de todo. No lo hacía porque fuera bueno. Lo hacía porque a él, por el momento, no lo tenía contado.
 
-—Tengo que ir andando —dijo el joven—. Hay una llama y no sé cuánto tiempo hay. Me gustáis. Os busco luego, si no os importa.
+-Tengo que ir andando -dijo el joven-. Hay una llama y no sé cuánto tiempo hay. Me gustáis. Os busco luego, si no os importa.
 
-—Me importa.
+-Me importa.
 
-—Lo sé. —Sonrió, pequeño, y miró a Solheim otra vez—. Perdona.
+-Lo sé. -Sonrió, pequeño, y miró a Solheim otra vez-. Perdona.
 
 Se volvió y echó a andar ladera abajo, sin mirar atrás, con las moscas cerrándose a su espalda. No les dejó paso ni los esquivó. Pasó de largo, como se pasa junto a algo que ya no está en el camino.
 
@@ -128,47 +128,47 @@ Conti, que no se había movido del costado de Solheim, esperó a que los pasos s
 
 ---
 
-*18 de julio, 05:36 — Panamá Pacífico, sala de operaciones*
+*18 de julio, 05:36, Panamá Pacífico, sala de operaciones*
 
 Cartwright había dejado veintitrés líneas en blanco en el margen del mapa, debajo del nombre de Teague.
 
-—No tengo los nombres de la derecha del paso.
+-No tengo los nombres de la derecha del paso.
 
-—Pídaselos a Briggs.
+-Pídaselos a Briggs.
 
 Okonjo no levantó la voz. Tenía las manos juntas por delante, de pie, con el rojo del mapa encogido a medias a su espalda. Por la radio acababa de hablar Voronin, con una voz plana y muy clara. Contacto con el sujeto. Principado. Va hacia la grieta. No se puede detener. Una baja crítica, la capitana Solheim. Un herido de gravedad en la línea. Más de veinte de ER-2.
 
 Ninguno de los que estaban en la sala dijo nada en los segundos siguientes.
 
-—Suspendo el avance a la grieta —dijo Okonjo.
+-Suspendo el avance a la grieta -dijo Okonjo.
 
-—Si no se le puede detener —dijo Cartwright—, ¿para qué suben?
+-Si no se le puede detener -dijo Cartwright-, ¿para qué suben?
 
-—Para estar donde estén cuando alguien pueda.
+-Para estar donde estén cuando alguien pueda.
 
 Marchand dejó las gafas sobre un mapa. Arismendi, con el teléfono contra la oreja, repetía un número a alguien en San José sin acento, como quien lo hace para sí.
 
-—ER-5 y ER-6 desembarcan igual y suben al paso —siguió Okonjo—. ER-3, del flanco oeste al norte, a cerrar la cuenca por ese lado. ER-4, por el este. ER-7, por mar al muelle del norte, en lanchas rápidas. En la playa, solo los médicos.
+-ER-5 y ER-6 desembarcan igual y suben al paso -siguió Okonjo-. ER-3, del flanco oeste al norte, a cerrar la cuenca por ese lado. ER-4, por el este. ER-7, por mar al muelle del norte, en lanchas rápidas. En la playa, solo los médicos.
 
-—¿Los civiles?
+-¿Los civiles?
 
-—Tres mil cien. Ninguno se mueve.
+-Tres mil cien. Ninguno se mueve.
 
-—Que siga así.
+-Que siga así.
 
 Okonjo miró el mapa un rato más. El rojo no se encogió.
 
 ---
 
-*18 de julio, 05:38 — playa sur*
+*18 de julio, 05:38, playa sur*
 
 Oliver notó antes lo que faltaba que lo que había.
 
 No había aves. Las lanchas golpeaban las piedras redondas con las rampas y ER-5 bajaba en columna de a dos, treinta y ocho, con las mochilas altas y las armas cortas, y detrás los de ER-6, y no había una sola gaviota que se levantara del agua. Una playa de piedra, un cielo gris y un ruido de cadenas.
 
-—No hay gaviotas —dijo Riku, que había llegado a su altura sin que lo oyera.
+-No hay gaviotas -dijo Riku, que había llegado a su altura sin que lo oyera.
 
-—Lo he notado.
+-Lo he notado.
 
 Voss estaba al borde del mar con las manos a la espalda, mirando hacia el interior. Harlan recogía a la gente de la orilla y la mandaba hacia las filas con dos dedos, masticando algo, sin decir nada que no hiciera falta. Riku miraba las cosas con las manos en los bolsillos. Pier tenía una mochila en cada hombro y no se había dado cuenta. Lev, con las manos vendadas, apartado de todos, y Sabine a un paso, sin tocarlo.
 
@@ -178,45 +178,45 @@ El aire cambió de peso.
 
 No fue un ruido. Fue entre dos lanchas, a quince metros, donde un instante antes solo había piedra mojada, y de pronto había tres personas. Un anciano con la sotana rota y las manos manchadas. Un joven delgado de traje arrugado, con la cara cubierta de polvo dorado y sangre seca. Y una mujer rubia, muy larga, sobre los brazos de los dos, con el costado izquierdo hundido.
 
-—Médico —dijo el anciano.
+-Médico -dijo el anciano.
 
 Dos médicos de ER-5 echaron a correr. Oliver no. Se quedó donde estaba, a diez pasos, mirando cómo le cortaban el chaleco. No necesitaba el Registro para saber lo que le pasaba a aquella mujer.
 
-—Marit Solheim —dijo el anciano, arrodillado junto a la camilla—. Capitana. Noruega. Treinta y ocho años.
+-Marit Solheim -dijo el anciano, arrodillado junto a la camilla-. Capitana. Noruega. Treinta y ocho años.
 
 Un médico de ER-5 le puso dos dedos en el cuello a la mujer y miró a otro, y el otro negó con la cabeza muy despacio.
 
-—Necesita un quirófano —dijo—. No lo tenemos.
+-Necesita un quirófano -dijo-. No lo tenemos.
 
-—Hay quien puede —dijo el anciano.
+-Hay quien puede -dijo el anciano.
 
 Desapareció.
 
 Reapareció a los dos minutos, en el mismo sitio, con las manos vacías. El joven del traje arrugado no preguntó. Estaba sentado en una piedra, al lado de la camilla, con la chaqueta quitada en el regazo y los ojos fijos en la mano de la mujer.
 
-—No puede —dijo el anciano—. Está con el otro. Si lo suelta, se muere.
+-No puede -dijo el anciano-. Está con el otro. Si lo suelta, se muere.
 
-—Lo sé —dijo Calloway.
+-Lo sé -dijo Calloway.
 
 Lo había dicho sin levantar los ojos, con la voz de quien ha hecho ya la cuenta. Oliver miró a Voss. Voss no apartó la vista del interior de la isla.
 
 Harlan se había acercado.
 
-—Capitana —dijo, en voz baja, a nadie.
+-Capitana -dijo, en voz baja, a nadie.
 
 La mujer abrió los ojos.
 
 Tardó en encontrar la cara de Calloway. Cuando la encontró, miró un momento más allá, hacia las lanchas y las filas de ER-5.
 
-—Hay mucha gente aquí —dijo ella.
+-Hay mucha gente aquí -dijo ella.
 
-—Sí, Marit.
+-Sí, Marit.
 
-—Cuídalos.
+-Cuídalos.
 
-—Lo haré.
+-Lo haré.
 
-—Ya lo sabía.
+-Ya lo sabía.
 
 Cerró los ojos otra vez.
 
@@ -226,27 +226,27 @@ Calloway se quedó con la chaqueta en las manos y no supo qué hacer con ella. A
 
 La playa no hizo ruido. Cuarenta personas miraban hacia otro lado.
 
-—¿Quién era? —dijo Riku, a su lado, muy bajo.
+-¿Quién era? -dijo Riku, a su lado, muy bajo.
 
-—Marit Solheim.
+-Marit Solheim.
 
-—No la conocía.
+-No la conocía.
 
-—Yo tampoco.
+-Yo tampoco.
 
-—Uno-Uno a Dos —dijo la radio de Harlan, sobre la orilla.
+-Uno-Uno a Dos -dijo la radio de Harlan, sobre la orilla.
 
 Harlan se la llevó a la oreja. Escuchó con la cara sin gestos.
 
-—Ya —dijo—. Entendido. —Alzó la voz para todos—. ER-5 y ER-6, a mí. Orden del mando conjunto. Suben al paso. Repito, suben. ER-3, ER-4 y ER-7, a sus cercos. La playa, para los médicos.
+-Ya -dijo-. Entendido. -Alzó la voz para todos-. ER-5 y ER-6, a mí. Orden del mando conjunto. Suben al paso. Repito, suben. ER-3, ER-4 y ER-7, a sus cercos. La playa, para los médicos.
 
-—¿Y la Uno? —dijo Voss.
+-¿Y la Uno? -dijo Voss.
 
-—La Uno aguanta lo que pueda.
+-La Uno aguanta lo que pueda.
 
 Voss asintió. Se volvió por fin hacia ellos, hacia Oliver y los demás de Valais, con la misma cara de siempre.
 
-—Valais, conmigo.
+-Valais, conmigo.
 
 Oliver no se movió.
 
@@ -256,16 +256,16 @@ No era una firma. Era una cantidad. Un Odem tan ancho y tan denso que el Registr
 
 Intentó encontrarle el borde y no tenía. Había una capa, y debajo otra, y otra más, apiladas unas sobre otras como las hojas de un libro que nadie hubiera terminado de escribir, todas con el mismo gesto de caminar, cada una más vieja que la anterior. Había leído las capas de Calder en un núcleo de Kuji y le habían parecido muchas. Aquello no tenía número.
 
-—Oliver —dijo Voss.
+-Oliver -dijo Voss.
 
-—Hay algo en la ladera. —Le salió la voz más baja de lo que quería—. Es Odem. Es demasiado. No he visto nunca tanto junto.
+-Hay algo en la ladera. -Le salió la voz más baja de lo que quería-. Es Odem. Es demasiado. No he visto nunca tanto junto.
 
-—¿Dónde?
+-¿Dónde?
 
-—En la ladera. Camina. Son muchos, uno encima de otro, y andan a la vez.
+-En la ladera. Camina. Son muchos, uno encima de otro, y andan a la vez.
 
-—¿Hacia dónde?
+-¿Hacia dónde?
 
 Oliver cerró los ojos. Sintió que aquello giraba despacio hacia el centro de la cuenca, hacia el zumbido grande de la zarza, y que por primera vez había en la isla algo capaz de medirse con ella.
 
-—Va a bajar —dijo.
+-Va a bajar -dijo.

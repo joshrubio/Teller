@@ -1,10 +1,10 @@
-# Capítulo 100 — Rastro caliente
+# Capítulo 100 — ¿Está seguro de que quiere esta copia?
 
 ---
 
 El nombre en el buzón del tercero era Marcel Aubry, y durante los tres días siguientes a encontrar la fotografía en la cama sin hacer, Yusuf se convirtió, con la misma disciplina metódica que aplicaba a todo, en la persona que más sabía sobre Marcel Aubry de todo el planeta, incluida, sospechaba, la propia familia del hombre.
 
-Cuarenta y un años. Sin pareja registrada, sin hijos. Empleado de la estación de Lausana durante seis años, sin incidentes disciplinarios, sin ascensos tampoco, el tipo de trayectoria que no llamaba la atención de nadie, ni para bien ni para mal. Las dos cartas del banco que Yusuf había visto en el felpudo resultaron ser solo la punta de algo más largo: Aubry llevaba ocho meses sin pagar el alquiler del apartamento, cubriéndolo con ahorros que, según el extracto que Yusuf consiguió sin necesitar una orden formal, se habían agotado hacía justo cinco semanas.
+Cuarenta y un años. Sin pareja registrada, sin hijos. Empleado de la estación de Lausana durante seis años, sin incidentes disciplinarios, sin ascensos tampoco, el tipo de trayectoria que no llamaba la atención de nadie, ni para bien ni para mal. Las dos cartas del banco que Yusuf había visto en el felpudo resultaron ser solo la punta de algo más largo. Aubry llevaba ocho meses sin pagar el alquiler del apartamento, cubriéndolo con ahorros que, según el extracto que Yusuf consiguió sin necesitar una orden formal, se habían agotado hacía justo cinco semanas.
 
 Cinco semanas. El tiempo suficiente para que alguien sin recursos empezara a estar desesperado. El tiempo suficiente, también, para que alguien con la paciencia de Kaspar encontrara exactamente a quién ofrecerle algo.
 
@@ -12,21 +12,21 @@ Cinco semanas. El tiempo suficiente para que alguien sin recursos empezara a est
 
 La cuenta bancaria de Aubry no mostraba ningún ingreso irregular, nada tan simple como una transferencia sospechosa el día antes de desaparecer, nada que un investigador menos metódico hubiera esperado encontrar y se hubiera rendido al no hallar. Yusuf no esperaba encontrarlo tan fácil. Kaspar no dejaba ese tipo de rastro.
 
-Lo que sí encontró, después de dos días revisando cada movimiento de los últimos seis meses con la clase de atención que solo la desesperación real justifica, fue un patrón mucho más aburrido y mucho más revelador: pequeños retiros en efectivo, cada vez mayores, en cajeros distintos, ninguno cerca de su domicilio ni de su trabajo. Alguien que se estaba preparando para desaparecer sin dejar un solo movimiento bancario que pudiera rastrearse después.
+Lo que sí encontró, después de dos días revisando cada movimiento de los últimos seis meses con la clase de atención que solo la desesperación real justifica, fue un patrón mucho más aburrido y mucho más revelador, pequeños retiros en efectivo, cada vez mayores, en cajeros distintos, ninguno cerca de su domicilio ni de su trabajo. Alguien que se estaba preparando para desaparecer sin dejar un solo movimiento bancario que pudiera rastrearse después.
 
-Y una compra, la única fuera del patrón: un billete de avión, pagado en efectivo en una agencia de viajes física, de las pocas que todavía quedaban, el tipo de negocio que sobrevivía precisamente porque no dejaba el mismo rastro digital que una compra en línea, con destino Bogotá, fecha de salida seis días antes de que Kaspar hablara con el compañero de Aubry en la consigna.
+Y una compra, la única fuera del patrón, un billete de avión, pagado en efectivo en una agencia de viajes física, de las pocas que todavía quedaban, el tipo de negocio que sobrevivía precisamente porque no dejaba el mismo rastro digital que una compra en línea, con destino Bogotá, fecha de salida seis días antes de que Kaspar hablara con el compañero de Aubry en la consigna.
 
-Yusuf se quedó mirando el recibo, una copia en papel térmico ya casi ilegible que la agencia había tardado media hora en localizar en un archivador que nadie había abierto en meses, y sintió la misma sensación incómoda que llevaba una semana entera acompañándolo: la de estar leyendo exactamente lo que alguien quería que leyera, en el orden exacto en que querían que lo leyera.
+Yusuf se quedó mirando el recibo, una copia en papel térmico ya casi ilegible que la agencia había tardado media hora en localizar en un archivador que nadie había abierto en meses, y sintió la misma sensación incómoda que llevaba una semana entera acompañándolo, la de estar leyendo exactamente lo que alguien quería que leyera, en el orden exacto en que querían que lo leyera.
 
-— ¿Está seguro de que quiere esta copia? —había preguntado la empleada de la agencia, sin verdadera curiosidad, solo cortesía—. Es de hace más de un mes.
+-¿Está seguro de que quiere esta copia? -había preguntado la empleada de la agencia, sin verdadera curiosidad, solo cortesía-. Es de hace más de un mes.
 
-— Segurísimo —había dicho Yusuf.
+-Segurísimo -había dicho Yusuf.
 
 ---
 
-Llamó a un contacto que todavía le debía un favor de hace años, alguien de aduanas con acceso a registros de entrada que ningún civil debería poder consultar, y confirmó lo que el recibo ya insinuaba: Marcel Aubry había entrado a Colombia seis días antes de la fecha en la consigna, y no había vuelto a salir del país desde entonces, al menos no bajo su propio nombre ni con su propio pasaporte.
+Llamó a un contacto que todavía le debía un favor de hace años, alguien de aduanas con acceso a registros de entrada que ningún civil debería poder consultar, y confirmó lo que el recibo ya insinuaba. Marcel Aubry había entrado a Colombia seis días antes de la fecha en la consigna, y no había vuelto a salir del país desde entonces, al menos no bajo su propio nombre ni con su propio pasaporte.
 
-El mismo contacto, sin que Yusuf se lo pidiera del todo, añadió un dato más: la dirección de destino que Aubry había declarado en el formulario de entrada correspondía a una finca rural registrada, según el catastro colombiano, a nombre de una entidad sin ánimo de lucro extranjera, un fondo con sede en Luxemburgo que Yusuf no había oído nombrar nunca, **Fondo Meridiano**, dedicado según su propia documentación pública a "programas de reinserción social y desarrollo rural." La clase de nombre lo bastante aburrido y lo bastante genérico para no llamar la atención de nadie que no estuviera ya buscando algo.
+El mismo contacto, sin que Yusuf se lo pidiera del todo, añadió un dato más, la dirección de destino que Aubry había declarado en el formulario de entrada correspondía a una finca rural registrada, según el catastro colombiano, a nombre de una entidad sin ánimo de lucro extranjera, un fondo con sede en Luxemburgo que Yusuf no había oído nombrar nunca, **Fondo Meridiano**, dedicado según su propia documentación pública a "programas de reinserción social y desarrollo rural." La clase de nombre lo bastante aburrido y lo bastante genérico para no llamar la atención de nadie que no estuviera ya buscando algo.
 
 Yusuf lo anotó sin saber todavía qué hacer con ello. No era la primera vez que un rastro de Kaspar tocaba dinero de origen legítimo en apariencia, pero sí era la primera vez que encontraba un nombre propio detrás del dinero, en vez de una simple cadena de transferencias sin rostro.
 
@@ -36,7 +36,7 @@ Yusuf empezó a entender, con la claridad incómoda de alguien que lleva días a
 
 No sabía todavía qué era esa oferta. Pero empezaba a sospechar que "recluta" era una palabra más precisa que "testigo" para describir lo que Aubry se había convertido.
 
-Pasó la tarde siguiente comprobando algo que se le había ocurrido demasiado tarde para su gusto: si Aubry no era un caso aislado, tenía que haber otros. Revisó bajas laborales sin explicación en un radio de doscientos kilómetros alrededor de Lausana durante el último año, filtrando por perfil. Deudas acumuladas, sin familia cercana, la clase de vida que un desaparecimiento no dejaba huérfana de nadie que preguntara demasiado fuerte. Encontró tres. Un contable de Ginebra, dos meses antes que Aubry. Una técnica de laboratorio de Friburgo, cuatro meses antes de eso. Un guarda de seguridad de un almacén cerca de la frontera francesa, hacía casi un año.
+Pasó la tarde siguiente comprobando algo que se le había ocurrido demasiado tarde para su gusto, si Aubry no era un caso aislado, tenía que haber otros. Revisó bajas laborales sin explicación en un radio de doscientos kilómetros alrededor de Lausana durante el último año, filtrando por perfil. Deudas acumuladas, sin familia cercana, la clase de vida que un desaparecimiento no dejaba huérfana de nadie que preguntara demasiado fuerte. Encontró tres. Un contable de Ginebra, dos meses antes que Aubry. Una técnica de laboratorio de Friburgo, cuatro meses antes de eso. Un guarda de seguridad de un almacén cerca de la frontera francesa, hacía casi un año.
 
 Ninguno de los tres había vuelto a aparecer en ningún registro que Yusuf pudiera consultar sin una orden formal que no tenía. Ninguno tenía, en apariencia, nada en común con los otros salvo la misma clase de desesperación silenciosa que Aubry había cargado durante sus últimos ocho meses de alquiler impagado.
 
@@ -64,17 +64,17 @@ No llamó.
 
 Se dijo, mientras guardaba el teléfono, que era porque todavía no tenía nada sólido que ofrecer, una sospecha, un patrón, ninguna prueba que resistiera un informe formal, y que pedir refuerzo ahora solo serviría para que alguien más tomara decisiones sobre un rastro que él llevaba una semana entera leyendo de cerca, sin que esa otra persona tuviera el contexto completo. Era una razón razonable. Se la había dado a sí mismo antes, en otros trabajos, en otros países, y casi siempre había sido cierta.
 
-Esta vez, en algún lugar por debajo de la razón razonable, sabía que había algo más simple y menos defendible: llevaba treinta años siendo el que encontraba las cosas solo, y no sabía todavía cómo dejar de serlo, ni siquiera cuando la prudencia se lo estaba pidiendo con una claridad que no admitía mucha más interpretación.
+Esta vez, en algún lugar por debajo de la razón razonable, sabía que había algo más simple y menos defendible, llevaba treinta años siendo el que encontraba las cosas solo, y no sabía todavía cómo dejar de serlo, ni siquiera cuando la prudencia se lo estaba pidiendo con una claridad que no admitía mucha más interpretación.
 
 Pensó, brevemente, en Park, en los años que llevaban cruzándose en operaciones distintas sin coincidir nunca del todo, en la clase de confianza profesional que no necesitaba mucha conversación para funcionar. Park habría escuchado. Park, probablemente, habría entendido mejor que nadie la tentación de seguir solo un rastro que por fin, después de días de callejones sin salida, empezaba a moverse de verdad.
 
-Esa era, quizás, la parte más peligrosa de todo esto: que la decisión de no llamar no se sentía como un error. Se sentía como la misma clase de instinto profesional que llevaba treinta años sin fallarle.
+Esa era, quizás, la parte más peligrosa de todo esto, que la decisión de no llamar no se sentía como un error. Se sentía como la misma clase de instinto profesional que llevaba treinta años sin fallarle.
 
 Guardó el teléfono en el bolsillo interior de la chaqueta, junto a la fotografía del rostro real de Kaspar que llevaba días cargando sin volver a mirarla, y apagó la luz de la habitación sin haber decidido del todo si lo que acababa de hacer era prudencia o el primer error real de una carrera que hasta ahora no había cometido ninguno lo bastante grande para no poder corregirlo después.
 
 ---
 
-Compró el billete a Bogotá esa misma noche, pagando con su propia tarjeta esta vez, no tenía sentido esconderse de un hombre que ya sabía en qué hotel dormía, y pasó el resto de la noche despierto, revisando lo poco que tenía sobre Colombia en general y sobre la dirección que aduanas le había confirmado como último punto de entrada conocido de Marcel Aubry: una zona rural al norte del país, lejos de cualquier ciudad grande, el tipo de lugar donde un hombre podía desaparecer del todo si alguien con los recursos correctos se lo facilitaba.
+Compró el billete a Bogotá esa misma noche, pagando con su propia tarjeta esta vez, no tenía sentido esconderse de un hombre que ya sabía en qué hotel dormía, y pasó el resto de la noche despierto, revisando lo poco que tenía sobre Colombia en general y sobre la dirección que aduanas le había confirmado como último punto de entrada conocido de Marcel Aubry, una zona rural al norte del país, lejos de cualquier ciudad grande, el tipo de lugar donde un hombre podía desaparecer del todo si alguien con los recursos correctos se lo facilitaba.
 
 No sabía qué iba a encontrar ahí. No sabía, tampoco, si la nota bajo la puerta significaba una advertencia, una invitación, o simplemente la clase de gesto que alguien hace cuando quiere que su objetivo sepa que el juego, si es que era un juego, seguía teniendo reglas que solo un lado conocía del todo.
 

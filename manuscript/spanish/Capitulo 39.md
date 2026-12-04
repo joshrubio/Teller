@@ -1,4 +1,4 @@
-# Capítulo 39 — Agente libre - Arco 4
+# Capítulo 39 — Te estoy dando papel
 
 
 El sol todavía no había salido del todo cuando Park entendió lo obvio.
@@ -7,40 +7,40 @@ El sol todavía no había salido del todo cuando Park entendió lo obvio.
 Nadie en esa sala podía darle una orden. Ferreira no era su comandante, nunca lo había sido, Park había entrado en Lisboa como agente libre desde el primer día, colaboración sin jerarquía, y esa condición no dejaba de ser cierta solo porque la operación hubiera terminado mal. No tenía que esperar un expediente. No tenía que esperar autorización de nadie en Seúl, ni de AMAT-EU, ni de un protocolo que todavía no había decidido cómo iba a llamar a lo que había pasado esa noche.
 
 
-—Voy a Budapest —dijo, en voz alta, antes de terminar de pensarlo del todo.
+-Voy a Budapest -dijo, en voz alta, antes de terminar de pensarlo del todo.
 
 
 El silencio que siguió no fue de desacuerdo. Fue de gente demasiado cansada para fingir sorpresa y demasiado despierta para no sentirla de todos modos.
 
 
-—¿Con qué autorización? —preguntó Costa, pero sin el filo que la pregunta hubiera tenido ocho horas antes.
+-¿Con qué autorización? -preguntó Costa, pero sin el filo que la pregunta hubiera tenido ocho horas antes.
 
 
-—Con la que tengo —dijo Park—. Ninguna. Y toda. —los ojos rasgados, abiertos de par en par bajo los mechones negros de cabello afilados por el sudor seco.
+-Con la que tengo -dijo Park-. Ninguna. Y toda. -los ojos rasgados, abiertos de par en par bajo los mechones negros de cabello afilados por el sudor seco.
 
 
 Ferreira fue el primero en moverse. Cerró la carpeta que llevaba toda la noche abierta sobre el nombre de Rafa y la deslizó por la mesa hacia Park.
 
 
-—Entonces llévese esto —dijo—. El patrón completo de Filipa, los catorce años, las cuatro ciudades. Y esto. —Sacó una tarjeta con un nombre y un número escritos a mano—. Contacto de Salgado en AMAT-HU. Le debe un favor de hace años. No le va a abrir puertas, pero le va a devolver las llamadas.
+-Entonces llévese esto -dijo-. El patrón completo de Filipa, los catorce años, las cuatro ciudades. Y esto. -Sacó una tarjeta con un nombre y un número escritos a mano-. Contacto de Salgado en AMAT-HU. Le debe un favor de hace años. No le va a abrir puertas, pero le va a devolver las llamadas.
 
 
-Filipa ya tenía el resto impreso: el manifiesto de vuelo, la foto granulada de la cámara del taxi, la ruta de conexión por Frankfurt. Vitória le puso en la mano un cargador que no era el suyo sin decir nada. Rui no dijo nada tampoco, pero fue el que le acercó una bolsa con el material que había sobrado de la noche. Vendas, algo para el brazo que Park todavía no había mirado con claridad.
+Filipa ya tenía el resto impreso, el manifiesto de vuelo, la foto granulada de la cámara del taxi, la ruta de conexión por Frankfurt. Vitória le puso en la mano un cargador que no era el suyo sin decir nada. Rui no dijo nada tampoco, pero fue el que le acercó una bolsa con el material que había sobrado de la noche. Vendas, algo para el brazo que Park todavía no había mirado con claridad.
 
 
 Park se acercó a Mariana antes de irse. Seguía envuelta en la manta, los ojos secos ya, algo peor que las lágrimas instalado detrás de ellos.
 
 
-—Voy a encontrarlo —dijo Park.
+-Voy a encontrarlo -dijo Park.
 
 
-—Ya lo sé —dijo Mariana, sin mirarlo del todo—. No se lo estoy pidiendo. No se lo estoy prohibiendo tampoco. Solo no se equivoque de por qué lo hace.
+-Ya lo sé -dijo Mariana, sin mirarlo del todo-. No se lo estoy pidiendo. No se lo estoy prohibiendo tampoco. Solo no se equivoque de por qué lo hace.
 
 
-—¿Y por qué cree que lo hago?
+-¿Y por qué cree que lo hago?
 
 
-—Porque cree que puede arreglar algo. —Por fin lo miró—. Nada de lo de anoche se arregla, Agente. —Y por un segundo, el termino le sonó raro a Park. 
+-Porque cree que puede arreglar algo. -Por fin lo miró-. Nada de lo de anoche se arregla, Agente. -Y por un segundo, el termino le sonó raro a Park. 
 
 
 No tuvo una respuesta para eso. Fue a buscar sus cosas.
@@ -58,37 +58,37 @@ La ciudad, fuera, no sabía todavía lo que le había costado esa noche. Las cal
 El teléfono sonó cuando ya iba camino al aeropuerto, el taxi cruzando una Lisboa que amanecía sin saber lo que le había pasado esa noche a un chico cuyo nombre no iba a aparecer en ningún periódico.
 
 
-—Cartwright.
+-Cartwright.
 
 
-—Me dijeron que sales del expediente de Lisboa antes de que nadie firme el cierre —dijo Cartwright, sin saludo, la voz con la textura particular de alguien que ya sabía la respuesta antes de hacer la pregunta.
+-Me dijeron que sales del expediente de Lisboa antes de que nadie firme el cierre -dijo Cartwright, sin saludo, la voz con la textura particular de alguien que ya sabía la respuesta antes de hacer la pregunta.
 
 
-—Voy a Budapest.
+-Voy a Budapest.
 
 
-—Eso también me lo dijeron. —Un silencio breve, del tipo que Park reconocía como el sonido de alguien tecleando mientras habla—. Anomalía de campo no estándar, activo confirmado, riesgo de escalada regional. Eso es lo que voy a escribir en el expediente que estoy abriendo ahora mismo, mientras hablamos.
+-Eso también me lo dijeron. -Un silencio breve, del tipo que Park reconocía como el sonido de alguien tecleando mientras habla-. Anomalía de campo no estándar, activo confirmado, riesgo de escalada regional. Eso es lo que voy a escribir en el expediente que estoy abriendo ahora mismo, mientras hablamos.
 
 
-—¿Me estás autorizando?
+-¿Me estás autorizando?
 
 
-—Te estoy dando papel —dijo Cartwright—. No es lo mismo, y los dos lo sabemos. Un expediente abierto por mí, con esas palabras, tarda entre seis y ocho horas en llegar a alguien con autoridad para cerrarlo. Para entonces vas a estar ya en Budapest, ya vas a haber hecho contacto, y AMAT-EU no va a tener más opción que decidir si prefiere un agente suyo operando sin cobertura o un agente suyo operando con ella. —Otra pausa—. Adivina qué eligen siempre.
+-Te estoy dando papel -dijo Cartwright-. No es lo mismo, y los dos lo sabemos. Un expediente abierto por mí, con esas palabras, tarda entre seis y ocho horas en llegar a alguien con autoridad para cerrarlo. Para entonces vas a estar ya en Budapest, ya vas a haber hecho contacto, y AMAT-EU no va a tener más opción que decidir si prefiere un agente suyo operando sin cobertura o un agente suyo operando con ella. -Otra pausa-. Adivina qué eligen siempre.
 
 
-—¿Por qué haces esto?
+-¿Por qué haces esto?
 
 
-—Porque anoche murió un chico de veinte años en un cuarto que nadie va a poder explicar en un informe estándar —dijo Cartwright, y por primera vez algo se le quebró en el tono profesional—. Y porque si el hombre que lo hizo llega a Budapest antes que nadie de AMAT le siga el rastro, dentro de un año vamos a estar teniendo esta misma conversación sobre una ciudad entera, no sobre un cuarto.
+-Porque anoche murió un chico de veinte años en un cuarto que nadie va a poder explicar en un informe estándar -dijo Cartwright, y por primera vez algo se le quebró en el tono profesional-. Y porque si el hombre que lo hizo llega a Budapest antes que nadie de AMAT le siga el rastro, dentro de un año vamos a estar teniendo esta misma conversación sobre una ciudad entera, no sobre un cuarto.
 
 
 Park no dijo nada durante un momento.
 
 
-—Seis horas —dijo al fin.
+-Seis horas -dijo al fin.
 
 
-—Ocho, si tienes suerte. Úsalas bien.
+-Ocho, si tienes suerte. Úsalas bien.
 
 
 La llamada se cortó antes de que Park pudiera decir nada más, la clase de corte deliberado que Cartwright usaba cuando ya había dicho todo lo que pensaba decir y no quería dejar espacio para que nadie, ni siquiera Park, le pidiera reconsiderarlo.
@@ -100,16 +100,16 @@ La llamada se cortó antes de que Park pudiera decir nada más, la clase de cort
 El vuelo a Frankfurt tenía la mitad de los asientos vacíos y ninguna distracción capaz de competir con lo que Park llevaba repitiendo en la cabeza desde que se había sentado.
 
 
-Lo rehízo entero, otra vez, como llevaba haciendo desde la acera frente al elevador de Santa Justa. El punto exacto en que podría haber sido distinto. No el golpe al bidón, ese lo había hecho bien, o tan bien como se puede hacer algo con dos variables sostenidas apenas el tiempo suficiente. Buscó más atrás: la visita a la casa de Mouraria, cuando llevó a Bruno a que Mariana lo enseñara. Pero eso tampoco cuadraba del todo, Báthory había conocido a Mariana antes de que nada de esto empezara. Conocía a Rafa de mucho antes que Park, probablemente de toda su vida. Su visita a Mouraria no le había enseñado a Báthory que Rafa existía. No había punto de origen que encontrar ahí, por mucho que Park quisiera que lo hubiera.
+Lo rehízo entero, otra vez, como llevaba haciendo desde la acera frente al elevador de Santa Justa. El punto exacto en que podría haber sido distinto. No el golpe al bidón, ese lo había hecho bien, o tan bien como se puede hacer algo con dos variables sostenidas apenas el tiempo suficiente. Buscó más atrás, la visita a la casa de Mouraria, cuando llevó a Bruno a que Mariana lo enseñara. Pero eso tampoco cuadraba del todo, Báthory había conocido a Mariana antes de que nada de esto empezara. Conocía a Rafa de mucho antes que Park, probablemente de toda su vida. Su visita a Mouraria no le había enseñado a Báthory que Rafa existía. No había punto de origen que encontrar ahí, por mucho que Park quisiera que lo hubiera.
 
 
-No encontró ningún otro momento que sirviera mejor. Cada versión que armaba se deshacía en cuanto la miraba con más atención. Demasiado tarde para haber cambiado algo, demasiado temprano para que Park hubiera podido saberlo. Tal vez no había un punto exacto. Tal vez esa era la parte que más le costaba aceptar: que a veces no hay un error que señalar, solo una cadena de decisiones razonables que terminan en el mismo sitio de todos modos.
+No encontró ningún otro momento que sirviera mejor. Cada versión que armaba se deshacía en cuanto la miraba con más atención. Demasiado tarde para haber cambiado algo, demasiado temprano para que Park hubiera podido saberlo. Tal vez no había un punto exacto. Tal vez esa era la parte que más le costaba aceptar, que a veces no hay un error que señalar, solo una cadena de decisiones razonables que terminan en el mismo sitio de todos modos.
 
 
-Sin que la llamara, le llegó la voz que llevaba cargando desde niño, el vocabulario de la institución, subiendo de lo específico a lo general antes de que pudiera detenerla: *cada arco que resuelves deja algo peor detrás. No por mala suerte. Por el simple hecho de haber estado ahí.* Ecoaba algo que Ji-ho le había dicho sin decírselo del todo, meses atrás, en un campamento en Corea, sobre cuánto tarda el sustrato en olvidar. La respuesta seguía siendo la misma: nunca. Solo que ahora Park tenía un nombre concreto para poner en el lugar de la respuesta abstracta.
+Sin que la llamara, le llegó la voz que llevaba cargando desde niño, el vocabulario de la institución, subiendo de lo específico a lo general antes de que pudiera detenerla, *cada arco que resuelves deja algo peor detrás. No por mala suerte. Por el simple hecho de haber estado ahí.* Ecoaba algo que Ji-ho le había dicho sin decírselo del todo, meses atrás, en un campamento en Corea, sobre cuánto tarda el sustrato en olvidar. La respuesta seguía siendo la misma, nunca. Solo que ahora Park tenía un nombre concreto para poner en el lugar de la respuesta abstracta.
 
 
-Pensó en Cartwright evaluando su juicio en Alfama, no su fuerza, su criterio, la capacidad de leer una situación y elegir bien dentro de ella. Se preguntó, sin llegar a una respuesta que le sirviera, si ir a Mouraria había sido buen juicio o solo la opción que en su momento pareció la más humana. Las dos cosas podían ser ciertas a la vez. Eso era, quizás, lo que nadie le había explicado nunca del todo sobre la fuerza: que a veces el mismo gesto que la demuestra es el que abre la puerta para que algo peor entre detrás.
+Pensó en Cartwright evaluando su juicio en Alfama, no su fuerza, su criterio, la capacidad de leer una situación y elegir bien dentro de ella. Se preguntó, sin llegar a una respuesta que le sirviera, si ir a Mouraria había sido buen juicio o solo la opción que en su momento pareció la más humana. Las dos cosas podían ser ciertas a la vez. Eso era, quizás, lo que nadie le había explicado nunca del todo sobre la fuerza, que a veces el mismo gesto que la demuestra es el que abre la puerta para que algo peor entre detrás.
 
 
 No llegó a una conclusión antes de que el avión empezara a descender. Guardó el pensamiento donde guardaba todo lo que todavía no sabía cómo resolver, y dejó que el peso se quedara ahí, sin nombre, esperando el momento en que doliera menos mirarlo de frente.
@@ -121,7 +121,7 @@ No llegó a una conclusión antes de que el avión empezara a descender. Guardó
 Budapest, en cierto sentido, llevaba más tiempo esperando que Lisboa.
 
 
-No era una sola herida antigua reabriéndose cada siglo, como el terremoto que Portugal seguía llorando en noviembre. Era una acumulación distinta: ciento cincuenta años de ocupación otomana, la Shoá húngara, el sitio de la ciudad en el invierno de 1944, el levantamiento de 1956 aplastado por tanques que todavía tenían nombre y fecha en la memoria de la gente que lo había vivido. Un patrón más parecido al de Corea que al de Portugal, trauma repetido, no único, y una rama de AMAT construida en consecuencia: más robusta que AMAT-PT, capaz de sostenerse sin depender de nadie más, aunque menor en escala que la maquinaria completa de AMAT-KR.
+No era una sola herida antigua reabriéndose cada siglo, como el terremoto que Portugal seguía llorando en noviembre. Era una acumulación distinta, ciento cincuenta años de ocupación otomana, la Shoá húngara, el sitio de la ciudad en el invierno de 1944, el levantamiento de 1956 aplastado por tanques que todavía tenían nombre y fecha en la memoria de la gente que lo había vivido. Un patrón más parecido al de Corea que al de Portugal, trauma repetido, no único, y una rama de AMAT construida en consecuencia, más robusta que AMAT-PT, capaz de sostenerse sin depender de nadie más, aunque menor en escala que la maquinaria completa de AMAT-KR.
 
 
 Aquí el Odem no se hereda como anhelo difuso ni como forma nítida definida por creencia colectiva. Se hereda como marca física, el principio que en el folclore real daba forma al táltos, el chamán que nacía ya señalado, un dedo de más o un diente distinto, reconocido desde niño como elegido sin que nadie tuviera que enseñárselo. No un forastero del sistema, un especialista respetado dentro de él. Esa es la legitimidad cultural que un linaje como el de los Báthory llevaba generaciones usando de fachada. No inventaron nada ajeno a Hungría al industrializar el despertar. Simplemente tomaron algo antiguo y lo aceleraron más allá de lo que nadie antes se había atrevido.
@@ -142,31 +142,31 @@ La sede de AMAT-HU no se parecía a nada que Park hubiera visto en Lisboa ni en 
 El contacto de Salgado, una mujer de mediana edad con el nombre de Ilona en la placa del escritorio, le dio quince minutos de su tiempo y ni un minuto más. Sobre su mesa había tres teléfonos distintos, dos de ellos apagados, y una taza de café que llevaba ahí el tiempo suficiente para haber perdido el vapor hacía rato.
 
 
-—Zoltán Báthory aterrizó hace tres horas —dijo, sin preámbulo, girando la pantalla hacia él—. Con quemaduras que nadie en el control de pasaportes se molestó en preguntar. No hay reporte de dónde fue después. La familia no habla con nosotros, y nosotros hace tiempo dejamos de intentarlo.
+-Zoltán Báthory aterrizó hace tres horas -dijo, sin preámbulo, girando la pantalla hacia él-. Con quemaduras que nadie en el control de pasaportes se molestó en preguntar. No hay reporte de dónde fue después. La familia no habla con nosotros, y nosotros hace tiempo dejamos de intentarlo.
 
 
-—¿Nadie lo sigue?
+-¿Nadie lo sigue?
 
 
-—Nadie tiene mandato para seguirlo —dijo Ilona—. Es un guardián, no un fugitivo, según el expediente que esta rama mantiene sobre él. Ustedes en Lisboa acaban de descubrir catorce años de patrón. Nosotros llevamos generaciones sabiendo que existe y sin saber qué hacer con eso que no sea observarlo desde lejos.
+-Nadie tiene mandato para seguirlo -dijo Ilona-. Es un guardián, no un fugitivo, según el expediente que esta rama mantiene sobre él. Ustedes en Lisboa acaban de descubrir catorce años de patrón. Nosotros llevamos generaciones sabiendo que existe y sin saber qué hacer con eso que no sea observarlo desde lejos.
 
 
-—¿Generaciones? —repitió Park.
+-¿Generaciones? -repitió Park.
 
 
-—Su familia protege algo bajo el Danubio desde antes de que existiera esta oficina —dijo Ilona, sin más detalle del que Salgado ya le había insinuado en Lisboa—. Nosotros tenemos un expediente. Ellos tienen una obligación de sangre. No compiten en el mismo nivel, agente, por mucho que a su rama en Lisboa le pareciera que sí.
+-Su familia protege algo bajo el Danubio desde antes de que existiera esta oficina -dijo Ilona, sin más detalle del que Salgado ya le había insinuado en Lisboa-. Nosotros tenemos un expediente. Ellos tienen una obligación de sangre. No compiten en el mismo nivel, agente, por mucho que a su rama en Lisboa le pareciera que sí.
 
 
-—¿Y la crisis? —preguntó Park—. Los despertares descontrolados. Eso tampoco tiene mandato claro, imagino.
+-¿Y la crisis? -preguntó Park-. Los despertares descontrolados. Eso tampoco tiene mandato claro, imagino.
 
 
 Algo en la cara de Ilona se cerró, la clase de gesto de alguien que ha respondido esa pregunta demasiadas veces sin llegar nunca a una respuesta que le guste.
 
 
-—Eso tiene mandato de sobra —dijo—. Lo que no tiene es objetivo único. No hay un edificio que asaltar, ni una persona que detener, para que la tasa de despertares baje. Llevamos meses documentando el aumento sin poder decir con certeza cuánto es Báthory y cuánto es algo que ya no depende de él. —Cerró la carpeta frente a ella, dando por terminada la reunión—. Bienvenido a Budapest, agente. Aquí no se resuelve nada con una operación bien planeada. Se contiene, y se espera a que empeore menos de lo que podría.
+-Eso tiene mandato de sobra -dijo-. Lo que no tiene es objetivo único. No hay un edificio que asaltar, ni una persona que detener, para que la tasa de despertares baje. Llevamos meses documentando el aumento sin poder decir con certeza cuánto es Báthory y cuánto es algo que ya no depende de él. -Cerró la carpeta frente a ella, dando por terminada la reunión-. Bienvenido a Budapest, agente. Aquí no se resuelve nada con una operación bien planeada. Se contiene, y se espera a que empeore menos de lo que podría.
 
 
-Fue todo lo que consiguió del canal oficial. El resto, Park tuvo que reconstruirlo él mismo: una llamada a Filipa que le dio el nombre de un hotel cerca de la estación Nyugati donde el patrón de Praga, Viena y Marsella sugería que Báthory solía recuperarse antes de moverse otra vez; un mensaje de Vitória con la dirección de una farmacia que había despachado, esa misma mañana, material de curación para quemaduras a un hombre que pagó en efectivo y no dio nombre; una fotografía que Rui, sin que nadie se lo pidiera, había sacado de una cámara de tráfico y le había enviado sin comentario, el mismo abrigo chamuscado cruzando un puente sobre el Danubio antes del amanecer.
+Fue todo lo que consiguió del canal oficial. El resto, Park tuvo que reconstruirlo él mismo, una llamada a Filipa que le dio el nombre de un hotel cerca de la estación Nyugati donde el patrón de Praga, Viena y Marsella sugería que Báthory solía recuperarse antes de moverse otra vez; un mensaje de Vitória con la dirección de una farmacia que había despachado, esa misma mañana, material de curación para quemaduras a un hombre que pagó en efectivo y no dio nombre; una fotografía que Rui, sin que nadie se lo pidiera, había sacado de una cámara de tráfico y le había enviado sin comentario, el mismo abrigo chamuscado cruzando un puente sobre el Danubio antes del amanecer.
 
 
 No era mucho. Era, de todos modos, más de lo que nadie más en esa ciudad estaba dispuesto a darle.
@@ -187,7 +187,7 @@ Sobre la mesilla, medio escondido bajo la almohada como quien no quiere que se n
 No era un hombre huyendo hacia la frontera. Era un hombre yendo hacia algo específico, en una dirección que ningún patrón de Praga, Viena o Marsella había predicho.
 
 
-Park se guardó el billete y estaba marcando el número de Filipa cuando el teléfono vibró primero, un mensaje de Vitória con un enlace de noticias local y una sola línea encima:
+Park se guardó el billete y estaba marcando el número de Filipa cuando el teléfono vibró primero, un mensaje de Vitória con un enlace de noticias local y una sola línea encima.
 
 
 *Esto acaba de pasar. Hace 40 minutos. A quince kilómetros de donde estás tú.*

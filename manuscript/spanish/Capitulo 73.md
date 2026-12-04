@@ -1,4 +1,4 @@
-# Capítulo 73 — Irrupción
+# Capítulo 73 — Vine aquí por ella
 
 ---
 
@@ -12,35 +12,35 @@ Voss no se detuvo de inmediato. Ajustó el paso un grado, lo suficiente para ind
 
 Oliver caminó a su lado.
 
-—Quería preguntarte algo sobre Sisi —dijo.
+-Quería preguntarte algo sobre Sisi -dijo.
 
 Voss no respondió de inmediato. El corredor era largo y tenían tiempo; eso también lo había aprendido Oliver, que Voss no llenaba el silencio antes de estar listo.
 
-—El protocolo —dijo Voss, finalmente. No como pregunta.
+-El protocolo -dijo Voss, finalmente. No como pregunta.
 
-— Sí.
+-Sí.
 
 Caminaron cuatro pasos más.
 
-—Ahora mismo, no va a cambiar —dijo Voss. No con frialdad, con el cuidado de alguien que da una respuesta que sabe que duele y elige darla limpia porque la alternativa sería peor. —Mientras el Domain de la Mente no tenga evaluación estandarizada, no hay umbral. Sin umbral, el protocolo no tiene mecanismo de revisión. El sistema no puede tomar decisiones sobre lo que no puede leer.
+-Ahora mismo, no va a cambiar -dijo Voss. No con frialdad, con el cuidado de alguien que da una respuesta que sabe que duele y elige darla limpia porque la alternativa sería peor. -Mientras el Domain de la Mente no tenga evaluación estandarizada, no hay umbral. Sin umbral, el protocolo no tiene mecanismo de revisión. El sistema no puede tomar decisiones sobre lo que no puede leer.
 
 Oliver lo escuchó caminar. El sonido de los pasos en piedra, la calefacción que siempre era ligeramente insuficiente.
 
-—Hay un grupo de trabajo en Ginebra —dijo Voss, sin que Oliver lo hubiera preguntado—. Evaluación de Dominios sin expresión exterior medible. Lo propuse hace nueve meses. —Una pausa—. Todavía no tiene metodología aprobada.
+-Hay un grupo de trabajo en Ginebra -dijo Voss, sin que Oliver lo hubiera preguntado-. Evaluación de Dominios sin expresión exterior medible. Lo propuse hace nueve meses. -Una pausa-. Todavía no tiene metodología aprobada.
 
 Oliver procesó eso.
 
-— ¿Y si no la tiene nunca?
+-¿Y si no la tiene nunca?
 
-— Entonces el protocolo no cambia.
+-Entonces el protocolo no cambia.
 
 Lo dijo con la misma voz. Pero había una diferencia, la diferencia entre alguien que dice *el muro no cede* y alguien que dice *el muro no cede todavía, y llevo nueve meses empujando.* No era promesa. Era el estado real de las cosas, completo.
 
-—Entendido —dijo Oliver.
+-Entendido -dijo Oliver.
 
 Llegaron a la escalera. Voss se detuvo un segundo antes de girar, no hacia Oliver, hacia el tramo de peldaños.
 
-—La pregunta que acabas de hacer —dijo— no me la habías hecho antes. —Una pausa más larga que las anteriores—. Debería habértela respondido yo solo. Sin que tuvieras que buscarme en un corredor.
+-La pregunta que acabas de hacer -dijo- no me la habías hecho antes. -Una pausa más larga que las anteriores-. Debería habértela respondido yo solo. Sin que tuvieras que buscarme en un corredor.
 
 Subió sin añadir nada más.
 
@@ -52,15 +52,15 @@ Tenía que dársela a Sisi. Eso era lo que había prometido.
 
 El Centro tenía cuatro ventanas encendidas en el ala norte cuando la colonia llegó al perímetro.
 
-Desde fuera, con el frío alpino y el negro diferenciado del cielo sin ciudad que lo atenuara, el edificio de piedra era lo que siempre había sido: antiguo, macizo, sin fisuras visibles. Los Alpes detrás, las crestas más oscuras que el cielo, el silencio de las once de la noche en un valle que no tenía tráfico ni industria ni nada que generar ruido después de una hora.
+Desde fuera, con el frío alpino y el negro diferenciado del cielo sin ciudad que lo atenuara, el edificio de piedra era lo que siempre había sido, antiguo, macizo, sin fisuras visibles. Los Alpes detrás, las crestas más oscuras que el cielo, el silencio de las once de la noche en un valle que no tenía tráfico ni industria ni nada que generar ruido después de una hora.
 
 Kaspar estaba de pie a doscientos metros del muro norte con las manos en los bolsillos.
 
-A su alrededor, sin que ninguna cámara del edificio lo registrara, la colonia se reorganizaba. Semanas de reconstitución en el bosque, los fragmentos dispersos por Riku encontrándose de vuelta, reagrupándose en unidades funcionales, creciendo hacia el radio del hombre como plantas hacia luz. AMAT había buscado: cuatro días de patrullaje en la zona de dispersión, tres equipos, mil doscientos cuarenta y cuatro eliminaciones de fragmentos con coordinación suficiente para activar el umbral de amenaza activa. Por debajo de ese umbral, el protocolo clasificaba una unidad como ruido residual. No contemplaba que el ruido pudiera reorganizarse durante semanas hasta alcanzar de nuevo la masa crítica. Y el Vínculo que lo había hecho posible no dejaba firma en ningún instrumento del Registro. El tamaño actual de la colonia era veinticuatro veces más grande que la de aquel entonces, estimaba Kaspar, aunque el número exacto no importaba. Lo que importaba era la coordinación. La mente colmena reconstituida, orientada, lista.
+A su alrededor, sin que ninguna cámara del edificio lo registrara, la colonia se reorganizaba. Semanas de reconstitución en el bosque, los fragmentos dispersos por Riku encontrándose de vuelta, reagrupándose en unidades funcionales, creciendo hacia el radio del hombre como plantas hacia luz. AMAT había buscado, cuatro días de patrullaje en la zona de dispersión, tres equipos, mil doscientos cuarenta y cuatro eliminaciones de fragmentos con coordinación suficiente para activar el umbral de amenaza activa. Por debajo de ese umbral, el protocolo clasificaba una unidad como ruido residual. No contemplaba que el ruido pudiera reorganizarse durante semanas hasta alcanzar de nuevo la masa crítica. Y el Vínculo que lo había hecho posible no dejaba firma en ningún instrumento del Registro. El tamaño actual de la colonia era veinticuatro veces más grande que la de aquel entonces, estimaba Kaspar, aunque el número exacto no importaba. Lo que importaba era la coordinación. La mente colmena reconstituida, orientada, lista.
 
 A su izquierda, Tomás miraba el muro norte.
 
-—El punto débil está tres metros a la derecha de la cámara —dijo Kaspar, sin mirarle.
+-El punto débil está tres metros a la derecha de la cámara -dijo Kaspar, sin mirarle.
 
 Tomás ya lo sabía. Lo había calculado durante meses sin saber para qué, el hábito alguien con un Domain que siempre estaba buscando donde podría pasar si tuviera que pasar. La piedra más delgada, la grieta que los siglos habían trabajado desde dentro, el punto donde la materia cedería con menos resistencia.
 
@@ -110,11 +110,11 @@ No era mal tiempo, era el tiempo que había entre la alarma y que el protocolo d
 
 Oliver salió al corredor norte cuando Park lo cruzaba.
 
-Park no se detuvo. Llevaba el rumbo del acceso norte con la velocidad de alguien que ya había calculado la distancia y el tiempo disponible. Se miraron un segundo, Park a Oliver, Oliver a Park, y en ese segundo Park asintió sin romper el paso y siguió. Nada más. Oliver lo entendió: no era instrucción, era reconocimiento. El protocolo para sujetos era seguridad interior, no exterior. Park no le dejó opción.
+Park no se detuvo. Llevaba el rumbo del acceso norte con la velocidad de alguien que ya había calculado la distancia y el tiempo disponible. Se miraron un segundo, Park a Oliver, Oliver a Park, y en ese segundo Park asintió sin romper el paso y siguió. Nada más. Oliver lo entendió, no era instrucción, era reconocimiento. El protocolo para sujetos era seguridad interior, no exterior. Park no le dejó opción.
 
 La conversación ya había ocurrido aunque nadie la hubiera tenido.
 
-Riku llegó por el corredor lateral con el brazo izquierdo entablillado y el canal activo en la mano derecha, la mano abierta, el gesto que Oliver había aprendido a leer como: estoy aquí, estoy funcionando, no me saques. A tres semanas del alta de Maren.
+Riku llegó por el corredor lateral con el brazo izquierdo entablillado y el canal activo en la mano derecha, la mano abierta, el gesto que Oliver había aprendido a leer como, estoy aquí, estoy funcionando, no me saques. A tres semanas del alta de Maren.
 
 Oliver no dijo nada.
 
@@ -122,13 +122,13 @@ El primer foco llegó por el extremo sur del corredor, cuatro unidades de la col
 
 Oliver activó Ancla.
 
-No la copia de Sabine, la suya. La que llevaba semanas siendo suya después de haberla copiado, la que Maren documentaba como "integración estable" en el tracker. Ancló los cuatro puntos del corredor sur con la estructura que Sabine le había enseñado: encuentra el punto de fijación antes del objetivo, no al revés. Las unidades llegaron a punto y se detuvieron, súbitamente, como adheridas al suelo.
+No la copia de Sabine, la suya. La que llevaba semanas siendo suya después de haberla copiado, la que Maren documentaba como "integración estable" en el tracker. Ancló los cuatro puntos del corredor sur con la estructura que Sabine le había enseñado, encuentra el punto de fijación antes del objetivo, no al revés. Las unidades llegaron a punto y se detuvieron, súbitamente, como adheridas al suelo.
 
 Tres segundos.
 
 Las unidades aprendían. Se esparcieron en cientos de pequeños gusanos y volvieron a reagruparse, el mismo comportamiento del bosque, la misma inteligencia distribuida que Riku había disrumpido desde dentro. Convergieron hacia el lateral.
 
-—Izquierda —dijo Riku.
+-Izquierda -dijo Riku.
 
 Oliver ya lo había visto. Soltó Ancla del sur y la aplicó en el lateral en el segundo que las unidades necesitaban para ajustar. Aguantó cuatro segundos antes de que el coste empezara a notarse en el hombro derecho, el límite que Maren tenía documentado, el punto donde el cuerpo empezaba a pagar lo que el Registro pedía.
 
@@ -138,9 +138,9 @@ El campo de Estática llegó en pulso corto, no el Stage 3 del bosque, nada cerc
 
 Riku bajó el brazo despacio, sosteniéndolo con la mano derecha. Bajo el entablillado, la mano izquierda temblaba, Oliver lo notó y no lo dijo.
 
-El corredor tenía marcas que no tenía antes: líneas paralelas en el suelo de piedra donde las unidades habían impactado, la lámpara del techo oscilando sin que nadie la hubiera tocado.
+El corredor tenía marcas que no tenía antes, líneas paralelas en el suelo de piedra donde las unidades habían impactado, la lámpara del techo oscilando sin que nadie la hubiera tocado.
 
-—Bien —dijo Riku, aliviado.
+-Bien -dijo Riku, aliviado.
 
 Al fondo del corredor, más cerca de lo que debería estar, la firma imposible llegó.
 
@@ -154,9 +154,9 @@ Era el mismo sin embargo, Oliver lo supo en el segundo en que la firma lo golpe�
 
 Oliver entendió dos cosas simultáneamente.
 
-La primera: el hombre de la plaza había tenido cabello castaño y treinta y cinco años. Este tenía cabello blanco y sesenta y tantos. Eran la misma persona. Ese era su Domain, lo que Maren no tenía documentado, lo que el Registro de Oliver seguía sin poder clasificar porque las capas superpuestas impedían aislar qué era.
+La primera, el hombre de la plaza había tenido cabello castaño y treinta y cinco años. Este tenía cabello blanco y sesenta y tantos. Eran la misma persona. Ese era su Domain, lo que Maren no tenía documentado, lo que el Registro de Oliver seguía sin poder clasificar porque las capas superpuestas impedían aislar qué era.
 
-La segunda: si hubiera reportado la conversación de la plaza hace nueve días, Park habría tenido esta firma. La habría buscado. El Centro habría sabido quién era antes de que cruzara la puerta norte. Oliver no podía saber si eso habría cambiado esta noche, pero la cadena causal era visible y no podía no verla.
+La segunda, si hubiera reportado la conversación de la plaza hace nueve días, Park habría tenido esta firma. La habría buscado. El Centro habría sabido quién era antes de que cruzara la puerta norte. Oliver no podía saber si eso habría cambiado esta noche, pero la cadena causal era visible y no podía no verla.
 
 Nueve días. La segunda justificación. La que había construido con más cuidado que la primera.
 
@@ -172,17 +172,17 @@ Kaspar se detuvo a cuatro metros.
 
 Lo miró con la atención de alguien que ha esperado esto suficiente tiempo para no tener prisa ahora que está ocurriendo.
 
-—Sé quién eres —dijo Oliver—, no era que mintiese, era que no estaba seguro.
+-Sé quién eres -dijo Oliver-, no era que mintiese, era que no estaba seguro.
 
-—Lo sé. —Sin énfasis—. Vi cuando lo entendiste. O cuando no lo hacía, en la práctica era exactamente lo mismo. 
+-Lo sé. -Sin énfasis-. Vi cuando lo entendiste. O cuando no lo hacía, en la práctica era exactamente lo mismo. 
 
 Un segundo.
 
-—La oferta que te hice en la plaza sigue en pie —dijo Kaspar—. Lo que puedo enseñarte no está aquí. Lo que te va a costar seguir aquí tampoco está documentado todavía, pero lo estará, y para entonces el sistema ya habrá tomado las decisiones que le corresponden tomar.
+-La oferta que te hice en la plaza sigue en pie -dijo Kaspar-. Lo que puedo enseñarte no está aquí. Lo que te va a costar seguir aquí tampoco está documentado todavía, pero lo estará, y para entonces el sistema ya habrá tomado las decisiones que le corresponden tomar.
 
 Oliver no respondió de inmediato.
 
-—Vine aquí por ella —continuó Kaspar—. Pero tú también puedes irte.
+-Vine aquí por ella -continuó Kaspar-. Pero tú también puedes irte.
 
 Era la misma cadencia plana de la plaza. Sin urgencia, sin presión. La voz de alguien que ha hecho esta oferta antes, no a mucha gente, pero las suficientes veces para saber que la presión no funciona. Lo que funcionaba era decirlo y dejar que el otro lo sostuviera.
 
@@ -190,11 +190,11 @@ Riku seguía quieto a su izquierda. Oliver sintió que lo miraba sin girarse, la
 
 Oliver pensó en la respuesta de Voss. En el protocolo que no cambiaba. En los veinticuatro minutos que Park había dicho que no podía devolverle. En Park al fondo del pasillo norte conteniendo algo que Kaspar había traído hasta aquí.
 
-—Yo... —dijo, y lo consideró realmente. Irse implicaba muchas cosas, Sisi, Gary, él mismo. Pero también implicaba Riku, Asha, Pier, Dara, e incluso Park. No podía hacerle esto a ninguno de ellos.
+-Yo... -dijo, y lo consideró realmente. Irse implicaba muchas cosas, Sisi, Gary, él mismo. Pero también implicaba Riku, Asha, Pier, Dara, e incluso Park. No podía hacerle esto a ninguno de ellos.
 
 Kaspar lo estudió un momento. No con decepción, con el reconocimiento de alguien que calculó este resultado como probable y no lo descartó como definitivo.
 
-—Entonces ya sabes dónde encontrarme —dijo.
+-Entonces ya sabes dónde encontrarme -dijo.
 
 Pasó.
 
@@ -202,17 +202,17 @@ No por donde estaban ellos, bordeó el corredor con la distancia exacta que la c
 
 Riku exhaló despacio.
 
-—¿Lo conoces? —dijo.
+-¿Lo conoces? -dijo.
 
-—Sí —dijo Oliver.
+-Sí -dijo Oliver.
 
 Riku no preguntó más. Sostuvo el brazo izquierdo contra el cuerpo, el entablillado visible entre los dos, sin hacer ruido sobre el temblor.
 
-—Ayuda a Park —dijo Oliver, echándose a correr.
+-Ayuda a Park -dijo Oliver, echándose a correr.
 
-—¡Oliver! —gritó Riku, Oliver lo notó en su voz. El miedo. 
+-¡Oliver! -gritó Riku, Oliver lo notó en su voz. El miedo. 
 
-—Va a por Sisi, tengo que hacer algo —y no miró a atrás.
+-Va a por Sisi, tengo que hacer algo -y no miró a atrás.
 
 ---
 

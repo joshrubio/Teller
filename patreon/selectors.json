@@ -1,0 +1,19 @@
+{
+  "new_post_url": "https://www.patreon.com/posts/new",
+  "title_input": "textarea[aria-label=\"Título\"]",
+  "body_editor": "div[contenteditable=\"true\"][role=\"textbox\"]",
+  "access_paid_radio": "input[type=\"radio\"][value=\"paid\"]",
+  "tier_dropdown_button": "button:has-text(\"Todos los niveles\")",
+  "more_options_button": "button:has-text(\"Más opciones\")",
+  "early_access_toggle": "xpath=//*[@data-tag=\"editor-setting-section-title\"][contains(normalize-space(.),\"Ofrecer acceso anticipado\")]/following-sibling::button[@role=\"switch\"]",
+  "early_access_date_input": "input[type=\"date\"]",
+  "early_access_time_input": "input[type=\"time\"]",
+  "back_button": "button[aria-label=\"Atrás\"]",
+  "schedule_toggle": "#scheduled-for-toggle",
+  "publish_date_input": "input[type=\"date\"]",
+  "publish_time_input": "input[type=\"time\"]",
+  "schedule_save": "button:has-text(\"Guardar fecha de programación\")",
+  "publish_button": "[data-tag=\"make-a-post-action-publish\"]",
+  "publish_confirm": "",
+  "verify_text": ""
+}

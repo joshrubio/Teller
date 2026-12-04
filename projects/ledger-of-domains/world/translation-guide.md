@@ -22,7 +22,7 @@ updated: 2026-10-16
 
 ## 1.1 Dialogue — em-dash to quotation marks
 
-Spanish uses the em-dash (—). English uses double quotation marks. **Convention chosen: US style** (commas and periods inside the quotes, closed em-dash with no spaces). The Spanish manuscript is inconsistent about spacing around the dialogue dash (`—texto` and `— texto` coexist) — that inconsistency disappears on its own once converted to quotes; no need to replicate it.
+Spanish uses the em-dash (—). English uses double quotation marks. **Convention chosen: US style** (commas and periods inside the quotes). The Spanish manuscript is inconsistent about spacing around the dialogue dash (`—texto` and `— texto` coexist) — that inconsistency disappears on its own once converted to quotes; no need to replicate it.
 
 | Case | Spanish | English |
 |---|---|---|
@@ -30,7 +30,7 @@ Spanish uses the em-dash (—). English uses double quotation marks. **Conventio
 | Dialogue without attribution | `—Tomaré el tren de las once.` | `"I'll take the eleven o'clock train."` |
 | Attribution + action | `—Y tú a mí. —Park dejó caer los hombros—. ¿Dónde vives?` | `"You too." Park let his shoulders drop. "Where do you live?"` |
 | Mid-line attribution | `—texto —dijo X— continuación.` | `"Text," X said, "continuation."` |
-| Interrupted dialogue | `—Kessler, no tengo idea de...` | `"Kessler, I have no idea what—"` |
+| Interrupted dialogue | `—Kessler, no tengo idea de...` | `"Kessler, I have no idea what..."` |
 | Question/exclamation | `—¿Dónde carajo estás?` | `"Where the hell are you?"` |
 
 **Hard rules:**
@@ -38,20 +38,25 @@ Spanish uses the em-dash (—). English uses double quotation marks. **Conventio
 - Attribution verb lowercase after comma: `," he said`, never `," He said`.
 - Prefer `said` / `asked` / `answered`. The original already avoids fancy dialogue tags (`voice/style.md`) — keep that discipline.
 - Action between dialogue lines = period and new sentence, not comma: `"Text." He turned. "More text."`
-- If the original ends a dialogue line with a cutoff dash (`—texto —`), English closes with an em-dash inside the quotes: `"text—"`.
+- If the original ends a dialogue line with a cutoff dash (`—texto —`), English closes with an ellipsis inside the quotes: `"text..."`. The em-dash is not used in the English text (§1.2).
 
-## 1.2 Em-dash in narration
+## 1.2 No em-dash in the English prose (rule revised 2026-11-17)
 
-Narration uses the spaced em-dash (`texto — texto`) heavily — 22 instances in Chapter 1 alone.
+The author's prose rule applies to the English chapters exactly as to the Spanish ones. **The em-dash (—) does not appear in English narration or dialogue.** The same goes for colons and parentheses in prose. Semicolons are allowed. Thoughts go in asterisks (`*thought*`). Dialogue stays in double quotation marks (§1.1); the hyphen-as-dialogue-mark rule belongs to the Spanish text only.
 
-**Convention (revised 2026-08-06): spaced em-dash, ` — `, space before and after.** Originally this guide called for the closed US-style dash (`text—text`), but that caused real reading errors: when the word right before the dash and the word right after it can plausibly modify each other (e.g. `warning—before, Park calculated...`), a closed dash lets the eye read across it as one unbroken clause. The space breaks that false read. Confirmed on Ch0 (`"...shouted a warning — before, Park calculated afterward, there was..."`).
+How to render a Spanish dash:
 
-- ES: `Un adulto que ha memorizado el vocabulario completo —Odem, Domain, Potestad— y que sigue esperando.`
-- EN: `An adult who has memorized the complete vocabulary — Odem, Domain, Authority — and is still waiting.`
+| Spanish | English |
+|---|---|
+| Aside or inciso in narration (`texto —aparte— texto`) | commas, or a period and a new sentence |
+| Pause or explanatory dash (`texto — texto`) | comma, period, or semicolon |
+| Dialogue cut off or trailing off | ellipsis inside the quotes: `"What..."` |
+| Colon introducing an explanation or list | comma if the clause after is short, period if it can stand alone |
+| Parenthetical | commas, or its own sentence |
 
-**Watch out:** the original leans on the dash a bit hard. If three or more em-dashes land in the same English paragraph, consider converting one into a comma, parenthesis, or period. English prose tolerates less dash density than Spanish before it starts to sound mannered. **This is not license to rewrite** — only to let the punctuation breathe where English calls for it.
+Exceptions: chapter title lines keep the ` — ` separator (`# Chapter 5 — Threshold`), and clock times keep their colon (`19:40`) in scene headers.
 
-**Note:** this only applies to em-dashes in narration. Dialogue punctuation (§1.1) is unaffected — quoted cutoff dashes stay closed inside the quotes (`"text—"`), no space, since that's a different mark (a voice cut off mid-word) not a narrative aside.
+**Watch out:** this is not license to rewrite. Only the punctuation changes, content and order stay.
 
 ## 1.3 Verb tense — the pluperfect problem
 
@@ -75,11 +80,11 @@ The original uses two distinct marks, and the difference has to be preserved:
 
 | ES | Meaning | EN |
 |---|---|---|
-| `—Kessler, no tengo idea de...` | The voice trails off on its own | `"Kessler, I have no idea what—"` if cut off by someone/something else; `"...I have no idea."` if it trails off |
-| `— ¿Qué—?` | Hard interruption, cut off by an event | `"What—"` |
-| `—No te voy a dejar—` | Cut off by another speaker | `"I'm not going to leave you—"` |
+| `—Kessler, no tengo idea de...` | The voice trails off on its own | `"Kessler, I have no idea what..."` |
+| `— ¿Qué—?` | Hard interruption, cut off by an event | `"What..."` |
+| `—No te voy a dejar—` | Cut off by another speaker | `"I'm not going to leave you..."` |
 
-Practical rule: **em-dash = someone/something cuts it off**. **Ellipsis = the voice trails off on its own.**
+Since 2026-11-17 the English text has no em-dash (§1.2), so both marks close with an ellipsis. The difference between a cut-off and a trailing-off voice is carried by the action beat around the line (who or what interrupts), not by the punctuation.
 
 ## 1.5 Numbers and measurements
 
@@ -192,7 +197,7 @@ These recur throughout the book. **Fixed translation, identical every time they 
 | Lo que lleva Odem existe; lo que lo suelta vuelve al polvo. | **What carries Odem exists; what releases it returns to dust.** | `world/odem.md` |
 | ~~Nombrar = activar.~~ | ~~To name is to activate.~~ | **Retired as canon 2026-10-28 (user decision). Do not use.** |
 | Todo se arregla con código. | **Everything can be fixed with code.** | Oliver's defining line |
-| El Odem no empieza en la piel — empieza más adentro. | **Odem doesn't start at the skin—it starts further in.** | Pier, Ch62 (was Ch58 pre-retcon +4 shift) |
+| El Odem no empieza en la piel — empieza más adentro. | **Odem doesn't start at the skin, it starts further in.** | Pier, Ch62 (was Ch58 pre-retcon +4 shift) |
 | Lo que ocurrió en esos veinticuatro minutos en Grayhaven no es algo que yo pueda devolverte. | **What happened in those twenty-four minutes in Grayhaven isn't something I can give back to you.** | Park, `Capitulo 58 - Libro 2.md` (was "Ch54" pre-retcon; text confirmed 2026-09-29 to include "en Grayhaven," not in the guide's older transcription — corrected here) |
 | No fue una falla de seguridad. Fue una falla de velocidad. | **It wasn't a security failure. It was a speed failure.** | Voss, Ch75 (was Ch71 pre-retcon +4 shift) |
 
@@ -479,7 +484,7 @@ Spanish→English usually compresses by 10-15%. **In this book it shouldn't.** T
 Before calling a chapter translated:
 
 1. All dialogue in quotes, attributions lowercase, punctuation inside the quotes.
-2. Spaced em-dashes in narration (`text — text`), space before and after (§1.2). No paragraph with more than 2-3. Dialogue cutoff dashes inside quotes stay closed (`"text—"`).
+2. No em-dashes, colons or parentheses in the prose (§1.2). Cut-off dialogue closes with an ellipsis inside the quotes (`"text..."`). Chapter titles and clock times are the only exceptions.
 3. Flashbacks: past perfect only to open and close, simple past in the body (§1.3).
 4. Already-English terms intact: `Domain`, `EM Boxing` (§1.7). `BLANK NODE RESOLVED`, `the Ledger`, and `blank node` are retired — use `REGISTRY SETTLED`, "the notebook," and `gap` instead (§3.0).
 5. Canonical lines identical to the §2.5 table.
@@ -528,3 +533,10 @@ Before calling a chapter translated:
 **Next:** Book 2's next arc per `plot/structure.md` is **"Cierre de líneas" / "Loose Ends" (Ch115-119)** — Ch115 ("El Quai"/"The Quay") is already written in Spanish and closed per the session log at the top of this project; Ch116-119 are still only planned, not written, in the Spanish source (check before attempting). Confirm scope with the user before starting this arc, since it crosses from "translate what exists" into "the source material may not exist yet" territory. Log any new term or rule that comes up — never leave it loose only inside a translated chapter.
 
 **2026-10-16 — guide v6:** added §1.8 (language references: characters speak English in the English version) and checklist item 9, after Ch146 (Riku says it in Japanese and repeats it to himself in Spanish).
+
+**2026-11-17 — Cap123-180 English translation (in progress; decisions made while translating, follow the new prose rules).** Prose rules now in force for EN: no em dash in prose (narration and interrupted dialogue alike; cut-off and trailing-off voice both close with an ellipsis), no colons or parentheses in prose, semicolons allowed, thoughts in asterisks, vary action verbs. Section 1.2 and checklist item 2 above are superseded by this. Chapter title lines keep the " — " separator. Scene-header time stamps keep digits and colons (`*June 24, 19:40, Sorte road, Yaracuy*`).
+Terms: El Frio → the Cold; Sustento → Sustenance (Kaspar); El Silbon → El Silbon; la Sayona → the Sayona; Ecos → Echoes; Eco (Geneva category) → Echo; Bakunawa, Ruaumoko unchanged; Aquietamiento / Honra / Despedida (AMAT-Japan departments) → Quieting / Honoring / Farewell; Cierre (Calder) → Closure; Conservacion (Raman) → Preservation; Veta (Riquelme) → Vein; Fulgor (Calloway) → Radiance; Giroscopio (Ngata) → Gyroscope; Omnisciencia → Omniscience; banco / bancos / ser banco / la banca (María Lionza cult, Yaracuy; Venezuelan syncretism) → NOT translated, kept in Spanish in italics. Meaning in canon: the BANCO is the veteran medium of the cult, the one who receives the "misterios" from the spirits and supervises the materias (the officiants who are possessed); Casimira Blanco is a banco (Banco de Sorte). It is a role/person, never "bench", "bank" or "seat" as an object. "Ser banco" (Cap152) = Casimira's discipline of lending oneself as a seat so another presence sits and speaks, while the banco stays, listens and does not answer; the in-text gloss "A banco is a seat" is Casimira's own metaphor in the source and is kept only there. Ordinary benches (banco de madera, banco del jardin, bancos de transporte) are translated normally (bench). Cortes (Maria Lionza) → Courts, materias → materias (kept, or "mediums" in plain narration as in Cap51), la Oscura → the Dark One; Presion Inversa / el Reverso → Reverse Pressure / the Reverse; Libres (SRD-1 One-Nine, One-Ten) → the Free Ones; Wardogs ranks Rango N → Rank N; Isla del Coco → Cocos Island; Madre (the fissure) → Mother; Tractores/Faroles/Pasto/Segadores → Tractors/Lanterns/Turf/Reapers; capa (graft layer) → layer; Fondo Meridiano → Meridian Fund; Fundacion Pacifico Verde → Green Pacific Foundation; Hayashi-san, Mizuno-kun and other Japanese honorifics kept.
+Flagged for the author (Spanish source oddities, translated faithfully): Cap153 has a truncated line ("Tomas miro hacia el camino...") followed by "Vale."; Cap144 and Cap147 render "castellano" per section 1.8 (the guardians speak English).
+**2026-11-17 — Cap123-180 EN translation COMPLETE.** 58 chapters (164k words), ratios 94-101% of the Spanish, no colons, parentheses or em dashes in body text. Chapter 158 was translated from the current working copy (uncommitted edit). Ch172, 174, 176, 177, 178, 179 and 180 follow the Spanish text in force on 2026-11-17. Also on 2026-11-17: a mechanical pass over all ES and EN chapters 1-122 applied the new prose rules (dialogue dashes to hyphens in ES, narration dashes and colons to commas or periods, parentheses to commas).
+
+- 2026-11-17: Cap151 EN, first mention of "la banca" now carries one narrator sentence making clear it is the title of the eldest medium of the courts (Casimira). The same sentence was added to the Spanish source (Capitulo 151) so both versions match.

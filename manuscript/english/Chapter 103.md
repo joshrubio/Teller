@@ -1,8 +1,8 @@
-# Chapter 103 — Don Martín
+# Chapter 103 — That Makes It Easy to Be Useful
 
 ---
 
-The mist never fully lifted, not even by mid-afternoon. It stayed tangled in the coffee trees on the lower slope, and from the back room window Kaspar could watch the hillside vanish halfway up, its summit swallowed by something that was neither cloud nor smoke. The clinic had no name on any door, only a hand-painted sign — "Consultations Tuesdays and Thursdays" — hung with wire over the frame of a house that had belonged to someone else before Kaspar paid, in cash and with no questions asked, for it to stop belonging to them. Waiting for the line outside to finish moving, he counted the same faces as always: Señora Herminia with the swollen foot no hospital three hours down the road would look at inside a week, two kids with the seasonal cough.
+The mist never fully lifted, not even by mid-afternoon. It stayed tangled in the coffee trees on the lower slope, and from the back room window Kaspar could watch the hillside vanish halfway up, its summit swallowed by something that was neither cloud nor smoke. The clinic had no name on any door, only a hand-painted sign, "Consultations Tuesdays and Thursdays," hung with wire over the frame of a house that had belonged to someone else before Kaspar paid, in cash and with no questions asked, for it to stop belonging to them. Waiting for the line outside to finish moving, he counted the same faces as always. Señora Herminia with the swollen foot no hospital three hours down the road would look at inside a week, two kids with the seasonal cough.
 
 "Twelve today," said Marlene, the town's nurse, the only one with real training, the one Kaspar paid too without anyone asking where the money came from. "One new. Says he's from further up, from the hillside."
 
@@ -50,7 +50,7 @@ Kaspar didn't deny it. He never did with her; he'd learned fast that lying to Si
 
 "I'll know in ten minutes," Kaspar said. "And then I'll decide if it suits me."
 
-Sisi went quiet a moment, chewing on that. It wasn't the first time Kaspar had noticed what she did with answers she didn't fully like: she didn't reject them on the spot. She kept them, and brought them back out later, reworded, sharper.
+Sisi went quiet a moment, chewing on that. It wasn't the first time Kaspar had noticed what she did with answers she didn't fully like, she didn't reject them on the spot. She kept them, and brought them back out later, reworded, sharper.
 
 ---
 
@@ -60,7 +60,7 @@ He wasn't sick. He was terrified, with the kind of fear that no longer shows on 
 
 "Others go up too," Wilmer said, not meeting his eyes. "To leave the candles. Not me anymore. Not since I started feeling it."
 
-Kaspar neither confirmed nor denied knowing what he meant. What he did was ask for dates, an exact point on the mental map Wilmer carried of the mountain, how long the weight had been growing. And at the end, before letting him go, he put a hand on his shoulder and told him the only thing he could actually promise:
+Kaspar neither confirmed nor denied knowing what he meant. What he did was ask for dates, an exact point on the mental map Wilmer carried of the mountain, how long the weight had been growing. And at the end, before letting him go, he put a hand on his shoulder and told him the only thing he could actually promise.
 
 "Don't go up again. Neither you nor whatever goats you've got left. I'll go look."
 
@@ -112,7 +112,7 @@ Kaspar knelt in front of her, slowly, hands visible, his voice lower than he use
 
 It worked well enough. The spin slowed, not because Kaspar did anything, he couldn't, this wasn't his axis, but because the girl's fear, redirected for a moment toward his face instead of the object, loosened whatever was holding it in the air. The vase fell and shattered against the cracked ground, and this time nobody flinched, because breaking was normal, what a vase was supposed to do.
 
-He spoke with the parents that same night, in the kitchen of the house, Yesenia already asleep in the next room, or more likely pretending to sleep, door left ajar. He explained what needed explaining and nothing more: that there were people like this in the world, that it wasn't a curse or a sickness, that he knew ways to help her learn to live with it without it scaring her every time. He didn't mention AMAT. He didn't mention Geneva, or protocols, or what happened on other continents when a case like this reached the right files. What he offered was simpler and harder to turn down: he would take care of it. Nobody else needed to know. The girl would stay theirs.
+He spoke with the parents that same night, in the kitchen of the house, Yesenia already asleep in the next room, or more likely pretending to sleep, door left ajar. He explained what needed explaining and nothing more, that there were people like this in the world, that it wasn't a curse or a sickness, that he knew ways to help her learn to live with it without it scaring her every time. He didn't mention AMAT. He didn't mention Geneva, or protocols, or what happened on other continents when a case like this reached the right files. What he offered was simpler and harder to turn down, he would take care of it. Nobody else needed to know. The girl would stay theirs.
 
 The parents, terrified and grateful in equal measure, said yes before Kaspar finished the sentence.
 
@@ -124,19 +124,19 @@ That, he told himself, was the difference. He didn't let himself ask, that night
 
 He went up alone, after midnight, once even the town's dogs had stopped barking.
 
-The mist wasn't the same up there. Down below it stayed loose; on the high slope it closed like a room with no windows, and Kaspar walked twenty minutes guided by the one thing no map could have given him: the weight. He felt it before he saw anything, not on his skin, deeper, an even pressure that came from no exact point, as if the air on the hillside had stopped having a direction. Nothing he could turn to face. Just there, all around, thick.
+The mist wasn't the same up there. Down below it stayed loose; on the high slope it closed like a room with no windows, and Kaspar walked twenty minutes guided by the one thing no map could have given him, the weight. He felt it before he saw anything, not on his skin, deeper, an even pressure that came from no exact point, as if the air on the hillside had stopped having a direction. Nothing he could turn to face. Just there, all around, thick.
 
 The candles appeared first as smudges of heat in the mist, dozens of them, some already nearly spent, others freshly lit by hands he never saw. He kept climbing until the mist closed completely behind him, and the town stopped existing.
 
 He came down three hours later than he'd planned, before dawn, mud to the knee and something on his face that Sisi, half-asleep in the clinic doorway, didn't ask about. He didn't talk about what he'd found. Not that night, and not the ones that followed.
 
-The only thing he said, passing her on his way to the back room, was a sentence Sisi didn't fully understand and that Kaspar never repeated:
+The only thing he said, passing her on his way to the back room, was a sentence Sisi didn't fully understand and that Kaspar never repeated.
 
 "Not yet. But soon."
 
 ---
 
-Camilo arrived at dusk the next day, when the heat finally dropped enough for people to come back out to their patios. He was twenty-three, with big hands from working the land since he was a boy, and a Domain Kaspar had found eight months earlier that no AMAT office on the continent knew existed: with his eyes closed, he could sense anyone entering a radius around the town who shouldn't be there, not who they were, only that they didn't fit, a gap in the pattern he'd felt his whole life without a word for it until Kaspar gave him one.
+Camilo arrived at dusk the next day, when the heat finally dropped enough for people to come back out to their patios. He was twenty-three, with big hands from working the land since he was a boy, and a Domain Kaspar had found eight months earlier that no AMAT office on the continent knew existed, with his eyes closed, he could sense anyone entering a radius around the town who shouldn't be there, not who they were, only that they didn't fit, a gap in the pattern he'd felt his whole life without a word for it until Kaspar gave him one.
 
 "Nothing tonight," Camilo said, sitting on the same log Sisi had used earlier. "Two people crossed the old path an hour ago. Not from around here. Headed north, didn't stay."
 
@@ -164,7 +164,7 @@ Kaspar allowed himself something like a smile, brief, no real joy behind it.
 
 "That sounds like you're taking advantage of the fact that they're alone."
 
-"Yes," Kaspar said, with no hesitation at all. "I am. Since you ask everything, here's the question you should be asking yourself: does that make me any worse than the institution that left them alone in the first place?"
+"Yes," Kaspar said, with no hesitation at all. "I am. Since you ask everything, here's the question you should be asking yourself, does that make me any worse than the institution that left them alone in the first place?"
 
 Sisi had no ready answer for that. Kaspar took it, silently, as a small victory not worth celebrating out loud.
 

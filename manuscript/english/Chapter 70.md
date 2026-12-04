@@ -1,4 +1,4 @@
-# Chapter 70 — Discharge
+# Chapter 70 — Let It Finish Forming
 
 ---
 
@@ -8,15 +8,15 @@ Oliver counted them because it was the only thing he could do while the creature
 
 It wasn't a body. It was a mass. Thousands of black shapes stacked on top of each other, each so small that alone it wouldn't have mattered, together making up something the size of a full-grown tree, but without a tree's proportions, without anything fixed. The surface reorganized constantly. One flank advanced while the other retreated; the center gained height and then gave it up; the whole profile was different every time Oliver tried to pin it down. Not because the creature was moving yet. Because it had never stopped moving.
 
-In the Registry: hundreds of signatures that now had a pattern. Not random. Oriented.
+In the Registry, hundreds of signatures that now had a pattern. Not random. Oriented.
 
 "Nobody advances," Pier had said. "Let it finish forming."
 
-Oliver understood the calculation as soon as he heard it: if they interrupted before it closed, the creature could redistribute underground again. So they waited. Four seconds. And when the creature finished forming, when the last stream of worms came out of the ground and merged into the mass, Pier spoke again.
+Oliver understood the calculation as soon as he heard it, if they interrupted before it closed, the creature could redistribute underground again. So they waited. Four seconds. And when the creature finished forming, when the last stream of worms came out of the ground and merged into the mass, Pier spoke again.
 
 "Dara, front. Thirty meters. North-left flank," Pier said over the intercom.
 
-Asha, at the same time:
+Asha, at the same time.
 
 "Nadia, Sabine, don't move from the perimeter line. If it splits, call it."
 
@@ -24,17 +24,17 @@ The creature moved for the first time.
 
 ---
 
-It wasn't speed in the sense Oliver would have expected, not a sprint, not a charge. It was instant redistribution: the mass on the left advanced three meters in half a second, the right contracted, the center rose and then flattened. The net result was displacement, but the mechanism was fluid, almost with no physics to justify it. As if the terrain between its position and the target simply stopped mattering.
+It wasn't speed in the sense Oliver would have expected, not a sprint, not a charge. It was instant redistribution, the mass on the left advanced three meters in half a second, the right contracted, the center rose and then flattened. The net result was displacement, but the mechanism was fluid, almost with no physics to justify it. As if the terrain between its position and the target simply stopped mattering.
 
 A thirty-year-old pine gave way four meters from where the creature had stood two seconds earlier. It wasn't the trunk, it was the root, torn from below, the ground lifting in a three-meter radius before settling again. The tree leaned slowly, then not so slowly.
 
-Oliver reported over the intercom without deciding to: "Main mass heading north. East flank clear for now."
+Oliver reported over the intercom without deciding to, "Main mass heading north. East flank clear for now."
 
 "Received," came Pier's voice. "Oliver, full signature."
 
-He was right. No one else could see the flanks that didn't have a light pointed at them. Oliver widened the radius, it cost more than at the start, ten minutes in from the beginning of the march, but it held, and gave what he could:
+He was right. No one else could see the flanks that didn't have a light pointed at them. Oliver widened the radius, it cost more than at the start, ten minutes in from the beginning of the march, but it held, and gave what he could.
 
-"East flank: four columns. Slow, probably exploratory. South flank: inactive for now. The bulk stays north."
+"East flank, four columns. Slow, probably exploratory. South flank, inactive for now. The bulk stays north."
 
 ---
 
@@ -56,9 +56,9 @@ It withdrew from the Double as if bored. The flank fell back, reintegrated into 
 
 Brief silence.
 
-"Understood," came Pier's voice. Dry. And then, with no pause: "Asha, structure the north flank. Now."
+"Understood," came Pier's voice. Dry. And then, with no pause, "Asha, structure the north flank. Now."
 
-Oliver saw it immediately: Asha tensed the root network of the northern sector at the surface, the vegetal Odem responding like a cable snapping taut. The northern vanguard met resistance, not a wall, but ground that didn't give the way it should, that pushed back. The creature took six more seconds to cover that stretch. It used them to redistribute toward the flank that didn't have that friction.
+Oliver saw it immediately. Asha tensed the root network of the northern sector at the surface, the vegetal Odem responding like a cable snapping taut. The northern vanguard met resistance, not a wall, but ground that didn't give the way it should, that pushed back. The creature took six more seconds to cover that stretch. It used them to redistribute toward the flank that didn't have that friction.
 
 ---
 
@@ -74,7 +74,7 @@ The pine gave way anyway thirty seconds later. But Pier was no longer there.
 
 Pier had created the weight zone while the tree was still groaning. Oliver saw the field, dense, concentrated, a four-meter radius where local gravity had tripled the cost of moving. The section of worms crossing that sector compressed against the ground, advanced, but slowly, the fluid movement from before turned into something that cost. For four seconds that section fell out of the offensive pattern. The creature redistributed around the field without trying to break it. The weight wasn't enough to pin it, only enough to charge it something.
 
-The cost arrived: not pain, but noise. The Registry filled with interference in the radius where he'd applied the Tension, as if the channel had been clean and now took time to recover resolution. Oliver narrowed the radius. Waited two seconds. Came back.
+The cost arrived, not pain, but noise. The Registry filled with interference in the radius where he'd applied the Tension, as if the channel had been clean and now took time to recover resolution. Oliver narrowed the radius. Waited two seconds. Came back.
 
 Eleven minutes.
 
@@ -98,7 +98,7 @@ Oliver was the only one watching all of it at once.
 
 He understood two seconds later, when the south current, which he'd logged as inactive, reactivated all at once. Not toward the team. Toward Riku's perimeter line.
 
-Oliver used Anchor before he'd decided to: he took the densest point of the south current, the most consolidated section where a hundred worms moved together like a single block, and fixed them. Not the whole current, he didn't have the capacity for that, just that block. It went still. The rest of the current flowed around it, but the central block that set the pace disappeared from the vanguard. The current reached Riku's perimeter ten seconds later than it would have without the intervention.
+Oliver used Anchor before he'd decided to, he took the densest point of the south current, the most consolidated section where a hundred worms moved together like a single block, and fixed them. Not the whole current, he didn't have the capacity for that, just that block. It went still. The rest of the current flowed around it, but the central block that set the pace disappeared from the vanguard. The current reached Riku's perimeter ten seconds later than it would have without the intervention.
 
 Ten seconds Nadia used.
 
@@ -106,7 +106,7 @@ Ten seconds Nadia used.
 
 "Good," Pier said over the intercom.
 
-There was something in that "good" Oliver logged without analyzing it: not praise, but confirmation that the system worked. That the team was a system.
+There was something in that "good" Oliver logged without analyzing it, not praise, but confirmation that the system worked. That the team was a system.
 
 The cost of Anchor arrived later than Tension's and was more diffuse, not interference but fatigue in the active radius. Oliver logged it as data.
 
@@ -124,7 +124,7 @@ But the threshold was closer than it had ever been.
 
 The creature stopped again.
 
-In the Registry: every current, every flank, the whole distribution reorganizing simultaneously. Not the erratic movement from before. Something closer to a decision.
+In the Registry, every current, every flank, the whole distribution reorganizing simultaneously. Not the erratic movement from before. Something closer to a decision.
 
 Oliver traced the pattern. The movement vectors of every section converged on one direction. Not toward Pier. Not toward the central team. Toward the southern perimeter.
 
@@ -134,9 +134,9 @@ Toward Riku.
 
 One second of silence.
 
-Then Asha's voice: "Sabine, Dara, to the south perimeter. Now."
+Then Asha's voice, "Sabine, Dara, to the south perimeter. Now."
 
-And Pier's: "Park."
+And Pier's, "Park."
 
 ---
 
@@ -150,7 +150,7 @@ Sabine activated Anchor before the creature reached a hundred meters. Oliver saw
 
 The vanguard didn't stop.
 
-Oliver used Impulse before it made sense to: a forced line against the thirty worms furthest ahead, direct, no margin. The thirty flew sideways. The gap lasted less than a second. The rest of the vanguard flowed around it as if the obstacle had never existed.
+Oliver used Impulse before it made sense to, a forced line against the thirty worms furthest ahead, direct, no margin. The thirty flew sideways. The gap lasted less than a second. The rest of the vanguard flowed around it as if the obstacle had never existed.
 
 Dara's Double appeared between the creature and Riku. Dara had placed it directly in the trajectory, not as a decoy this time but as a physical barrier, her own Odem signature interposed. The creature didn't hesitate. It hit the Double, covered it, and the Double held two seconds, three, Dara's signature under maximum pressure. Oliver watched her fight to hold it. Four seconds.
 
@@ -158,7 +158,7 @@ The Double dissolved.
 
 The creature kept going.
 
-Park's signature appeared in the Registry, moving in from the northeast, he'd calculated the angle, anticipated the line of advance. But the terrain between him and Riku was the worst in the sector: the fallen pine's roots, the ground churned by the creature's passage, the forest turned into an obstacle course. Park was the most physically capable agent Oliver had ever seen. It wasn't enough.
+Park's signature appeared in the Registry, moving in from the northeast, he'd calculated the angle, anticipated the line of advance. But the terrain between him and Riku was the worst in the sector, the fallen pine's roots, the ground churned by the creature's passage, the forest turned into an obstacle course. Park was the most physically capable agent Oliver had ever seen. It wasn't enough.
 
 "Riku," Oliver said over the intercom. Not knowing what he was going to say next.
 
@@ -168,9 +168,9 @@ Park's signature appeared in the Registry, moving in from the northeast, he'd ca
 
 The creature reached him from three angles at once.
 
-In the Registry, Oliver saw the exact moment: Riku's signature, which he'd had as a reference for months, which he knew well enough to read without paying attention, surrounded by the creature's small signatures. First the perimeter. Then closer. Then over him.
+In the Registry, Oliver saw the exact moment, Riku's signature, which he'd had as a reference for months, which he knew well enough to read without paying attention, surrounded by the creature's small signatures. First the perimeter. Then closer. Then over him.
 
-Riku's signature didn't disappear. It stayed there, at the center, but now it had layers on top: dozens of tiny signatures that weren't hostile the way things that attack are hostile, but the way water covering something is. Erasing the edges. Diluting the outline.
+Riku's signature didn't disappear. It stayed there, at the center, but now it had layers on top, dozens of tiny signatures that weren't hostile the way things that attack are hostile, but the way water covering something is. Erasing the edges. Diluting the outline.
 
 Riku's intercom crackled.
 
@@ -200,7 +200,7 @@ It was the Registry emptying out.
 
 In a fifteen-meter radius, every signature stopped existing. Not the way they did when Oliver released them deliberately, but the way a monitor loses signal and the screen goes white. Absolute white for three seconds. Four. And then, from the center outward, the signatures coming back, the ground, the trees, the team, all gradual, as if the world were reinstalling itself.
 
-The black worms were on the ground. Thousands of them, motionless. Some still twitching a little, but with no pattern, no direction. Nothing coordinated them anymore. The network that had made them a single thing for hours had stopped existing, and without it they were just what they were physically: worms.
+The black worms were on the ground. Thousands of them, motionless. Some still twitching a little, but with no pattern, no direction. Nothing coordinated them anymore. The network that had made them a single thing for hours had stopped existing, and without it they were just what they were physically, worms.
 
 Oliver searched for Riku in the Registry.
 
@@ -218,7 +218,7 @@ Thirteen minutes. Maybe fourteen. He'd lost count somewhere in the last ninety s
 
 He tried to stand. His legs didn't answer the way he needed them to. It wasn't that he couldn't move, it was that the system that coordinated how much effort was worth spending had no resources left to calculate it. The ground seemed like enough for now.
 
-Park's voice came over the intercom. Only one thing:
+Park's voice came over the intercom. Only one thing.
 
 "Got him."
 
@@ -228,7 +228,7 @@ Asha appeared at his left. She didn't ask if he was okay. She put her arm over O
 
 "Twelve minutes," Oliver said, because it was the only thing he had to say.
 
-"Fourteen," Asha said. Then: "Good."
+"Fourteen," Asha said. Then, "Good."
 
 Somewhere to the south, among the pines and the mass of motionless worms, Park's flashlight lit up the ground.
 

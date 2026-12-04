@@ -110,10 +110,10 @@ Correcciones del usuario:
 Método de trabajo: plan de capítulo → escribir capítulo → repetir (cada plan se hace con lo realmente escrito en el anterior).
 
 - **Cap158, "Los que no tienen sector" (B, POV Park) — 8 jul, Panamá Pacífico (antigua Howard):** la SRD-1 se concentra. Voronin fija los puestos; Park y Kiki, medio hermanos, son los dos *rovers* y relevo tácito de Ji-ho. Conocen a Harlan (hombre de Hale) y a Haddad (Presión Inversa). Cierra con la segunda sesión del Consejo que autoriza la operación.
-- **Cap159, "La casa que se llena" (C, POV Kaspar) — 8 jul, Hesperia:** llega el *Meridiana*; utopía con detalles torcidos; Daniel; Sisi y Tomás de reojo; Anaís dormida.
+- **Cap159, "Nadie le cierra una puerta" (C, POV Kaspar) — 8 jul, Hesperia:** llega el *Meridiana*; utopía con detalles torcidos; Daniel; Sisi y Tomás de reojo; Anaís dormida.
 - **Cap160, "Lo que se aplaza" (D, POV Ji-ho) — 10 jul, Macuto:** Casimira, la maldición, pistas de los bucles; llega Taeho.
-- **Cap161, "Las segundas" (A, POV Oliver) — 12-15 jul, Panamá:** Valais (ER-5, tercera oleada) con los Wardogs; Lev, Sabine, Wójcik y Salcedo informan; Haddad cura a Sabine y Oliver lee el flujo; aviso velado de Hale/Pruitt sobre el tratamiento; Kiki se despide de Valais para entrar en la Uno; Sisi está en la isla (el lector lo sabe, Oliver no).
-- **Cap162, "La marea" (narrador elevado) — 16-17 jul:** Consejo, Costa Rica y su permiso discreto, guardaparques, oleadas del orden de batalla; cierra con Ji-ho y Taeho en el avión y el mar sin ruido a doce millas.
+- **Cap161, "Quiero la revancha igual" (A, POV Oliver) — 12-15 jul, Panamá:** Valais (ER-5, tercera oleada) con los Wardogs; Lev, Sabine, Wójcik y Salcedo informan; Haddad cura a Sabine y Oliver lee el flujo; aviso velado de Hale/Pruitt sobre el tratamiento; Kiki se despide de Valais para entrar en la Uno; Sisi está en la isla (el lector lo sabe, Oliver no).
+- **Cap162, "Volved andando" (narrador elevado) — 16-17 jul:** Consejo, Costa Rica y su permiso discreto, guardaparques, oleadas del orden de batalla; cierra con Ji-ho y Taeho en el avión y el mar sin ruido a doce millas.
 - **Valores fijados:** concentración en Panamá; la política de Costa Rica entra en Cap162; Cap159 va dentro de este tramo; el tratamiento a Valais es un aviso velado.
 ## Orden de batalla (provisional, 2026-10-20)
 

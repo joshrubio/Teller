@@ -1,4 +1,4 @@
-# Chapter 47 — Chord
+# Chapter 47 — The Wrong Angle Is Better Than Nothing
 
 The training room was the size of a small gym, with the look of something that had been a warehouse before someone decided it could be both at once. The floor markings indicated work zones without explaining what for, Oliver had noticed that the first week and had eventually understood that the zones' purpose changed depending on who was in the room and what they were doing.
 
@@ -40,7 +40,7 @@ Yusuf clapped once, sharp, in the center of the room.
 
 The session ran ninety minutes and was, by Oliver's own reckoning, fundamentally different from everything before it.
 
-Not in content, the basic exercises were the same ones Yusuf had put him through in previous days: moving with weight-awareness, naming what the body felt before acting, telling internal signal from external signal. The difference was that now the exercises happened in a space where six other people had their own active systems, and Yusuf had specifically asked the subjects in functional integration to run their Domains at low intensity during the movement exercises.
+Not in content, the basic exercises were the same ones Yusuf had put him through in previous days, moving with weight-awareness, naming what the body felt before acting, telling internal signal from external signal. The difference was that now the exercises happened in a space where six other people had their own active systems, and Yusuf had specifically asked the subjects in functional integration to run their Domains at low intensity during the movement exercises.
 
 What that meant, in practice, was that the overlap of signatures wasn't static. It changed while Oliver was trying to move.
 
@@ -54,7 +54,7 @@ Not exclusively, Yusuf worked with everyone, made precise corrections to posture
 
 *The problem with passive reading is that you don't distinguish between external signal and internal signal.*
 
-Oliver walked the room's perimeter three times, naming silently: weight on the left heel. Temperature in the hands, neutral. Tension in the right shoulder, his own, not Asha's, his own. Lev's gradient crossing the north side of the room, distinguishable from the heat of his own physical effort. Riku's oscillation, constant, stronger left than right.
+Oliver walked the room's perimeter three times, naming silently, weight on the left heel. Temperature in the hands, neutral. Tension in the right shoulder, his own, not Asha's, his own. Lev's gradient crossing the north side of the room, distinguishable from the heat of his own physical effort. Riku's oscillation, constant, stronger left than right.
 
 Somewhere around the third lap, something shifted.
 
@@ -72,7 +72,7 @@ Oliver stayed by the wall with his water, processing the session's residue. Tom�
 
 Dara stayed.
 
-She was in the center of the room, where she'd been working during the session, doing something Oliver had noticed twice during the exercises but hadn't been able to watch closely: she had the Double active. The physical copy stood beside her, arms crossed the same way, same posture, same short hair. What Oliver had noticed, what he couldn't not have noticed, was that the Double made Dara's movements with a minimal delay. Not simultaneous. Copied, not synchronized.
+She was in the center of the room, where she'd been working during the session, doing something Oliver had noticed twice during the exercises but hadn't been able to watch closely, she had the Double active. The physical copy stood beside her, arms crossed the same way, same posture, same short hair. What Oliver had noticed, what he couldn't not have noticed, was that the Double made Dara's movements with a minimal delay. Not simultaneous. Copied, not synchronized.
 
 While he watched now, the Double turned half a second before Dara did.
 
@@ -232,7 +232,7 @@ It wasn't. Oliver looked at the pen on the table and saw, what he always saw whe
 
 Oliver looked at the pen on the table a moment longer. Then he picked it up, not meaning to bend anything, just to hold it, and searched for the resistance Asha had described. The metal under his fingers. The internal structure, not the Odem. The mass distribution along its shape.
 
-Asha let him work without commenting. That was another thing he'd learned from her: when the instruction was over, the conversation was over.
+Asha let him work without commenting. That was another thing he'd learned from her, when the instruction was over, the conversation was over.
 
 ---
 

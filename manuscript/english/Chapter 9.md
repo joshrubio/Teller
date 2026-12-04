@@ -1,4 +1,4 @@
-# Chapter 9 — Lines
+# Chapter 9 — I Keep What Hits Me
 
 
 The fridge went first. Then the window sign, then the rest of Dunmore all at once, and in the total dark Oliver felt the pull in his chest not stay in his chest, it stretched outward, a taut thread running out of him in a direction his body recognized before his eyes had seen anything at all.
@@ -17,9 +17,9 @@ Oliver had no time to process what he saw coming. Park had already moved, the fl
 
 "Door. Now."
 
-They came out onto Halloway just as the first streetlight on the block died with a dry crack, like a switch too big for any human hand. *Farid*, Oliver thought, unbidden, already running: *you close up, I've done enough for today.* It hadn't been tiredness. It had been the same kind of line Farid used to close out any other account, said to his own face, and Oliver, relieved that no one had accused him out loud, had been too slow to actually hear it.
+They came out onto Halloway just as the first streetlight on the block died with a dry crack, like a switch too big for any human hand. *Farid*, Oliver thought, unbidden, already running, *you close up, I've done enough for today.* It hadn't been tiredness. It had been the same kind of line Farid used to close out any other account, said to his own face, and Oliver, relieved that no one had accused him out loud, had been too slow to actually hear it.
 
-The street didn't go dark all at once. It went dark in order, window by window, streetlight by streetlight, following the same direction they were running, and on every surface the dark touched, for one second, a ring darker than the rest remained: an incomplete circle, never quite closed. Oliver had seen it seventy-four times, in ink, on paper, in Farid's same cramped hand.
+The street didn't go dark all at once. It went dark in order, window by window, streetlight by streetlight, following the same direction they were running, and on every surface the dark touched, for one second, a ring darker than the rest remained, an incomplete circle, never quite closed. Oliver had seen it seventy-four times, in ink, on paper, in Farid's same cramped hand.
 
 A man came out of a doorway three doors down, in a T-shirt, hair mussed like someone who'd just gotten up off the couch when his own apartment lost power. He stood planted on the step, looking down the street at the dark advancing toward him.
 
@@ -45,7 +45,7 @@ They crossed the lobby in the dark, took the first flights of stairs two at a ti
 
 On the seventh floor, still climbing, Oliver asked what he'd wanted to ask the whole way up.
 
-"How do you know how to do all this? The calculating, the—" he didn't find the word "—the moving like that."
+"How do you know how to do all this? The calculating, the..." he didn't find the word ," the moving like that."
 
 "I don't charge it by hitting things," Park said, almost in passing, like he was explaining a technical joke instead of the reason they were still alive. "I keep what hits me. Every time something pushes me, a jump, a fall, a hard stop, I don't let it go. I set it aside. And when I need it, I release it all at once, in the direction I choose, not the one it came from."
 
@@ -59,17 +59,17 @@ They came out onto the roof with their lungs burning. The roof was already darke
 
 "I know."
 
-"We can't—"
+"We can't..."
 
 "I can." It didn't sound like bravado. "And if you hold on tight, so can you."
 
 The floor gave way behind them with the same bite as before, and they jumped.
 
-The world vanished beneath their feet for an instant with no logic of time to it: just wind, and the street rushing up too fast, and Park's hand locked in the fabric of his shirt with a grip that didn't hurt because there wasn't time for it to hurt. Then the fall changed. It didn't stop. It transformed, the speed redistributing in a way Oliver couldn't describe except that his stomach stopped falling even though the rest of him kept dropping. Park kicked off the façade halfway down, a hard impact that left cracks in the brick and changed the angle of the descent, and they landed.
+The world vanished beneath their feet for an instant with no logic of time to it, just wind, and the street rushing up too fast, and Park's hand locked in the fabric of his shirt with a grip that didn't hurt because there wasn't time for it to hurt. Then the fall changed. It didn't stop. It transformed, the speed redistributing in a way Oliver couldn't describe except that his stomach stopped falling even though the rest of him kept dropping. Park kicked off the façade halfway down, a hard impact that left cracks in the brick and changed the angle of the descent, and they landed.
 
 Their feet hit the asphalt with a violence that should have snapped their ankles.
 
-It didn't. But Park didn't roll clean: his right shoulder hit the ground an instant before the rest of him, and the sound he made getting up was different from before, shorter, more contained.
+It didn't. But Park didn't roll clean, his right shoulder hit the ground an instant before the rest of him, and the sound he made getting up was different from before, shorter, more contained.
 
 "You okay?"
 
@@ -85,7 +85,7 @@ He got up immediately. But something in the way he held that arm no longer belon
 
 "It doesn't erase by force," he said through his teeth, still moving, when Oliver asked why the Authority tore some things loose and left others untouched. "It erases what stops pushing back. If something doesn't move, if it isn't connected to anything that resists, it lets go of it."
 
-It fit. It fit with a precision that gave Oliver a chill different from fear: seventy-four names, each one an account that had stopped resisting, that Farid had decided, with his own hand, to stop holding up.
+It fit. It fit with a precision that gave Oliver a chill different from fear, seventy-four names, each one an account that had stopped resisting, that Farid had decided, with his own hand, to stop holding up.
 
 They reached a block where several downed power poles still swayed among dead sparks, the ground covered in taut cables that hadn't finished settling. The pressure vanished all at once.
 
@@ -93,7 +93,7 @@ They reached a block where several downed power poles still swayed among dead sp
 
 "Yes it can," Park answered, not lowering his guard. "It just needs to separate us first."
 
-It was there, in the false stillness of that block, that Oliver started to see something different: not the lines converging on what was already still, but the exact instant a line decided which way it was going to pull, one heartbeat before the jaws took shape.
+It was there, in the false stillness of that block, that Oliver started to see something different, not the lines converging on what was already still, but the exact instant a line decided which way it was going to pull, one heartbeat before the jaws took shape.
 
 "It's going to go up that building," he said, pointing without thinking.
 
@@ -115,21 +115,21 @@ He stood planted in the middle of the street, feet firm on the cracked asphalt, 
 
 "I understand how it works now," he said, not looking at him, his voice tight with a calm that was getting harder to hold. "I can't keep dodging forever. And every time I dodge, it learns a little more about us."
 
-"That doesn't mean you have to stand there and—"
+"That doesn't mean you have to stand there and..."
 
 "It means exactly that."
 
 The air around Park began to vibrate in a way different from before, not an outside tremor, but something charging from within, every jump and every absorbed impact from the whole chase condensing now into the rigidity of his shoulders.
 
-At the end of the street, the gap appeared, not materializing, not crossing the space between them: it simply was there, where a second before there had been nothing.
+At the end of the street, the gap appeared, not materializing, not crossing the space between them, it simply was there, where a second before there had been nothing.
 
-"Park, don't—"
+"Park, don't..."
 
 "Stay behind me."
 
 The lines began to draw taut from every motionless surface on the street, converging on the exact spot where Park had planted his feet, and for the first time all night Oliver understood that what came next wasn't going to be another chase.
 
-What the gap did wasn't a step. It was an accumulation: folds of absence layering over each other until they finally found something like a shape. Almost human in its proportions, but with nothing an eye could fix on as a feature, where a face should have been there was only a concavity, a point that didn't return a gaze but swallowed one, and still Oliver knew, without needing eyes to confirm it, that it was looking at both of them.
+What the gap did wasn't a step. It was an accumulation, folds of absence layering over each other until they finally found something like a shape. Almost human in its proportions, but with nothing an eye could fix on as a feature, where a face should have been there was only a concavity, a point that didn't return a gaze but swallowed one, and still Oliver knew, without needing eyes to confirm it, that it was looking at both of them.
 
 Seventy-four names had ended in front of this, or something like this, in empty rooms and loading docks and cheap boarding houses all over the city, with no one else ever seeing it. It struck Oliver, suddenly, as obscene to be seeing it in the middle of a street, in plain view of any window that still had its lights on.
 

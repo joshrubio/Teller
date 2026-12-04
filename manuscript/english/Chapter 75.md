@@ -1,4 +1,4 @@
-# Chapter 75 — Forty-Seven Minutes
+# Chapter 75 — It Was a Planned Extraction
 
 ---
 
@@ -12,7 +12,7 @@ The rest, the colony, the five simultaneous fronts, the east-wing corridors, eve
 
 The silence belonged to Voss.
 
-Oliver wasn't sure exactly when he'd stopped tracking the moving signatures and started holding up what was left standing. It had been gradual: the moment the weight of the colony in the east wing outstripped what he could follow at once, the moment Pier called everyone back to the central crossing. At some point, without anyone saying it out loud, the priority had changed.
+Oliver wasn't sure exactly when he'd stopped tracking the moving signatures and started holding up what was left standing. It had been gradual, the moment the weight of the colony in the east wing outstripped what he could follow at once, the moment Pier called everyone back to the central crossing. At some point, without anyone saying it out loud, the priority had changed.
 
 ---
 
@@ -34,7 +34,7 @@ The subjects under evaluation and most of the field personnel had gathered into 
 
 Riku had the splint braced on his knee, looking at the Center's facade. Nadia and Petra stood in silence. Dara had sat a meter from Pier, who hadn't said anything since they came out. Asha looked at her own hands, palms up, fingers slightly curled, the posture of someone checking that something she did is still holding.
 
-A few people asked questions in low voices. Not many, not urgently, the kind of questions people ask without expecting an answer yet:
+A few people asked questions in low voices. Not many, not urgently, the kind of questions people ask without expecting an answer yet.
 
 Where's Sisi?
 
@@ -68,7 +68,7 @@ He circled the east wing first, his hand brushing the facade stone for ten meter
 
 He'd come down standing on the same block of stone he'd shifted to seal the east wing, mass in motion forty centimeters off the ground, silent. He took a step when he reached the edge of the group. His weight did the rest.
 
-He moved through the people with the same mechanics he'd used to read the building for forty-seven minutes, mass, angle, position. The Valais Center stood sealed behind him: an accumulation of stone with a geometry that matched no construction blueprint. He stopped where the space stopped opening and started closing in around him, at the same point where he'd stood before activating the Domain for the first time that night.
+He moved through the people with the same mechanics he'd used to read the building for forty-seven minutes, mass, angle, position. The Valais Center stood sealed behind him, an accumulation of stone with a geometry that matched no construction blueprint. He stopped where the space stopped opening and started closing in around him, at the same point where he'd stood before activating the Domain for the first time that night.
 
 He looked at Oliver.
 
@@ -90,7 +90,7 @@ A pause. Nobody asked what that meant.
 
 It was Park. Standing, in the same field posture he'd walked into the Center with months earlier, straight-backed, voice calibrated to the tone of someone delivering information without dramatizing it.
 
-"During the confrontation at the north access, the individual leading the irruption made direct eye contact with me." A pause. "He wasn't here to contain us. He was here to cross. The colony didn't attack: it cleared the way. Every move was calculated weeks in advance, the access points, the monitoring, the corridors. This wasn't an irruption. It was a planned extraction." Park glanced briefly at Voss. "The behavioral profile matches the intelligence pattern we've been tracking for months. I can't confirm identity. But I think we both know which case we're talking about."
+"During the confrontation at the north access, the individual leading the irruption made direct eye contact with me." A pause. "He wasn't here to contain us. He was here to cross. The colony didn't attack, it cleared the way. Every move was calculated weeks in advance, the access points, the monitoring, the corridors. This wasn't an irruption. It was a planned extraction." Park glanced briefly at Voss. "The behavioral profile matches the intelligence pattern we've been tracking for months. I can't confirm identity. But I think we both know which case we're talking about."
 
 Park left it there and looked at the group.
 
@@ -112,7 +112,7 @@ It wasn't a lie. It was the true part of something bigger he didn't say. It was 
 
 The group processed it in silence. Pier's eyes opened. Maren didn't look up from the report, but something in her posture changed, minimal, visible only to someone who knew how to look.
 
-Voss didn't say anything yet. Inside him, something that had stayed still for thirty years shifted just enough for him to notice, the concrete, uncomfortable feeling of recognizing a pattern before you have permission to name it. This wasn't the first time someone with that profile had approached a Registry case. Voss knew it with a certainty that came from no file in front of him. He was going to authorize a trace, in fact, in under a minute, he was going to hear Park propose exactly that. What he decided not to follow, in that same instant, was the internal thread that certainty opened inside him: where it came from, and why he recognized it so well.
+Voss didn't say anything yet. Inside him, something that had stayed still for thirty years shifted just enough for him to notice, the concrete, uncomfortable feeling of recognizing a pattern before you have permission to name it. This wasn't the first time someone with that profile had approached a Registry case. Voss knew it with a certainty that came from no file in front of him. He was going to authorize a trace, in fact, in under a minute, he was going to hear Park propose exactly that. What he decided not to follow, in that same instant, was the internal thread that certainty opened inside him, where it came from, and why he recognized it so well.
 
 ---
 
@@ -130,7 +130,7 @@ Silence.
 
 "What I'm proposing," he went on, "is long-term tracking. No interception. No recovery operation. We document the direction of movement, the contact vectors, the group's support points. With that we build a map. And if there's ever grounds to act, or if someone decides to come back, we'll know where to look."
 
-It was a good plan. Oliver knew it. The part nobody said out loud was just as visible: long-term tracking meant Yusuf spending months following people who'd chosen to leave. The line between that and pursuit depended on what they used the map for in the end.
+It was a good plan. Oliver knew it. The part nobody said out loud was just as visible, long-term tracking meant Yusuf spending months following people who'd chosen to leave. The line between that and pursuit depended on what they used the map for in the end.
 
 Park knew that. He'd said it anyway.
 
@@ -152,7 +152,7 @@ He lowered his hand.
 
 A pause. The group waited.
 
-"It was a speed failure." He looked at the group, not at any one person, at all of them. "The system has the tools for what it already knows how to read. It doesn't have the tools for what it hasn't learned to read yet. And there are people here" — he glanced briefly at Pier and Asha — "who've spent months, some of you years, inside a framework that doesn't move at the speed you move. That's not a protocol problem. That's mine."
+"It was a speed failure." He looked at the group, not at any one person, at all of them. "The system has the tools for what it already knows how to read. It doesn't have the tools for what it hasn't learned to read yet. And there are people here," he glanced briefly at Pier and Asha, "who've spent months, some of you years, inside a framework that doesn't move at the speed you move. That's not a protocol problem. That's mine."
 
 Nobody spoke.
 
@@ -178,7 +178,7 @@ Not sunlight yet, the clarity that comes before the sun in the mountains, when t
 
 Nobody was going back inside.
 
-Maren had said so without drama, in the same cadence as the report: the Center was going under temporary closure protocol, the east wing sealed with the colony inside pending full evaluation, personnel redistributed to a backup facility Maren named only by its internal designation, no further detail, nobody asked, it wasn't the moment yet. She'd given the order before anyone asked her to. Hana was coordinating from the south access, cars, vans, two of the operational team's SUVs, a medical transport vehicle for the minor casualties. Non-combat personnel were already loading up.
+Maren had said so without drama, in the same cadence as the report, the Center was going under temporary closure protocol, the east wing sealed with the colony inside pending full evaluation, personnel redistributed to a backup facility Maren named only by its internal designation, no further detail, nobody asked, it wasn't the moment yet. She'd given the order before anyone asked her to. Hana was coordinating from the south access, cars, vans, two of the operational team's SUVs, a medical transport vehicle for the minor casualties. Non-combat personnel were already loading up.
 
 Pier and Petra had stayed at the inner edge of the east wing, not inside, but at the threshold, using their Domains to keep the containment stable while the rest of the group gathered what they could. Pier with the gravity field reduced but active, crushing any movement that tried to reach the gaps between blocks. Petra repositioning a fragment twice after it found an opening on the north flank, a clean Swap, no argument.
 
@@ -186,13 +186,13 @@ Oliver packed up his things in four minutes.
 
 There wasn't much in the drawers. On the desk was a folded sheet of paper, white, no envelope. It hadn't been there before tonight started.
 
-He opened it. It was written in English, in clear handwriting with no flourish:
+He opened it. It was written in English, in clear handwriting with no flourish.
 
 *There was one before you. Her name was Anke. She made the same choice you made tonight, for reasons that were also good. I watched what happened to her over eleven years.*
 
 *When you need to know what comes next, you know how to find me.*
 
-*— K*
+*K*
 
 Oliver read it twice. He folded it and put it in his jacket's outer pocket.
 
@@ -226,7 +226,7 @@ Voss waited another second, the kind of pause that in him usually preceded a con
 
 It wasn't a question, and it wasn't entirely permission either. It was, more than anything, the acknowledgment of something Voss already knew and preferred not to force yet.
 
-Oliver didn't correct him. In his head, the decision was already made, and it wasn't the one Voss had just named out loud: he wasn't going to tell Voss any of this, not now, not when they reached wherever they were going. What he knew, the name, the eleven years, the note still folded in his pocket, he was going to keep for the next time he found Kaspar. That conversation, when it came, was going to be with the one person who actually had the answers.
+Oliver didn't correct him. In his head, the decision was already made, and it wasn't the one Voss had just named out loud, he wasn't going to tell Voss any of this, not now, not when they reached wherever they were going. What he knew, the name, the eleven years, the note still folded in his pocket, he was going to keep for the next time he found Kaspar. That conversation, when it came, was going to be with the one person who actually had the answers.
 
 ---
 

@@ -1,6 +1,6 @@
-Capítulo 180 — El borde
+Capítulo 180 — Sigue diciendo su nombre
 
-*18 de julio, 07:27 — borde de la grieta*
+*18 de julio, 07:27, borde de la grieta*
 
 Sisi se detuvo en el último cruce de pasarelas, donde las casas se acababan y empezaba el llano de piedra que rodeaba la grieta, y Tomás se detuvo un paso por detrás.
 
@@ -10,25 +10,25 @@ Tres mil personas estaban de pie, apretadas en anillos, hombro con hombro, de ca
 
 Sisi se sintió pequeña e impotente.
 
-—Tres mil cien —dijo Tomás, bajito—. Menos veinticuatro.
+-Tres mil cien -dijo Tomás, bajito-. Menos veinticuatro.
 
-—Lo sé. No hay a quién preguntar.
+-Lo sé. No hay a quién preguntar.
 
 Una explanada de losas de quince metros de ancho rodeaba la boca del pozo como la orilla de un estanque. Los chalecos azules la guardaban, doce o catorce, repartidos a intervalo. Más allá de la explanada, la gente. Más allá de la gente, a veinte metros, el anillo de criaturas, tres filas de caparazones de cara hacia fuera, inmóviles bajo un sol que no se veía. En el centro, la boca. Cuarenta metros de diámetro, escalones tallados que bajaban y se perdían en la sombra, y de ahí subía un calor tibio, de brasa que se enfría.
 
 Abajo había una niña con hambre. Sisi la sentía desde hacía veinte minutos, como una cuerda de otra clase, tirante, estirada hacia arriba. Y debajo de ella, más hondo, otras dos cosas. Una pila de capas que no tenía fondo. Y un hueco herido, caliente, que reconocía.
 
-—Kaspar —dijo.
+-Kaspar -dijo.
 
-—¿Sube?
+-¿Sube?
 
-—No sé. Sube ella.
+-No sé. Sube ella.
 
 Tomás no preguntó quién. Se puso donde ella lo necesitaba, medio paso a la espalda y a la izquierda, con las manos a la vista.
 
 ---
 
-*18 de julio, 07:31 — borde de la grieta*
+*18 de julio, 07:31, borde de la grieta*
 
 El trueno vino del este.
 
@@ -46,7 +46,7 @@ El hombre llegó al borde y miró abajo. Movió los labios sin voz. Parecía con
 
 ---
 
-*18 de julio, 07:34 — borde de la grieta*
+*18 de julio, 07:34, borde de la grieta*
 
 La niña que dormía en el pesebre tenía diez años. La que subió los escalones ya no los tenía.
 
@@ -82,7 +82,7 @@ Una mano se puso entre el puño y su cara. Era una sola, abierta, sin fuerza apa
 
 Ji-ho no la miró. Tenía la cara de quien ha hecho algo con el cuerpo antes de decidirlo, y parecía tan sorprendido de estar ahí como ella.
 
-—Anaís —dijo Sisi.
+-Anaís -dijo Sisi.
 
 No lo había decidido. Salió solo, entero, en voz alta, y la mujer se detuvo con el brazo todavía en el aire.
 
@@ -92,33 +92,33 @@ Sisi no habría sabido decir en qué lo notó. Llevaba desde que llegó moviendo
 
 La mujer bajó el brazo muy despacio. Tenía los ojos muy abiertos, sin sorpresa, los ojos de alguien al que nadie ha llamado en mucho tiempo, y por un instante fueron ojos de niña de verdad, en una cara que ya no era la suya.
 
-—Tengo hambre —dijo.
+-Tengo hambre -dijo.
 
 Fue una voz pequeña. Después hubo otra encima, y otra, una detrás de otra, una marea.
 
 La mujer no se movió. Miraba a Ji-ho.
 
-—Tú —dijo.
+-Tú -dijo.
 
 No era la voz de antes. Salía de ella por la boca de ella, pero era más grave, más lenta, de una mujer que habla en una habitación vacía, y debajo de esa mujer, como un coro apagado, estaban las otras.
 
-—Yo —dijo Ji-ho.
+-Yo -dijo Ji-ho.
 
 Fue la primera vez que Sisi le oía la voz. Seca, sin nada. Se dio la vuelta sin prisa, y la línea negra le brilló en el cuello a la luz.
 
-—Te dejé una cosa —dijo ella.
+-Te dejé una cosa -dijo ella.
 
-—Sigo llevándola.
+-Sigo llevándola.
 
 Ella sonrió, y la sonrisa tenía algo mal en la simetría, como si el cuerpo todavía no hubiera terminado de decidir cómo hacer ese gesto.
 
-—Qué bien —dijo—. Qué bien se te da.
+-Qué bien -dijo-. Qué bien se te da.
 
 Ji-ho no contestó. Miró alrededor, a la gente con los ojos bajos, a la explanada, a ella. Sisi lo vio calcular. Era lo mismo que hacía ella al entrar en una sala, y por eso lo entendió. Contaba salidas. Contaba cuántas losas había entre la mujer y la primera fila de gente.
 
 Dos pasos para él. Doce para la gente.
 
-—Tú —dijo, sin volverse. Hablaba a Sisi—. Sigue diciendo su nombre.
+-Tú -dijo, sin volverse. Hablaba a Sisi-. Sigue diciendo su nombre.
 
 María Lionza se movió primero.
 
@@ -140,7 +140,7 @@ La mujer salió despedida de lado, no por la fuerza de él sino por la suya. Ji-
 
 María Lionza se incorporó sin esfuerzo, con las rodillas manchadas, y sonrió.
 
-—Otra vez —dijo.
+-Otra vez -dijo.
 
 Esta vez no lo miró a él. Miró a la gente.
 
@@ -150,7 +150,7 @@ Lo que llegó no fue un golpe de mujer sino un camión. Sisi lo vio en las losas
 
 Ella empujó. Era un muro de carne que quería pasar, y Ji-ho, con los pies hundidos en la piedra, lo aguantó. Las losas bajo los dos cedieron un dedo, y otro.
 
-—Anaís —dijo Sisi.
+-Anaís -dijo Sisi.
 
 Más fuerte esta vez. Fue lo único que pudo hacer.
 
@@ -173,7 +173,7 @@ Ji-ho retiró el puño. Estaba de pie ante ella, con el polvo posándose a su al
 
 ---
 
-*18 de julio, 07:38 — borde de la grieta*
+*18 de julio, 07:38, borde de la grieta*
 
 Subieron por la escalera detrás de ella, y Sisi los sintió antes de verlos.
 
@@ -183,7 +183,7 @@ Kaspar levantó la vista y la vio.
 
 No era reproche. Fue algo más lento, una sorpresa de quien encuentra, en una habitación conocida, el mueble cambiado de sitio. La miró a ella, a Tomás, a un paso de ella, a la muchacha de rodillas entre las losas rotas. Y comprendió de qué lado estaba Sisi. Ella lo vio comprender.
 
-—Sisi —dijo, y fue casi sin voz.
+-Sisi -dijo, y fue casi sin voz.
 
 Ella no contestó.
 
@@ -193,6 +193,6 @@ Daniel no miraba a ninguno de los dos. Miraba a Ji-ho. Tenía la cara ancha y am
 
 Sisi lo registró como una anomalía, no como un pensamiento. Una cosa sin sitio. Retiró la atención antes de que le diera tiempo a seguirle el hilo.
 
-—Don Martín —dijo Daniel, con suavidad, y puso la mano en el hombro sano de Kaspar—. Siéntese. Esto es lo que quería ver.
+-Don Martín -dijo Daniel, con suavidad, y puso la mano en el hombro sano de Kaspar-. Siéntese. Esto es lo que quería ver.
 
 Ji-ho no había apartado los ojos de la muchacha de rodillas desde que cayó. La había leído como a un libro abierto, como a uno que ya se conoce de principio a fin. No se dio la vuelta. Al menos eso le debía. Pero giró la cabeza un dedo hacia aquella voz, solo un dedo, como quien oye por segunda vez una cosa que ya ha oído.

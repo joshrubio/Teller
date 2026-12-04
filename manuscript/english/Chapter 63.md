@@ -1,4 +1,4 @@
-# Chapter 63 — Own Frequency
+# Chapter 63 — It's Not Degradation
 
 The first night Oliver paid real attention, he found nothing.
 
@@ -6,13 +6,13 @@ It was eleven twenty. The room was dark except for the light coming through the 
 
 *Find your own.* No instruction beyond that.
 
-Oliver searched. The room's Odem arrived immediately, the contours of the bed, the ceiling, Pier's faint signature two floors down. That was what the Registry knew how to do. What Park wanted came before all of that: his own. The material the Registry started from before it ever pointed at anyone.
+Oliver searched. The room's Odem arrived immediately, the contours of the bed, the ceiling, Pier's faint signature two floors down. That was what the Registry knew how to do. What Park wanted came before all of that, his own. The material the Registry started from before it ever pointed at anyone.
 
 He didn't find it. He fell asleep without solving it.
 
 The second night he understood why. The Registry looked outward, weeks of practice had built it that way, months of instinct, the constant habit of reading before deciding to read. Looking inward meant going against the natural current. It was like trying to see the eye that sees.
 
-He wrote in the notebook: *The only direction that works is inward. Lev said it that way.* And underneath: *what does that actually mean?*
+He wrote in the notebook, *The only direction that works is inward. Lev said it that way.* And underneath, *what does that actually mean?*
 
 The third night, Oliver didn't write anything yet. He lay in the dark and let the voices come.
 
@@ -20,7 +20,7 @@ It wasn't deliberate at first. It was the kind of thinking that happens when the
 
 *You're not searching*, Park would say. *You're waiting for it to happen.*
 
-Oliver corrected: active. He tried to search actively, directed concentration, intention turned inward. Nothing perceptible.
+Oliver corrected, active. He tried to search actively, directed concentration, intention turned inward. Nothing perceptible.
 
 *Slower*, Park would continue, with that economy of words that admitted no reply. *The Registry identifies other people's signatures because other people's signatures have shape. Yours has no shape for you. It doesn't know what to look for, because it's never had to.*
 
@@ -32,7 +32,7 @@ He was still in bed.
 
 *The body's already been doing this a long time*, he tried with Yusuf. That sounded right. It sounded like something Yusuf would say.
 
-Except it wasn't what Yusuf would say. Oliver corrected himself in real time. That was something he was projecting onto Yusuf because he wanted someone in the group to have that kind of direct clarity, that trust in the physical before the analytical. What Yusuf would really have said was probably much shorter. Probably: *Stop.* And nothing else.
+Except it wasn't what Yusuf would say. Oliver corrected himself in real time. That was something he was projecting onto Yusuf because he wanted someone in the group to have that kind of direct clarity, that trust in the physical before the analytical. What Yusuf would really have said was probably much shorter. Probably, *Stop.* And nothing else.
 
 Oliver stopped.
 
@@ -42,27 +42,27 @@ Lev wouldn't have said anything. He understood that now. Lev had said *the only 
 
 He held the silence.
 
-Then he thought about what Voss would have said, if Voss explained it without a filter: *The Registry has no native mechanism for pointing at the operator. It's an instrument for external reading, designed outward, built outward, practiced outward. What Park's asking you isn't to use the Registry. It's to find what the Registry uses in order to function.*
+Then he thought about what Voss would have said, if Voss explained it without a filter, *The Registry has no native mechanism for pointing at the operator. It's an instrument for external reading, designed outward, built outward, practiced outward. What Park's asking you isn't to use the Registry. It's to find what the Registry uses in order to function.*
 
 That arrived differently.
 
 It wasn't while lying in bed. It was when he got up.
 
-Oliver hadn't planned to get up. It was Voss's thought that pulled him out of bed, almost without deciding it: if the Registry was an instrument for external reading, and what Park was asking was to find what the Registry used in order to function, then staying in bed searching inward with the same instrument was the mistake. The instrument needed to move so he could separate the noise from the signal.
+Oliver hadn't planned to get up. It was Voss's thought that pulled him out of bed, almost without deciding it, if the Registry was an instrument for external reading, and what Park was asking was to find what the Registry used in order to function, then staying in bed searching inward with the same instrument was the mistake. The instrument needed to move so he could separate the noise from the signal.
 
 He stood in the dark. The room was small, four steps in any direction. His feet on the stone floor, cold even through his socks.
 
 He started with Park's sequence.
 
-He hadn't copied it, he'd read the structure, which was different. But the structure had lived in his memory and his body for weeks now, and the movements came without effort: the weight distributed, the shift of the center of gravity Park made before any activation, the rhythm it had taken Oliver weeks to understand wasn't technique but listening. Park didn't move his body to prepare the Domain. He moved his body to know where the Odem was before he used it.
+He hadn't copied it, he'd read the structure, which was different. But the structure had lived in his memory and his body for weeks now, and the movements came without effort, the weight distributed, the shift of the center of gravity Park made before any activation, the rhythm it had taken Oliver weeks to understand wasn't technique but listening. Park didn't move his body to prepare the Domain. He moved his body to know where the Odem was before he used it.
 
 Oliver moved his feet. Distributed his weight. Looked for the rhythm.
 
-Then he added Yusuf's, not the whole sequence, but the principle Yusuf had repeated across three different training sessions without ever naming it that way: *the ground always knows more than you do.* Pressure in the feet. Attention on the weight, not the posture. Letting gravity do half the work.
+Then he added Yusuf's, not the whole sequence, but the principle Yusuf had repeated across three different training sessions without ever naming it that way, *the ground always knows more than you do.* Pressure in the feet. Attention on the weight, not the posture. Letting gravity do half the work.
 
 Pier's signature was still below, two floors down. Riku's, to his right. The Registry processing without Oliver having asked it to.
 
-But underneath that — underneath the habit, underneath the Registry, underneath eighteen weeks —
+But underneath that, underneath the habit, underneath the Registry, underneath eighteen weeks...
 
 Something.
 
@@ -70,7 +70,7 @@ It wasn't anyone's signature. It came before any signature, before habit, before
 
 Oliver stopped. He stood in the dark with his feet in the cold of the floor and did nothing more with it. He noticed it. He let it be.
 
-In the notebook, the next morning, he wrote a single line: *I think I found it. I don't know what to do with it yet.*
+In the notebook, the next morning, he wrote a single line, *I think I found it. I don't know what to do with it yet.*
 
 ---
 
@@ -88,7 +88,7 @@ The afternoon temperature dropped before four, as always. Oliver picked up the n
 
 From the corridor window, the valley was a white expanse that seemed to belong to another scale. Pier had once told him you could see the farms in the distance in summer. Oliver had been here most of the winter and hadn't realized he didn't know the Center in any other season.
 
-In the outer courtyard, two floors down and to the right, Riku and Park were still in session. They'd been out there since before noon, Oliver had seen them leave. From this distance not much was visible: Park standing still, Riku in motion, the Static field bending the air in a radius only visible if you knew what to look for. The cold cut everyone else's sessions short except theirs.
+In the outer courtyard, two floors down and to the right, Riku and Park were still in session. They'd been out there since before noon, Oliver had seen them leave. From this distance not much was visible, Park standing still, Riku in motion, the Static field bending the air in a radius only visible if you knew what to look for. The cold cut everyone else's sessions short except theirs.
 
 He thought about that a moment longer than he'd thought about anything all day.
 
@@ -166,7 +166,7 @@ In the first-floor common room, in passing, Sisi was sitting with Asha on the co
 
 At some point she said something quietly that Oliver didn't catch from the hallway, and Asha laughed, and Sisi didn't quite laugh but something in that direction, a slight opening, an uncalculated instant.
 
-Oliver kept walking without stopping. But he carried that image the rest of the way: Sisi, two weeks after arriving, taking up a couch as if she'd been taking it up for a long time.
+Oliver kept walking without stopping. But he carried that image the rest of the way, Sisi, two weeks after arriving, taking up a couch as if she'd been taking it up for a long time.
 
 ---
 
@@ -200,7 +200,7 @@ Oliver didn't know what he'd expected, but it wasn't that.
 
 "Any particular reason?"
 
-"He died at twenty, in a duel." Pier turned the book back toward himself. "The night before, he wrote out the foundations of what's now called group theory. He left notes in the margins: *I have no time, I have no time.*" A brief pause. "I'm interested in people who know exactly how much time they have and use it well."
+"He died at twenty, in a duel." Pier turned the book back toward himself. "The night before, he wrote out the foundations of what's now called group theory. He left notes in the margins, *I have no time, I have no time.*" A brief pause. "I'm interested in people who know exactly how much time they have and use it well."
 
 Oliver looked at the book. Then at Pier.
 
@@ -238,7 +238,7 @@ Oliver thought about the three nights searching for his own Odem. About the cons
 
 "Is it reversible?"
 
-"I don't know," Maren said, without softening it. "The earlier cases didn't reach this phase with enough documentation." She looked at him. "What I do know is that there's a technique: not to switch it off, but to actively choose where attention goes at any given moment."
+"I don't know," Maren said, without softening it. "The earlier cases didn't reach this phase with enough documentation." She looked at him. "What I do know is that there's a technique, not to switch it off, but to actively choose where attention goes at any given moment."
 
 Oliver thought about Park. Outside, last week, *body or Odem? Which of the two do you use when you read someone's signature?* The question had seemed tangential then. Not now.
 

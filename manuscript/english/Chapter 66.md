@@ -1,8 +1,8 @@
-# Chapter 66 — To Be Determined
+# Chapter 66 — There's Nothing to Read
 
 The session between Oliver and Sisi was scheduled for four in the afternoon, in the second-floor evaluation room. Maren and Hana would observe from the glassed-in side.
 
-It was, in some sense, a formality. Sisi's Domain had no external expression, it emitted nothing into the space, left no trace in the room. The glass wall wouldn't stop what she could do. What the Domain could actively and sustainably control was limited: creatures without the cognitive capacity to resist. Up to about the size of a dog. An adult human was a different category. But reading a mood before it was spoken out loud, sensing a predisposition, planting a feeling the other person would interpret as their own, that was different. Sisi could do that. She didn't. That was the agreement, and the agreement was the only thing that mattered in that room.
+It was, in some sense, a formality. Sisi's Domain had no external expression, it emitted nothing into the space, left no trace in the room. The glass wall wouldn't stop what she could do. What the Domain could actively and sustainably control was limited, creatures without the cognitive capacity to resist. Up to about the size of a dog. An adult human was a different category. But reading a mood before it was spoken out loud, sensing a predisposition, planting a feeling the other person would interpret as their own, that was different. Sisi could do that. She didn't. That was the agreement, and the agreement was the only thing that mattered in that room.
 
 Oliver arrived first. Sisi arrived two minutes later, coat still on, she wore the coat well into the afternoon, as if the cold of her first months at the Center had stayed in her body even though the air had already changed.
 
@@ -26,7 +26,7 @@ Sisi's contours stayed present. Her Odem was there, distributed through the body
 
 Oliver held it.
 
-It was silence. Not emptiness, silence. The distinction took a few seconds to sharpen: emptiness was the absence of a signal, and silence was the signal that there was no signal. They were different things, and the difference mattered in a way Oliver still couldn't articulate but that the Registry registered all the same.
+It was silence. Not emptiness, silence. The distinction took a few seconds to sharpen, emptiness was the absence of a signal, and silence was the signal that there was no signal. They were different things, and the difference mattered in a way Oliver still couldn't articulate but that the Registry registered all the same.
 
 "Nothing," Oliver said.
 
@@ -130,7 +130,7 @@ Maren waited a moment, as if calibrating something.
 
 "My brother's spent eleven years in the field," she said. "He never learned to write down everything he saw. It cost him the first few years. Then it stopped costing him." A pause. "The Center isn't Geneva. It doesn't work the same way."
 
-She paused. When she continued, her tone was slightly different — less oblique.
+She paused. When she continued, her tone was slightly different, less oblique.
 
 "What happened in that room this afternoon is going to raise questions. Not all of them mine." Another pause. "I don't understand the full context yet. And if the questions arrive before I do, I won't be able to do anything with them."
 
@@ -162,11 +162,11 @@ That night Park went out with Yusuf.
 
 It wasn't a patrol. It wasn't in any week's protocol. It was the kind of thing Park did when something didn't fit and he'd rather not wait for it to fit on its own, go out, look, use his feet and time to sort out what didn't sort itself sitting down.
 
-The eastern ridge at ten at night in April: snow only where the sun never reached, the rest of the ground already firm. The valley below with its four or five farm lights. The Center behind them, no windows lit in the south wing.
+The eastern ridge at ten at night in April, snow only where the sun never reached, the rest of the ground already firm. The valley below with its four or five farm lights. The Center behind them, no windows lit in the south wing.
 
 Yusuf stopped before Park did.
 
-He nodded his head toward a spot between two pines, not a direction, a specific place. Park followed. The ground there had something the rest of it didn't: not a footprint, not a visible sign. Something in the way the snow had settled, in the angle of a bush's low branches, brushed from above by someone or something, not from the side the way a mountain animal would.
+He nodded his head toward a spot between two pines, not a direction, a specific place. Park followed. The ground there had something the rest of it didn't, not a footprint, not a visible sign. Something in the way the snow had settled, in the angle of a bush's low branches, brushed from above by someone or something, not from the side the way a mountain animal would.
 
 "When?" Park said.
 
@@ -208,7 +208,7 @@ There was a pause.
 
 "I know."
 
-A brief silence. Then Cartwright, in a slightly different tone:
+A brief silence. Then Cartwright, in a slightly different tone.
 
 "Did you know someone finally read your Venezuela report?"
 
@@ -222,7 +222,7 @@ Park looked at the ceiling. Outside, wind in the cracks of the stone building, t
 
 "We'll talk," he said finally.
 
-"Whenever you want." Cartwright closed it out in his usual tone: brief, no ceremony. "Take care of yourself."
+"Whenever you want." Cartwright closed it out in his usual tone, brief, no ceremony. "Take care of yourself."
 
 The line went quiet.
 
@@ -232,23 +232,23 @@ Park set the phone on the nightstand and didn't get back to sleep right away.
 
 Three hundred kilometers north, at the edge of a forest that appeared on no hiking map, Kaspar crouched at the base of a tree.
 
-He hadn't brought a flashlight. Didn't need one, he'd spent enough time moving at night that his eyes had learned to work with what there was. The moon three-quarters full, the forest floor with that diffuse glow of snow left between roots, the particular silence of woods at this hour: not the absence of sound but the presence of the right ones.
+He hadn't brought a flashlight. Didn't need one, he'd spent enough time moving at night that his eyes had learned to work with what there was. The moon three-quarters full, the forest floor with that diffuse glow of snow left between roots, the particular silence of woods at this hour, not the absence of sound but the presence of the right ones.
 
 What was in front of him wasn't right.
 
-It was small. About the size of a forearm, maybe less. It moved like a worm but wasn't one, the shape was roughly that, but the movement had a quality worms don't have: directed, something close to intention, advancing toward Kaspar instead of away. Drawn by his Odem, probably. They always were, the small things, the ones without the cognitive capacity to resist what he radiated. They came toward him like he was a heat source.
+It was small. About the size of a forearm, maybe less. It moved like a worm but wasn't one, the shape was roughly that, but the movement had a quality worms don't have, directed, something close to intention, advancing toward Kaspar instead of away. Drawn by his Odem, probably. They always were, the small things, the ones without the cognitive capacity to resist what he radiated. They came toward him like he was a heat source.
 
 Kaspar held out his hand, palm up.
 
 The thing reached the edge of his index finger and stopped. Kaspar watched it a moment. Its Odem signature was minimal, barely enough to tell it apart from the ground. One of the smallest Authorities, so weak it probably wouldn't have tripped any AMAT sensor even if one had been looking. It wasn't a threat. It was something much older than that.
 
-Things like this had existed in these woods before there was a name for them, before anyone wanted to name them. The villagers who'd lived here two hundred years ago would have recognized it without needing to classify it: the spirit of the fallen tree, the presence in the stream that no longer runs. They weren't new. They were what remained. Each generation had left less than the one before, the Odem of this place giving way to whatever was displacing it, and what Kaspar now had on his index finger was the last representative of something that would once have been abundant.
+Things like this had existed in these woods before there was a name for them, before anyone wanted to name them. The villagers who'd lived here two hundred years ago would have recognized it without needing to classify it, the spirit of the fallen tree, the presence in the stream that no longer runs. They weren't new. They were what remained. Each generation had left less than the one before, the Odem of this place giving way to whatever was displacing it, and what Kaspar now had on his index finger was the last representative of something that would once have been abundant.
 
 "Not yet," Kaspar said. Quietly, to the air, not to the thing specifically.
 
 Then he lowered his hand slowly until the back of it touched the ground.
 
-What happened was abrupt. The Authority reached the point of contact, Kaspar's index finger, the roots, the damp pine needle, and fell. It didn't slide: it dropped, as if something had given way all at once. It lay still on the ground for an instant.
+What happened was abrupt. The Authority reached the point of contact, Kaspar's index finger, the roots, the damp pine needle, and fell. It didn't slide, it dropped, as if something had given way all at once. It lay still on the ground for an instant.
 
 Then it split.
 

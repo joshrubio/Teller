@@ -1,6 +1,6 @@
-Capítulo 183 — La mesa puesta
+Capítulo 183 — Quien quiera irse
 
-*18 de julio, 07:54 — borde de la grieta*
+*18 de julio, 07:54, borde de la grieta*
 
 Nadie más había levantado la cara.
 
@@ -28,11 +28,11 @@ Se levantó.
 
 Las piernas, que antes no le habían dado, le dieron. Fue un esfuerzo ridículo, de viejo, con la mano buena en la rodilla y el brazo quemado ardiéndole contra el pecho como una brasa a la que alguien sopla. *Quédese con ellos.* Era la única orden de Daniel que pensaba cumplir al pie de la letra.
 
-—Tomás.
+-Tomás.
 
 ---
 
-*18 de julio, 07:55 — borde de la grieta*
+*18 de julio, 07:55, borde de la grieta*
 
 Oliver vio levantarse al viejo, con la mano en la rodilla y el brazo contra el pecho. Lo oyó decir un nombre, y veinte pasos al oeste alguien volvió la cabeza.
 
@@ -56,25 +56,25 @@ No abrió el Registro. Sabía lo que iba a leer, que era nada.
 
 *Un momento*, dijo Oliver, y anduvo los diez pasos por el borde de la explanada, sin volverle la espalda a María Lionza. Sisi no se movió. Tenía los ojos en un punto fijo de la losa.
 
-—Eras tú —dijo él—. La del pelo rojo.
+-Eras tú -dijo él-. La del pelo rojo.
 
-—Veinticuatro. —Lo dijo hacia la piedra—. Nueve niños. Están en el muelle norte, con vuestra gente.
+-Veinticuatro. -Lo dijo hacia la piedra-. Nueve niños. Están en el muelle norte, con vuestra gente.
 
-—No sabía que estabas aquí.
+-No sabía que estabas aquí.
 
-—Lo sé.
+-Lo sé.
 
 Entonces lo miró. De frente, como solo miraba para verificar.
 
-—¿Sigues sin poder leerme?
+-¿Sigues sin poder leerme?
 
-—Sí.
+-Sí.
 
-—Bien.
+-Bien.
 
 Oliver tuvo una palabra en la boca, una sola, que llevaba desde un pasillo del norte. No la dijo. Ella tampoco la pidió.
 
-—Oliver. Si se levanta, va a ir a por los del anillo. Es lo único que...
+-Oliver. Si se levanta, va a ir a por los del anillo. Es lo único que...
 
 *Se mueve*, dijo Kiki.
 
@@ -98,13 +98,13 @@ Park estaba ya en su camino.
 
 ---
 
-*18 de julio, 07:57 — borde de la grieta*
+*18 de julio, 07:57, borde de la grieta*
 
 Park llegó antes que ella.
 
 Fue lo único que tuvo a favor. El segundo de Oliver eran ocho metros de explanada, y los gastó en plantar el pie izquierdo en una losa sana y dejar las manos sueltas. María Lionza venía recta, descalza, con el camisón rajado batiendo, y la losa que pisaba en cada zancada salía en estrella. Ya no había nada roto en su respiración. Park la vio adelantar el peso al pie izquierdo y supo que era un golpe y no solo una carrera.
 
-*No lo guardes*, dijo Oliver por el Coro. *Cede.*
+*Por la derecha!*, dijo Oliver por el Coro.
 
 El puño llegó antes que el ruido. Park lo recibió con el antebrazo derecho y comprendió, en lo que tardó en entrarle por el codo, que aquello no se guardaba. Se acompañaba. Giró con él y cedió el terreno que el golpe quiso, y el golpe quiso media explanada. Le arrancó los pies del suelo y lo llevó seis metros resbalando de lado sobre las losas, hasta que una piedra suelta le frenó la cadera.
 
@@ -138,7 +138,7 @@ María Lionza se inclinó.
 
 No hacia ellos. Metió los dedos bajo el borde de una losa entera, ancha como una puerta, y tiró hasta arrancarla del suelo como quien levanta una tapa. Park tardó una respiración en entender qué era lo que levantaba.
 
-—No —dijo.
+-No -dijo.
 
 La lanzó al este.
 
@@ -170,17 +170,17 @@ En el anillo, una nuca se había vuelto. Después, todas.
 
 ---
 
-*18 de julio, 07:59 — borde de la grieta*
+*18 de julio, 07:59, borde de la grieta*
 
 Tomás había cruzado los veinte pasos sin que nadie lo oyera, y estaba ya junto a la losa con los ojos en el brazo quemado.
 
-—Voy a sacar a los que quieran irse —dijo Kaspar—. Y necesitaré tus manos.
+-Voy a sacar a los que quieran irse -dijo Kaspar-. Y necesitaré tus manos.
 
 Tomás tardó. Miró el brazo, y la losa, y un segundo después a Sisi, que seguía de espaldas, hablando con alguien.
 
-—La última vez que me pidió ayuda no fue para esto.
+-La última vez que me pidió ayuda no fue para esto.
 
-—Lo sé.
+-Lo sé.
 
 No añadió nada. No había más que añadir, y Tomás, que tasaba los tratos antes de cerrarlos, lo supo.
 
@@ -194,19 +194,19 @@ Después fue un empujón lento, el de tres mil cuerpos que dejan de ser uno. Un 
 
 Sisi llegó cuando aún caía el polvo, con el abrigo abierto, y no miró a ninguno de los dos.
 
-—Los de delante —dijo—. Los demás irán detrás de ellos.
+-Los de delante -dijo-. Los demás irán detrás de ellos.
 
-—Sí —dijo Kaspar.
+-Sí -dijo Kaspar.
 
 Sisi echó a andar hacia la primera fila. Kaspar la leyó y no encontró nada, como siempre. Pero encontró lo que hacía. El empujón se aflojó alrededor de ella, de dentro afuera, como una piedra que cae en un charco y lo deja quieto en vez de agitarlo. Un hombre bajó los brazos. Una mujer dejó de morderse la mano. Le caía a Sisi un hilo de sangre del oído izquierdo hasta el cuello del abrigo, y no se lo limpió.
 
 Kaspar fue hacia la madre y se detuvo a tres pasos.
 
-—Soy Martín —dijo. La voz, que durante años había sido la de un benefactor, le salió pequeña, de viejo—. Quien quiera irse, que se acerque a este hombre. Ahora.
+-Soy Martín -dijo. La voz, que durante años había sido la de un benefactor, le salió pequeña, de viejo-. Quien quiera irse, que se acerque a este hombre. Ahora.
 
 La madre dio un paso, con el niño contra el hombro. Después, sin que nadie lo llamara, la siguió un viejo, y Tomás les tendió una mano a cada uno sin mirarlos.
 
-—Se agarran y no se sueltan —dijo—. Pase lo que pase.
+-Se agarran y no se sueltan -dijo-. Pase lo que pase.
 
 Dio un paso hacia la piedra y la piedra los recibió. No hubo ruido, solo un soplo de aire frío al ras de las losas, como al abrir una bodega. Se los tragó de pie, uno tras otro, y las losas quedaron lisas y pálidas.
 
@@ -224,7 +224,7 @@ Kaspar no se movió de allí. Quédese con ellos.
 
 ---
 
-*18 de julio, 08:03 — borde de la grieta*
+*18 de julio, 08:03, borde de la grieta*
 
 Oliver se levantó con las palmas despellejadas y el polvo en la boca.
 

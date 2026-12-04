@@ -1,12 +1,12 @@
-# Chapter 93 — Stalled
+# Chapter 93 — Thirty-Year-Old Memories Aren't Evidence
 
 ---
 
 Thirty years earlier, in another country, Voss wasn't the man who walked into a horseshoe-shaped room knowing exactly what each silence was worth. He was, above all, someone who had spent four months burning his days off on something nobody had asked him to do.
 
-The Case 2 file had been cold for a decade when he opened it for the first time, almost by accident, looking for something else in the archive. Ten years without a single new lead meant, to most of his colleagues, nothing more than a case closed in practice if not on paper. To Voss it meant something else: that nobody had spent ten years actually looking at it. He started looking in his free time, without telling anyone, convinced that a cold file wasn't the same thing as a solved one.
+The Case 2 file had been cold for a decade when he opened it for the first time, almost by accident, looking for something else in the archive. Ten years without a single new lead meant, to most of his colleagues, nothing more than a case closed in practice if not on paper. To Voss it meant something else, that nobody had spent ten years actually looking at it. He started looking in his free time, without telling anyone, convinced that a cold file wasn't the same thing as a solved one.
 
-He found the first real thread in a minor report from a rural gendarmerie, filed without AMAT classification because nobody at that station had known what they were looking at: repeated electrical failures in a group home, always around the same girl, always without technical explanation. The report was two years old when Voss read it. He requested three days off and went anyway, without authorization, without opening an operation file, on the thin pretext of a family visit nobody checked.
+He found the first real thread in a minor report from a rural gendarmerie, filed without AMAT classification because nobody at that station had known what they were looking at, repeated electrical failures in a group home, always around the same girl, always without technical explanation. The report was two years old when Voss read it. He requested three days off and went anyway, without authorization, without opening an operation file, on the thin pretext of a family visit nobody checked.
 
 The town was small, the kind of place where a stranger gets noticed within the first hour. The group home had the tired look of every building that exists to gather up children nobody has claimed, paint peeling off the window frames, a yard with more dirt than grass. The woman who ran it hadn't slept well in weeks; it showed on her face before she said a word.
 
@@ -18,7 +18,7 @@ He never got close enough. A man was already sitting beside her, on the bottom s
 
 Voss stopped dead. Not from fear, from the kind of cold certainty that arrives before fear and sometimes replaces it entirely. The man didn't turn right away. When he did, he did it slowly, without urgency, as if the interruption didn't deserve more than that.
 
-His hair was dark then, the face of someone in his thirties, nothing that matched the blurred 1982 photograph Voss had memorized. But the eyes didn't change. Grayish blue, pale, exactly the ones in the only real image that existed of Case 2—the one trait, Voss would learn much later, no Appearance Domain ever managed to disguise.
+His hair was dark then, the face of someone in his thirties, nothing that matched the blurred 1982 photograph Voss had memorized. But the eyes didn't change. Grayish blue, pale, exactly the ones in the only real image that existed of Case 2, the one trait, Voss would learn much later, no Appearance Domain ever managed to disguise.
 
 "You took longer than I expected," the man said, without standing up. "Four months. I thought it'd be two."
 
@@ -28,7 +28,7 @@ Voss didn't find his voice right away. When he did, what came out was more quest
 
 "You know exactly who I am," the man said. "It's the only reason you've spent four months not telling anyone at your office. If you weren't sure, you'd have called for backup already."
 
-It was true, and that was the part he'd find hardest to admit later: he hadn't called for backup because a part of him, the young, ambitious part that didn't yet know how to tell instinct apart from vanity, wanted to be the one who found it alone.
+It was true, and that was the part he'd find hardest to admit later, he hadn't called for backup because a part of him, the young, ambitious part that didn't yet know how to tell instinct apart from vanity, wanted to be the one who found it alone.
 
 "What have you done to the girl?" he asked, a step closer, without touching the weapon he carried, which felt absurdly useless in that moment.
 
@@ -52,7 +52,7 @@ The man got to his feet, slowly, no hurry or threat in the movement, and for an 
 
 He walked off, unhurried, toward the tree line at the end of the yard, and by the time Voss reacted enough to follow, there was no one left to follow.
 
-He kept the girl that same night. The paperwork was, in his own words to a supervisor who never asked more than necessary, simple: field discovery, follow-up on a minor unclassified anomaly pattern, subject transferred to standard evaluation. Not a single line mentioned a town, a staircase, a man whose eyes didn't age. Voss wrote the report himself, twice, until it was clean of anything he didn't want anyone else to read.
+He kept the girl that same night. The paperwork was, in his own words to a supervisor who never asked more than necessary, simple, field discovery, follow-up on a minor unclassified anomaly pattern, subject transferred to standard evaluation. Not a single line mentioned a town, a staircase, a man whose eyes didn't age. Voss wrote the report himself, twice, until it was clean of anything he didn't want anyone else to read.
 
 He never told anyone. Not the colleagues he shared an office with for the next twenty years. Not, much later, the American boy who would learn to read Odem with an ease that, secretly, would always remind Voss of a dirt yard in a town he couldn't even name anymore without looking it up on a map.
 
@@ -74,7 +74,7 @@ The room didn't react right away, most of those present wouldn't recognize the s
 
 "Documented by you, without an independent witness," Furrer said. "And here's where it gets interesting. I located the director of the institution where Verhoeven was living at the time. Still alive. Still willing to talk, thirty years later, about a stranger who showed up asking about the girl, and about the fact that you, evaluator Voss, weren't the only visitor that week."
 
-Voss said nothing. Somewhere in his body, something that had been still for thirty years moved again, the exact same sensation he'd felt at the Center, the night of the Incursion, listening to Park describe the man who had passed through the north wall. Back then he'd allowed himself not to chase it. Now, with Furrer's file open on the table, he no longer had that option: Kaspar hadn't just been near him once, thirty years ago. He'd apparently spent an entire career getting close to every Registry case AMAT managed to find, and Voss, without fully knowing it until this moment, had spent that same career serving as the entry point.
+Voss said nothing. Somewhere in his body, something that had been still for thirty years moved again, the exact same sensation he'd felt at the Center, the night of the Incursion, listening to Park describe the man who had passed through the north wall. Back then he'd allowed himself not to chase it. Now, with Furrer's file open on the table, he no longer had that option. Kaspar hadn't just been near him once, thirty years ago. He'd apparently spent an entire career getting close to every Registry case AMAT managed to find, and Voss, without fully knowing it until this moment, had spent that same career serving as the entry point.
 
 "I don't have a name, a photograph, or a signature," Furrer went on. "What I have is a woman who remembers a second man, vaguely described, present on the same property, the same day, according to her memory, mere hours before you took the girl away. And I have your own report, evaluator Voss, which doesn't mention anyone else at all."
 

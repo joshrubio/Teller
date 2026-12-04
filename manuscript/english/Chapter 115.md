@@ -1,4 +1,4 @@
-# Chapter 115 — Final Round — Part 1
+# Chapter 115 — Someone Wants It Seen
 
 ---
 
@@ -8,7 +8,7 @@ Two had already fallen, one after the other, on two different streets barely a h
 
 "I've got him," a voice said over the comm, broken up by the running itself. "Almost. Not losing sight of him."
 
-Johanna didn't answer right away, saving her breath for her own legs. She ran the math as she ran, the same math she'd been running every hour since dawn: thirty-one badges among the five of them, a number that should have been enough days ago and that, with the board's brutal drop in the last few hours, no longer felt as certain. Two of her group were still outside the top twenty-five, by a margin that could still close or widen in either direction.
+Johanna didn't answer right away, saving her breath for her own legs. She ran the math as she ran, the same math she'd been running every hour since dawn, thirty-one badges among the five of them, a number that should have been enough days ago and that, with the board's brutal drop in the last few hours, no longer felt as certain. Two of her group were still outside the top twenty-five, by a margin that could still close or widen in either direction.
 
 The comm crackled again, no words this time, only the breathing of someone who's stopped running because there's no need anymore.
 
@@ -20,7 +20,7 @@ Johanna stopped dead, the rest of her group doing the same a second later.
 
 "That's not a building with its lights on," someone said.
 
-It wasn't. Johanna knew it with the same certainty she read anything else she'd spent weeks learning to read: someone had just lit a beacon, and every last person still standing in the city was going to see it just as well as they could.
+It wasn't. Johanna knew it with the same certainty she read anything else she'd spent weeks learning to read, someone had just lit a beacon, and every last person still standing in the city was going to see it just as well as they could.
 
 ---
 
@@ -50,7 +50,7 @@ Empty. Or nearly.
 
 At the exact center, alone, the way he'd been all week, Dax stood waiting, no hurry at all, looking up at the high stands as if he already knew exactly what was coming through them and only needed to be patient.
 
-Oliver ran his own math as he watched, the only math that actually mattered to him now: how many people were still standing across the whole city, how many of them were going to converge here tonight, and how much of what he himself had gathered all week was about to be decided in the next few hours, not by any calculation made ahead of time. This wasn't an ambush he could avoid, or a target he could choose not to chase. This was the end, arriving from every direction at once, and the only thing left to decide was where to step into it from.
+Oliver ran his own math as he watched, the only math that actually mattered to him now, how many people were still standing across the whole city, how many of them were going to converge here tonight, and how much of what he himself had gathered all week was about to be decided in the next few hours, not by any calculation made ahead of time. This wasn't an ambush he could avoid, or a target he could choose not to chase. This was the end, arriving from every direction at once, and the only thing left to decide was where to step into it from.
 
 ---
 
@@ -64,7 +64,7 @@ Johanna's came first, five figures moving with the same tired discipline as all 
 
 Valais arrived in pieces, not as one block.
 
-Asha came in first, from the opposite side, Pier and Nadia a step behind her, three of them together, but only three. Oliver had had all three located on the device for days, no need to check twice: Asha twenty-seven, Pier twenty-nine, Nadia thirty-six. All three outside the cut, and the gap showed in how they moved, closer together than usual.
+Asha came in first, from the opposite side, Pier and Nadia a step behind her, three of them together, but only three. Oliver had had all three located on the device for days, no need to check twice, Asha twenty-seven, Pier twenty-nine, Nadia thirty-six. All three outside the cut, and the gap showed in how they moved, closer together than usual.
 
 Riku arrived on his own minutes later, through a completely different tunnel, and something in Nadia's shoulders eased a degree the moment she saw him cross the field toward them. Thirty-three, Oliver remembered from the board, also not in, despite everything they'd learned.
 
@@ -104,7 +104,7 @@ No one needed a clearer signal than that.
 
 They all threw themselves in at once.
 
-Dax changed modes the same second the first one reached him, Oliver, Registry open, watched the whole structure reorganize itself: his gaze narrowing to one point at a time, his stance dropping a degree, his breathing lengthening where a moment before it had been short. The Hunt. The first time Oliver had seen him actually use it, not cutting the shift off halfway the way he had in the pit weeks earlier.
+Dax changed modes the same second the first one reached him, Oliver, Registry open, watched the whole structure reorganize itself, his gaze narrowing to one point at a time, his stance dropping a degree, his breathing lengthening where a moment before it had been short. The Hunt. The first time Oliver had seen him actually use it, not cutting the shift off halfway the way he had in the pit weeks earlier.
 
 The first to reach him, one of Yegor's recruits, landed a real hit, full on Dax's shoulder, and it did him no good at all. Dax absorbed the contact barely moving and answered with a short elbow to the throat that dropped him breathless to the ground, convulsing once before going fully still. The second, more careful, tried circling around behind him; Dax pivoted on his own heel without needing to fully see him coming, a straight punch to the solar plexus that folded him in half and sent him rolling across the grass.
 
@@ -116,10 +116,10 @@ Dax kept dropping bodies, one after another, no two the same way, an arm bent at
 
 No one still standing was debating whether to step in anymore. The only question was how much it was going to cost.
 
-One after another, they kept joining in, and somehow what had first looked like a series of disordered, chaotic attacks turned into something closer to a coordinated pack with a single goal: swallowing Dax whole.
+One after another, they kept joining in, and somehow what had first looked like a series of disordered, chaotic attacks turned into something closer to a coordinated pack with a single goal, swallowing Dax whole.
 
 That was when he saw it, in the middle of the chaos, first one, gripping Dax by an arm, then a bigger one, Lukas himself, managing to lock him in a hold from behind. Then another, and another. From where he stood, moved by something closer to empathy than reflex, watching the pack close on its prey, Oliver took a step forward. He understood too late that what he was watching wasn't, by any measure, the end of Dax.
 
-It happened in a blink, a release of force that drove the ground beneath them down with a sound that arrived only instants before the shockwave itself. And the sound of bodies colliding against each other in midair was drowned out by the sight that followed: Dax, airborne, swinging Lukas's body like a rag doll to strike five others out of the air.
+It happened in a blink, a release of force that drove the ground beneath them down with a sound that arrived only instants before the shockwave itself. And the sound of bodies colliding against each other in midair was drowned out by the sight that followed, Dax, airborne, swinging Lukas's body like a rag doll to strike five others out of the air.
 
 Dax's body seemed to fly as he moved from one place to another, faster than Oliver had ever seen anyone move. No longer defending, finally, at last, attacking. And something in the air changed just enough to tell Oliver that the final confrontation had, at last, begun.

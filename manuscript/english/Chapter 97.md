@@ -1,4 +1,4 @@
-# Chapter 97 — Almost
+# Chapter 97 — It Wasn't Premeditated
 
 ---
 
@@ -20,7 +20,7 @@ Park stood a moment in the center of the room, letting the space tell him what n
 
 ---
 
-They hadn't had the name until two days ago, a resource contact Marc had traced through a chain of cash payments too regular to be coincidence, three visits to the same spare-parts back room in under a month. Park recognized him the moment he walked in: the same grease-stained hands he'd seen weeks earlier, in another city along the route Lev and Sabine had followed, stepping out of a double-parked car with a blanket in the back seat still holding the shape of a body. Aurelio didn't recognize him. There was no way he could have, that night Park had never gotten close enough before the man vanished into city traffic.
+They hadn't had the name until two days ago, a resource contact Marc had traced through a chain of cash payments too regular to be coincidence, three visits to the same spare-parts back room in under a month. Park recognized him the moment he walked in, the same grease-stained hands he'd seen weeks earlier, in another city along the route Lev and Sabine had followed, stepping out of a double-parked car with a blanket in the back seat still holding the shape of a body. Aurelio didn't recognize him. There was no way he could have, that night Park had never gotten close enough before the man vanished into city traffic.
 
 Aurelio didn't resist when Marc and Sofia stopped him leaving the shop. He didn't lie either, not in any way that mattered, he carried the genuine fear of someone starting to understand, too late, what he'd gotten himself into.
 
@@ -62,7 +62,7 @@ He went after Lev.
 
 The first container gave Lev a second's head start that he spent well, by the time Park rounded it, Lev had already planted his feet between two rows of stacked metal, facing him, no real intention of running further. Something in his stance had changed. This wasn't flight anymore. It was a different decision.
 
-Turning into the container corridor, Park caught, over his shoulder, the other half of what was happening: Sofia and Sabine, thirty meters away on the far side of track three, Sofia trying to cut off her path to the freight train and Sabine changing direction three times in five seconds, neither of them closing the distance completely. He had no time to see more than that. He turned back to Lev.
+Turning into the container corridor, Park caught, over his shoulder, the other half of what was happening, Sofia and Sabine, thirty meters away on the far side of track three, Sofia trying to cut off her path to the freight train and Sabine changing direction three times in five seconds, neither of them closing the distance completely. He had no time to see more than that. He turned back to Lev.
 
 "We don't want to hurt you," Park said, the distance still at six meters, calculating the angle if Lev decided to move left.
 
@@ -72,19 +72,19 @@ It wasn't a threat. If anything, it sounded closer to exhaustion.
 
 Park took a lateral step, testing whether Lev reacted to the movement or only to the distance, the kind of quick read he ran before committing to anything. Lev didn't move with him. His eyes were fixed on a point behind Park, not on Park himself, and only when Park understood, too late, that Lev wasn't measuring him but calculating the geometry of the corridor itself, did Lev reach both hands toward the nearest container to his right, not toward Park, and pull.
 
-It wasn't the simple pull Park would have recognized as an ordinary use of a Heat Domain, this went deeper, faster, something felt in the air itself before it could be seen: the temperature of the whole corridor between containers dropped all at once, sharp enough that Park's own breath turned visible in an instant. Frost began spreading across the nearest container's metal in real time, a flat white advancing over the surface like a disease, and the cold didn't stop there, it kept pulling, taking something beyond temperature, until the container's own structure seemed to give up a degree that had no name on any scale Park knew.
+It wasn't the simple pull Park would have recognized as an ordinary use of a Heat Domain, this went deeper, faster, something felt in the air itself before it could be seen, the temperature of the whole corridor between containers dropped all at once, sharp enough that Park's own breath turned visible in an instant. Frost began spreading across the nearest container's metal in real time, a flat white advancing over the surface like a disease, and the cold didn't stop there, it kept pulling, taking something beyond temperature, until the container's own structure seemed to give up a degree that had no name on any scale Park knew.
 
 "Back off," Marc said, already retreating himself, his voice tight.
 
 Park didn't back off in time.
 
-Lev closed his hands, and everything he'd just pulled out of the container, concentrated cold, stolen density, the very substance an object needed to keep being what it was, came back out all at once, inverted, turned into something that had no right to exist under any physics Park had ever studied: a blast of heat so violent the air between Lev and Park visibly distorted, and the container itself, already weakened to the bone by the extraction, split at the seam with the sound of metal giving way under pressure it was never built to hold.
+Lev closed his hands, and everything he'd just pulled out of the container, concentrated cold, stolen density, the very substance an object needed to keep being what it was, came back out all at once, inverted, turned into something that had no right to exist under any physics Park had ever studied, a blast of heat so violent the air between Lev and Park visibly distorted, and the container itself, already weakened to the bone by the extraction, split at the seam with the sound of metal giving way under pressure it was never built to hold.
 
 Park threw himself sideways. The heat grazed his left shoulder, it never fully touched him, but the air itself burned, a dry, surface pain that would raise blisters later, once he had time to notice it.
 
 "Sofia!" Marc shouted, from somewhere beyond the row of containers.
 
-Park didn't see what happened. He heard it: a short cry, real, cut off mid-note, and then the sound of something metal falling on a body.
+Park didn't see what happened. He heard it, a short cry, real, cut off mid-note, and then the sound of something metal falling on a body.
 
 Lev heard it too. Something in his face broke, not the calculated coldness of a seasoned fugitive, but the genuine panic of someone who'd just done something he hadn't planned to do, or had planned to do differently.
 

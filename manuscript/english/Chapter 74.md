@@ -1,4 +1,4 @@
-# Chapter 74 — Decision
+# Chapter 74 — Depends What You Call Working
 
 ---
 
@@ -143,13 +143,13 @@ He pressed his hand against the stone.
 
 The Domain opened.
 
-It wasn't perception in the usual sense. It was knowledge, the whole building accessible as a system of catalogued components: every block in its position, every beam at its angle, every wall carrying the exact weight it had carried for four centuries. He'd learned it in his first weeks, walking the corridors with his hand on the old stone, piece by piece, the way someone learns the blueprint of something they intend to operate.
+It wasn't perception in the usual sense. It was knowledge, the whole building accessible as a system of catalogued components, every block in its position, every beam at its angle, every wall carrying the exact weight it had carried for four centuries. He'd learned it in his first weeks, walking the corridors with his hand on the old stone, piece by piece, the way someone learns the blueprint of something they intend to operate.
 
 He saw three signatures moving toward the north access.
 
 He started working.
 
-He shifted the side wall of the north corridor, not bending it, not deforming it: moving it. Four blocks running toward the center, smooth, silent, sealing off the direct access.
+He shifted the side wall of the north corridor, not bending it, not deforming it, moving it. Four blocks running toward the center, smooth, silent, sealing off the direct access.
 
 Tomás reached the wall. He passed through it without stopping, inorganic matter didn't exist for him, had never existed. On the other side he turned, leaned back through the stone as if it were butter, and emerged in the hallway where Kaspar and Sisi were waiting.
 
@@ -229,7 +229,7 @@ Asha squeezed the floor one degree tighter without answering. And it shattered.
 
 In the east wing, the colony lost orientation for several seconds, the angles it was arriving from no longer matched any known corridor. Park noticed the front shift without understanding why. He adjusted.
 
-Voss didn't see Park or Riku. He saw the space they occupied, the pressure the colony was exerting against the architecture, the volume each unit claimed at its various points. He also saw Kaspar's signature in the north wing: ancient, without precedent in anything the Architecture Domain had ever encountered, occupying space in a way that matched no human body he knew.
+Voss didn't see Park or Riku. He saw the space they occupied, the pressure the colony was exerting against the architecture, the volume each unit claimed at its various points. He also saw Kaspar's signature in the north wing, ancient, without precedent in anything the Architecture Domain had ever encountered, occupying space in a way that matched no human body he knew.
 
 He slid the angular block at the north corner, three tons of stone rotating on its axis until it sealed the access corridor from within. A piece that had sat at that exact angle for four hundred years, and now sat at another.
 
@@ -245,7 +245,7 @@ All he could do was wear him down.
 
 Oliver reached the north wing two minutes later.
 
-Fingers protruded from the stone, no crack, no opening. On the other side: Kaspar, Sisi with the backpack, Tomás's breathing audible through the material.
+Fingers protruded from the stone, no crack, no opening. On the other side, Kaspar, Sisi with the backpack, Tomás's breathing audible through the material.
 
 The corridor behind him no longer had the geometry Oliver remembered. The proportions were different. Something had been working the building from inside.
 

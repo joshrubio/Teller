@@ -1,8 +1,8 @@
-# Capítulo 57 — Asignación
+# Capítulo 57 — Es el caso más avanzado
 
 ---
 
-La llamada de Voss llegó nueve días después de la de Cartwright, mientras Park todavía estaba en Caracas. Fue breve, económica, sin el tono de alguien que necesita que el otro esté cómodo antes de decir lo que tenía que decir. La misión estaba resuelta, dijo Voss; el seguimiento formal lo cubriría la rama local. Lo que quería era otra cosa: una posición de instructor en Centro Valais, tácticas de combate e integración física de Domain, asignación cross-branch ya aprobada. Iniciada por Ginebra, no por AMAT-NA, lo cual invertía el orden habitual del protocolo de una forma que Park anotó sin comentar. Nueve sujetos en evaluación activa. Diez, con el caso que había llegado en octubre.
+La llamada de Voss llegó nueve días después de la de Cartwright, mientras Park todavía estaba en Caracas. Fue breve, económica, sin el tono de alguien que necesita que el otro esté cómodo antes de decir lo que tenía que decir. La misión estaba resuelta, dijo Voss; el seguimiento formal lo cubriría la rama local. Lo que quería era otra cosa, una posición de instructor en Centro Valais, tácticas de combate e integración física de Domain, asignación cross-branch ya aprobada. Iniciada por Ginebra, no por AMAT-NA, lo cual invertía el orden habitual del protocolo de una forma que Park anotó sin comentar. Nueve sujetos en evaluación activa. Diez, con el caso que había llegado en octubre.
 
 Park no preguntó el nombre. No le hacía falta.
 
@@ -16,7 +16,7 @@ El vuelo de Caracas a Madrid duró ocho horas. El de Madrid a Ginebra, dos. El t
 
 Park durmió en el primer vuelo. En la escala de Madrid, con dos horas por delante y la clase de luz artificial que no distinguía entre las tres de la tarde y las tres de la madrugada, sacó el teléfono y abrió, por fin, el informe que llevaba días esperando en la bandeja.
 
-*Informe de seguimiento 1952-HFD-002 — acceso concedido.*
+*Informe de seguimiento 1952-HFD-002, acceso concedido.*
 
 No era el testimonio de nadie en particular. Era el documento que Ginebra había construido a lo largo de décadas para entender qué había sido, en general, lo que Hartford dejó en el sector norte. No un incidente cerrado en 1952, sino un patrón que la oficina llevaba setenta años rastreando bajo nombres distintos, en países distintos, cada uno archivado por separado hasta que alguien con acceso suficiente los ponía uno junto a otro. Hartford no aparecía como el origen. Aparecía como un nodo entre varios, el primero que AMAT había tenido la suerte, o la desgracia, de documentar con instrumentos propios.
 
@@ -42,41 +42,41 @@ Así que no había preguntado.
 
 ---
 
-El Valais en enero era exactamente lo que el nombre sugería: nieve en los picos, piedra en el valle, el tipo de silencio de alta altitud que no era ausencia de sonido sino presencia de algo más grande. El coche giró por una carretera que se estrechaba gradualmente, y cuando el Centro apareció en el siguiente recodo Park lo reconoció de las fotos del expediente y también lo vio distinto de las fotos, más sólido, más establecido, el aspecto de algo que lleva suficiente tiempo en el mismo lugar para haber decidido que ese lugar es suyo.
+El Valais en enero era exactamente lo que el nombre sugería, nieve en los picos, piedra en el valle, el tipo de silencio de alta altitud que no era ausencia de sonido sino presencia de algo más grande. El coche giró por una carretera que se estrechaba gradualmente, y cuando el Centro apareció en el siguiente recodo Park lo reconoció de las fotos del expediente y también lo vio distinto de las fotos, más sólido, más establecido, el aspecto de algo que lleva suficiente tiempo en el mismo lugar para haber decidido que ese lugar es suyo.
 
 Hana Ibáñez lo estaba esperando en la entrada.
 
-—Agente Park. —El tono de alguien que ha coordinado demasiadas llegadas para darle a ninguna más peso del necesario—. El cuarto de instructores está en el ala este. Le explico el protocolo en ruta.
+-Agente Park. -El tono de alguien que ha coordinado demasiadas llegadas para darle a ninguna más peso del necesario-. El cuarto de instructores está en el ala este. Le explico el protocolo en ruta.
 
 Park siguió.
 
-Hana hablaba mientras caminaban, horarios, zonas de acceso, protocolo de sesiones conjuntas, el sistema de señales para activaciones de Domain en espacios interiores. Park escuchaba con la parte de su atención que procesaba información operativa y usaba el resto para leer el edificio: los suelos de piedra, la distribución de los corredores, el tipo de ventanas que daban al patio interior. El edificio llevaba sus años de historia en la forma en que estaban gastadas las esquinas de los marcos y en los añadidos más recientes que no intentaban integrarse con la piedra original.
+Hana hablaba mientras caminaban, horarios, zonas de acceso, protocolo de sesiones conjuntas, el sistema de señales para activaciones de Domain en espacios interiores. Park escuchaba con la parte de su atención que procesaba información operativa y usaba el resto para leer el edificio, los suelos de piedra, la distribución de los corredores, el tipo de ventanas que daban al patio interior. El edificio llevaba sus años de historia en la forma en que estaban gastadas las esquinas de los marcos y en los añadidos más recientes que no intentaban integrarse con la piedra original.
 
-—Los sujetos en evaluación activa son cuatro actualmente —decía Hana—. Tomás Reyes fue transferido hace dos días, así que el grupo baja a tres más los que están en integración y colaboración formal. Le paso el roster completo esta tarde, pero los nombres que va a ver con más frecuencia en las sesiones de acondicionamiento son los de primera línea.
+-Los sujetos en evaluación activa son cuatro actualmente -decía Hana-. Tomás Reyes fue transferido hace dos días, así que el grupo baja a tres más los que están en integración y colaboración formal. Le paso el roster completo esta tarde, pero los nombres que va a ver con más frecuencia en las sesiones de acondicionamiento son los de primera línea.
 
 Doblaron un corredor.
 
-—Riku Hayashi, Estática, diecisiete años —continuó Hana—. Dara Mihai, Doble, veintitrés. Y el tercero es el caso que llegó en octubre. Oliver Webb, Registro. Semana dieciséis.
+-Riku Hayashi, Estática, diecisiete años -continuó Hana-. Dara Mihai, Doble, veintitrés. Y el tercero es el caso que llegó en octubre. Oliver Webb, Registro. Semana dieciséis.
 
 Park no cambió el paso.
 
-—¿Webb? —dijo.
+-¿Webb? -dijo.
 
-—Sí. —Hana consultó la tableta sin notar nada en el tono de Park, porque el tono de Park no había cambiado—. Es el caso más avanzado en evaluación activa en este momento. Maren lo clasificó como semanas trece por delante de lo proyectado después de la sesión del miércoles. Primera copia deliberada con modulación parcial, radio excediendo el área estimada. —Hana pasó a la siguiente pantalla—. Hay una nota de Voss sobre él específicamente. Quiere que lo incluya en las sesiones de tácticas desde la primera semana.
+-Sí. -Hana consultó la tableta sin notar nada en el tono de Park, porque el tono de Park no había cambiado-. Es el caso más avanzado en evaluación activa en este momento. Maren lo clasificó como semanas trece por delante de lo proyectado después de la sesión del miércoles. Primera copia deliberada con modulación parcial, radio excediendo el área estimada. -Hana pasó a la siguiente pantalla-. Hay una nota de Voss sobre él específicamente. Quiere que lo incluya en las sesiones de tácticas desde la primera semana.
 
 Park miró el corredor frente a él.
 
 Las ventanas al final daban al patio este, un rectángulo de piedra con tres bancos y un techo de acero. Vacío a esta hora. El frío alpino hacía lo de siempre con el aire, y la luz de enero en el Valais tenía la calidad específica de algo que ilumina sin calentar.
 
-—De acuerdo —dijo Park.
+-De acuerdo -dijo Park.
 
-Hana siguió hablando. Park escuchó, y dejó que la otra mitad de su atención hiciera lo que llevaba veinte años haciendo sola: leer el edificio, no lo que Hana decía sobre él.
+Hana siguió hablando. Park escuchó, y dejó que la otra mitad de su atención hiciera lo que llevaba veinte años haciendo sola, leer el edificio, no lo que Hana decía sobre él.
 
 Fue esa mitad la que lo detuvo, medio paso, frente al siguiente cruce de corredor.
 
 Abajo, en un campo de tierra batida cercado por un muro bajo de piedra, seis figuras corrían el perímetro en formación irregular, el aliento subiendo en columnas cortas contra el frío de la mañana. Yusuf estaba en el centro, inmóvil, con los brazos cruzados y la clase de paciencia que Park reconoció de inmediato. No la de alguien esperando que algo termine, sino la de alguien contando repeticiones que ya sabía que iban a fallar antes de que el grupo llegara a la mitad.
 
-—Otra vez —dijo Yusuf, sin levantar la voz. No hacía falta.
+-Otra vez -dijo Yusuf, sin levantar la voz. No hacía falta.
 
 El grupo se detuvo, respiró, y volvió a empezar sin que nadie discutiera la orden.
 
@@ -92,7 +92,7 @@ Lo que no era correcto, lo que le costó un segundo entero reconocer, de pie en 
 
 No bajó.
 
-—Agente Park —dijo Hana, ya varios pasos adelante, sin impaciencia todavía—. El ala este.
+-Agente Park -dijo Hana, ya varios pasos adelante, sin impaciencia todavía-. El ala este.
 
 Park se apartó de la ventana.
 

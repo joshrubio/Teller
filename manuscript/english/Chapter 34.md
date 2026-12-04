@@ -1,10 +1,10 @@
-# Chapter 34 — What the Ground Woke
+# Chapter 34 — You Can Still Stop This
 
-Park saw him ten meters off, against the facade of a building under scaffolding: a middle-aged man, shoved into the framework by the crowd, hands open in front of him as if holding something that wasn't there. Between his fingers the air compressed, visible for a second, and the wave crushed a length of metal scaffolding against the stone with a screech that carried over the screaming. The man stood there staring at his own hands as if they belonged to someone else.
+Park saw him ten meters off, against the facade of a building under scaffolding, a middle-aged man, shoved into the framework by the crowd, hands open in front of him as if holding something that wasn't there. Between his fingers the air compressed, visible for a second, and the wave crushed a length of metal scaffolding against the stone with a screech that carried over the screaming. The man stood there staring at his own hands as if they belonged to someone else.
 
 Three meters further on, a young woman dropped to her knees with no one pushing her, hands pressed against her ears, screaming something that wasn't physical pain but something closer to hearing too much at once, the same unfiltered noise Bruno still carried with him in a hospital bed, now flaring up all at once in someone who'd never asked to have it.
 
-"Radio," Park said, touching his earpiece, not stopping. "We've got live awakenings. Civilians. At least one with something physical, near the scaffolding on Rua do Carmo—" he said, catching the street name painted on a small white plaque bolted to a cornice, "—another with uncontrolled perception, no way to defend herself."
+"Radio," Park said, touching his earpiece, not stopping. "We've got live awakenings. Civilians. At least one with something physical, near the scaffolding on Rua do Carmo..." he said, catching the street name painted on a small white plaque bolted to a cornice, ," another with uncontrolled perception, no way to defend herself."
 
 "I know," Ferreira's voice, tense, cut by background noise. "Not the only one. Vitória's got two more near the convent stairs."
 
@@ -14,7 +14,7 @@ A different scream broke the line, Costa, her voice cracking into something that
 
 "Costa!" Ferreira said.
 
-"I'm okay," she managed, breath forced, a metallic crash behind her. "One of his. Rua Garrett, by the café. Not a civilian, he's got something real, watch the hands, don't let his hands get near yo—"
+"I'm okay," she managed, breath forced, a metallic crash behind her. "One of his. Rua Garrett, by the café. Not a civilian, he's got something real, watch the hands, don't let his hands get near yo..."
 
 The channel cut to static.
 
@@ -30,7 +30,7 @@ The man wasn't in a hurry. He wasn't afraid either. He moved with the economy of
 
 Ferreira didn't answer. He traced a second thread, lower, aimed at the knee the man was leading with on each step, an attack that needed a direct line and just enough time to draw taut before the leg finished moving.
 
-The man didn't move aside. He let the filament reach him, and at the last instant stamped his support foot into the ground, not to dodge, to break the angle: a short discharge of raw Odem through the sole, enough to raise a cloud of dust and debris between them that Ferreira had to split into two separate threads, one for the dust, one for the leg, and holding both at once cost him a visible tremor in his right hand.
+The man didn't move aside. He let the filament reach him, and at the last instant stamped his support foot into the ground, not to dodge, to break the angle, a short discharge of raw Odem through the sole, enough to raise a cloud of dust and debris between them that Ferreira had to split into two separate threads, one for the dust, one for the leg, and holding both at once cost him a visible tremor in his right hand.
 
 "Two at once already weighs on you, doesn't it?" The man smiled, and closed the distance in the instant Ferreira was still holding both filaments, a fist loaded with raw Pressure heading straight for his sternum.
 
@@ -46,7 +46,7 @@ The man stepped back, looking at his own hand the way Ferreira had looked at his
 
 ---
 
-Costa had done the one thing her Domain knew how to do well: seal off the problem before the problem sealed her in.
+Costa had done the one thing her Domain knew how to do well, seal off the problem before the problem sealed her in.
 
 The man had cornered her against the lowered shutter of a café on Rua Garrett, the metal terrace table overturned between them, younger than Costa had expected, his clothes too ordinary for what was coming out of his hands. Costa raised both hands and the air between them hardened, an invisible barrier that cost her every ounce of breath to hold, firm enough that the man's first punch rebounded off something that hadn't been there a second earlier.
 
@@ -70,7 +70,7 @@ The man dropped to his knees, out of air, and didn't get up again.
 
 ---
 
-Park calculated the distance to Rua Garrett anyway, four minutes, maybe less if nothing blocked his path. Rui was already headed there. Costa had backup. Báthory, on the other hand, was walking alone toward Chiado with nobody covering him yet, and that was exactly the kind of decision Cartwright had been assessing in him all along: not the one made with more force, the one made with the full picture in front of you.
+Park calculated the distance to Rua Garrett anyway, four minutes, maybe less if nothing blocked his path. Rui was already headed there. Costa had backup. Báthory, on the other hand, was walking alone toward Chiado with nobody covering him yet, and that was exactly the kind of decision Cartwright had been assessing in him all along, not the one made with more force, the one made with the full picture in front of you.
 
 Park didn't have to decide who to go to. That decision had already been made by someone else, and he had his own.
 
@@ -84,7 +84,7 @@ Park went after her.
 
 The woman went down a service alley Park hadn't seen before, behind the iron-and-glass structure of the Santa Justa elevator, the Victorian tower rising from the Baixa up to the Carmo's height, evacuated now, the lit, empty car hanging halfway up as if the panic had caught it mid-climb. Mariana pushed through a maintenance door, its lock already forced, and went down a metal stairway toward the machine room.
 
-The space was narrow, low-ceilinged, older than its function let on: the original late-nineteenth-century motor still in place, thick cables coiled on wooden spools, a modern electrical panel bolted over the old one without much care, aged insulation tape peeling at the splices. In a corner, two drums of oil for the mechanism, one with its lid not properly closed. It smelled of grease, hot metal, something electrical that had gone too long without inspection.
+The space was narrow, low-ceilinged, older than its function let on, the original late-nineteenth-century motor still in place, thick cables coiled on wooden spools, a modern electrical panel bolted over the old one without much care, aged insulation tape peeling at the splices. In a corner, two drums of oil for the mechanism, one with its lid not properly closed. It smelled of grease, hot metal, something electrical that had gone too long without inspection.
 
 Báthory was already there, his back to the motor, as if he'd been waiting for both of them.
 
@@ -114,13 +114,13 @@ Park didn't wait for them to finish.
 
 ---
 
-He had nothing holding him back. No history with this man, no broken love weighing on the scale. Just Cartwright, somewhere at the back of his mind, asking him why he hadn't detained Mariana in Alfama, assessing his judgment, not his strength. This time the judgment was simple: this man had made an entire city shake to feed on what shook, and he was three meters away, his back to the only obstacle in front of him.
+He had nothing holding him back. No history with this man, no broken love weighing on the scale. Just Cartwright, somewhere at the back of his mind, asking him why he hadn't detained Mariana in Alfama, assessing his judgment, not his strength. This time the judgment was simple, this man had made an entire city shake to feed on what shook, and he was three meters away, his back to the only obstacle in front of him.
 
-Park went straight for the center of the room, but not straight at the man. He faked toward Báthory's left first, an extra step, his weight shifting forward as if he meant to circle that way, just to see how he'd react. Báthory turned his shoulders to cover the angle, not his hands. There was the data point: he read distance and trajectory, not the real point of contact yet. Someone used to people arriving head-on and staying still long enough to be charged.
+Park went straight for the center of the room, but not straight at the man. He faked toward Báthory's left first, an extra step, his weight shifting forward as if he meant to circle that way, just to see how he'd react. Báthory turned his shoulders to cover the angle, not his hands. There was the data point, he read distance and trajectory, not the real point of contact yet. Someone used to people arriving head-on and staying still long enough to be charged.
 
 Park changed the angle mid-step and went straight in, for real this time.
 
-Báthory raised his right hand, palm open, and Park recognized the stance an instant before it finished, the same gesture that had left Bruno unconscious in a hospital, now aimed at him. He didn't try to fully dodge it: he turned his shoulder, let the palm graze his sleeve instead of bare arm, and used the minimal contact to read what Báthory was doing instead of just avoiding it. Concentration, not force, a charge point building before release, exactly the way Ferreira had described it weeks earlier.
+Báthory raised his right hand, palm open, and Park recognized the stance an instant before it finished, the same gesture that had left Bruno unconscious in a hospital, now aimed at him. He didn't try to fully dodge it, he turned his shoulder, let the palm graze his sleeve instead of bare arm, and used the minimal contact to read what Báthory was doing instead of just avoiding it. Concentration, not force, a charge point building before release, exactly the way Ferreira had described it weeks earlier.
 
 That gave him the window. Park closed the distance while the charge was still forming, too soon for Báthory to release it clean, and drove his elbow into the raised forearm, not a strike to injure, one to break the concentration before it finished.
 
@@ -148,7 +148,7 @@ Báthory didn't stay down as long as Park needed him to. The impact against the 
 
 It never connected.
 
-Báthory, still half-fallen against the motor, turned his palm toward the machine instead of toward Park, a movement that had nothing to do with what Park had just done, something he'd already decided before, and that Park understood a second too late: he wasn't charging to defend himself. He was charging against the badly sealed drum a meter from his own hand.
+Báthory, still half-fallen against the motor, turned his palm toward the machine instead of toward Park, a movement that had nothing to do with what Park had just done, something he'd already decided before, and that Park understood a second too late, he wasn't charging to defend himself. He was charging against the badly sealed drum a meter from his own hand.
 
 "The oil!" Mariana screamed, seeing the same thing Park saw at the same instant.
 

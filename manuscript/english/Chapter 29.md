@@ -1,4 +1,4 @@
-# Chapter 29 — Lisbon - Arc 3
+# Chapter 29 — Rank 2. Congratulations
 
 Three days after the island, Cartwright's helicopter landed in the courtyard of the AMAT-KR headquarters in Seoul.
 
@@ -26,7 +26,7 @@ Once in the air, Korea falling away behind them and nothing but clouds through t
 
 "Lisbon," he said.
 
-Park opened the folder. The first page carried a code he already knew: EU-1755-PT.
+Park opened the folder. The first page carried a code he already knew, EU-1755-PT.
 
 "The file you gave me in Hartford."
 
@@ -34,7 +34,7 @@ Park opened the folder. The first page carried a code he already knew: EU-1755-P
 
 "I didn't have access to all of it."
 
-"You still don't." Cartwright closed the folder with two fingers before Park could get to the second page. "What you do have is this: a small branch, a problem that doesn't read the way it should, and a briefing I'm giving you myself instead of letting you read it alone."
+"You still don't." Cartwright closed the folder with two fingers before Park could get to the second page. "What you do have is this, a small branch, a problem that doesn't read the way it should, and a briefing I'm giving you myself instead of letting you read it alone."
 
 Park stayed quiet a moment. Cartwright never did in person what he could delegate to paper.
 
@@ -60,7 +60,7 @@ Park waited.
 
 "Because I want you to look at something with eyes that haven't spent generations looking at it the same way."
 
-Park closed his eyes for a second. His right arm, the one that had taken the full weight of the last strike against the chimera on the island with no reinforcement to protect it, still hadn't fully healed, the field doctor had been clear: hairline fractures in two metacarpals, no displacement, but enough to need Class-R in rotation while it set. They'd prescribed it the way you'd prescribe an anti-inflammatory: two layers, morning and night, until the next checkup. The left one, which had stopped fully responding during the fight in the bowl days earlier, was doing better now, still weaker than normal, but it obeyed when asked.
+Park closed his eyes for a second. His right arm, the one that had taken the full weight of the last strike against the chimera on the island with no reinforcement to protect it, still hadn't fully healed, the field doctor had been clear, hairline fractures in two metacarpals, no displacement, but enough to need Class-R in rotation while it set. They'd prescribed it the way you'd prescribe an anti-inflammatory, two layers, morning and night, until the next checkup. The left one, which had stopped fully responding during the fight in the bowl days earlier, was doing better now, still weaker than normal, but it obeyed when asked.
 
 "What am I supposed to see?" Park asked.
 

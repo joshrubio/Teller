@@ -1,10 +1,10 @@
-# Capítulo 120 — Lo que se llevó el agua
+# Capítulo 120 — Dime que la ves
 
 ---
 
 Antes de Valais, antes de Sabine, antes de que nadie con placa de AMAT supiera su nombre, el invierno se medía en tareas, no en fechas.
 
-Lev rompía el hielo del pozo cada mañana con el mismo mazo de mango astillado, y cada mañana, antes de que el mazo llegara a tocar la superficie, sacaba el frío de sus propios dedos y lo empujaba hacia la costra helada. No para romperla más rápido, solo para poder sostener el mango otros veinte minutos sin que las manos dejaran de responderle. Nadie le había enseñado a hacerlo así. Lo había descubierto solo, a los catorce inviernos, la tarde que se dio cuenta de que el dolor en las yemas no era igual al de los demás críos del valle: se movía cuando él quería que se moviera.
+Lev rompía el hielo del pozo cada mañana con el mismo mazo de mango astillado, y cada mañana, antes de que el mazo llegara a tocar la superficie, sacaba el frío de sus propios dedos y lo empujaba hacia la costra helada. No para romperla más rápido, solo para poder sostener el mango otros veinte minutos sin que las manos dejaran de responderle. Nadie le había enseñado a hacerlo así. Lo había descubierto solo, a los catorce inviernos, la tarde que se dio cuenta de que el dolor en las yemas no era igual al de los demás críos del valle, se movía cuando él quería que se moviera.
 
 La leña la cortaba sin ayuda del Domain, eso lo reservaba para cosas que de verdad lo necesitaban. El tejado, por ejemplo. Cada dos o tres días subía con las botas de clavos y sacaba el calor acumulado bajo las tejas del lado sur, el que derretía la nieve a medias y la dejaba convertirse en una placa de hielo capaz de partir una viga con su propio peso si nadie hacía nada. Lo concentraba en un punto del canalón, lo soltaba de golpe, y veinte metros de nieve blanda bajaban de una vez en un solo suspiro sordo. Los renos de Halvard, en el corral vecino, ya no se espantaban con el ruido. Se habían acostumbrado a él antes que ninguna persona.
 
@@ -22,9 +22,9 @@ Park cerró el último tramo del perímetro él mismo, sin dejárselo a Marc.
 
 El cauce se abría ahí en un remanso ancho, después de tres kilómetros de canal estrecho donde cualquiera con la mitad de las fuerzas de Lev y Sabine debería haber tocado fondo antes de llegar. Elena había marcado la curva en el mapa como el punto más probable de salida, la corriente perdía fuerza, la orilla se volvía practicable, había un puente de servicio a doscientos metros con vista a ambos lados. Todo indicaba que, si seguían con vida, saldrían ahí o no saldrían en ningún sitio.
 
-—Ellos podrían no tener ninguna intención de salir donde los esperamos —dijo Marc, comprobando el cierre de un chaleco que no necesitaba comprobación—. Un mes entero demostrando que no hacen lo esperado.
+-Ellos podrían no tener ninguna intención de salir donde los esperamos -dijo Marc, comprobando el cierre de un chaleco que no necesitaba comprobación-. Un mes entero demostrando que no hacen lo esperado.
 
-—Lo sé —dijo Park.
+-Lo sé -dijo Park.
 
 No añadió nada más, y Marc no insistió, aunque se quedó un segundo de más mirándolo antes de volver a su puesto. Había algo distinto en la forma en que Park sostenía el silencio esa noche. No la calma calculada de siempre, sino algo más cercano a la certeza, una certeza sin ningún dato nuevo que la sostuviera. Elena lo había notado también, sin decirlo. Sofia, con la cicatriz todavía tirando bajo la manga, fue la única que le sostuvo la mirada un instante antes de tomar posición, como si esperara que Park le explicara de dónde venía esa seguridad y ya supiera, de antemano, que no iba a hacerlo.
 
@@ -38,9 +38,9 @@ Lo encontró antes del amanecer, y no fue el perímetro el que dio con él. Fue 
 
 Lev salía del agua solo, a cuatro patas sobre el barro, la ropa pegada al cuerpo y el pelo cubriéndole la cara. No corrió al ver a Park. No tenía con qué. Se quedó ahí, a medio incorporar, girando la cabeza hacia los dos lados de la orilla con un pánico que no se parecía en nada al de un hombre que huye, el pánico de alguien que busca algo y no encuentra ni el punto exacto donde debería estar buscando.
 
-—¿Dónde está? —dijo, sin mirar a Park, como si la pregunta fuera para el río y no para él—. ¿La ves? Dime que la ves.
+-¿Dónde está? -dijo, sin mirar a Park, como si la pregunta fuera para el río y no para él-. ¿La ves? Dime que la ves.
 
-—Estás solo —dijo Park.
+-Estás solo -dijo Park.
 
 Fue suficiente para que Lev por fin lo viera de verdad, y lo que le cruzó la cara no fue reconocimiento del peligro. Fue otra cosa, más vieja, algo que ya venía cargando desde antes de salir del agua.
 
@@ -52,39 +52,39 @@ Lev volvió a golpear, ahora sin intención de calor detrás, solo el cuerpo ent
 
 No hubo elegancia en lo que pasó después. Lev rebotó contra el barro como si hubiera chocado contra algo que pesaba tres veces lo que aparentaba, se levantó una vez más por puro reflejo, la muñeca ya inútil colgando a un lado, y a la tercera caída ya no volvió a intentarlo. Se quedó ahí, la cara hundida a medias en el lodo, tragando barro con cada respiración, los hombros sacudiéndose con un temblor que no era de frío.
 
-—No lo entiendes —dijo, la voz raspada, casi sin aire—. Nunca podrías hacerlo.
+-No lo entiendes -dijo, la voz raspada, casi sin aire-. Nunca podrías hacerlo.
 
 Park no se acercó todavía.
 
-—Ella es la única cosa que me mantuvo cuerdo en ese hoyo de Valais —siguió Lev, revolcándose despacio en el barro, sin fuerza ya ni para incorporar el torso—. Y la última vez que la vi tenía la boca abierta, gritando mi nombre, y el agua se la tragó antes de que me diera tiempo a llegar.
+-Ella es la única cosa que me mantuvo cuerdo en ese hoyo de Valais -siguió Lev, revolcándose despacio en el barro, sin fuerza ya ni para incorporar el torso-. Y la última vez que la vi tenía la boca abierta, gritando mi nombre, y el agua se la tragó antes de que me diera tiempo a llegar.
 
 Se quedó un momento así, respirando el barro más que el aire, y después lo dijo otra vez, más bajo, como si repetirlo pudiera cambiar el orden de lo que había pasado.
 
-—Gritando mi nombre. Eso es lo último que tengo de ella.
+-Gritando mi nombre. Eso es lo último que tengo de ella.
 
 Park pensó en Zoltán Báthory, en el puente, en el segundo exacto en que dejó pasar el golpe del Grillete a propósito para devolverlo multiplicado, la decisión más limpia que había tomado nunca, porque no había nada en Zoltán que mereciera otra cosa. Y pensó en Oliver, mucho antes de todo esto, en un colapso en un octavo piso y una decisión de no tratarlo como expediente cuando todo el protocolo decía que debía hacerlo, la otra decisión más limpia que había tomado nunca, por la razón exactamente contraria.
 
-Dos formas de mirar a alguien tirado delante de él. Nunca las mismas, y sin embargo cada vez que tenía que elegir entre ellas se sorprendía buscando la misma pregunta: qué merecía esa persona en concreto, no qué decía el expediente que merecía. Lev no era Zoltán. Tampoco era Oliver. Era algo sin nombre todavía, a medio camino entre las dos decisiones, y Park iba a tener que inventarse una tercera sin ningún precedente real que la sostuviera.
+Dos formas de mirar a alguien tirado delante de él. Nunca las mismas, y sin embargo cada vez que tenía que elegir entre ellas se sorprendía buscando la misma pregunta, qué merecía esa persona en concreto, no qué decía el expediente que merecía. Lev no era Zoltán. Tampoco era Oliver. Era algo sin nombre todavía, a medio camino entre las dos decisiones, y Park iba a tener que inventarse una tercera sin ningún precedente real que la sostuviera.
 
-—¿Realmente crees que puedes hacer algo por ella así como estás? —dijo Park, sin acercarse, la voz sin ningún calor que Lev pudiera usar en su contra.
+-¿Realmente crees que puedes hacer algo por ella así como estás? -dijo Park, sin acercarse, la voz sin ningún calor que Lev pudiera usar en su contra.
 
-—No tienes idea de lo que es ser libre —dijo Lev, sin levantar la cabeza del barro—. Libre de verdad. Yo lo tuve, antes de todo esto. Antes de Valais, antes de este país, antes de que nadie como tú decidiera que yo era un caso que resolver.
+-No tienes idea de lo que es ser libre -dijo Lev, sin levantar la cabeza del barro-. Libre de verdad. Yo lo tuve, antes de todo esto. Antes de Valais, antes de este país, antes de que nadie como tú decidiera que yo era un caso que resolver.
 
-—Ser fuerte a veces también significa cargar con las consecuencias de algo que no puedes controlar —dijo Park.
+-Ser fuerte a veces también significa cargar con las consecuencias de algo que no puedes controlar -dijo Park.
 
 Lev soltó algo que no llegó a ser risa.
 
-—Eso suena a algo que dice alguien que nunca ha perdido nada de verdad.
+-Eso suena a algo que dice alguien que nunca ha perdido nada de verdad.
 
 Park no lo corrigió. Había una versión de esa frase que podría haberle contado, un puente, un cuerpo que cayó de una forma que no debería haber caído, un nombre que todavía aparecía en los informes que Park archivaba sin releer, pero no era el momento, y Lev no la habría querido de todos modos.
 
-—Tal vez no pueda entenderte nunca —dijo Park, al fin—, pero no necesito eso para hacer algo al respecto.
+-Tal vez no pueda entenderte nunca -dijo Park, al fin-, pero no necesito eso para hacer algo al respecto.
 
 Lev levantó la cabeza por primera vez desde que había caído, algo parecido a la esperanza cruzándole la cara antes de que la razón lo alcanzara.
 
-—Vas a...
+-Vas a...
 
-—Sé nadar más rápido de lo que puedes nadar tú ahora mismo —dijo Park—. Y sé exactamente dónde termina esta corriente antes de abrirse al lago. Tú no.
+-Sé nadar más rápido de lo que puedes nadar tú ahora mismo -dijo Park-. Y sé exactamente dónde termina esta corriente antes de abrirse al lago. Tú no.
 
 No era del todo verdad, y Park lo sabía mientras lo decía. Lo que sabía con la misma certeza, y no dijo, era que si Sabine de verdad se había hundido donde Lev creía, no había nadie, ni él, ni Lev, ni el equipo entero, que pudiera cambiar ya el resultado. Lo dijo de todos modos, con el tono exacto que hacía falta para que sonara a promesa y no a otra cosa.
 
@@ -94,21 +94,21 @@ Lev se incorporó como pudo, tambaleándose, y volvió hacia el agua sin que Par
 
 Cuatro horas después, en el auricular de Elena, el silencio de Park ya no se leía como concentración.
 
-—Dos horas sin responder —dijo Marc, la voz más tensa de lo que la había tenido en todo el mes—. Voy a comprobar el vehículo.
+-Dos horas sin responder -dijo Marc, la voz más tensa de lo que la había tenido en todo el mes-. Voy a comprobar el vehículo.
 
 Volvió antes de lo esperado, con algo en la cara que Elena no le había visto usar nunca.
 
-—Falta uno de los coches —dijo—. Y sus cosas están en la orilla, donde dijo que iba a cubrir el recodo. El teléfono, el auricular de refuerzo, su chaqueta e identificación. Hay marcas en el barro que no son de una sola persona caminando.
+-Falta uno de los coches -dijo-. Y sus cosas están en la orilla, donde dijo que iba a cubrir el recodo. El teléfono, el auricular de refuerzo, su chaqueta e identificación. Hay marcas en el barro que no son de una sola persona caminando.
 
-—¿Marcas de qué? —preguntó Sofia.
+-¿Marcas de qué? -preguntó Sofia.
 
-—De algo que no fue tranquilo —dijo Marc.
+-De algo que no fue tranquilo -dijo Marc.
 
-Nadie dijo en voz alta lo que los tres pensaban al mismo tiempo, porque decirlo habría hecho falta admitir cuánto tiempo llevaban ya, sin admitirlo, dudando de la misma persona: que Park llevaba semanas tomando decisiones que nadie más habría tomado, que la última vez que tuvo el ángulo entero para acabar esto sin adornos eligió protocolo y perdió igual, que tal vez esta noche había decidido no volver a perder de la misma forma.
+Nadie dijo en voz alta lo que los tres pensaban al mismo tiempo, porque decirlo habría hecho falta admitir cuánto tiempo llevaban ya, sin admitirlo, dudando de la misma persona, que Park llevaba semanas tomando decisiones que nadie más habría tomado, que la última vez que tuvo el ángulo entero para acabar esto sin adornos eligió protocolo y perdió igual, que tal vez esta noche había decidido no volver a perder de la misma forma.
 
-—Si les ha pasado algo a los dos por su cuenta —dijo Elena, despacio, eligiendo cada palabra como si pesara— vamos a tener que explicar por qué no lo vimos venir.
+-Si les ha pasado algo a los dos por su cuenta -dijo Elena, despacio, eligiendo cada palabra como si pesara- vamos a tener que explicar por qué no lo vimos venir.
 
-—O explicar qué le ha pasado a él —dijo Sofia.
+-O explicar qué le ha pasado a él -dijo Sofia.
 
 Ninguno terminó la frase que seguía a eso. Marc guardó el teléfono de Park en una bolsa sin necesidad de que nadie se lo pidiera, el gesto exacto de alguien que ya ha visto antes cómo se documenta algo que todavía no tiene nombre. Elena se quedó mirando las huellas en el barro, las de Park nítidas, las otras arrastradas, como si intentara leer en ellas el mismo tipo de textura irregular que llevaba tres días leyendo en el rastro de Lev y Sabine, sin encontrar nada que se pareciera a una respuesta.
 

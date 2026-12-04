@@ -1,4 +1,4 @@
-# Chapter 111 — The Board
+# Chapter 111 — We Didn't Know About That Passage
 
 ---
 
@@ -76,7 +76,7 @@ No one answered that right away.
 
 They set the device on the same table where the new badge had been, and the screen lit up with its usual flicker before settling on the numbers.
 
-"Two hundred thirteen on the first day," Nadia said, reading aloud, though everyone already knew it by heart. "A hundred eighty-seven after the first night. And now—"
+"Two hundred thirteen on the first day," Nadia said, reading aloud, though everyone already knew it by heart. "A hundred eighty-seven after the first night. And now..."
 
 The number updated as she spoke, as if the Board itself wanted to underline the point.
 
@@ -92,7 +92,7 @@ Johanna showed up at fifteenth, climbing hard from where she'd started. Oliver f
 
 "Sixty-six," Pier said, no feigned surprise at all. "I dropped ten places in a day without anyone touching a single one of our badges."
 
-Riku found his a moment later: forty-seven, worse than the day before. Nadia, seventy-one. Dara, eighty-three.
+Riku found his a moment later, forty-seven, worse than the day before. Nadia, seventy-one. Dara, eighty-three.
 
 "We all dropped," Nadia said. "Even you, Oliver, even if yours looks better on paper, you're still farther from where you were the morning after the park."
 
@@ -116,7 +116,7 @@ They went out divided the moment the argument ended, with no clear winner, Asha 
 
 They found the Porta Ticinese group shortly after noon, just as Oliver had predicted, three shapes moving between two apartment blocks, the same back-and-forth pattern he'd seen before dawn.
 
-Oliver stayed back, on the roof of a low building overlooking both streets, the Registry open over the whole radius at once, his job that afternoon, decided among all of them before heading out: eyes, not fists. He coordinated over the comm, guiding Riku and Asha down the east street, Pier and Dara down the west, closing the block between the four of them while Nadia covered the one rear exit.
+Oliver stayed back, on the roof of a low building overlooking both streets, the Registry open over the whole radius at once, his job that afternoon, decided among all of them before heading out, eyes, not fists. He coordinated over the comm, guiding Riku and Asha down the east street, Pier and Dara down the west, closing the block between the four of them while Nadia covered the one rear exit.
 
 "They're moving west," Oliver said. "Riku, you'll have them head-on in twenty seconds."
 
@@ -146,7 +146,7 @@ No one had a better answer to offer, and the silence that followed weighed more 
 
 It was fifteen minutes later, the frustration still not fully faded, when they crossed paths with him.
 
-A lone candidate, young, moving down a side street with no real caution, the kind of mistake only someone already deep down the board makes, someone who's stopped believing caution changes anything. Oliver recognized him through the Registry before seeing him up close: a weak signature, barely trained, nothing like a Domain of real weight behind it.
+A lone candidate, young, moving down a side street with no real caution, the kind of mistake only someone already deep down the board makes, someone who's stopped believing caution changes anything. Oliver recognized him through the Registry before seeing him up close, a weak signature, barely trained, nothing like a Domain of real weight behind it.
 
 He didn't put up any real resistance. He raised his hands the moment he saw them surround him, the badge already half-offered, like someone who'd accepted a while ago that this moment was coming.
 

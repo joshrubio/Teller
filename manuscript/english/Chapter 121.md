@@ -1,4 +1,4 @@
-# Chapter 121 — What Wasn't Said
+# Chapter 121 — Not Everyone Comes Back
 
 ---
 
@@ -26,7 +26,7 @@ Nobody said anything for a long moment. Riku was the first to break it, without 
 
 "No," Voss said. "That's exactly the part I'm not going to sell you as if it were."
 
-Dara didn't say anything else, but Oliver watched her file the answer the same way she filed everything that didn't come with a number: somewhere she wouldn't mention out loud again, but that wouldn't get erased either.
+Dara didn't say anything else, but Oliver watched her file the answer the same way she filed everything that didn't come with a number, somewhere she wouldn't mention out loud again, but that wouldn't get erased either.
 
 "Does it have a name?" she asked, a few seconds later, the exact, unhedged question Oliver had been expecting from her.
 
@@ -38,7 +38,7 @@ Oliver felt, more than saw, the exact weight in Voss's Odem, not an active readi
 
 "I'm asking for it as a concession," Voss repeated, "because I lost the argument I wanted to win for you, and this is the only thing left on the table. You can turn it down. Nobody's going to make you sign anything tonight, or this week. But I am going to ask you not to dismiss it just because of where it comes from."
 
-"What if I still can't?" Nadia said, her voice quieter than the others, looking down at her hands: the left still frozen in its splint, the right bandaged, three fingers free. Nobody answered right away.
+"What if I still can't?" Nadia said, her voice quieter than the others, looking down at her hands, the left still frozen in its splint, the right bandaged, three fingers free. Nobody answered right away.
 
 "The service period doesn't wait for you to be ready," Maren said finally, the first time she'd spoken, and something in her tone made clear she hated saying it as much as Nadia hated hearing it. "That's part of what they're not going to soften either."
 
@@ -94,7 +94,7 @@ She read from the phone, not from memory, in the flat voice people use when they
 
 Nobody said anything for what felt like much longer than it was.
 
-Voss was the only one who didn't move at all, and it was exactly that stillness, more than any gesture, that Oliver read clearly: it had been Voss who asked Yusuf to go back into the field for this, months ago, a specific favor between two men who'd known each other long before this group existed. Nobody in the room said it out loud. Nobody needed to.
+Voss was the only one who didn't move at all, and it was exactly that stillness, more than any gesture, that Oliver read clearly, it had been Voss who asked Yusuf to go back into the field for this, months ago, a specific favor between two men who'd known each other long before this group existed. Nobody in the room said it out loud. Nobody needed to.
 
 Pier was the first to move, not to speak, he got up from the armchair slowly, with the exact care of someone who doesn't trust his own legs to do it fast, and walked to the window without looking at anyone. He stood there, back to the room, shoulders not quite dropping, as if holding them straight were the one thing he could still control.
 
@@ -114,7 +114,7 @@ Voss didn't say anything for a long while. When he spoke, it wasn't to comfort a
 
 "There's no funeral to offer you yet," he said. "And there won't be one soon. I'm sorry."
 
-He said that last sentence exactly the way he'd said everything else that night: without trying to make it sound like less than it was.
+He said that last sentence exactly the way he'd said everything else that night, without trying to make it sound like less than it was.
 
 ---
 

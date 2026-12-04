@@ -1,10 +1,10 @@
-# Chapter 37 — Noise
+# Chapter 37 — It's Not a Flaw
 
 Pier was already in the dining hall when Oliver arrived.
 
-It wasn't late, it was seven fifteen, forty minutes before the usual breakfast hour, and the dining hall was empty except for the two of them. Pier had made coffee in the Italian moka pot Asha had criticized three weeks earlier, and he'd made it without the precision Asha would have demanded: too much pressure, probably, the kind of coffee that tasted like urgency. Oliver poured himself a cup and sat down across the table.
+It wasn't late, it was seven fifteen, forty minutes before the usual breakfast hour, and the dining hall was empty except for the two of them. Pier had made coffee in the Italian moka pot Asha had criticized three weeks earlier, and he'd made it without the precision Asha would have demanded, too much pressure, probably, the kind of coffee that tasted like urgency. Oliver poured himself a cup and sat down across the table.
 
-Pier held his with both hands, his fingers wrapping the porcelain with the same exactness he would have used holding any other object, as if the cup's weight were a variable he'd calculated before lifting it. He didn't do it with effort. He did it the same way Oliver used to square a column of numbers before closing it out: by habit, without conscious thought, because a body that's spent long enough doing something ends up doing it without instructions.
+Pier held his with both hands, his fingers wrapping the porcelain with the same exactness he would have used holding any other object, as if the cup's weight were a variable he'd calculated before lifting it. He didn't do it with effort. He did it the same way Oliver used to square a column of numbers before closing it out, by habit, without conscious thought, because a body that's spent long enough doing something ends up doing it without instructions.
 
 "First thing," Pier said, without looking up from the cup, "it's not a flaw."
 
@@ -54,7 +54,7 @@ Oliver waited.
 
 ---
 
-Yusuf Adeyemi was shorter than Oliver had calculated from the sound of his footsteps in the corridor, the footsteps of someone who knew where his weight was at every moment, which explained the sound better than his height did. Mid-forties, short hair, a diagonal scar on his jaw that no one had ever mentioned, because at the Center no one mentioned the obvious. He wore training clothes with no logo, and the room where he was waiting for Oliver had the same functional layout as everything else in the building: surfaces that didn't try to look like anything other than what they were.
+Yusuf Adeyemi was shorter than Oliver had calculated from the sound of his footsteps in the corridor, the footsteps of someone who knew where his weight was at every moment, which explained the sound better than his height did. Mid-forties, short hair, a diagonal scar on his jaw that no one had ever mentioned, because at the Center no one mentioned the obvious. He wore training clothes with no logo, and the room where he was waiting for Oliver had the same functional layout as everything else in the building, surfaces that didn't try to look like anything other than what they were.
 
 "Oliver," he said, without the question mark that would have meant he was checking. A statement. "Sit on the floor."
 
@@ -134,7 +134,7 @@ Oliver watched it and something in his perception activated without him deciding
 
 Not the Odem. The pattern.
 
-The structure of the movement, the order in which the weight transferred, the angle of the turn, the radius the arms kept from the torso's axis, was legible in the same way the structure of an active Domain was legible. Not identical. But the same kind of information: layers, direction, point of origin. A sequence with internal logic, something that could be understood before it was executed.
+The structure of the movement, the order in which the weight transferred, the angle of the turn, the radius the arms kept from the torso's axis, was legible in the same way the structure of an active Domain was legible. Not identical. But the same kind of information, layers, direction, point of origin. A sequence with internal logic, something that could be understood before it was executed.
 
 Oliver said nothing for a second.
 
@@ -190,11 +190,11 @@ Riku sat on the center bench with his knees slightly apart and his hands on his 
 
 Oliver sat on the bench across from him. And watched.
 
-Not with the passive attention of the previous weeks, with the attention Yusuf had been building over the last hour: deliberate inventory, internal signal distinguished from external signal. What the body noticed. What the eyes saw.
+Not with the passive attention of the previous weeks, with the attention Yusuf had been building over the last hour, deliberate inventory, internal signal distinguished from external signal. What the body noticed. What the eyes saw.
 
 What the eyes saw was different from what Oliver had expected.
 
-Riku's passive signature wasn't dense like Asha's, it wasn't volume or mass occupying the same space. It was movement. The Odem around Riku oscillated in a radius of about a meter, with the specific cadence of something that can't stop because stopping isn't part of its nature. It wasn't visible the way the contours of solid things were visible, it wasn't edge or boundary. It was like looking at the air near an intense heat source, that refraction effect that distorts the background, except the background wasn't distorting: what moved was the Odem itself, oscillating at a frequency Oliver could follow with his eyes if he concentrated but that vanished the moment he tried to fix it in place.
+Riku's passive signature wasn't dense like Asha's, it wasn't volume or mass occupying the same space. It was movement. The Odem around Riku oscillated in a radius of about a meter, with the specific cadence of something that can't stop because stopping isn't part of its nature. It wasn't visible the way the contours of solid things were visible, it wasn't edge or boundary. It was like looking at the air near an intense heat source, that refraction effect that distorts the background, except the background wasn't distorting, what moved was the Odem itself, oscillating at a frequency Oliver could follow with his eyes if he concentrated but that vanished the moment he tried to fix it in place.
 
 Like trying to read text on a screen with too high a refresh rate.
 
@@ -258,7 +258,7 @@ Oliver looked at him.
 
 "It always starts in the left thumb. When it loses control, when something fails near me." Riku looked at his left hand. "Nobody had ever confirmed the asymmetry was real. I thought it was psychosomatic."
 
-It wasn't. Oliver could see it: the Odem oscillated with more amplitude on Riku's left radius, as if the source of the signal had a lateral origin, not a central one. It was a data point. Probably an important one for Maren, for the sessions, for how Riku would learn to modulate the interference when that point in the progression arrived.
+It wasn't. Oliver could see it, the Odem oscillated with more amplitude on Riku's left radius, as if the source of the signal had a lateral origin, not a central one. It was a data point. Probably an important one for Maren, for the sessions, for how Riku would learn to modulate the interference when that point in the progression arrived.
 
 "It's not psychosomatic," Oliver said.
 

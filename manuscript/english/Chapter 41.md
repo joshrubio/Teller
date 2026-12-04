@@ -1,4 +1,4 @@
-# Chapter 41 — The Other Family
+# Chapter 41 — It Doesn't Get Defeated
 
 Inside, the house smelled of woodsmoke and old paper, the kind of smell that builds up in a building where nobody throws anything away. In the kitchen, a very old woman was cutting vegetables by the window, not quite looking up, though Park noticed her eyes track them out of the corner as they crossed the room. The woman's hands, he noticed, shook with a tremor that didn't look like age, fine, constant, the kind that comes from a body that's spent a long time holding something it no longer wants to hold.
 
@@ -8,7 +8,7 @@ Katalin led him straight through the kitchen, without a formal introduction, tow
 
 "My office, if you can call it that," she said, opening the door. "This is where we keep what we haven't told AMAT in a hundred and eighty years."
 
-The room was smaller than Park expected, shelves to the ceiling on three of the four walls, a desk buried under folders sorted by decade, the years written by hand on the spines. On the fourth wall, with no glass and no elegant frame, hung a row of portraits, more recent photographs, older oil paintings further back, each one a different man or woman, none of them quite smiling. Park didn't need it explained to understand what they had in common: the same tired stillness in the eyes, generation after generation, as if the weight got inherited in the face too.
+The room was smaller than Park expected, shelves to the ceiling on three of the four walls, a desk buried under folders sorted by decade, the years written by hand on the spines. On the fourth wall, with no glass and no elegant frame, hung a row of portraits, more recent photographs, older oil paintings further back, each one a different man or woman, none of them quite smiling. Park didn't need it explained to understand what they had in common, the same tired stillness in the eyes, generation after generation, as if the weight got inherited in the face too.
 
 Katalin went straight to a low shelf, pulled out a wooden box darkened with age, and set it on the table before opening it.
 
@@ -78,7 +78,7 @@ She went to a small window looking out over the slope of the garden, toward the 
 
 "And the crisis?" Park asked. "The uncontrolled awakenings across the city. Ilona talked about it like it was a separate problem."
 
-"It's not separate. It's the same problem, seen from further away," Katalin said. "Every time Zoltán forces the gift into a stranger instead of letting it pass through the channel, some of it spills where it shouldn't, like water leaking through a crack before it reaches the drain. That's what Ilona is measuring without knowing where it comes from: small awakenings with no pattern, all over the city, the Lidérc's pressure hunting for improvised outlets because the one real outlet is broken. The longer it takes Zoltán to fall completely, or the longer it takes someone to stop him, the more new cracks are going to appear, and none of them are going to stay small forever."
+"It's not separate. It's the same problem, seen from further away," Katalin said. "Every time Zoltán forces the gift into a stranger instead of letting it pass through the channel, some of it spills where it shouldn't, like water leaking through a crack before it reaches the drain. That's what Ilona is measuring without knowing where it comes from, small awakenings with no pattern, all over the city, the Lidérc's pressure hunting for improvised outlets because the one real outlet is broken. The longer it takes Zoltán to fall completely, or the longer it takes someone to stop him, the more new cracks are going to appear, and none of them are going to stay small forever."
 
 ---
 
@@ -90,7 +90,7 @@ Katalin didn't answer right away. She pushed up her left coat sleeve without a w
 
 "Me," she said. "Since I was born. No one else in my generation has it." She pulled the sleeve back down, slowly, her hand lingering a moment over the covered wrist, like someone making sure something is still where it should be. "So no, Agent. I'm not here just to clean up my family's name. I'm here because if Zoltán falls all the way, the next person who has to learn to hold this in their own body, from scratch, with no one to train her in time, is me."
 
-Park said nothing for a moment. There was something in the way she'd said it, no drama, no asking for pity, that reminded him of Mariana explaining why she protected A Saudade: not as a heroic choice, but as a fact so heavy it wasn't worth arguing about out loud anymore.
+Park said nothing for a moment. There was something in the way she'd said it, no drama, no asking for pity, that reminded him of Mariana explaining why she protected A Saudade, not as a heroic choice, but as a fact so heavy it wasn't worth arguing about out loud anymore.
 
 "Are you afraid?" he asked, finally.
 
@@ -98,7 +98,7 @@ Park said nothing for a moment. There was something in the way she'd said it, no
 
 Katalin's phone buzzed on the desk before Park could answer that. She read it, and what little calm was left on her face vanished completely.
 
-"It's from my contact downtown," she said. "Two men armed with something that isn't an ordinary weapon, spotted twenty minutes ago entering a closed pumping station by the Danube, right in the middle of Pest. Description of one of them: European, young, accent that isn't Hungarian."
+"It's from my contact downtown," she said. "Two men armed with something that isn't an ordinary weapon, spotted twenty minutes ago entering a closed pumping station by the Danube, right in the middle of Pest. Description of one of them, European, young, accent that isn't Hungarian."
 
 "Lisbon," Park said.
 

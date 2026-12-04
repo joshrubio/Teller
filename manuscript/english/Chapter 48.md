@@ -1,4 +1,4 @@
-# Chapter 48 — Conduction
+# Chapter 48 — Thirteen Weeks Ahead of Schedule
 
 Voss had been in the administrative wing hallway for twenty minutes when Strauss finished reviewing the week's reports and looked up.
 
@@ -30,7 +30,7 @@ Maren said it directly, no preamble.
 
 "Today's session is deliberate copy."
 
-Oliver had expected it. Not because Maren had given specific signs, but because the last several nights' inventories had consistently landed at the same point: four signatures named simultaneously, internal signal distinguished from external, Asha's residue still holding but too degraded now to be useful. There were conditions, and Oliver had them. Maren knew it, and Oliver knew Maren knew.
+Oliver had expected it. Not because Maren had given specific signs, but because the last several nights' inventories had consistently landed at the same point, four signatures named simultaneously, internal signal distinguished from external, Asha's residue still holding but too degraded now to be useful. There were conditions, and Oliver had them. Maren knew it, and Oliver knew Maren knew.
 
 "Conditions zero, one, and two were already met," Maren said. "Today's condition three. Deliberate attention. Reading the structure with intent."
 
@@ -78,7 +78,7 @@ Oliver watched it grow, the oscillation climbing from one meter to a meter and a
 
 He looked for the internal structure.
 
-The charge sequence from the origin point, always the left thumb, before spreading outward. The difference between the left radius and the right, not just in distance but in density. The rhythm of the nodes: how much time between one propagation and the next. It was more information than he could hold all at once, and Oliver knew it and did it anyway, not holding everything, but choosing what to read first. The charge sequence. The main node's cadence. The angle of propagation from the origin, forward.
+The charge sequence from the origin point, always the left thumb, before spreading outward. The difference between the left radius and the right, not just in distance but in density. The rhythm of the nodes, how much time between one propagation and the next. It was more information than he could hold all at once, and Oliver knew it and did it anyway, not holding everything, but choosing what to read first. The charge sequence. The main node's cadence. The angle of propagation from the origin, forward.
 
 From the far wall, Asha watched without moving.
 
@@ -106,7 +106,7 @@ Oliver did both readings at once.
 
 It wasn't clean, the two layers of information overlapped, the metal's physical resistance and the copied Domain's structure pulling his attention in different directions. But they were there. Separable. Enough for what he was about to do.
 
-He charged the propagation sequence. Aimed it at the whole bench, not just the bolts, the entire metal structure, the mounting frames, the corner pieces. And then he did something he hadn't exactly planned but that the Domain's structure, once active, seemed to allow: he squeezed it. Compressed it into a smaller radius before letting go.
+He charged the propagation sequence. Aimed it at the whole bench, not just the bolts, the entire metal structure, the mounting frames, the corner pieces. And then he did something he hadn't exactly planned but that the Domain's structure, once active, seemed to allow, he squeezed it. Compressed it into a smaller radius before letting go.
 
 The north bench didn't vibrate.
 
@@ -178,7 +178,7 @@ Maren wrote something down in the folder. Then she looked at Riku.
 
 "Did you feel it?"
 
-"Yes," Riku said. And then, because the question deserved more than that: "It was different from the last session. Not just resonance. What he did with the field..." He stopped, reaching for precision. "He compressed it before releasing it. That's not something I do. I can't do that yet."
+"Yes," Riku said. And then, because the question deserved more than that, "It was different from the last session. Not just resonance. What he did with the field..." He stopped, reaching for precision. "He compressed it before releasing it. That's not something I do. I can't do that yet."
 
 Maren wrote more. Oliver watched her write without knowing yet whether what she was documenting was good news or not, and with eleven weeks behind him, enough to know that at the Center, the two categories weren't always what they looked like.
 

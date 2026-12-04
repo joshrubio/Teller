@@ -1,4 +1,4 @@
-# Chapter 80 — The Rock
+# Chapter 80 — They Call It the Free Gate
 
 ---
 
@@ -14,7 +14,7 @@ The instructor kept reading. Dara and Petra, room 14. Pier, alone, room 9, nobod
 
 Nobody asked what that meant either.
 
-The east wing turned out to be farther than the number suggested, fifteen minutes of corridor, two level changes by stairs, no window the whole way. Oliver counted the turns without meaning to, the same habit he'd developed at the Valais Center to avoid getting lost in a building that changed layout every few months, though here the habit felt useless in a different way: it wasn't that the building changed, it was that it simply hadn't been designed for anyone to fully memorize.
+The east wing turned out to be farther than the number suggested, fifteen minutes of corridor, two level changes by stairs, no window the whole way. Oliver counted the turns without meaning to, the same habit he'd developed at the Valais Center to avoid getting lost in a building that changed layout every few months, though here the habit felt useless in a different way, it wasn't that the building changed, it was that it simply hadn't been designed for anyone to fully memorize.
 
 Room 12 had two bunks, a built-in closet with the paint chipping at the corners, and a window that wasn't a window, a cold-light panel programmed to simulate, without much effort, something like daylight. Riku sat down on the bottom bunk without asking which one Oliver wanted, and Oliver didn't correct him. It seemed, somehow, that Riku needed the bottom one more than he did.
 
@@ -52,7 +52,7 @@ They went out to explore before six, not because they'd decided together, but be
 
 "No," Oliver said. "I don't think that's the point either."
 
-The mess hall turned out to be farther than the corridor suggested, and fuller. The noise arrived before the door did, overlapping conversation, the metallic screech of dragged chairs, something frying in a kitchen not visible from the entrance, a smell of reheated oil and industrial disinfectant that never quite fully mixed. Long metal tables, occupied in blocks that didn't look accidental, one group here, another there, each with its own geometry of chairs and silences, the kind of arrangement nobody consciously decides but everybody respects without exception. Oliver recognized the pattern before he could name it: this wasn't a mess hall, it was a map of who ate with whom, and by extension, of who trusted whom.
+The mess hall turned out to be farther than the corridor suggested, and fuller. The noise arrived before the door did, overlapping conversation, the metallic screech of dragged chairs, something frying in a kitchen not visible from the entrance, a smell of reheated oil and industrial disinfectant that never quite fully mixed. Long metal tables, occupied in blocks that didn't look accidental, one group here, another there, each with its own geometry of chairs and silences, the kind of arrangement nobody consciously decides but everybody respects without exception. Oliver recognized the pattern before he could name it, this wasn't a mess hall, it was a map of who ate with whom, and by extension, of who trusted whom.
 
 The biggest group occupied two tables pushed together near the back wall, six, maybe seven people in the same gray fatigues Oliver had already seen at the pit. They were laughing about something, the laughter real but contained, the kind that isn't looking to draw the whole room's attention even if it doesn't much mind if it does.
 
@@ -104,7 +104,7 @@ The orientation room was bigger than any space they'd seen so far, rows of foldi
 
 He pressed something on a tablet. The screen behind him showed a schematic map of the complex, most of the levels marked only with numbers, the same as the map in the waiting room.
 
-"One: evaluation. Everything you do here is measured, combat, knowledge, judgment. There's no single test that decides anything. There's a record built day by day, and that record is what ultimately determines whether you leave this building as something more than what you were when you came in."
+"One, evaluation. Everything you do here is measured, combat, knowledge, judgment. There's no single test that decides anything. There's a record built day by day, and that record is what ultimately determines whether you leave this building as something more than what you were when you came in."
 
 "Two," he went on, no pause for questions, "this is not a retention program. Nobody is required to stay. If at any point you decide this isn't for you, there's an exit on the access level, unguarded, unlocked, available at all times. They call it the Free Gate. Cross it if you want. Nobody will chase you, nobody will call you, and nobody in this building will mention your name again after you do."
 

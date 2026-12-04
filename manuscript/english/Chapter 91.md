@@ -1,10 +1,10 @@
-# Chapter 91 — Depth
+# Chapter 91 — This Isn't a Test of Strength
 
 ---
 
 The days after Val Bedretto blurred into each other in a way Oliver only noticed in retrospect, when he tried to remember which exercise had come before which and discovered that the Registry's perfect memory wasn't much use against the simple fact that they had all started to look alike.
 
-Deadlift again, the weekly retest Reber had promised since the first day, the whole group improved its mark, without exception, though none of them were close yet to what the military candidates did without visible effort. After that came a full day dedicated to firearms, timed disassembly and reassembly, basic aiming, and there the difference with the rest of the center turned almost comic: Dara stripped a training rifle in an acceptable time and took twice as long to put it back together, Riku mixed up the order of the pieces twice, and an instructor none of them knew by name had to repeat the same instruction three times before Petra, the only one who seemed to be taking it with genuine calm, managed a time that didn't embarrass the group.
+Deadlift again, the weekly retest Reber had promised since the first day, the whole group improved its mark, without exception, though none of them were close yet to what the military candidates did without visible effort. After that came a full day dedicated to firearms, timed disassembly and reassembly, basic aiming, and there the difference with the rest of the center turned almost comic. Dara stripped a training rifle in an acceptable time and took twice as long to put it back together, Riku mixed up the order of the pieces twice, and an instructor none of them knew by name had to repeat the same instruction three times before Petra, the only one who seemed to be taking it with genuine calm, managed a time that didn't embarrass the group.
 
 "This shouldn't scare me as much as it does," Riku said, holding the stock against his shoulder with a discomfort he didn't hide. "I interfere with half the city's electronics when it gets away from me. This is just metal."
 
@@ -16,7 +16,7 @@ Deadlift again, the weekly retest Reber had promised since the first day, the wh
 
 The military candidates, meanwhile, ran through the same exercise with the boredom of people who had repeated it thousands of times.
 
-In between there were endurance sets, field first aid that left everyone with fake blood on their hands, ropes and knots that came as naturally to Pier as breathing — "fishing teaches this before any manual does" — and communications under interference where Asha, again, found the rhythm before the rest. None of those days stayed in Oliver's memory with more detail than a general sense of accumulated tiredness, the kind of week that gets remembered as a single block.
+In between there were endurance sets, field first aid that left everyone with fake blood on their hands, ropes and knots that came as naturally to Pier as breathing, "fishing teaches this before any manual does," and communications under interference where Asha, again, found the rhythm before the rest. None of those days stayed in Oliver's memory with more detail than a general sense of accumulated tiredness, the kind of week that gets remembered as a single block.
 
 What did stay was the last day.
 
@@ -36,7 +36,7 @@ Petra did it better than anyone in the group. She came out of the water with the
 
 Nadia went after, her ankle finally free of the sling but still protected, and although the instructor offered to modify the exercise for her, she refused with the same quiet firmness she'd carried since Val Bedretto. She managed it, slower than Petra but within the time, and when she came out of the water, coughing but standing on her own feet, nobody in the group said anything, it wasn't necessary; Nadia's face already said everything there was to say about what that meant to her.
 
-A candidate from Dax's group did it in half the time of anyone from Valais, his pulse not seeming to change at any point in the process, and Oliver, watching from the edge of the pool with his clothes still dripping, thought that was probably the exact point of the exercise Reber wanted them to understand without saying it out loud: the difference wasn't in the water. It was in how many times someone had already been there before.
+A candidate from Dax's group did it in half the time of anyone from Valais, his pulse not seeming to change at any point in the process, and Oliver, watching from the edge of the pool with his clothes still dripping, thought that was probably the exact point of the exercise Reber wanted them to understand without saying it out loud, the difference wasn't in the water. It was in how many times someone had already been there before.
 
 "At this rate we should start charging admission," Riku said, still coughing water, nodding at the candidate from Dax's group who had just come out without his pulse having changed at all. "It's the closest I'm ever going to get to a free circus show."
 
@@ -56,7 +56,7 @@ That night, the Valais table in the mess hall had only four seats occupied, Pier
 
 Riku, still in the same nervous mood from the pool, picked the joke about the candidate from Dax's group back up, this time with more detail and less humor, loud enough to carry further than he'd calculated.
 
-Oliver noticed before Riku finished the sentence: the same young candidate from the pool, standing by the entrance to the mess hall, tray still in his hands, turning his head toward their table with the same filing-away look he'd used hours earlier.
+Oliver noticed before Riku finished the sentence, the same young candidate from the pool, standing by the entrance to the mess hall, tray still in his hands, turning his head toward their table with the same filing-away look he'd used hours earlier.
 
 "That's the same one from before," Dara said, quietly, barely moving her lips. "Number seven. I saw him on the board last week, dropping a couple of places. Odd, for someone that young."
 
@@ -102,7 +102,7 @@ Riku looked at Oliver for a second, searching for something, permission, maybe, 
 
 "Probably," Oliver said. "That doesn't mean you shouldn't try with everything you've got."
 
-Riku opened with the only thing he knew how to do well: a short, direct jab, the kind of punch he'd practiced hundreds of times against a bag that never hit back. Iker let it land. He didn't dodge it, he received it with an open palm, closing it around Riku's fist halfway there, and right there, in the exact instant of contact, Oliver saw the tell: a minimal flicker of contour in Iker's hand, a contrast that switched on and off faster than a normal eye could follow.
+Riku opened with the only thing he knew how to do well, a short, direct jab, the kind of punch he'd practiced hundreds of times against a bag that never hit back. Iker let it land. He didn't dodge it, he received it with an open palm, closing it around Riku's fist halfway there, and right there, in the exact instant of contact, Oliver saw the tell, a minimal flicker of contour in Iker's hand, a contrast that switched on and off faster than a normal eye could follow.
 
 Riku felt the punch turn strange before he understood it. A tingling climbing up his knuckles, not pain yet, more like touching a doorknob after dragging your feet across a carpet, but stronger. His whole forearm went numb for a second, his fingers not fully responding.
 
@@ -114,11 +114,11 @@ He moved, not fast in the normal sense, but *different*, a small lateral hop tha
 
 Riku turned to follow him and lost the angle. He threw a hook at where Iker should have been; Iker was no longer there. The second time Riku tried to close the distance, Iker had already circled his flank, and the elbow that drove into his forearm arrived with the same pulse as before, denser, a localized lash, the muscle contracting on its own, without permission, leaving the whole arm momentarily slower than it should be.
 
-Oliver understood what he was seeing a second before Riku understood it from the inside: it wasn't a trick, it was a whole axis. Iker knew how to feed Static into the point of contact of a punch to stun, and knew how to feed it into the contact between his own foot and the ground to move faster than his body alone would allow, the same principle of Focus Anka had taught them weeks earlier, applied to two different problems by someone nobody had ever told what the "correct" way to use it was.
+Oliver understood what he was seeing a second before Riku understood it from the inside, it wasn't a trick, it was a whole axis. Iker knew how to feed Static into the point of contact of a punch to stun, and knew how to feed it into the contact between his own foot and the ground to move faster than his body alone would allow, the same principle of Focus Anka had taught them weeks earlier, applied to two different problems by someone nobody had ever told what the "correct" way to use it was.
 
 "He's using his feet to position himself, not just his fists," Oliver said out loud, unable to help it.
 
-Riku no longer had time to process it. Tired, slower, he threw one last desperate punch that Iker dodged with another of those impossible steps, and answered by closing the whole distance at once, an open palm that struck him full in the chest, and this time the pulse carried inside wasn't a tingle or a localized lash: it was a full discharge, spread across his whole torso in the instant of contact, every muscle in his chest and abdomen contracting at once with nothing Riku could do to stop it. His legs gave out before the pain finished registering. He fell backward onto the mat, unconscious for a second, maybe two, before the ceiling came back into focus above him.
+Riku no longer had time to process it. Tired, slower, he threw one last desperate punch that Iker dodged with another of those impossible steps, and answered by closing the whole distance at once, an open palm that struck him full in the chest, and this time the pulse carried inside wasn't a tingle or a localized lash, it was a full discharge, spread across his whole torso in the instant of contact, every muscle in his chest and abdomen contracting at once with nothing Riku could do to stop it. His legs gave out before the pain finished registering. He fell backward onto the mat, unconscious for a second, maybe two, before the ceiling came back into focus above him.
 
 He lay there, his breath cut short, a strange, localized pain throbbing in three different points of his body at once, each one an echo of where Iker had touched him.
 

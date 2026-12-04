@@ -1,16 +1,16 @@
-# Capítulo 65 — Umbral
+# Capítulo 65 — Mira el Odem, no la técnica
 
 La primavera llegó al Valais desde abajo.
 
-Primero fueron los bordes del valle, el verde muy pálido que empezaba a aparecer en las granjas que Pier había mencionado en enero, visibles ahora desde las ventanas del corredor norte. Luego las laderas medias, con la nieve retrocediendo hacia las cimas con la reluctancia de lo que sabe que perderá pero tarda en aceptarlo. El patio interior del Centro fue de los últimos en notarlo: a mil cuatrocientos metros el invierno aguantaba hasta que no podía más, y cuando cedía lo hacía de golpe, una semana de barro y frío húmedo y luego, sin transición visible, el aire distinto. Más oxígeno. Más peso en la luz.
+Primero fueron los bordes del valle, el verde muy pálido que empezaba a aparecer en las granjas que Pier había mencionado en enero, visibles ahora desde las ventanas del corredor norte. Luego las laderas medias, con la nieve retrocediendo hacia las cimas con la reluctancia de lo que sabe que perderá pero tarda en aceptarlo. El patio interior del Centro fue de los últimos en notarlo, a mil cuatrocientos metros el invierno aguantaba hasta que no podía más, y cuando cedía lo hacía de golpe, una semana de barro y frío húmedo y luego, sin transición visible, el aire distinto. Más oxígeno. Más peso en la luz.
 
 Era la semana veinticuatro cuando el patio secó lo suficiente para usarlo de otra forma.
 
 Los sujetos estaban en el perímetro, de pie o sentados en los bancos del borde exterior. Algunos llevaban abrigo todavía, el sol de mediados de abril en esa altitud calentaba poco antes del mediodía. Pier estaba junto al muro norte con los brazos cruzados, la postura de quien observa porque lo ha visto todo antes y aun así mira. Riku a su derecha, el dedo índice levantado sin que lo supiera. Asha y Sisi un poco más hacia el ángulo sur, Asha con algo que tenía la forma de una explicación. Sabine junto a Oliver. Nadia al otro lado de él, con los ojos en el centro del patio.
 
-En el centro del patio: Park y Yusuf.
+En el centro del patio, Park y Yusuf.
 
-Oliver los miraba con las dos capas de atención que llevaba semanas aprendiendo a mantener separadas. La primera capa era la de siempre, el Registro, las firmas, el Odem distribuido de todo el grupo en el perímetro. La segunda era nueva: la que no leía firmas sino Odem en movimiento, la que Park le había enseñado a separar del ruido en el exterior, la que había encontrado por primera vez en tres noches seguidas con la habitación a oscuras y movimientos en calcetines, y que desde entonces había repetido casi cada noche. Sobre el suelo frío, la misma secuencia, hasta que encontrarla dejó de costarle.
+Oliver los miraba con las dos capas de atención que llevaba semanas aprendiendo a mantener separadas. La primera capa era la de siempre, el Registro, las firmas, el Odem distribuido de todo el grupo en el perímetro. La segunda era nueva, la que no leía firmas sino Odem en movimiento, la que Park le había enseñado a separar del ruido en el exterior, la que había encontrado por primera vez en tres noches seguidas con la habitación a oscuras y movimientos en calcetines, y que desde entonces había repetido casi cada noche. Sobre el suelo frío, la misma secuencia, hasta que encontrarla dejó de costarle.
 
 Las dos capas no le decían todavía lo mismo sobre lo que estaba pasando en el centro del patio.
 
@@ -20,29 +20,29 @@ El primer intercambio fue limpio.
 
 Yusuf atacó con una secuencia de tres golpes, rápido, preciso, con la economía de quien ha hecho ese movimiento suficientes veces para que la técnica desaparezca y quede solo la acción. Park desvió los dos primeros, absorbió el tercero en el antebrazo y respondió con un desplazamiento lateral que no era del todo lo que el golpe debería haber producido. Tomó distancia. Los dos se recolocaron.
 
-—Técnica —dijo Sabine, en voz baja, sin girarse hacia Oliver—. Los dos en el 90% todavía. Yusuf está calibrando.
+-Técnica -dijo Sabine, en voz baja, sin girarse hacia Oliver-. Los dos en el 90% todavía. Yusuf está calibrando.
 
-— ¿Calibrando qué?
+-¿Calibrando qué?
 
-—Cuánto tiene Park. Cuánto ha cambiado. —Una pausa—. Lo hace siempre cuando lleva tiempo sin ver trabajar a alguien. Los primeros dos intercambios son suyos, no del combate.
+-Cuánto tiene Park. Cuánto ha cambiado. -Una pausa-. Lo hace siempre cuando lleva tiempo sin ver trabajar a alguien. Los primeros dos intercambios son suyos, no del combate.
 
-Oliver lo anotó mentalmente. Segundo intercambio: Yusuf más largo, intentando respuesta de Park en extensión máxima. Park cedió terreno durante tres pasos, luego plantó y detuvo la secuencia con una mano abierta sobre el antebrazo de Yusuf. La presión fue suficiente para frenar el movimiento. Yusuf lo notó. Se separó despacio.
+Oliver lo anotó mentalmente. Segundo intercambio, Yusuf más largo, intentando respuesta de Park en extensión máxima. Park cedió terreno durante tres pasos, luego plantó y detuvo la secuencia con una mano abierta sobre el antebrazo de Yusuf. La presión fue suficiente para frenar el movimiento. Yusuf lo notó. Se separó despacio.
 
-—La mano —dijo Nadia.
+-La mano -dijo Nadia.
 
-— ¿Qué?
+-¿Qué?
 
-— Escucha el sonido del contacto.
+-Escucha el sonido del contacto.
 
 Oliver no había escuchado nada especial. Pero Nadia tenía un Domain que llevaba semanas observando en sesiones con Maren. Lectura de impulso cinético, la capacidad de leer la energía potencial en los cuerpos antes de que se convirtiera en movimiento. Condiciones cero a tres cumplidas. La cuatro pendiente. Lo que Nadia podía hacer era escuchar el peso antes de que cayera, y si Nadia decía que había algo en esa mano, había algo en esa mano.
 
-—El impacto fue demasiado limpio —dijo Nadia—. Para el vector y la velocidad de Yusuf, el antebrazo de Park debería haber cedido. No cedió.
+-El impacto fue demasiado limpio -dijo Nadia-. Para el vector y la velocidad de Yusuf, el antebrazo de Park debería haber cedido. No cedió.
 
-— ¿Qué significa eso?
+-¿Qué significa eso?
 
-— Que algo reforzó el punto de contacto antes de que llegara el golpe.
+-Que algo reforzó el punto de contacto antes de que llegara el golpe.
 
-—En campo —dijo Sabine, sin apartar los ojos del patio—, la diferencia entre eso y no tenerlo es un brazo roto y una extracción fallida.
+-En campo -dijo Sabine, sin apartar los ojos del patio-, la diferencia entre eso y no tenerlo es un brazo roto y una extracción fallida.
 
 Oliver miró a Park. Miró con la segunda capa.
 
@@ -52,71 +52,71 @@ Tercer intercambio. Cuarto. Quinto.
 
 El ritmo aumentó. No linealmente, en escalones, como si cada intercambio estableciera un nuevo suelo desde el que el siguiente comenzaba. En el quinto, Yusuf ejecutó una secuencia que Oliver había visto en entrenamiento y que sobre el papel debería haber terminado con Park en el suelo. Park no terminó en el suelo. Absorbió el barrido con la cadera en una posición que era anatómicamente posible pero que requería una preparación que el tiempo de reacción no explicaba.
 
-—Están haciendo algo —dijo Riku, desde el otro lado del banco. Lo dijo en voz baja, sin dirigirse a nadie en particular.
+-Están haciendo algo -dijo Riku, desde el otro lado del banco. Lo dijo en voz baja, sin dirigirse a nadie en particular.
 
-—Sí —dijo Pier.
+-Sí -dijo Pier.
 
 Era todo lo que dijo.
 
 Al otro lado del patio, junto al ángulo sur, Asha se inclinó hacia Sisi.
 
-— ¿Lo ves?
+-¿Lo ves?
 
 Sisi miraba el centro con la atención específica de quien no entiende exactamente qué está viendo pero entiende que hay algo que ver.
 
-—Veo dos personas muy buenas peleando —dijo.
+-Veo dos personas muy buenas peleando -dijo.
 
-—Mira el Odem, no la técnica —dijo Pier, desde el banco, sin girarse—. La diferencia está en el Odem.
+-Mira el Odem, no la técnica -dijo Pier, desde el banco, sin girarse-. La diferencia está en el Odem.
 
 Sisi lo miró un momento.
 
-—Yo no leo el Odem de los demás —dijo.
+-Yo no leo el Odem de los demás -dijo.
 
-— Lo sé. Mira los efectos, entonces. Lo que el movimiento produce comparado con lo que debería producir dado el peso y la velocidad. Hay algo que no cuadra. Esa discrepancia es donde está lo interesante.
+-Lo sé. Mira los efectos, entonces. Lo que el movimiento produce comparado con lo que debería producir dado el peso y la velocidad. Hay algo que no cuadra. Esa discrepancia es donde está lo interesante.
 
 Sisi volvió la vista al patio. Asha la observó un segundo, con la atención directa de quien quiere asegurarse de que el momento llegó antes de decir lo siguiente.
 
-—Llevas dos semanas en evaluaciones conjuntas —dijo Asha—. Esta tarde tienes sesión con Oliver.
+-Llevas dos semanas en evaluaciones conjuntas -dijo Asha-. Esta tarde tienes sesión con Oliver.
 
-—Lo sé —dijo Sisi.
+-Lo sé -dijo Sisi.
 
-— Nadie sabe qué va a pasar. Eso es inusual.
+-Nadie sabe qué va a pasar. Eso es inusual.
 
-— Para mí o para él.
+-Para mí o para él.
 
-—Para los dos —dijo Pier.
+-Para los dos -dijo Pier.
 
 ---
 
 Mientras tanto, en el corredor acristalado que daba al patio desde el nivel superior, Voss observaba el combate con las manos detrás de la espalda. Maren estaba a su derecha, con la tablet. Hana a su izquierda.
 
-—Semana veinticuatro —dijo Maren, sin preámbulo—. La ventana que tenías en mente era la treinta.
+-Semana veinticuatro -dijo Maren, sin preámbulo-. La ventana que tenías en mente era la treinta.
 
-— Sí.
+-Sí.
 
-— Eso es seis semanas. Para lo que estás pidiendo.
+-Eso es seis semanas. Para lo que estás pidiendo.
 
-—Para lo que el momento pide —dijo Voss—. Hay una diferencia.
+-Para lo que el momento pide -dijo Voss-. Hay una diferencia.
 
 Maren miró la tablet. Luego el patio.
 
-— El gradiente de Oliver es el más rápido que hemos documentado. Eso no significa que sea estable. Significa que es rápido. No son lo mismo.
+-El gradiente de Oliver es el más rápido que hemos documentado. Eso no significa que sea estable. Significa que es rápido. No son lo mismo.
 
-— ¿Cuál es tu evaluación?
+-¿Cuál es tu evaluación?
 
-—Que si le das seis semanas más, puede estar listo. Y que si lo fuerzas antes de que esté listo, el coste puede ser irreversible. —Hizo una pausa—. Esas son las dos variables. Tú decides cuál pesa más.
+-Que si le das seis semanas más, puede estar listo. Y que si lo fuerzas antes de que esté listo, el coste puede ser irreversible. -Hizo una pausa-. Esas son las dos variables. Tú decides cuál pesa más.
 
 Hana intervino sin apartar los ojos del patio.
 
-— La ventana se cierra independientemente de lo que decidamos aquí. Ginebra lleva tres meses sin reportes satisfactorios sobre el caso. Si tardamos demasiado en producir algo, el caso pasa a otro protocolo.
+-La ventana se cierra independientemente de lo que decidamos aquí. Ginebra lleva tres meses sin reportes satisfactorios sobre el caso. Si tardamos demasiado en producir algo, el caso pasa a otro protocolo.
 
-—¿Qué protocolo? —dijo Maren.
+-¿Qué protocolo? -dijo Maren.
 
-— Uno que no nos consulta.
+-Uno que no nos consulta.
 
 Maren cerró la tablet.
 
-—Entonces la semana treinta —dijo.
+-Entonces la semana treinta -dijo.
 
 Voss no respondió. Siguió mirando el patio.
 
@@ -132,21 +132,21 @@ No era la firma. Las firmas de Park y Yusuf estaban donde siempre habían estado
 
 Como agua que anticipa la forma del recipiente antes de que se vierta.
 
-—¿Lo ves? —dijo Nadia.
+-¿Lo ves? -dijo Nadia.
 
-— Sí.
+-Sí.
 
-— ¿Qué es?
+-¿Qué es?
 
 Oliver buscó las palabras.
 
-— Están moviendo el Odem dentro del cuerpo. No el Domain. El Odem base. Antes del golpe, durante el golpe, redistribuyendo.
+-Están moviendo el Odem dentro del cuerpo. No el Domain. El Odem base. Antes del golpe, durante el golpe, redistribuyendo.
 
-—Eso es. —Nadia lo dijo con la satisfacción breve de quien lleva semanas esperando que alguien lo dijera solo—. Es lo que yo hago cuando leo el impulso cinético. El Domain me da el dato. Pero la respuesta es mía, no del Domain.
+-Eso es. -Nadia lo dijo con la satisfacción breve de quien lleva semanas esperando que alguien lo dijera solo-. Es lo que yo hago cuando leo el impulso cinético. El Domain me da el dato. Pero la respuesta es mía, no del Domain.
 
-— El Domain te dice qué viene. El Odem de tu cuerpo decide cómo recibirlo.
+-El Domain te dice qué viene. El Odem de tu cuerpo decide cómo recibirlo.
 
-—Exacto. —Una pausa—. Llevo tres años trabajando eso. Ellos llevan más.
+-Exacto. -Una pausa-. Llevo tres años trabajando eso. Ellos llevan más.
 
 Sabine, a la izquierda de Oliver, no dijo nada. Pero asintió una vez, despacio, con el gesto de quien confirma algo que ha visto fallar en situaciones donde fallarlo tenía consecuencias.
 
@@ -192,15 +192,15 @@ Noveno intercambio.
 
 Yusuf no atacó de inmediato.
 
-Se quedó donde estaba, un segundo, dos, y Oliver vio completarse lo que había empezado al final del octavo: la distribución del Odem de Yusuf se recopiló. Las manos. Los antebrazos. Las costillas. No era el movimiento fluido del control de Odem que llevaban meses practicando en el patio. Era concentración deliberada, rápida, el Odem reuniéndose en los puntos de impacto y de recepción con un gradiente que Oliver había aprendido a distinguir de la técnica. La técnica fluía. Esto no fluía. Esto se fijaba.
+Se quedó donde estaba, un segundo, dos, y Oliver vio completarse lo que había empezado al final del octavo, la distribución del Odem de Yusuf se recopiló. Las manos. Los antebrazos. Las costillas. No era el movimiento fluido del control de Odem que llevaban meses practicando en el patio. Era concentración deliberada, rápida, el Odem reuniéndose en los puntos de impacto y de recepción con un gradiente que Oliver había aprendido a distinguir de la técnica. La técnica fluía. Esto no fluía. Esto se fijaba.
 
 Era la firma de un Dominio activo.
 
 Entonces Yusuf atacó.
 
-La diferencia fue inmediata. Park cedió tres pasos en los primeros dos segundos, más que en cualquier intercambio anterior. Dos golpes llegaron al costado y al hombro sin que Park pudiera interponer nada. Los recibió. El sonido fue diferente al de cualquier contacto anterior: más seco, más definitivo, como el del séptimo intercambio pero llegando desde el lado equivocado.
+La diferencia fue inmediata. Park cedió tres pasos en los primeros dos segundos, más que en cualquier intercambio anterior. Dos golpes llegaron al costado y al hombro sin que Park pudiera interponer nada. Los recibió. El sonido fue diferente al de cualquier contacto anterior, más seco, más definitivo, como el del séptimo intercambio pero llegando desde el lado equivocado.
 
-—Su Domain está activo —dijo Nadia, sin bajar la voz.
+-Su Domain está activo -dijo Nadia, sin bajar la voz.
 
 Nadie en el perímetro respondió.
 
@@ -208,19 +208,19 @@ Nadie en el perímetro respondió.
 
 Décimo intercambio.
 
-Park cedió espacio desde el principio. Comprado con precisión, no retirada, el tipo de terreno que se cede para poder leer. Yusuf lo siguió y no le dejó usarlo. Los intercambios se acortaron: menos geometría, más peso, cada golpe llegando antes de que el anterior hubiera terminado de resolverse.
+Park cedió espacio desde el principio. Comprado con precisión, no retirada, el tipo de terreno que se cede para poder leer. Yusuf lo siguió y no le dejó usarlo. Los intercambios se acortaron, menos geometría, más peso, cada golpe llegando antes de que el anterior hubiera terminado de resolverse.
 
 Tres golpes conectaron de lleno. La cadera de Park. El hombro. Una vez, limpio, el pecho.
 
 Oliver leía la distribución de Park entre impacto e impacto. Uniforme. Controlada. Lo que llevaba semanas aprendiendo a reconocer como el Odem de alguien que sabe exactamente dónde está cada cosa dentro de sí mismo. Pero solo eso. La concentración que sería el Domain activo, el cambio de gradiente que distinguía la técnica del Dominio, no estaba. Park estaba encajando golpes de un Domain sin activar el suyo.
 
-—Está aguantando sin usarlo —dijo Sabine. No era una pregunta.
+-Está aguantando sin usarlo -dijo Sabine. No era una pregunta.
 
-—Sí —dijo Oliver.
+-Sí -dijo Oliver.
 
-— ¿Por qué?
+-¿Por qué?
 
-Oliver no respondió. Lo que veía era eso: algo presente en la firma de Park que todavía no tenía salida. Yusuf lanzó una secuencia de cinco al final del intercambio. Los tres últimos llegaron sin respuesta posible.
+Oliver no respondió. Lo que veía era eso, algo presente en la firma de Park que todavía no tenía salida. Yusuf lanzó una secuencia de cinco al final del intercambio. Los tres últimos llegaron sin respuesta posible.
 
 La firma de Park no cambió.
 
@@ -234,7 +234,7 @@ Yusuf atacó y encontró a Park donde lo había dejado, sin desvío, sin espacio
 
 Llegó antes del primer contacto.
 
-No fue gradual. La distribución de Park se modificó en un instante: el Odem dejó de fluir hacia los puntos de contacto como era la técnica, lo que Oliver ya sabía leer, y en su lugar ganó densidad en todo el cuerpo a la vez. Más resistente al desplazamiento. Más presente en el espacio que ocupaba. La firma no se redistribuyó. Se volvió más definitiva. Oliver lo había visto una vez antes, en el séptimo intercambio, pero desde fuera. Ahora sabía distinguirlo.
+No fue gradual. La distribución de Park se modificó en un instante, el Odem dejó de fluir hacia los puntos de contacto como era la técnica, lo que Oliver ya sabía leer, y en su lugar ganó densidad en todo el cuerpo a la vez. Más resistente al desplazamiento. Más presente en el espacio que ocupaba. La firma no se redistribuyó. Se volvió más definitiva. Oliver lo había visto una vez antes, en el séptimo intercambio, pero desde fuera. Ahora sabía distinguirlo.
 
 No era técnica de cuerpo. Era el Domain.
 
@@ -244,7 +244,7 @@ Park no se movió. El Odem de Yusuf, concentrado al máximo en el punto de impac
 
 Park contra-golpeó con el Domain todavía activo.
 
-Oliver vio la firma en el instante del contacto: el Odem de Park, más denso que antes, en el punto exacto de impacto durante el tiempo de un latido, y luego de vuelta a la distribución normal. Yusuf lo recibió en el hombro con su propio Domain al máximo. El sonido fue diferente de todos los anteriores.
+Oliver vio la firma en el instante del contacto, el Odem de Park, más denso que antes, en el punto exacto de impacto durante el tiempo de un latido, y luego de vuelta a la distribución normal. Yusuf lo recibió en el hombro con su propio Domain al máximo. El sonido fue diferente de todos los anteriores.
 
 Yusuf dio un paso atrás.
 
@@ -262,7 +262,7 @@ Asintió una vez.
 
 Yusuf bajó la vista. Miró a Park.
 
-—Suficiente —dijo. El mismo tono de siempre.
+-Suficiente -dijo. El mismo tono de siempre.
 
 ---
 
@@ -270,9 +270,9 @@ El grupo se dispersó hacia el interior. Oliver se quedó en el patio un momento
 
 Nadia pasó junto a él saliendo.
 
-—Condición cuatro —dijo, sin detenerse—. Cuando quieras.
+-Condición cuatro -dijo, sin detenerse-. Cuando quieras.
 
-Oliver miró su espalda. Era la primera vez que uno de ellos lo decía así, sin sesión programada, sin Maren de testigo. Solo: *cuando quieras*.
+Oliver miró su espalda. Era la primera vez que uno de ellos lo decía así, sin sesión programada, sin Maren de testigo. Solo, *cuando quieras*.
 
 Siguió hacia el interior.
 
@@ -304,24 +304,24 @@ Dos segundos sobrantes. La semana que viene tal vez fueran seis.
 
 Yusuf encontró a Park en el corredor cuando este salía del ala este.
 
-Caminaron juntos un tramo sin hablar, que era la forma habitual de Yusuf de iniciar una conversación. Luego, sin mirarlo:
+Caminaron juntos un tramo sin hablar, que era la forma habitual de Yusuf de iniciar una conversación. Luego, sin mirarlo.
 
-— Perdí yo.
+-Perdí yo.
 
 Park no respondió de inmediato.
 
-— El marcador era empate.
+-El marcador era empate.
 
-—El marcador no sabe lo que sentí en el último. —Yusuf habló sin dramatismo, como quien reporta un dato—. Si el combate hubiera continuado después de eso, no habría ganado.
+-El marcador no sabe lo que sentí en el último. -Yusuf habló sin dramatismo, como quien reporta un dato-. Si el combate hubiera continuado después de eso, no habría ganado.
 
 Park consideró eso.
 
-— ¿Lo mencionas a Voss?
+-¿Lo mencionas a Voss?
 
-—No. —Yusuf hizo una pausa—. ¿Debería?
+-No. -Yusuf hizo una pausa-. ¿Debería?
 
 Fue lo primero en todo el combate que produjo algo parecido a una sonrisa en Park.
 
-— No.
+-No.
 
 Siguieron caminando.

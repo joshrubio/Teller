@@ -1,4 +1,4 @@
-# Chapter 77 — Cold Trail
+# Chapter 77 — Unless Someone Deleted It Manually
 
 ---
 
@@ -10,7 +10,7 @@ He hadn't activated his Domain once in four days.
 
 It wasn't a rule anyone had imposed on him. It was his own, older than AMAT, older than the Valais Center, Density reinforced hands, forearms, ribs, made the body more resistant to localized impact, and it was absolutely useless for what he was doing now. Tracking wasn't a matter of taking a hit. It was a matter of seeing what other people didn't bother to see, and for that the Domain neither helped nor hindered. It was simply irrelevant. Using it here would have been like wearing a bulletproof vest to a chess match, not a mistake, exactly, but a way of not understanding the problem.
 
-The problem, four days out of the Valais Center, remained the same: Kaspar left no trail because Kaspar knew exactly what counted as a trail.
+The problem, four days out of the Valais Center, remained the same. Kaspar left no trail because Kaspar knew exactly what counted as a trail.
 
 Yusuf had started with the obvious and ruled it out in a day. Cameras around the Center, nothing, not a single frame in forty-eight hours of footage that could correspond to a man one meter eighty-four crossing on foot or by vehicle. Car rental records within a hundred-kilometer radius, a dozen names that led nowhere, none with the right profile. Kaspar had spent forty years avoiding exactly this kind of search. He wasn't going to get caught by a traffic camera in his first week back on the surface.
 
@@ -20,7 +20,7 @@ Kaspar's Appearance Domain changed age, hair, skin tone, the surface structure o
 
 The problem was that almost nobody looked closely enough.
 
-Yusuf had spent three days showing a description with no photograph, he couldn't show a picture of something that changed faces, to hospitality staff, ticket clerks, a couple of taxi drivers who worked the night routes toward the border. Most remembered nothing, and the ones who remembered something usually remembered it wrong: a waiter in Sion had sworn for ten minutes that a man matching the description had paid in cash two nights running, until Yusuf checked the dates and found the waiter had been confusing his days since a shift change. A hotel receptionist in Martigny remembered light eyes, but the height didn't fit, fifteen centimeters off, too much for it to be the same man under any version of Appearance Kaspar could sustain without changing his own body mass, something Voss's file swore he couldn't do.
+Yusuf had spent three days showing a description with no photograph, he couldn't show a picture of something that changed faces, to hospitality staff, ticket clerks, a couple of taxi drivers who worked the night routes toward the border. Most remembered nothing, and the ones who remembered something usually remembered it wrong, a waiter in Sion had sworn for ten minutes that a man matching the description had paid in cash two nights running, until Yusuf checked the dates and found the waiter had been confusing his days since a shift change. A hotel receptionist in Martigny remembered light eyes, but the height didn't fit, fifteen centimeters off, too much for it to be the same man under any version of Appearance Kaspar could sustain without changing his own body mass, something Voss's file swore he couldn't do.
 
 Two people remembered something that didn't quite fit. And this morning, a left-luggage attendant at the station, an older man, with the kind of memory trained by decades of looking at faces that only pass through once, had told him something Yusuf had spent three hours turning over.
 
@@ -30,7 +30,7 @@ Yusuf had asked about the color.
 
 *Light. Almost gray. Like cold water.*
 
-The date matched: the same day Kaspar had left the range of Oliver's Registry, minute sixteen, seventeen. The left-luggage office was forty minutes by car from the point where the signal had been lost. It fit. It fit too well for four days of work that had produced nothing but dead ends.
+The date matched, the same day Kaspar had left the range of Oliver's Registry, minute sixteen, seventeen. The left-luggage office was forty minutes by car from the point where the signal had been lost. It fit. It fit too well for four days of work that had produced nothing but dead ends.
 
 Yusuf stirred the cold coffee without drinking it, looking at the platform without looking at it, and let the part of him that had spent thirty years doing this work process what that meant.
 
@@ -60,7 +60,7 @@ When the file list appeared, Yusuf read it before the guard finished turning the
 
 There was a gap.
 
-Not a corrupted file, not an indexing error, the kind of thing Yusuf had seen hundreds of times in poorly maintained surveillance systems. This was different: the files before and after the gap had consecutive names, continuous timestamps, no jump in the numbering that suggested a technical fault. Fourteen minutes were simply missing, exactly the fourteen minutes that included the time the left-luggage attendant remembered talking with a tall man with light eyes.
+Not a corrupted file, not an indexing error, the kind of thing Yusuf had seen hundreds of times in poorly maintained surveillance systems. This was different, the files before and after the gap had consecutive names, continuous timestamps, no jump in the numbering that suggested a technical fault. Fourteen minutes were simply missing, exactly the fourteen minutes that included the time the left-luggage attendant remembered talking with a tall man with light eyes.
 
 "Is this normal?" Yusuf said, pointing at the gap without touching the screen.
 
@@ -84,11 +84,11 @@ This wasn't a trail he'd found. It was a trail someone had left, with enough car
 
 The guard did. Yusuf memorized it without writing it down anywhere, thanked him with the economy of someone who doesn't want to be remembered in detail, and walked out of the office toward the platform, where the regional train had already left and the next one wouldn't arrive for another half hour.
 
-He stood by the empty track, in no hurry to move, weighing something he had no way to say to anyone yet because he had no way to prove it: that at some point in the last four days, he'd stopped tracking Kaspar on his own and started following a path that Kaspar, or someone working for him, or with him, or around him in a way Yusuf still didn't understand, had decided he should find.
+He stood by the empty track, in no hurry to move, weighing something he had no way to say to anyone yet because he had no way to prove it, that at some point in the last four days, he'd stopped tracking Kaspar on his own and started following a path that Kaspar, or someone working for him, or with him, or around him in a way Yusuf still didn't understand, had decided he should find.
 
-The address on file in the station's HR records was twenty minutes on foot, in a 1970s apartment block near the lake, graceless concrete facade, rusted metal mailboxes at the entrance. Yusuf checked the name on the third-floor box, still there, the label unremoved, which was, in itself, a data point: someone who really leaves, with no intention of coming back, usually takes care of things like that before they go. Someone who leaves in a hurry doesn't.
+The address on file in the station's HR records was twenty minutes on foot, in a 1970s apartment block near the lake, graceless concrete facade, rusted metal mailboxes at the entrance. Yusuf checked the name on the third-floor box, still there, the label unremoved, which was, in itself, a data point, someone who really leaves, with no intention of coming back, usually takes care of things like that before they go. Someone who leaves in a hurry doesn't.
 
-He went up without buzzing the intercom. The lock on the street door was old, the kind that gave way to the right patience more than to force, and Yusuf had both. The apartment was on the third floor, door at the end of the hall, a thin layer of uncollected mail piled on the mat, mostly advertising, but also two envelopes with official letterheads Yusuf recognized by the format before reading the sender: bank notices, the kind sent when someone stops paying something without telling anyone.
+He went up without buzzing the intercom. The lock on the street door was old, the kind that gave way to the right patience more than to force, and Yusuf had both. The apartment was on the third floor, door at the end of the hall, a thin layer of uncollected mail piled on the mat, mostly advertising, but also two envelopes with official letterheads Yusuf recognized by the format before reading the sender, bank notices, the kind sent when someone stops paying something without telling anyone.
 
 He knocked anyway, not expecting an answer. None came.
 
@@ -96,7 +96,7 @@ The apartment door lock was better than the street door's, but not good enough t
 
 The apartment was empty in a way that wasn't the emptiness of someone moving out calmly. The furniture was still in place, a sofa, a table, bookshelves still loaded with books, but the drawers were open, some tipped over, as if someone had searched for something specific without worrying about leaving a trace of the search. In the kitchen, a plate with food scraps already dried had been sitting there, Yusuf calculated, at least five days. The freezer was still running. The refrigerator wasn't, someone had unplugged it, maybe so it wouldn't smell, maybe for no reason Yusuf could reconstruct yet.
 
-In the bedroom, on the unmade bed, he found the one thing that seemed to have been left on purpose rather than simply abandoned: a photograph, face down, unframed. He turned it over.
+In the bedroom, on the unmade bed, he found the one thing that seemed to have been left on purpose rather than simply abandoned, a photograph, face down, unframed. He turned it over.
 
 It wasn't the tenant. It was an older man, white hair, light eyes that not even a badly printed ID photo could fully disguise, a file image, the kind AMAT generated automatically for active cases, with a code printed in the bottom corner that Yusuf didn't need to decode to recognize the format.
 

@@ -1,10 +1,10 @@
-# Chapter 24 — Reserve
+# Chapter 24 — What the Hell Is That?
 
 Park was eight meters from the entities when the reader finished processing the signature and gave it a name.
 
-**Dokkaebi.** AMAT-KR classification, category spirit of place or object, not of person. The difference from a gwisin wasn't one of degree, it was one of origin: a gwisin carried the shape of someone who had existed. A dokkaebi carried no prior shape. It was what was left when a place's Odem accumulated with no human mold to copy, and the substrate ended up building a body out of whatever was at hand, proportions that came from no anatomy, only from the amount of available Odem and the most efficient way to contain it. That was why the three from the clearing had no face, no clothes, no features a form could describe as "person." They were the island, not a memory of the island.
+**Dokkaebi.** AMAT-KR classification, category spirit of place or object, not of person. The difference from a gwisin wasn't one of degree, it was one of origin, a gwisin carried the shape of someone who had existed. A dokkaebi carried no prior shape. It was what was left when a place's Odem accumulated with no human mold to copy, and the substrate ended up building a body out of whatever was at hand, proportions that came from no anatomy, only from the amount of available Odem and the most efficient way to contain it. That was why the three from the clearing had no face, no clothes, no features a form could describe as "person." They were the island, not a memory of the island.
 
-Park had read the reference file at the base, two pages, no photographs, most of the cataloged cases on the west coast. The common note in every file: burn on contact, resistance higher than standard containment, erratic behavior that matched neither prey instinct nor predator instinct. Nobody had classified the pattern because there wasn't a consistent pattern to classify.
+Park had read the reference file at the base, two pages, no photographs, most of the cataloged cases on the west coast. The common note in every file, burn on contact, resistance higher than standard containment, erratic behavior that matched neither prey instinct nor predator instinct. Nobody had classified the pattern because there wasn't a consistent pattern to classify.
 
 What he had in front of him now, eight meters off, wasn't one of the three from the clearing.
 
@@ -20,7 +20,7 @@ The terrain dropped at a steady angle. The trees changed proportions every fifty
 
 Nobody turned on a light. Nobody suggested it. The progressive darkness felt like part of an unwritten protocol of the island, something nobody had put down on paper but everyone understood without being told.
 
-The Odem in the substrate was different from the clearing's: not active, not moving, but accumulated, like decades of sediment. Park felt it in the soles of his feet with every step, a different density, older, that made each step cost slightly more than on normal ground. Not resistance. Weight. The reader wasn't jumping now, it climbed steadily, linearly, no visible ceiling yet.
+The Odem in the substrate was different from the clearing's, not active, not moving, but accumulated, like decades of sediment. Park felt it in the soles of his feet with every step, a different density, older, that made each step cost slightly more than on normal ground. Not resistance. Weight. The reader wasn't jumping now, it climbed steadily, linearly, no visible ceiling yet.
 
 "How much further?" The youngest agent's voice, almost a whisper, the kind of question that isn't looking for an answer so much as company in the silence.
 
@@ -30,13 +30,13 @@ One of the agents said something else, so low Park didn't catch all of it, somet
 
 The trail opened into a natural depression.
 
-It was a bowl about thirty meters across, the trees forming a ring at the edge. Around the bowl's perimeter: rusted metal driven into the ground at irregular intervals, some upright, most tilted, two or three torn out by the root with the metal bent outward as if something had pushed them from inside out. The 1954 anchors. Seventy years in the ground. Park counted the ones still standing: seven of the twelve visible.
+It was a bowl about thirty meters across, the trees forming a ring at the edge. Around the bowl's perimeter, rusted metal driven into the ground at irregular intervals, some upright, most tilted, two or three torn out by the root with the metal bent outward as if something had pushed them from inside out. The 1954 anchors. Seventy years in the ground. Park counted the ones still standing, seven of the twelve visible.
 
 At the center of the bowl, working around the remaining anchors like a river around stones, was something the reader didn't know how to number.
 
-Park looked at the screen: the Level indicator flickered between readings for three seconds and went blank. The screen wasn't throwing an error, it simply couldn't find a category.
+Park looked at the screen, the Level indicator flickered between readings for three seconds and went blank. The screen wasn't throwing an error, it simply couldn't find a category.
 
-Nobody spoke. Not even the agent who'd wanted to talk for the last ten minutes. Park felt the group's silence behind him as physical pressure, the same question from the reader repeated in each of them without anyone saying it out loud: what is that.
+Nobody spoke. Not even the agent who'd wanted to talk for the last ten minutes. Park felt the group's silence behind him as physical pressure, the same question from the reader repeated in each of them without anyone saying it out loud, what is that.
 
 Then they saw it. First as movement on the opposite side of the bowl, a shift of shadow that could have been the wind, if there had been wind. Then as a silhouette that didn't fit any of the surrounding trees. And then, with no recognizable transition between silhouette and shape, it appeared.
 
@@ -48,7 +48,7 @@ The dokkaebi from the trail that had followed Park and the team stopped at the e
 
 The containment agent to Park's left pulled out the unit and stepped forward two paces to the edge of the bowl.
 
-"I'm going to try—"
+"I'm going to try..."
 
 The Elder was already coming.
 
@@ -66,7 +66,7 @@ Park had no time to process the count, the east edge of the bowl was already ope
 
 "What the hell is that?" The third agent, voice cracked, weapon already in hand but not aimed at anything fixed.
 
-Park's reader buzzed: Level 2, Level 4, Level 1, the screen unable to settle on a number as the chimera crossed the bowl toward them without the slow approach of a normal gwisin, direct, fast, the faces shifting position with every step.
+Park's reader buzzed, Level 2, Level 4, Level 1, the screen unable to settle on a number as the chimera crossed the bowl toward them without the slow approach of a normal gwisin, direct, fast, the faces shifting position with every step.
 
 "Move!" Park was already running toward the third agent when the Elder, still at the point where it had left the second one, turned toward them too.
 

@@ -15,6 +15,8 @@ Path pattern: `projects/[project]/[module]/[node-id].md`
 | `routes.md` | Full path map (this file). |
 | `bundles/` | Task bundles |
 | `_templates/` | Node templates for new entries |
+| `shoutouts/` | Automatización de shoutouts en LitRPG Toolkit (skill, tracker, authors, swaps.csv, check-date.py) |
+| `patreon/` | Script para crear posts de Patreon con accesos y fechas (lo ejecuta el usuario); ver `patreon/README.md` |
 | `_ideas/` | Standalone spinoff pitches, not active projects — see `_ideas/README.md` |
 
 ## ledger-of-domains
@@ -45,4 +47,5 @@ Path pattern: `projects/[project]/[module]/[node-id].md`
 | `bundles/write/introspection.md` | Write introspective / internal scenes | User-invoked or agent-inferred |
 | `.claude/commands/session-close.md` | End-of-session protocol — update state, chapters index, offer update-nodes, commit + push | `/session-close` slash command or agent-prompted |
 | `.claude/commands/notes.md` | Writing process journal — create, add entry, edit entry | `/notes` |
+| `.claude/commands/shoutouts.md` | Pedir, agendar y mantener swaps de shoutouts en LitRPG Toolkit; carpeta `shoutouts/` (skill, tracker, fichas de autores, swaps.csv, check-date.py) | `/shoutouts [n]` |
 | `.claude/commands/spinoff-idea.md` | Generate standalone spinoff pitch, connected to a universe's world rules only | `/spinoff-idea [universe]` |

@@ -1,4 +1,4 @@
-# Chapter 116 — Final Round — Part 2
+# Chapter 116 — Keep It Coming!
 
 ---
 
@@ -6,7 +6,7 @@ A harsh, grating sound rolled down from high in the stands, like an entire instr
 
 "DAAAX!" Yegor's scream arrived a second later, from the exact spot where he'd landed after flying backward, wind churning around him under the pressure of his own Odem, too much of it, all at once, for a single body to hold.
 
-Oliver caught it first with the Registry, and only after that with his eyes, an amount of Odem spreading over the entire stands like water covering sand, faster than anything Yegor had shown all night. A roar climbed up behind it: hundreds of pieces of metal bending and giving way at once, folding seats and stretches of railing tearing loose from their anchors around the whole perimeter of the stadium.
+Oliver caught it first with the Registry, and only after that with his eyes, an amount of Odem spreading over the entire stands like water covering sand, faster than anything Yegor had shown all night. A roar climbed up behind it, hundreds of pieces of metal bending and giving way at once, folding seats and stretches of railing tearing loose from their anchors around the whole perimeter of the stadium.
 
 That was when Oliver understood what was about to happen.
 
@@ -16,7 +16,7 @@ There was no time to run. Hundreds of seats, chunks of railing, loose pieces of 
 
 Oliver didn't think.
 
-He triggered Swap against someone from Johanna's group, the one closest to the densest part of the fall, and the two of them traded places without a sound, she, an instant earlier standing dead center in the rain of debris, appeared on the retaining wall where Oliver had been standing a second before. Before the gap the swap left behind had finished closing, Oliver's eyes were already on the next target: one of Yegor's recruits, frozen under a whole row of seats falling straight for him. Oliver pulled him out the same way, the boy reappeared ten meters off, unhurt, with no time to understand what had just saved him.
+He triggered Swap against someone from Johanna's group, the one closest to the densest part of the fall, and the two of them traded places without a sound, she, an instant earlier standing dead center in the rain of debris, appeared on the retaining wall where Oliver had been standing a second before. Before the gap the swap left behind had finished closing, Oliver's eyes were already on the next target, one of Yegor's recruits, frozen under a whole row of seats falling straight for him. Oliver pulled him out the same way, the boy reappeared ten meters off, unhurt, with no time to understand what had just saved him.
 
 A third swap, a fourth, a fifth, Oliver lost track of who he was moving and where, left with only the cold certainty that every Swap cost more time than he had. And then, without meaning to, he did it. Ten, twelve, maybe more, all at once. Bodies traded for debris, sent as far away as he could manage.
 
@@ -58,7 +58,7 @@ Dax absorbed the hit by turning with it, the same economy as always, and answere
 
 "I KNOW!"
 
-Dara came from behind, and not once. Two Doubles and Dara herself closed on Dax from three angles at once, the same trick that had worked in the Sant'Ambrogio parking garage, except Dax wasn't some ordinary candidate blinded by a flash of light. He read all three shapes in the same instant, discarded the two fakes on something none of them ever caught, a detail of posture, of weight, something a Double couldn't quite copy, and went straight for the real Dara. One single instant, the Odem in his feet doing all the work: a strike to the plexus landed before she could read the whole movement, and left her on her knees, gasping for air. One of the copies wrapped around Dax's back in a lock, the other around his legs, trying to bring him down. The real Dara's face strained against it, her consciousness barely holding on.
+Dara came from behind, and not once. Two Doubles and Dara herself closed on Dax from three angles at once, the same trick that had worked in the Sant'Ambrogio parking garage, except Dax wasn't some ordinary candidate blinded by a flash of light. He read all three shapes in the same instant, discarded the two fakes on something none of them ever caught, a detail of posture, of weight, something a Double couldn't quite copy, and went straight for the real Dara. One single instant, the Odem in his feet doing all the work, a strike to the plexus landed before she could read the whole movement, and left her on her knees, gasping for air. One of the copies wrapped around Dax's back in a lock, the other around his legs, trying to bring him down. The real Dara's face strained against it, her consciousness barely holding on.
 
 Pier tried once more what had already worked against Yegor, he weighted the ground under Dax's feet, the mass multiplying all at once. Dax didn't sink.
 
@@ -66,13 +66,13 @@ Oliver was the last to reach real range. Anchor first, Dax's body stopped fighti
 
 Oliver's expression twisted, something like anger crossing his face. He drew back a third strike, but before he could land it, both of Dax's hands had already closed around his clothes.
 
-"Wh—" He didn't get to finish the word before he understood: both copies were unraveling. Dara had lost consciousness. And by then it was already too late.
+"Wh..." He didn't get to finish the word before he understood, both copies were unraveling. Dara had lost consciousness. And by then it was already too late.
 
 Dax's knee caught him in the stomach, driving out every bit of air, and for a second he was back in the fight against him in the pit. The hit landed hard enough that for a second he thought he was going to bring up what little he had in his stomach.
 
 He staggered for a second, clumsy steps backward, Dax watching him from above with something like amusement.
 
-"Give me more, yes! Keep it coming!" Dax said, almost giddy. It was the first time Oliver had seen him like this. And right then, he noticed something he hadn't caught before: Dax's eyes were full of an almost bloody glow, the canines in his mouth slightly longer than before.
+"Give me more, yes! Keep it coming!" Dax said, almost giddy. It was the first time Oliver had seen him like this. And right then, he noticed something he hadn't caught before. Dax's eyes were full of an almost bloody glow, the canines in his mouth slightly longer than before.
 
 And in that moment he felt his own body weigh ten times as much, driving him toward the ground. It was Pier.
 
@@ -110,7 +110,7 @@ The two of them stood facing each other for a moment, Riku's face bruised, Olive
 
 ---
 
-Yegor limped back on his own, his face tight with pain. Lukas arrived from the other end of the field almost at the same moment, breathing hard, the only one of his own group still standing, and from the way the two of them looked at each other for a second before moving, neither needed to say it out loud. Two sides that had spent the whole week without exchanging a word now landed on the same cold math at the same time: alone, neither of them was getting anywhere. Together, there was still something left to take from tonight.
+Yegor limped back on his own, his face tight with pain. Lukas arrived from the other end of the field almost at the same moment, breathing hard, the only one of his own group still standing, and from the way the two of them looked at each other for a second before moving, neither needed to say it out loud. Two sides that had spent the whole week without exchanging a word now landed on the same cold math at the same time, alone, neither of them was getting anywhere. Together, there was still something left to take from tonight.
 
 They went straight for what was left of Valais, not for Dax.
 
@@ -142,7 +142,7 @@ Lukas was already turning that way before the shout had fully left Yegor's mouth
 
 ---
 
-Nadia saw both of them coming at once and didn't freeze. She blocked Yegor's first hit with her good forearm, the impact traveling up the bone whole, and spun to open distance before Lukas could close the other flank, but Lukas, down to one arm, only needed the one that still worked: he caught her by the shoulder, stopping her dead, just long enough for Yegor's fist to land with nothing left to stop it.
+Nadia saw both of them coming at once and didn't freeze. She blocked Yegor's first hit with her good forearm, the impact traveling up the bone whole, and spun to open distance before Lukas could close the other flank, but Lukas, down to one arm, only needed the one that still worked, he caught her by the shoulder, stopping her dead, just long enough for Yegor's fist to land with nothing left to stop it.
 
 Nadia's good arm, the only whole one she had left, gave with the same sound Lukas's had a moment before, and she went down unable to raise either one. Both legs buckled with the pain.
 
@@ -162,12 +162,12 @@ Yegor didn't stay put. He read the pattern, two hits in a row, always right afte
 
 It didn't do him much good. Oliver was already running at him, and halfway there he vanished again, Swap, his position for Yegor's once more, and reappeared already turned, his fist charged before the swap had even finished closing. Yegor took the hit full on, no time to read it this time, and the impact left him open just long enough for Riku to arrive from behind, his whole push off the ground released in one strike to the chest that lifted him off the ground.
 
-Yegor dropped to his knees — but not all the way down.
+Yegor dropped to his knees, but not all the way down.
 
 And when Oliver triggered Swap once more to put Riku right on top of him and finish it up close, Yegor was already waiting for it. He'd read the pattern backward, not where Oliver would appear, but when the follow-up strike would land. His fist caught him mid-swap, in the exact instant Riku's body finished materializing and hadn't yet found its balance, a sharp blow, straight to the temple, and this time Riku actually went down, none of the flickers of trying to get back up that he'd shown every other time that night.
 
 Oliver saw Riku fall and didn't stop to process it. He triggered Swap, his position for Yegor's once more, the man, still on his knees, didn't even have time to raise his good arm. The final strike closed his eyes before his body finished tipping sideways onto the grass, a punch to the jaw that shook his whole frame, already unconscious, against the ground.
 
-Oliver stood there alone, his lungs burning, and looked around: Asha, Nadia, Dara, Pier, Riku, Lukas, Yegor, all of them down, in varying degrees of consciousness, none of them able to get up in time for anything anymore.
+Oliver stood there alone, his lungs burning, and looked around, Asha, Nadia, Dara, Pier, Riku, Lukas, Yegor, all of them down, in varying degrees of consciousness, none of them able to get up in time for anything anymore.
 
 He was alone.

@@ -1,6 +1,6 @@
-Capítulo 167 — Terreno
+Capítulo 167 — Han venido a estar delante
 
-*18 de julio, 03:52 — barco de mando, doce millas al sur de la Isla del Coco*
+*18 de julio, 03:52, barco de mando, doce millas al sur de la Isla del Coco*
 
 La radio del puente repetía las mismas cuatro frases con voces distintas.
 
@@ -10,33 +10,33 @@ Ji-ho las oía desde la cubierta de popa, de pie, con el uniforme abrochado hast
 
 Taeho estaba a dos pasos, con la carpeta cerrada contra el pecho. Llevaba la camisa sin una arruga, a esa hora y con ese viento, y Ji-ho se preguntó cómo lo conseguía y no se lo preguntó.
 
-—Segunda oleada en tierra —dijo Taeho—. ER-3 tomó el flanco oeste a las tres y cuarenta y uno, sin contacto. ER-4 sella la costa este. Voronin dice que la Uno cruza la cresta en veinte minutos.
+-Segunda oleada en tierra -dijo Taeho-. ER-3 tomó el flanco oeste a las tres y cuarenta y uno, sin contacto. ER-4 sella la costa este. Voronin dice que la Uno cruza la cresta en veinte minutos.
 
-—Van bien.
+-Van bien.
 
-—Van bien.
+-Van bien.
 
-—Park y Kiki cubren los costados —añadió Taeho—. Voronin dice que ya trabajan juntos.
+-Park y Kiki cubren los costados -añadió Taeho-. Voronin dice que ya trabajan juntos.
 
-—Ya era hora.
+-Ya era hora.
 
-—Tú no lo has dicho nunca.
+-Tú no lo has dicho nunca.
 
-—Lo he dicho ahora.
+-Lo he dicho ahora.
 
 Taeho esperó. Había esperado otra cosa, y Ji-ho lo vio en la mandíbula. Esperaba que su hermano dijera que era buena señal, o que no lo era. Ji-ho miró el mar.
 
 Pesó el aire. Dieciocho, limpio, el mismo de las dos y cuarenta y uno. Y debajo, como una nota que se oye mejor cuando se deja de buscarla, otro número que todavía no era ninguno. A las cinco pesaría otra cosa. No sabía cómo lo sabía. Lo sabía como se sabe la letra de una canción de la que no se recuerda haber aprendido ni una estrofa.
 
-—Taeho.
+-Taeho.
 
-—Dime.
+-Dime.
 
-—A las cinco, dime la hora.
+-A las cinco, dime la hora.
 
-—¿Para qué?
+-¿Para qué?
 
-—Por si se me olvida.
+-Por si se me olvida.
 
 Taeho lo miró durante más tiempo del que cabía en esa respuesta. Después asintió una vez, como asentía su hijo, y no preguntó nada más.
 
@@ -46,37 +46,37 @@ Eran las tres y cincuenta y cuatro.
 
 ---
 
-*18 de julio, 03:58 — Panamá Pacífico, sala de operaciones*
+*18 de julio, 03:58, Panamá Pacífico, sala de operaciones*
 
 La pantalla de pared llevaba tres días atornillada a los ladrillos y ya tenía un mapa con tres colores. Azul para lo tomado. Gris para lo dudoso. Rojo para lo que nadie había visto. A las cuatro menos dos el rojo ocupaba un tercio de la isla, y llevaba dos horas encogiéndose sin prisa y sin pausa.
 
 Cartwright seguía de pie. Se había frotado los ojos tantas veces que tenía el borde de los párpados en carne viva. A su lado, Okonjo mantenía las manos juntas por delante, por fin quietas, como en la reunión del quince.
 
-—Una baja en tres horas —dijo Cartwright—. Ninguna en la Uno.
+-Una baja en tres horas -dijo Cartwright-. Ninguna en la Uno.
 
-—¿Cómo se llamaba?
+-¿Cómo se llamaba?
 
 Cartwright tardó un segundo en entender la pregunta.
 
-—Teague. Wardog de ER-2. Un farol.
+-Teague. Wardog de ER-2. Un farol.
 
-—Anótelo con los demás.
+-Anótelo con los demás.
 
-—No hay otros todavía.
+-No hay otros todavía.
 
-—Los habrá. —Okonjo no levantó la voz—. Anótelo primero.
+-Los habrá. -Okonjo no levantó la voz-. Anótelo primero.
 
 Cartwright destapó un rotulador y escribió el nombre en el margen del mapa, en letra pequeña, junto a la hora. Detrás de ellos, Arismendi sostenía el teléfono por satélite contra la oreja y repetía un número a alguien en San José. Veintisiete horas de las setenta y dos. Lo repetía sin acento, como quien lo hace para sí.
 
-—Los civiles —dijo Okonjo.
+-Los civiles -dijo Okonjo.
 
-—Tres mil cien, en las pasarelas altas. —Marchand, desde la mesa, había dejado las gafas sobre un mapa—. Ninguno ha corrido hacia nosotros. Ninguno ha corrido en contra.
+-Tres mil cien, en las pasarelas altas. -Marchand, desde la mesa, había dejado las gafas sobre un mapa-. Ninguno ha corrido hacia nosotros. Ninguno ha corrido en contra.
 
-—¿Fuego sobre ellos?
+-¿Fuego sobre ellos?
 
-—Ninguno.
+-Ninguno.
 
-—Que siga así.
+-Que siga así.
 
 Okonjo miró el mapa un rato más. El rojo se encogió un dedo.
 
@@ -84,7 +84,7 @@ Nadie dijo que fuera buena señal. Nadie dijo lo contrario. Cartwright dejó el 
 
 ---
 
-*18 de julio, 04:01 — mar abierto, a quince millas al sur*
+*18 de julio, 04:01, mar abierto, a quince millas al sur*
 
 ER-7 era la reserva. Veinte personas sin sector asignado, en la bodega cerrada de un carguero con la radio apagada y la expresión de quien espera una llamada.
 
@@ -94,7 +94,7 @@ A las cuatro y uno la radio seguía apagada.
 
 ---
 
-*18 de julio, 04:04 — cresta sur de la cuenca*
+*18 de julio, 04:04, cresta sur de la cuenca*
 
 ER-2 llegó al borde sin haber gastado un cargador desde las tres y cuarto.
 
@@ -116,37 +116,37 @@ El farol siguió su camino hacia la grieta, sin prisa, y los filamentos le rozar
 
 Hollis, a su lado, no dijo nada. Le puso la mano del brazo largo en el hombro un momento, y la retiró.
 
-—Uno-Uno, ER-2 —dijo Briggs, por la radio, bajo—. Veo la grieta. Hay un anillo alrededor.
+-Uno-Uno, ER-2 -dijo Briggs, por la radio, bajo-. Veo la grieta. Hay un anillo alrededor.
 
-—Descríbalo.
+-Descríbalo.
 
-—Tres filas, de cara hacia fuera. Tractores delante, segadores detrás. —Briggs los contó dos veces y se dio por vencido en doscientos—. Están quietos. No sé qué pasa si se les pisa la ladera.
+-Tres filas, de cara hacia fuera. Tractores delante, segadores detrás. -Briggs los contó dos veces y se dio por vencido en doscientos-. Están quietos. No sé qué pasa si se les pisa la ladera.
 
-—Nadie pisa nada todavía.
+-Nadie pisa nada todavía.
 
-—Entendido.
+-Entendido.
 
 Hollis, con la vista puesta en el anillo, dijo en voz baja lo que pensaban los doce.
 
-—No han venido a atacarnos. Han venido a estar delante.
+-No han venido a atacarnos. Han venido a estar delante.
 
-—Hollis.
+-Hollis.
 
-—Señor.
+-Señor.
 
-—Lo del brazo. En el briefing me dijeron "tratamiento". No me dijeron de dónde sale.
+-Lo del brazo. En el briefing me dijeron "tratamiento". No me dijeron de dónde sale.
 
-—A mí tampoco, señor.
+-A mí tampoco, señor.
 
-—¿Le importa?
+-¿Le importa?
 
-—Esta noche, no. —Hollis flexionó los dedos del brazo largo, uno a uno—. Mañana igual sí.
+-Esta noche, no. -Hollis flexionó los dedos del brazo largo, uno a uno-. Mañana igual sí.
 
 Briggs asintió y volvió a mirar la grieta. Nadie contradijo a Hollis.
 
 ---
 
-*18 de julio, 04:06 — Bahía Wafer, puesto de guardaparques*
+*18 de julio, 04:06, Bahía Wafer, puesto de guardaparques*
 
 Rodrigo Valverde llevaba tres horas sentado a oscuras y no había visto nada.
 
@@ -156,21 +156,21 @@ El mensaje de la fundación seguía en su bolsillo, doblado en cuatro. *Se ruega
 
 A las cuatro y seis cogió el teléfono por satélite que nunca había usado y marcó el único número que le habían dado por si algún día pasaba algo.
 
-—Aquí Valverde, de Wafer. Hay gente en mi isla.
+-Aquí Valverde, de Wafer. Hay gente en mi isla.
 
-—Lo sé, Rodrigo. —La voz de la ministra era la de las seis de la mañana en un despacho con buganvillas—. Quédese donde está. Es una orden.
+-Lo sé, Rodrigo. -La voz de la ministra era la de las seis de la mañana en un despacho con buganvillas-. Quédese donde está. Es una orden.
 
-—¿Cuánta gente?
+-¿Cuánta gente?
 
-—Mucha.
+-Mucha.
 
-—¿Vendrán a mi puesto?
+-¿Vendrán a mi puesto?
 
-—No.
+-No.
 
-—¿Por qué lo sabe?
+-¿Por qué lo sabe?
 
-—Porque se lo he preguntado a quien tenía que saberlo.
+-Porque se lo he preguntado a quien tenía que saberlo.
 
 Valverde colgó. Se quedó con el teléfono en la mano, y después lo dejó en el suelo del porche, boca abajo, como se deja algo que ya ha servido.
 
@@ -178,7 +178,7 @@ No volvió a encender el generador.
 
 ---
 
-*18 de julio, 04:09 — costa este, tres kilómetros al sur del acantilado*
+*18 de julio, 04:09, costa este, tres kilómetros al sur del acantilado*
 
 ER-4 selló la costa a las cuatro, con cuatro lanchas y dieciséis personas.
 
@@ -188,13 +188,13 @@ Desde la lancha de cabeza, el acantilado se veía blanco y vertical contra un ci
 
 La capitana lo advirtió sin saber que lo advertía. Después miró la playa de la bahía y entendió qué le faltaba. En la playa del sur, según el informe de ER-2, las huellas de los tractores cubrían la arena de un lado a otro. Aquí la arena estaba lisa. No había una pisada.
 
-—Capitana —dijo el radio.
+-Capitana -dijo el radio.
 
-—Dime.
+-Dime.
 
-—¿Les confirmo que no hay contacto?
+-¿Les confirmo que no hay contacto?
 
-—Confírmales que no hay nada.
+-Confírmales que no hay nada.
 
 Lo dijo con cuidado. No era lo mismo.
 
@@ -202,7 +202,7 @@ Dio orden de no encender luces. Cuatro lanchas se quedaron a oscuras con el moto
 
 ---
 
-*18 de julio, 04:10 — flanco oeste de la cuenca*
+*18 de julio, 04:10, flanco oeste de la cuenca*
 
 ER-3 no combatió.
 
@@ -218,7 +218,7 @@ Envió el parte a las cuatro y diez. Llevaba una palabra más de las necesarias.
 
 ---
 
-*18 de julio, 04:12 — Hesperia, tercer nivel, pasarela norte*
+*18 de julio, 04:12, Hesperia, tercer nivel, pasarela norte*
 
 Marisela había subido a la niña del conejo a un rellano con una manta, y su madre seguía agarrada al pasamanos, y desde allí miraban la cresta.
 
@@ -230,27 +230,27 @@ La niña apretaba el conejo de trapo contra la cara. Abajo, bajo la grieta, el z
 
 ---
 
-*18 de julio, 04:15 — paso de la cresta, lado norte*
+*18 de julio, 04:15, paso de la cresta, lado norte*
 
 La Uno cruzó el paso entre los Wardogs de ER-2 y se detuvo en el borde.
 
 Voronin extendió la mano plana y los once, uno a uno, se quedaron quietos. Hesperia estaba delante, abajo, con sus seiscientas cuarenta lámparas, y la gente de las pasarelas los miraba subir. Harlan masticaba despacio. Solheim, con los ojos abiertos por una vez, contó con la lengua entre los dientes lo que tenía delante y dijo una cifra que hizo que Haddad cerrara las manos.
 
-—Doscientos treinta. Quizá más.
+-Doscientos treinta. Quizá más.
 
-—Y después de ellos, una escalera —dijo Voronin.
+-Y después de ellos, una escalera -dijo Voronin.
 
 Park, desde su costado, midió la distancia. Seiscientos metros de ladera inclinada hasta el primer anillo. Si algo se movía, tendría cuarenta segundos para decidir.
 
-—Cuarenta segundos —dijo Kiki, desde el otro lado de la columna, por el Coro.
+-Cuarenta segundos -dijo Kiki, desde el otro lado de la columna, por el Coro.
 
-—Lo he contado.
+-Lo he contado.
 
-—Ya lo sé.
+-Ya lo sé.
 
 Park no añadió nada. Kiki tampoco. Era la segunda vez en una hora que se entendían sin gastar la frase entera.
 
-—Cruzamos cuando ER-3 cierre el flanco oeste —dijo Voronin—. Veinticinco minutos. ER-2 mantiene la cresta. Nadie dispara. Nadie pisa la ladera antes de la orden.
+-Cruzamos cuando ER-3 cierre el flanco oeste -dijo Voronin-. Veinticinco minutos. ER-2 mantiene la cresta. Nadie dispara. Nadie pisa la ladera antes de la orden.
 
 Nadie contestó. En el Coro, el mapa de Voronin tenía ya trazada la línea de descenso, un hilo fino que acababa en el hueco de una silla vacía.
 

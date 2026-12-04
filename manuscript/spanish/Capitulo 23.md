@@ -2,9 +2,9 @@
 
 Lo que había en el claro no era uno.
 
-Park lo vio antes de llegar al borde: ocho formas distribuidas por los veinte metros de espacio abierto, todas con la legibilidad alta del sector. Era Gwisin, el informe los describia como Potestades nivel 3 con capacidades varias. Espiritus vengativos. Alrededor de ellos el Odem creaba un campo que al contacto, provocaba desorientación y parálisis. Park había oído historias de ellas desde pequeño. Avanzó dos pasos y escaneo la zona con sus ojos. Dos agentes en el suelo, uno moviéndose, el otro inmóvil. Los otros tres del equipo de avance sostenían el centro con lo que tenían.
+Park lo vio antes de llegar al borde, ocho formas distribuidas por los veinte metros de espacio abierto, todas con la legibilidad alta del sector. Era Gwisin, el informe los describia como Potestades nivel 3 con capacidades varias. Espiritus vengativos. Alrededor de ellos el Odem creaba un campo que al contacto, provocaba desorientación y parálisis. Park había oído historias de ellas desde pequeño. Avanzó dos pasos y escaneo la zona con sus ojos. Dos agentes en el suelo, uno moviéndose, el otro inmóvil. Los otros tres del equipo de avance sostenían el centro con lo que tenían.
 
-El problema más urgente: el agente de contención en el centro-norte, sin escudo, con dos gwisin cerrando desde el noroeste y el este a la vez. Si llegaban simultáneamente, el agente no podía manejar ambos.
+El problema más urgente, el agente de contención en el centro-norte, sin escudo, con dos gwisin cerrando desde el noroeste y el este a la vez. Si llegaban simultáneamente, el agente no podía manejar ambos.
 
 Park entró y fue al noroeste primero.
 
@@ -12,11 +12,11 @@ El gwisin venía recto, forma de hombre adulto, el odem que desprendía alteraba
 
 Volvió su mirara al claro, aquello había dejado al del este solo. El agente de contención tuvo el ángulo.
 
-El siguiente problema: el agente de cobertura en el borde este cedía terreno. Si cedía tres metros más cortaba la línea. Park fue al este, cuatro pasos, la inercia del primer intercambio todavía en él, los pasos más rápidos de lo que sus piernas solas explicaban. Llegó al flanco del gwisin y en vez de recibir el impacto de frente giró el cuerpo noventa grados en el último paso, dejando que el campo pasara rozando el costado, y desde ahí lanzó un codo ascendente al punto donde la figura tenía más densidad. El gwisin se dobló hacia atrás con el impacto y Park terminó el giro empujando con la palma abierta, lo mandó al centro del claro donde el agente de contención estaba reposicionando. Dos resueltos con el mismo aparato.
+El siguiente problema, el agente de cobertura en el borde este cedía terreno. Si cedía tres metros más cortaba la línea. Park fue al este, cuatro pasos, la inercia del primer intercambio todavía en él, los pasos más rápidos de lo que sus piernas solas explicaban. Llegó al flanco del gwisin y en vez de recibir el impacto de frente giró el cuerpo noventa grados en el último paso, dejando que el campo pasara rozando el costado, y desde ahí lanzó un codo ascendente al punto donde la figura tenía más densidad. El gwisin se dobló hacia atrás con el impacto y Park terminó el giro empujando con la palma abierta, lo mandó al centro del claro donde el agente de contención estaba reposicionando. Dos resueltos con el mismo aparato.
 
 Dos resueltos, seis quedaban del recuento inicial. El perímetro entregó tres más en treinta segundos, nueve activos ahora.
 
-Uno de los nuevos llegó al agente que llevaba un arma modificada antes de que Park pudiera interceptarlo, el gwisin pasó a través del campo del agente y el agente perdió el paso, cayó de rodillas, el arma en el suelo. El mismo gwisin se orientó hacia el agente de contención que estaba a cuatro metros sin cobertura. Un segundo de los nuevos presionaba desde el norte sobre el tercer agente. Park tenía dos opciones: el del norte, o el que iba al agente de contención. El del norte llegaba en tres segundos. El del agente de contención en dos.
+Uno de los nuevos llegó al agente que llevaba un arma modificada antes de que Park pudiera interceptarlo, el gwisin pasó a través del campo del agente y el agente perdió el paso, cayó de rodillas, el arma en el suelo. El mismo gwisin se orientó hacia el agente de contención que estaba a cuatro metros sin cobertura. Un segundo de los nuevos presionaba desde el norte sobre el tercer agente. Park tenía dos opciones, el del norte, o el que iba al agente de contención. El del norte llegaba en tres segundos. El del agente de contención en dos.
 
 Fue al agente de contención.
 
@@ -26,21 +26,21 @@ El gwisin del norte llegó al tercer agente. El agente cedió dos metros antes d
 
 El tercero de los nuevos nunca llegó a rango, se quedó orbitando el borde sur, la misma zona donde algo distinto estaba a punto de aparecer.
 
-Park contó: equipo en el límite. Cinco contactos en los últimos noventa segundos, un agente de rodillas, otro cediendo terreno. El claro aguantaba pero no aguantaría otra ola del mismo tamaño.
+Park contó, equipo en el límite. Cinco contactos en los últimos noventa segundos, un agente de rodillas, otro cediendo terreno. El claro aguantaba pero no aguantaría otra ola del mismo tamaño.
 
 Entonces llegó una ola mayor.
 
-Park tenía cuatro intercambios acumulados cuando los dos nuevos llegaron de frente al centro. Esquivar uno ponía al otro orientado hacia el agente que seguía de rodillas. No esquivó, soltó la inercia hacia adentro, en su propio movimiento, y se lanzó al primero. Los músculos se le tensaron. El suelo cedió bajo el pie de impulso. Cubrió diez metros en un tiempo que no correspondía a sus piernas y entró bajo, con un gancho al cuerpo que absorbió el campo en los nudillos en vez de en el antebrazo, el impacto le sacudió el brazo hasta el hombro, pero el gwisin se dobló sobre el punto de contacto. Park giró el torso y soltó la energía hacia la derecha con un codo cruzado: el gwisin fue al árbol del norte. El segundo llegó medio segundo después desde la izquierda, Park lo recibió con una patada frontal directa al centro de masa, el Clase-R en la pierna activando en el impacto, y lo mandó al suelo. La tierra cedió.
+Park tenía cuatro intercambios acumulados cuando los dos nuevos llegaron de frente al centro. Esquivar uno ponía al otro orientado hacia el agente que seguía de rodillas. No esquivó, soltó la inercia hacia adentro, en su propio movimiento, y se lanzó al primero. Los músculos se le tensaron. El suelo cedió bajo el pie de impulso. Cubrió diez metros en un tiempo que no correspondía a sus piernas y entró bajo, con un gancho al cuerpo que absorbió el campo en los nudillos en vez de en el antebrazo, el impacto le sacudió el brazo hasta el hombro, pero el gwisin se dobló sobre el punto de contacto. Park giró el torso y soltó la energía hacia la derecha con un codo cruzado, el gwisin fue al árbol del norte. El segundo llegó medio segundo después desde la izquierda, Park lo recibió con una patada frontal directa al centro de masa, el Clase-R en la pierna activando en el impacto, y lo mandó al suelo. La tierra cedió.
 
 El claro se sostuvo. Cuatro minutos de presión manejable, el equipo encontró el ritmo.
 
 Entonces el borde sur del claro cambió.
 
-El Odem en esa dirección se condensó antes de que hubiera forma visible. Cuando la forma llegó no era la que Park había visto en toda la noche. No eran siluetas humanas, no eran gwisin. Lo que salió del borde sur tenía demasiado volumen para el espacio que ocupaba: tronco largo, hombros demasiado anchos para las piernas que los sostenían, brazos que terminaban a la altura equivocada. Sin ropa, sin rasgos de cara reconocibles, solo el contorno irregular de algo que la isla había hecho con lo que tenía. Los bordes no eran precisos como los de los gwisin. Eran densos en el centro y se deshacían hacia fuera como humo que no termina de dispersarse. Criaturas que no llegaban a parecerse a nada conocido y que el viento mecía como si fuesen una llama.
+El Odem en esa dirección se condensó antes de que hubiera forma visible. Cuando la forma llegó no era la que Park había visto en toda la noche. No eran siluetas humanas, no eran gwisin. Lo que salió del borde sur tenía demasiado volumen para el espacio que ocupaba, tronco largo, hombros demasiado anchos para las piernas que los sostenían, brazos que terminaban a la altura equivocada. Sin ropa, sin rasgos de cara reconocibles, solo el contorno irregular de algo que la isla había hecho con lo que tenía. Los bordes no eran precisos como los de los gwisin. Eran densos en el centro y se deshacían hacia fuera como humo que no termina de dispersarse. Criaturas que no llegaban a parecerse a nada conocido y que el viento mecía como si fuesen una llama.
 
 Tres. En el borde sur.
 
-El lector de Park vibró. Lo sacó: Nivel 3, pero la firma no coincidía con nada de la noche. Mismo número, patrón completamente distinto.
+El lector de Park vibró. Lo sacó, Nivel 3, pero la firma no coincidía con nada de la noche. Mismo número, patrón completamente distinto.
 
 El agente de contención fue al primero con el aparato. El campo se activó, el aparato leyó, el agente esperó. La lectura no cambió. El protocolo para gwisin buscaba un eje de firma que estas entidades no tenían, el aparato no encontraba el punto de entrada. El agente intentó el eje alternativo. Tampoco. Entonces la entidad se desplazó hacia él y el agente puso el aparato entre los dos como escudo instintivo, y cuando el Odem de la entidad tocó el aparato el agente soltó el equipo con un grito corto y se llevó la mano al pecho. La palma enrojecida, no por calor, por algo que el cuerpo leía como quemadura sin que hubiera fuego. El Clase-R en su antebrazo estaba translúcido al máximo, el borde brillando con un Odem que no era suyo.
 
@@ -86,7 +86,7 @@ Kiki tenía las dos manos en el límite. La concentración que necesitaba para l
 
 Park llegó desde el norte.
 
-Había leído el problema en el movimiento de Kiki, el retraso entre el golpe y la concentración, las manos que no cerraban del todo. No fue directo a golpear: entró bajo, le barrió la pierna de apoyo a la entidad con la espinilla, y cuando la figura perdió el eje vertical le sujetó el antebrazo con la mano izquierda y torció el brazo hacia abajo, usando el propio desequilibrio de la entidad para clavarla contra el suelo. No un impacto, una palanca. La entidad quedó presionada por su propio peso, sin ángulo para recuperar postura mientras Park sostenía la llave.
+Había leído el problema en el movimiento de Kiki, el retraso entre el golpe y la concentración, las manos que no cerraban del todo. No fue directo a golpear, entró bajo, le barrió la pierna de apoyo a la entidad con la espinilla, y cuando la figura perdió el eje vertical le sujetó el antebrazo con la mano izquierda y torció el brazo hacia abajo, usando el propio desequilibrio de la entidad para clavarla contra el suelo. No un impacto, una palanca. La entidad quedó presionada por su propio peso, sin ángulo para recuperar postura mientras Park sostenía la llave.
 
 El antebrazo izquierdo de Park ardió en el punto de contacto.
 
@@ -98,17 +98,17 @@ Kiki y Park se separaron sin mirarse. Park flexionó el antebrazo izquierdo, el 
 
 El Clase-R en ambos brazos de Kiki translúcido al máximo, la estructura muscular y tendinosa visible en el filo del material.
 
-Park cubrió el flanco mientras Kiki trabajaba el sur, interceptó dos gwisin que intentaban tomar el espacio que el equipo había abandonado al moverse. Un gwisin entre los dos hacia el agente de contención: Park leyó la trayectoria, se movió al punto de cruce, esquivó el primer avance con un giro de cadera y respondió con un uppercut que le cerró la trayectoria a la figura, la desvió hacia donde Kiki terminaba de girar. Kiki ya estaba orientada. El puño salió. El gwisin fue al suelo.
+Park cubrió el flanco mientras Kiki trabajaba el sur, interceptó dos gwisin que intentaban tomar el espacio que el equipo había abandonado al moverse. Un gwisin entre los dos hacia el agente de contención. Park leyó la trayectoria, se movió al punto de cruce, esquivó el primer avance con un giro de cadera y respondió con un uppercut que le cerró la trayectoria a la figura, la desvió hacia donde Kiki terminaba de girar. Kiki ya estaba orientada. El puño salió. El gwisin fue al suelo.
 
 No habían hablado. No se habían mirado.
 
 Ji-ho apareció en el borde norte.
 
-Dos segundos de evaluación. Señaló a Kiki y al agente de cobertura: palma abierta hacia el este, dos veces. Consolidar. Señaló al agente de contención: mismo gesto. El equipo entendió, el claro se sostenía, el flanco este seguía recibiendo, todo el equipo debía moverse ahí.
+Dos segundos de evaluación. Señaló a Kiki y al agente de cobertura, palma abierta hacia el este, dos veces. Consolidar. Señaló al agente de contención, mismo gesto. El equipo entendió, el claro se sostenía, el flanco este seguía recibiendo, todo el equipo debía moverse ahí.
 
 Park miró al sur.
 
-Las entidades del borde no estaban disueltas ni contenidas. Estaban retrocediendo. No como algo que cede terreno, como algo que se mueve con dirección. Los bordes irregulares moviéndose hacia la vegetación del sur con una coherencia que no correspondía a entidades en retirada. Park sacó el lector: la densidad más alta no estaba en el claro. Estaba más abajo, en el interior, en la misma dirección hacia donde se movían.
+Las entidades del borde no estaban disueltas ni contenidas. Estaban retrocediendo. No como algo que cede terreno, como algo que se mueve con dirección. Los bordes irregulares moviéndose hacia la vegetación del sur con una coherencia que no correspondía a entidades en retirada. Park sacó el lector, la densidad más alta no estaba en el claro. Estaba más abajo, en el interior, en la misma dirección hacia donde se movían.
 
 Los gwisin huyen cuando los contienen. Estos no huían. Volvían.
 
@@ -132,7 +132,7 @@ Cuando miró atrás el claro no era visible. Los sonidos del combate llegaban am
 
 El sustrato dolía.
 
-No en un sitio, en varios a la vez, arriba, en la dirección del ruido y el peso y el Odem activo que llevaba horas aplastando lo que había ahí. Cada vez que uno de los suyos perdía forma la entidad lo sentía como se siente el frío cuando entra por una grieta: localizado, pequeño, real. No pensó en ello. Lo sintió. Como había sentido cada cierre anterior, cada contención, cada vez que algo venía desde arriba con sus aparatos y sus cuerpos cargados y se llevaba parte de lo que era el sitio.
+No en un sitio, en varios a la vez, arriba, en la dirección del ruido y el peso y el Odem activo que llevaba horas aplastando lo que había ahí. Cada vez que uno de los suyos perdía forma la entidad lo sentía como se siente el frío cuando entra por una grieta, localizado, pequeño, real. No pensó en ello. Lo sintió. Como había sentido cada cierre anterior, cada contención, cada vez que algo venía desde arriba con sus aparatos y sus cuerpos cargados y se llevaba parte de lo que era el sitio.
 
 El sitio era ella. Los árboles y el sustrato bajo los árboles y el Odem en las raíces y la costa abajo y los suyos moviéndose arriba, todo eso era parte de lo mismo, y lo mismo era ella, y cuando una parte de eso se iba la entidad era un poco menos sin que hubiera nada que hacer con eso.
 

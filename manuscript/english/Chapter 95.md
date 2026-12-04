@@ -1,4 +1,4 @@
-# Chapter 95 — Val Tremola
+# Chapter 95 — Then We Don't Play That Game
 
 ---
 
@@ -12,7 +12,7 @@ Nobody asked what happened if a team reached "everything else." The phrase alrea
 
 "The board records the result like any other field test," Reber went on. "But this isn't just points. It's the first time we're putting you up against specific people, for real, not an abstract exercise. Make use of that or don't. Makes no difference to me which you choose."
 
-The teams were already decided before anyone asked: Valais against the whole of Dax's group, no exceptions this time, which meant, though nobody said it out loud, Valais against Yegor, Milan, Lukas, and Rasmus too. Oliver looked for Dax among the rest of the enemy group and found him already looking back, unhurried, with the same evaluating calm he'd been aiming at him for weeks.
+The teams were already decided before anyone asked. Valais against the whole of Dax's group, no exceptions this time, which meant, though nobody said it out loud, Valais against Yegor, Milan, Lukas, and Rasmus too. Oliver looked for Dax among the rest of the enemy group and found him already looking back, unhurried, with the same evaluating calm he'd been aiming at him for weeks.
 
 "I know what you're thinking," Reber said, as if he'd read every face at once. "It's not an accident. Learn to compete against people you don't like. It's a skill, not a luxury."
 
@@ -24,7 +24,7 @@ They gathered apart, at the edge of the woods, before the start signal.
 
 "Then we don't play that game," Petra said. "We play ours."
 
-They laid out what Asha had gathered from her digging days earlier like it was tactical intelligence, not gossip: Milan, strong but predictable, old resentment that made him impatient. Lukas, all weight and no finesse. Rasmus, the most patient of the four, the one who waited for someone else's mistake instead of forcing it. Yegor, the only one who could really improvise if something went wrong.
+They laid out what Asha had gathered from her digging days earlier like it was tactical intelligence, not gossip, Milan, strong but predictable, old resentment that made him impatient. Lukas, all weight and no finesse. Rasmus, the most patient of the four, the one who waited for someone else's mistake instead of forcing it. Yegor, the only one who could really improvise if something went wrong.
 
 "None of us wins a clean physical matchup against any of them," Asha said. "So none of us is going to try. We decide where they fight, not fight where they want."
 
@@ -88,11 +88,11 @@ Every time Dax got close enough to see Valais's flag through the trees, Petra ac
 
 "That's the idea," Petra said, not moving any closer than she needed to keep her sightline.
 
-The fifth time, Dax didn't charge straight back in. He calculated a different angle, shorter, more direct, cutting downhill instead of following the trail Pier already knew as well as he did, and for one real instant it looked like he might make it: two strides beyond where Petra could calculate the next Swap without losing her line of sight.
+The fifth time, Dax didn't charge straight back in. He calculated a different angle, shorter, more direct, cutting downhill instead of following the trail Pier already knew as well as he did, and for one real instant it looked like he might make it, two strides beyond where Petra could calculate the next Swap without losing her line of sight.
 
 "I need backup here, now!" he shouted, without turning, without aiming it at anyone in particular, his voice carrying across the whole valley. He had no way of knowing who among his people was still free to answer. It wasn't a call to Yegor. It was a call to whoever.
 
-It was Pier who stopped him in the end, not with weight this time, but by cutting out the one solid foothold he had left on the slope, the ground itself giving way under his planted foot at the exact moment. Dax went down on his knees, got up fast, but it was already too late: the shout had already crossed the whole valley, with no addressee, no guarantee anyone would answer.
+It was Pier who stopped him in the end, not with weight this time, but by cutting out the one solid foothold he had left on the slope, the ground itself giving way under his planted foot at the exact moment. Dax went down on his knees, got up fast, but it was already too late, the shout had already crossed the whole valley, with no addressee, no guarantee anyone would answer.
 
 They didn't beat him completely, not even then. But in the time it took him to get back up, the rest of the terrain finished deciding itself without him.
 
@@ -102,17 +102,17 @@ Dax saw it first. One of the times Petra sent him hurtling back to the start of 
 
 Yegor saw Oliver before Oliver saw him, and in his head that was already an advantage worth keeping.
 
-He'd pulled away from the rest of his group on purpose, covering a secondary approach nobody else had thought to watch, the kind of position a real ringleader picks when he'd rather settle things alone. He didn't know Dax had seen him, one full second, and decided not to shout anything. Oliver appeared through the trees minutes later, no visible backup, and Yegor felt something close to relief: finally a fight that needed no strategy, just body.
+He'd pulled away from the rest of his group on purpose, covering a secondary approach nobody else had thought to watch, the kind of position a real ringleader picks when he'd rather settle things alone. He didn't know Dax had seen him, one full second, and decided not to shout anything. Oliver appeared through the trees minutes later, no visible backup, and Yegor felt something close to relief, finally a fight that needed no strategy, just body.
 
 "You again," Yegor said, no real surprise in it. "Good. Nobody's blocking your way out of this one."
 
-He didn't wait for an answer. A short jab, almost lazy, the kind of punch that isn't trying to connect, just measuring how fast Oliver reacted. Oliver shifted half a step left, just enough to let it graze past. Yegor nodded to himself, like he'd just confirmed something, and got serious: a straight hook that Oliver did block with his forearm, the impact hurting more than he expected, a physical reminder that this body carried weeks of training, not years.
+He didn't wait for an answer. A short jab, almost lazy, the kind of punch that isn't trying to connect, just measuring how fast Oliver reacted. Oliver shifted half a step left, just enough to let it graze past. Yegor nodded to himself, like he'd just confirmed something, and got serious, a straight hook that Oliver did block with his forearm, the impact hurting more than he expected, a physical reminder that this body carried weeks of training, not years.
 
 Two more punches came behind that one, one to the side and another Oliver deflected by turning his shoulder at the last instant. Neither clean. Both meant for real.
 
 Oliver didn't retreat once. Every punch that connected, he let it in instead of blocking it fully, absorbing the impact instead of stopping it, a step forward each time, closing distance instead of opening it. Yegor read it wrong, took it for clumsiness, thought Oliver didn't know how to cover himself. He picked up the pace, sure the next round would finish it.
 
-That was the pattern Oliver had been hunting for three exchanges now: Yegor loaded his weight onto his back foot half a second before any punch meant to end the fight for real. The jab didn't have it. The hook did.
+That was the pattern Oliver had been hunting for three exchanges now. Yegor loaded his weight onto his back foot half a second before any punch meant to end the fight for real. The jab didn't have it. The hook did.
 
 Oliver dropped his guard on the left side, just barely, a gap he shouldn't have let show.
 
@@ -120,15 +120,15 @@ Yegor took it. He loaded his weight back, his whole body behind a straight cross
 
 It wasn't the punch Oliver was expecting to block. It was the one he was expecting to *use*.
 
-He pivoted on his left foot, all the impact he'd absorbed over the last three punches releasing at once into the turn, his body moving faster than any muscle of his own, alone, would have allowed, the same principle he'd watched in Park over and over without fully understanding it until now: you don't stop someone else's force, you keep it and give it back on your own timing, not theirs. Yegor's cross swept through the space where Oliver no longer was. The turn left him at Yegor's right flank, his arm still extended, nothing behind it to defend with.
+He pivoted on his left foot, all the impact he'd absorbed over the last three punches releasing at once into the turn, his body moving faster than any muscle of his own, alone, would have allowed, the same principle he'd watched in Park over and over without fully understanding it until now, you don't stop someone else's force, you keep it and give it back on your own timing, not theirs. Yegor's cross swept through the space where Oliver no longer was. The turn left him at Yegor's right flank, his arm still extended, nothing behind it to defend with.
 
-Oliver hit there. One short, dry punch, to the extended forearm, at the exact point where the bone ran closest to the skin. He remembered, with no real time to think about it, the one session Park had given him on this: *Don't spread it across the whole body. One point. The smaller, the worse for whoever's on the other end.*
+Oliver hit there. One short, dry punch, to the extended forearm, at the exact point where the bone ran closest to the skin. He remembered, with no real time to think about it, the one session Park had given him on this, *Don't spread it across the whole body. One point. The smaller, the worse for whoever's on the other end.*
 
 Everything he'd been absorbing, three punches, plus half an hour of silent buildup before that, came out through that single fist, concentrated into an area smaller than a coin. Yegor's arm gave with a crack that wasn't bone, but close enough that the pain blanked his vision for a full second.
 
 He didn't go all the way down. And he didn't stay still.
 
-With his good arm still working, Yegor threw himself forward instead of back, not a punch, a full-body shove, the kind of desperate move nobody trains, aiming only to slam Oliver against the nearest trunk before he could reset. It half worked: Oliver felt the bark against his back, the air leaving his lungs all at once.
+With his good arm still working, Yegor threw himself forward instead of back, not a punch, a full-body shove, the kind of desperate move nobody trains, aiming only to slam Oliver against the nearest trunk before he could reset. It half worked. Oliver felt the bark against his back, the air leaving his lungs all at once.
 
 He had little left. Enough. One more shove, smaller than the last, barely the leftover of what he'd already spent, was enough to take away what little balance Yegor still had on one stable leg. Yegor stumbled backward, his broken arm knocking against his own side, a sound that tore a short, wordless shout out of him.
 

@@ -1,12 +1,12 @@
-Capítulo 164 — El que viene de lejos
+Capítulo 164 — Les dejó ver la isla
 
-*18 de julio, 01:40 — Hesperia*
+*18 de julio, 01:40, Hesperia*
 
 Hacía diez días que Kaspar no dormía en una cama, y once que no se acostaba sabiendo para qué.
 
 Esa noche ni lo intentó. Se había sentado en una silla de fibra junto al ventanal de la habitación de la niña, con las manos en las rodillas y la cara de Don Martín puesta, y miraba la cuenca sin mirarla. La grieta quedaba a trescientos pasos, en el centro, una boca redonda de aire más oscuro que el resto. Los escalones estaban vacíos. Desde la víspera nadie bajaba a sentarse en ellos, y no se había dado ninguna orden; simplemente había dejado de hacerse, como se deja de ir a un sitio cuando todos intuyen que algo va a pasar en él.
 
-Había aprendido los nombres. Eso era lo que había hecho en diez días. Los de Zúrich habían llegado el doce, en tres lanchas de la fundación, mareados y sin equipaje, y los del norte el quince, y cada vez que Daniel le presentaba a alguien Kaspar le leía la firma, la guardaba, y la tenía allí cuando volvía a necesitarla. Era lo único que había sabido hacer siempre con la gente: acordarse de ella. A uno lo había reconocido el segundo día, en una pasarela del primer nivel, hecho un hombre, con un cubo de agua en cada mano. Era el chico de los armarios. Lo había mirado sin saber quién era. Kaspar tampoco se lo dijo.
+Había aprendido los nombres. Eso era lo que había hecho en diez días. Los de Zúrich habían llegado el doce, en tres lanchas de la fundación, mareados y sin equipaje, y los del norte el quince, y cada vez que Daniel le presentaba a alguien Kaspar le leía la firma, la guardaba, y la tenía allí cuando volvía a necesitarla. Era lo único que había sabido hacer siempre con la gente, acordarse de ella. A uno lo había reconocido el segundo día, en una pasarela del primer nivel, hecho un hombre, con un cubo de agua en cada mano. Era el chico de los armarios. Lo había mirado sin saber quién era. Kaspar tampoco se lo dijo.
 
 No había bajado a la grieta. Daniel se lo había pedido, y él no había preguntado por qué, y cada noche, al quedarse despierto, se pedía cuentas por no haberlo preguntado.
 
@@ -14,23 +14,23 @@ Las seiscientas cuarenta lámparas llevaban encendidas desde las diez y cuarenta
 
 En la cama, Anaís dormía con la boca entreabierta. El pecho le subía y le bajaba despacio.
 
-—No duermes —dijo Sisi.
+-No duermes -dijo Sisi.
 
 Estaba en la otra silla, con el abrigo gris puesto a pesar del calor, y tenía los ojos abiertos hacia la cortina de cuentas de la puerta.
 
-—Tú tampoco.
+-Tú tampoco.
 
-—Yo no duermo desde Sorte.
+-Yo no duermo desde Sorte.
 
-—Eso no es verdad.
+-Eso no es verdad.
 
-—No. —Se pasó una mano por la cara—. Hay gente en el mar.
+-No. -Se pasó una mano por la cara-. Hay gente en el mar.
 
-—Pescadores.
+-Pescadores.
 
-—Los pescadores hablan. —Lo dijo sin mirarlo—. Llevo una hora oyéndolos. Lejos. Muchos, y todos callados. Es el silencio que se hace cuando alguien cuenta hacia atrás.
+-Los pescadores hablan. -Lo dijo sin mirarlo-. Llevo una hora oyéndolos. Lejos. Muchos, y todos callados. Es el silencio que se hace cuando alguien cuenta hacia atrás.
 
-Kaspar abrió el Registro, por costumbre, y no encontró nada. El mar estaba demasiado lejos. Pero sintió en los tobillos lo mismo que había sentido el primer día: la tensión de saber de qué lado está el agua.
+Kaspar abrió el Registro, por costumbre, y no encontró nada. El mar estaba demasiado lejos. Pero sintió en los tobillos lo mismo que había sentido el primer día, la tensión de saber de qué lado está el agua.
 
 Abajo seguía el zumbido, tibio, como de algo que arde sin llama. Hacía tiempo que había dejado de oírlo.
 
@@ -38,63 +38,63 @@ Abajo seguía el zumbido, tibio, como de algo que arde sin llama. Hacía tiempo 
 
 Daniel llegó a las dos menos diez.
 
-Camilo lo anunció desde la puerta, con el bulto de su cuerpo tapando la cortina: «Don Martín. El señor Ashworth.» Kaspar tardó en entender qué le chocaba. Por primera vez desde que lo conocía, Daniel Ashworth venía con las manos vacías.
+Camilo lo anunció desde la puerta, con el bulto de su cuerpo tapando la cortina, «Don Martín. El señor Ashworth.» Kaspar tardó en entender qué le chocaba. Por primera vez desde que lo conocía, Daniel Ashworth venía con las manos vacías.
 
-—Tengo que decirle una cosa, y no le va a gustar. ¿Podemos salir?
+-Tengo que decirle una cosa, y no le va a gustar. ¿Podemos salir?
 
-Salieron a la pasarela. Era ancha, de rejilla, con barandilla de bejuco, y el dosel pasaba tan cerca que los dedos de una hoja le rozaron el hombro a Kaspar. Abajo, en la cuenca, las lámparas colgaban de cestos de caña y de farolas de luz blanca, y la ciudad entera se veía a la vez: seiscientas cuarenta casas, tres niveles, un hormigueo lento de gente subiendo con mantas hacia los pisos altos.
+Salieron a la pasarela. Era ancha, de rejilla, con barandilla de bejuco, y el dosel pasaba tan cerca que los dedos de una hoja le rozaron el hombro a Kaspar. Abajo, en la cuenca, las lámparas colgaban de cestos de caña y de farolas de luz blanca, y la ciudad entera se veía a la vez, seiscientas cuarenta casas, tres niveles, un hormigueo lento de gente subiendo con mantas hacia los pisos altos.
 
-—Hay doscientas veintiuna personas a doce millas al sur —dijo Daniel—. Es AMAT, y los que presta. Entran a las dos.
+-Hay doscientas veintiuna personas a doce millas al sur -dijo Daniel-. Es AMAT, y los que presta. Entran a las dos.
 
 Kaspar tardó un segundo en hablar.
 
-—Doscientas veintiuna.
+-Doscientas veintiuna.
 
-—Las he contado.
+-Las he contado.
 
-—¿Desde cuándo lo sabes?
+-¿Desde cuándo lo sabes?
 
-—Desde hace diez días.
+-Desde hace diez días.
 
-—¿Cómo?
+-¿Cómo?
 
 Daniel se apoyó en la barandilla. Tenía la voz tranquila de quien da una dirección.
 
-—Les dejé ver la isla.
+-Les dejé ver la isla.
 
-—Me dijiste que esto se escondía.
+-Me dijiste que esto se escondía.
 
-—De los satélites. No de la gente que sabe mirar. —Se encogió de hombros—. El día cuatro vino un barco con una gente que quería saber qué había. Los dejé fotografiar. Los dejé volver con eso.
+-De los satélites. No de la gente que sabe mirar. -Se encogió de hombros-. El día cuatro vino un barco con una gente que quería saber qué había. Los dejé fotografiar. Los dejé volver con eso.
 
-—Los dejaste.
+-Los dejaste.
 
-—Si no lo hubieran visto, habrían seguido buscando un año. Habrían llegado con el doble de gente y la mitad de dudas. Así vienen con las que tienen. —Sonrió, y la sonrisa no le llegó a los ojos—. Es mejor esta noche.
+-Si no lo hubieran visto, habrían seguido buscando un año. Habrían llegado con el doble de gente y la mitad de dudas. Así vienen con las que tienen. -Sonrió, y la sonrisa no le llegó a los ojos-. Es mejor esta noche.
 
-—¿Mejor para quién?
+-¿Mejor para quién?
 
-—Para los que viven aquí.
+-Para los que viven aquí.
 
 Kaspar notó la palabra. No había dicho *nosotros*.
 
-—Hay tres mil cien personas ahí abajo.
+-Hay tres mil cien personas ahí abajo.
 
-—Tres mil cien. Las ha contado usted cada noche.
+-Tres mil cien. Las ha contado usted cada noche.
 
 No era una acusación. Kaspar lo sabía. Aun así tuvo que apartar los ojos, y los puso en la grieta, que estaba tranquila.
 
-—¿Qué quieres que haga?
+-¿Qué quieres que haga?
 
-—Nada. Quédese con ellos. Que nadie baje a los escalones. Madre se ocupa.
+-Nada. Quédese con ellos. Que nadie baje a los escalones. Madre se ocupa.
 
-—¿De qué?
+-¿De qué?
 
-—De lo que venga.
+-De lo que venga.
 
-—¿Y si no basta?
+-¿Y si no basta?
 
 Daniel lo miró entonces, de frente, con aquella amabilidad suya que parecía la de un hombre que ha dormido bien.
 
-—Basta, Don Martín. Siempre ha bastado.
+-Basta, Don Martín. Siempre ha bastado.
 
 Se fue por la pasarela hacia el muelle, sin prisa, con las manos vacías. Kaspar se quedó mirando cómo se alejaba. Tuvo la impresión, que no pudo explicarse, de que lo habían tratado con mucha amabilidad.
 
@@ -102,17 +102,17 @@ Hacía cuatro años que lo conocía, y desde el primer día se había preguntado
 
 Yesenia lo esperaba en el rellano de la escalera, descalza, con el pelo sin trenzar y una piedra pequeña en la mano que se había agrietado en estrella; le pasaba cuando se ponía nerviosa, y no se daba cuenta. Tenía ocho años. Estaba sola.
 
-—Don Martín. ¿Los de la lancha vienen a llevarnos?
+-Don Martín. ¿Los de la lancha vienen a llevarnos?
 
-Kaspar se agachó hasta ella. Tuvo que hacerlo despacio: la cara de Don Martín tenía sesenta años y las rodillas, sesenta y nueve.
+Kaspar se agachó hasta ella. Tuvo que hacerlo despacio, la cara de Don Martín tenía sesenta años y las rodillas, sesenta y nueve.
 
-—No lo sé.
+-No lo sé.
 
-—Usted sabe cuando quiere saber —dijo Yesenia—. Cuando no quiere, dice que no sabe.
+-Usted sabe cuando quiere saber -dijo Yesenia-. Cuando no quiere, dice que no sabe.
 
 La piedra se le partió del todo en la palma. La miró sin sorpresa y la dejó caer entre las rejillas.
 
-—Sube con Marisela —dijo él—. Con la niña del conejo.
+-Sube con Marisela -dijo él-. Con la niña del conejo.
 
 Subió con la mano abierta, mirando hacia atrás un paso de cada dos.
 
@@ -120,27 +120,27 @@ Subió con la mano abierta, mirando hacia atrás un paso de cada dos.
 
 Cuando volvió a la habitación, Sisi no le preguntó. Esperó a que se sentara.
 
-—Les dejó ver la isla —dijo Kaspar, por fin.
+-Les dejó ver la isla -dijo Kaspar, por fin.
 
-—¿Lo sabías?
+-¿Lo sabías?
 
-—Me lo acaba de decir.
+-Me lo acaba de decir.
 
-—Eso no es lo que he preguntado.
+-Eso no es lo que he preguntado.
 
 La miró. Era joven, con la cara pequeña y el abrigo de un hombre que ya no existía, y tenía la costumbre de decir la frase exacta en el momento en que menos convenía.
 
-—Sabía que había algo que no me contaba —dijo—. Hace diez días que lo sé.
+-Sabía que había algo que no me contaba -dijo-. Hace diez días que lo sé.
 
-—¿Y qué hiciste?
+-¿Y qué hiciste?
 
-—Nada.
+-Nada.
 
-—Te dijo que no hicieras nada.
+-Te dijo que no hicieras nada.
 
-—Sí.
+-Sí.
 
-—Es la tercera vez esta semana. —No lo dijo con dureza; lo dijo como se dice la hora—. Y se lo has agradecido las tres.
+-Es la tercera vez esta semana. -No lo dijo con dureza; lo dijo como se dice la hora-. Y se lo has agradecido las tres.
 
 Kaspar no contestó. En la cama, la niña suspiró en sueños, y los dos se quedaron mirándola, porque era lo único de la habitación que no tenía nada que reprocharles.
 
@@ -154,15 +154,15 @@ Detrás de los tractores venían los segadores. Cuatro, cinco, descolgándose de
 
 Quedó a un metro. Tan cerca que Kaspar le vio el borde de la guadaña, brillante de humedad, y el ojo derecho, que giraba sobre su tallo hasta ponerse delante de su cara. Lo miró.
 
-No tenía nadie dentro. Eso lo supo Kaspar enseguida, con el Registro, aunque no lo había abierto: no había una mente en aquel cuerpo, sino una mano de algo muy grande, alargada hasta allí. El ojo siguió mirándolo un segundo más de lo necesario. Luego se retiró, y el segador echó a andar detrás de los otros.
+No tenía nadie dentro. Eso lo supo Kaspar enseguida, con el Registro, aunque no lo había abierto, no había una mente en aquel cuerpo, sino una mano de algo muy grande, alargada hasta allí. El ojo siguió mirándolo un segundo más de lo necesario. Luego se retiró, y el segador echó a andar detrás de los otros.
 
-—Te ha mirado a ti —dijo Sisi.
+-Te ha mirado a ti -dijo Sisi.
 
-—Mira a todo el mundo.
+-Mira a todo el mundo.
 
-—No. —Estaba de pie, ahora, junto a la cama—. A ti.
+-No. -Estaba de pie, ahora, junto a la cama-. A ti.
 
-Abajo, la gente seguía subiendo. Kaspar leyó a los que pasaban por la pasarela del segundo nivel, uno por uno, por costumbre: Marisela con la hija de la mano y la madre detrás, agarrada al pasamanos; el chico de los armarios con un cubo en cada mano. Ninguno tenía miedo. Había esperado que la firma de alguno se rizase, tirase, buscase la salida; no pasó. Llevaban a los niños arriba como quien guarda la ropa antes de que llueva. Hacía cuarenta años que buscaba a gente que no tuviera miedo, y no se le ocurrió decirse, hasta ese momento, que solo la había encontrado allí.
+Abajo, la gente seguía subiendo. Kaspar leyó a los que pasaban por la pasarela del segundo nivel, uno por uno, por costumbre. Marisela con la hija de la mano y la madre detrás, agarrada al pasamanos; el chico de los armarios con un cubo en cada mano. Ninguno tenía miedo. Había esperado que la firma de alguno se rizase, tirase, buscase la salida; no pasó. Llevaban a los niños arriba como quien guarda la ropa antes de que llueva. Hacía cuarenta años que buscaba a gente que no tuviera miedo, y no se le ocurrió decirse, hasta ese momento, que solo la había encontrado allí.
 
 ---
 
@@ -170,15 +170,15 @@ Tomás subió a las dos y cinco, con una manta sobre el brazo. No dijo nada al e
 
 Ella no apartó los ojos de él.
 
-—Voy a quedarme en la escalera —dijo Tomás, por fin, a Kaspar—. Con Camilo.
+-Voy a quedarme en la escalera -dijo Tomás, por fin, a Kaspar-. Con Camilo.
 
-—Camilo ya está en la escalera.
+-Camilo ya está en la escalera.
 
-—Entonces con los dos.
+-Entonces con los dos.
 
 Kaspar iba a preguntarle por qué cuando comprendió que no se lo estaba pidiendo. Tomás tenía la cara de quien ha decidido una cosa hace tiempo y lo único que hace ahora es avisar. Era el hombre que había sacado a Gabriela de un cuarto cerrado a los siete minutos; era también el que, hacía semanas, había hecho lo que Kaspar le pidió con Yusuf. No supo cuál de los dos había subido.
 
-—Quédate —dijo.
+-Quédate -dijo.
 
 Tomás asintió. Antes de salir miró otra vez a Sisi, y ella, sin moverse, levantó un dedo de la mano, uno solo. Kaspar no supo qué querían decirse.
 
@@ -186,7 +186,7 @@ Tomás asintió. Antes de salir miró otra vez a Sisi, y ella, sin moverse, leva
 
 Abrió el Registro a las dos y diez. No lo hizo para mirar el mar.
 
-Lo hizo hacia el sur, como se abre una ventana, y la isla entera le contestó. No como una mente: como un cuerpo. Kaspar sintió las patas de los suyos sobre la tierra, y debajo, mucho más hondo, algo enorme y lento que lo sentía todo a la vez y que iba, poco a poco, poniéndoselo delante. Lo que sintió, abajo, no era miedo ni era rabia. Era el cuidado de quien cuenta a sus hijos mientras salen por una puerta.
+Lo hizo hacia el sur, como se abre una ventana, y la isla entera le contestó. No como una mente, como un cuerpo. Kaspar sintió las patas de los suyos sobre la tierra, y debajo, mucho más hondo, algo enorme y lento que lo sentía todo a la vez y que iba, poco a poco, poniéndoselo delante. Lo que sintió, abajo, no era miedo ni era rabia. Era el cuidado de quien cuenta a sus hijos mientras salen por una puerta.
 
 A las dos menos uno algo había caído del cielo sobre las piedras de la ensenada del sur, y no se había roto.
 
@@ -212,23 +212,23 @@ Kaspar no se movió.
 
 *No ha tocado la tierra y ya lo conozco.*
 
-—¿Quién? —dijo en voz alta.
+-¿Quién? -dijo en voz alta.
 
 Sisi lo miró.
 
 *Ha estado aquí antes. Más de una vez.*
 
-—Nadie ha estado aquí. —Lo dijo muy bajo, para el aire, para el techo—. Nadie sabía que esto existía. Nadie.
+-Nadie ha estado aquí. -Lo dijo muy bajo, para el aire, para el techo-. Nadie sabía que esto existía. Nadie.
 
 No hubo respuesta.
 
 Esperó. El silencio de la isla era distinto de antes; no se había ido nada, pero algo se había retirado, como se retira una mano de una mesa. Kaspar pensó en una montaña en llamas, en un hombre que lo miraba sin odio, en una manga vacía sobre la hierba quemada. Pensó que no podía ser.
 
-—¿Con quién hablas? —dijo Sisi.
+-¿Con quién hablas? -dijo Sisi.
 
-—Con nadie.
+-Con nadie.
 
-—Mientes. —Se llevó una mano al abrigo, a la altura del pecho, y lo sostuvo allí—. Algo ha hablado ahí abajo. No era la Madre, y no era para mí. Y llevaba toda la noche callada.
+-Mientes. -Se llevó una mano al abrigo, a la altura del pecho, y lo sostuvo allí-. Algo ha hablado ahí abajo. No era la Madre, y no era para mí. Y llevaba toda la noche callada.
 
 Kaspar se volvió hacia el ventanal.
 

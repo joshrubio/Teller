@@ -1,10 +1,10 @@
-# Chapter 102 — What Rots
+# Chapter 102 — Choose What I Keep
 
 ---
 
 Oliver woke before anything sounded. The bunk below creaked once as Riku turned over without fully waking, his breathing slow and even, the breathing of someone who'd actually slept, something Oliver hadn't managed since the wall. He lay there a while, looking at the ceiling, thinking about Petra two floors down, shoulder still immobilized, probably as awake as he was at that hour, staring at her own different ceiling.
 
-The notice was stuck to the door before breakfast, the same as the leveling day weeks earlier: a name, a time, a room. Only his this time.
+The notice was stuck to the door before breakfast, the same as the leveling day weeks earlier, a name, a time, a room. Only his this time.
 
 "Evaluation room, not the usual one," Maren said, catching him in the hallway before he could get there alone. "I'll walk with you."
 
@@ -40,7 +40,7 @@ Oliver said nothing.
 
 They started with Tension.
 
-Oliver closed his eyes, reached for the internal motion he hadn't repeated on purpose in months, and pushed it against the arm of the chair. Something tightened, briefly, no real force behind it, like trying to clench a fist that had been asleep too long, a muscle he could barely remember having had. It came apart before he could hold it two seconds, and what was left wasn't surprise. It was closer to confirming a suspicion he'd been dragging around since the wall without wanting to look at it straight on: that everything he carried inside was dying slowly while he looked the other way.
+Oliver closed his eyes, reached for the internal motion he hadn't repeated on purpose in months, and pushed it against the arm of the chair. Something tightened, briefly, no real force behind it, like trying to clench a fist that had been asleep too long, a muscle he could barely remember having had. It came apart before he could hold it two seconds, and what was left wasn't surprise. It was closer to confirming a suspicion he'd been dragging around since the wall without wanting to look at it straight on, that everything he carried inside was dying slowly while he looked the other way.
 
 The memory of how he'd gotten it came unbidden, the glass of the observation panel, months back, cracking without his fully deciding it. The first of all of them, before any other, even though it took weeks more to become something clean and deliberate, something Asha had handed him outright, with no need to earn it or steal it. One of the few times anyone had given him something with no conditions attached, and he'd let it starve in some corner without even noticing when it stopped breathing.
 
@@ -54,7 +54,7 @@ Static was worse. The field he generated barely nudged the needle of the meter A
 
 Oliver had no answer for that either.
 
-Impulse worked, but crooked: the glass of water he tried to shift in a straight line veered half a hand's width off course, the precision Nadia had perfected reduced to something approximate, like recalling half of a language, the right words there but no longer fully his. Nothing like the clean feint that had opened Dax's side, weeks back, the one time it had really mattered. Anchor held a second longer than expected, almost stable, but the cost landed in his temple like a dull tug he hadn't felt since that same fight, when he'd pinned Dax's planted foot to the ground with more aim than luck. Nothing since. Sabine had given it to him without knowing it, in the north corridor, months back, without knowing, either, that weeks after its one good use, it would still be there, half-dead, waiting for him to remember it existed.
+Impulse worked, but crooked, the glass of water he tried to shift in a straight line veered half a hand's width off course, the precision Nadia had perfected reduced to something approximate, like recalling half of a language, the right words there but no longer fully his. Nothing like the clean feint that had opened Dax's side, weeks back, the one time it had really mattered. Anchor held a second longer than expected, almost stable, but the cost landed in his temple like a dull tug he hadn't felt since that same fight, when he'd pinned Dax's planted foot to the ground with more aim than luck. Nothing since. Sabine had given it to him without knowing it, in the north corridor, months back, without knowing, either, that weeks after its one good use, it would still be there, half-dead, waiting for him to remember it existed.
 
 "Anchor and Impulse are still there," Anka said. "Degraded, but recoverable. The other two are close to zero."
 
@@ -68,7 +68,7 @@ Nobody mentioned Swap. It wasn't on any file, and Oliver didn't bring it up. He 
 
 "Momentum," Maren said, at the end, almost like relief.
 
-That one worked clean. The wrist turn, the absorption, the redirect, all there, all sharp, none of the tremor from the others. Maren noted it without needing to comment; the difference spoke for itself, and it didn't taste like pride to Oliver. It tasted like proof: the only reason anything of his was still alive was that he'd taken care of this one without noticing. The rest had simply died because nobody, not even him, had given them the same attention.
+That one worked clean. The wrist turn, the absorption, the redirect, all there, all sharp, none of the tremor from the others. Maren noted it without needing to comment; the difference spoke for itself, and it didn't taste like pride to Oliver. It tasted like proof, the only reason anything of his was still alive was that he'd taken care of this one without noticing. The rest had simply died because nobody, not even him, had given them the same attention.
 
 "Why this one?" Anka asked, though it sounded more like she already knew the answer than like she needed it.
 
@@ -102,7 +102,7 @@ At twenty minutes, the first real tremor. At twenty-three, Maren's outline start
 
 They let him build it up without releasing it, without using it, just letting it climb. Forty minutes later it still hadn't complained, well past the thirty he'd already proven at Val Tremola, and he still hadn't hit the real limit, only the limit of the session's patience.
 
-Nobody said the comparison out loud. It didn't need saying. What he'd actually been training, a few minutes every night, with real intention, had grown faster in weeks than what he'd been using nonstop, all day, for months. What held up everything else, the Registry itself, the base the four copies that had just failed him one by one depended on, plus the fifth nobody in that room knew existed, had improved, yes, but only the way something improves when nobody tends it on purpose: slowly, unevenly, and well below what it should be.
+Nobody said the comparison out loud. It didn't need saying. What he'd actually been training, a few minutes every night, with real intention, had grown faster in weeks than what he'd been using nonstop, all day, for months. What held up everything else, the Registry itself, the base the four copies that had just failed him one by one depended on, plus the fifth nobody in that room knew existed, had improved, yes, but only the way something improves when nobody tends it on purpose, slowly, unevenly, and well below what it should be.
 
 "An unbalanced profile," Maren said, finally, in the voice of someone who'd rather not have to say it. "It's not a criticism, Oliver. It's a data point. You have access to more than anyone's ever had, and you're actively using a single piece of all of it."
 
@@ -112,7 +112,7 @@ Oliver didn't answer right away. He sat looking at his own hands on the table, t
 
 It wasn't the imbalance that stuck with him. It was that every one of those copies had someone behind it who'd given it to him, Asha on purpose, Riku with no hierarchy attached, Sabine by accident and then without resentment, Petra in silence, and he'd taken them in the way someone shoves a gift into a closet and forgets it exists. In the one moment it actually mattered, with Petra falling and his hands closed around his own rope, none of it had been worth anything. Not because he lacked it. Because he'd never bothered to keep it ready.
 
-It wasn't imbalance. It was waste, with a name and a face on it: five people who'd given him something real, and an Oliver standing still exactly when it mattered most.
+It wasn't imbalance. It was waste, with a name and a face on it, five people who'd given him something real, and an Oliver standing still exactly when it mattered most.
 
 "I'm going to stop chasing everything that crosses my path," he said out loud, without having decided to say it until he already was. "Choose what I keep. And actually let the rest go, instead of just letting it rot without deciding to."
 
@@ -136,7 +136,7 @@ Anka didn't answer right away. When she did, she didn't talk about Domains.
 
 "Has anyone ever taught you to read a movement instead of a signature?" she said. "Not what the Odem does. What the body does around it. The order weight gets loaded. The angle of the turn."
 
-The memory arrived whole, unasked for: the east courtyard, months back, Yusuf telling him that everyone else learned to move with one Domain, and that he was going to have to learn to move with several. The afternoon after, with Park, the hit that hadn't been force against force, it had been geometry.
+The memory arrived whole, unasked for, the east courtyard, months back, Yusuf telling him that everyone else learned to move with one Domain, and that he was going to have to learn to move with several. The afternoon after, with Park, the hit that hadn't been force against force, it had been geometry.
 
 "Yes," he said, slowly.
 
@@ -146,9 +146,9 @@ The memory arrived whole, unasked for: the east courtyard, months back, Yusuf te
 
 "Then you already had the answer," Anka said. "You just stopped listening to it."
 
-Oliver stayed quiet, processing not the idea, clear, useful, exactly what he'd come looking for, but the other part, the one that didn't quite fit: it hadn't been "almost the same words." They'd been the same, word for word, the order weight gets loaded, the angle of the turn, phrase by phrase. That conversation had never left that room.
+Oliver stayed quiet, processing not the idea, clear, useful, exactly what he'd come looking for, but the other part, the one that didn't quite fit, it hadn't been "almost the same words." They'd been the same, word for word, the order weight gets loaded, the angle of the turn, phrase by phrase. That conversation had never left that room.
 
-"How do you know exactly what to say so that—" he started, and cut himself off mid-question, without even finishing formulating it inside his own head.
+"How do you know exactly what to say so that..." he started, and cut himself off mid-question, without even finishing formulating it inside his own head.
 
 "I guessed," Anka said, as if she'd heard the rest of the question anyway.
 
@@ -158,7 +158,7 @@ It didn't sound like a lie. It didn't sound fully like the truth either. Oliver 
 
 He couldn't sleep. He lay on his back counting the ceiling cracks he already knew by heart, Riku's breathing steady below him, a metronome that did him no good. At some point he brought a hand to the center of his chest, pressing, as if the weight he felt there were something he could push inward until it disappeared. It didn't move. It only changed shape under his palm, dull, exact.
 
-He closed his eyes and it got worse: Asha turning her head toward him in the east courtyard, giving without conditions. Petra in the empty room, her low voice, *watch*, and something in her posture that had already decided not to explain it to him. And then, with no transition, without him calling for it, Petra's temple against the rock, the exact instant she stopped searching and just started falling.
+He closed his eyes and it got worse. Asha turning her head toward him in the east courtyard, giving without conditions. Petra in the empty room, her low voice, *watch*, and something in her posture that had already decided not to explain it to him. And then, with no transition, without him calling for it, Petra's temple against the rock, the exact instant she stopped searching and just started falling.
 
 He sat up abruptly. Riku didn't wake. He got dressed in the dark, feeling for his clothes by touch, and went down the three flights to the secondary room barefoot.
 

@@ -1,4 +1,4 @@
-# Chapter 36 — Interference
+# Chapter 36 — Yours Is Yours from the Start
 
 Asha's signature was different that morning.
 
@@ -32,7 +32,7 @@ Maren started the monitoring.
 
 Nothing visible happened in the first thirty seconds.
 
-Asha stood in front of the table, arms at her sides, unmoving, with the still concentration of someone doing something Oliver couldn't see yet from his angle. But the Odem was visible. Asha's signature, already organized differently that morning than on previous days, started to shift more explicitly: it condensed, took on direction, like a field orienting itself before the current passes through it. Oliver watched it happen in real time and found no better comparison than a system loading before executing. Preparation, not action yet.
+Asha stood in front of the table, arms at her sides, unmoving, with the still concentration of someone doing something Oliver couldn't see yet from his angle. But the Odem was visible. Asha's signature, already organized differently that morning than on previous days, started to shift more explicitly, it condensed, took on direction, like a field orienting itself before the current passes through it. Oliver watched it happen in real time and found no better comparison than a system loading before executing. Preparation, not action yet.
 
 Then Asha looked at the first rod, and the rod began to move.
 
@@ -46,7 +46,7 @@ Oliver filed it away as data.
 
 What he hadn't anticipated was what watching it did to the Odem.
 
-Asha's signature, which had spent weeks being a constant at the edge of his perception, dense, present, identifiable as a background frequency, had become something else. Not bigger. More legible. Like the difference between recognizing a written word and being able to pronounce it. The pattern of her Domain now had a visible structure: layers, direction, the specific angle from which the tension was applied and the point where it anchored before transferring into the material.
+Asha's signature, which had spent weeks being a constant at the edge of his perception, dense, present, identifiable as a background frequency, had become something else. Not bigger. More legible. Like the difference between recognizing a written word and being able to pronounce it. The pattern of her Domain now had a visible structure, layers, direction, the specific angle from which the tension was applied and the point where it anchored before transferring into the material.
 
 It was information. Not sensation.
 
@@ -56,7 +56,7 @@ The part of Oliver that had spent almost two years squaring other people's accou
 
 "Yes," Oliver said.
 
-Asha moved to the next rod. This one was thicker. It took longer, and Oliver could see, not imagine, see, the whole process: Asha's Odem extending toward the metal, finding the internal structure, identifying the points of least resistance. Like a diagnostic. Like what Oliver used to do with Yamal's books, but in real time and on physical matter.
+Asha moved to the next rod. This one was thicker. It took longer, and Oliver could see, not imagine, see, the whole process. Asha's Odem extending toward the metal, finding the internal structure, identifying the points of least resistance. Like a diagnostic. Like what Oliver used to do with Yamal's books, but in real time and on physical matter.
 
 He tried not to watch it too closely.
 
@@ -74,7 +74,7 @@ Oliver looked at his hands. He opened them slowly, fingers extended.
 
 Nothing visible.
 
-Asha was on the fourth rod. Her Odem pattern was clearer than ever, Oliver could already tell the difference between when she applied tension inward and when she released it outward. They were two directions of the same process, and both were legible. And the Registry was reading them, because that was what the Registry did when the conditions lined up: it read without Oliver asking it to.
+Asha was on the fourth rod. Her Odem pattern was clearer than ever, Oliver could already tell the difference between when she applied tension inward and when she released it outward. They were two directions of the same process, and both were legible. And the Registry was reading them, because that was what the Registry did when the conditions lined up, it read without Oliver asking it to.
 
 The window frame made a sound.
 
@@ -124,7 +124,7 @@ Maren had stopped writing and was looking at both of them.
 
 "Oliver," she said. "Describe what happened, from the start."
 
-Oliver did it with the precision he'd learned in the sessions: from the organized signature that morning, the contrast adjustment when he saw the active Domain, the pattern that had become legible without him seeking it out. The tension in his hands. The frame. He didn't lie or leave anything out. This time he didn't weigh the value of the information before giving it.
+Oliver did it with the precision he'd learned in the sessions, from the organized signature that morning, the contrast adjustment when he saw the active Domain, the pattern that had become legible without him seeking it out. The tension in his hands. The frame. He didn't lie or leave anything out. This time he didn't weigh the value of the information before giving it.
 
 Maren wrote it all down.
 
@@ -206,13 +206,13 @@ The difference between the two versions was what separated an accident from a to
 
 Pier was in the corridor when Oliver came out.
 
-He wasn't waiting for him, he was simply there, leaning against the wall with his arms crossed and the expression of someone who's decided that's a good place to be for a while. Pier had that quality: he occupied space with the calm of someone who no longer needs to prove anything to anyone.
+He wasn't waiting for him, he was simply there, leaning against the wall with his arms crossed and the expression of someone who's decided that's a good place to be for a while. Pier had that quality, he occupied space with the calm of someone who no longer needs to prove anything to anyone.
 
 "The building?" Oliver said.
 
 "The building," Pier confirmed. Not as a question or a reproach. As data. "Lasted about twenty seconds. Everything all right?"
 
-"Yes," Oliver said. Then, because Pier wasn't the kind of person short answers worked on: "Involuntary."
+"Yes," Oliver said. Then, because Pier wasn't the kind of person short answers worked on, "Involuntary."
 
 Pier nodded with the slowness of someone who'd already heard that word applied to himself many times before.
 
@@ -228,7 +228,7 @@ Oliver had the pen in his hand, one of the metal ones from the desk, silver, the
 
 He tried to access what was left of the copy.
 
-The residue was still there, smaller, more diffuse, a degraded signal on a low-bandwidth channel. Oliver focused his attention on it the same way he focused on an error log: not looking for the result, but looking for the structure. The pattern of how Asha applied tension inward. The direction. The anchor point.
+The residue was still there, smaller, more diffuse, a degraded signal on a low-bandwidth channel. Oliver focused his attention on it the same way he focused on an error log, not looking for the result, but looking for the structure. The pattern of how Asha applied tension inward. The direction. The anchor point.
 
 The pen bent.
 

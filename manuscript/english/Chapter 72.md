@@ -1,10 +1,10 @@
-# Chapter 72 — Proximity
+# Chapter 72 — What I Have Isn't Evaluation
 
 ---
 
 Riku went back to sessions on Wednesday.
 
-Maren announced it at breakfast with the economy of someone reporting, not celebrating: the left arm's signature was stabilizing, the Domain's function under controlled conditions was reproducible, Stage 3 needed further documentation before active training. Riku listened from across the table with his left palm open on the tray, looking at his own fingers, and said nothing.
+Maren announced it at breakfast with the economy of someone reporting, not celebrating, the left arm's signature was stabilizing, the Domain's function under controlled conditions was reproducible, Stage 3 needed further documentation before active training. Riku listened from across the table with his left palm open on the tray, looking at his own fingers, and said nothing.
 
 Oliver had seen him do that four times that week. It wasn't the gesture of someone searching for the origin of something, it was the gesture of someone checking that what he remembered having is still there. That the hand answers the way it should. That the space between his thumb and index finger is the same distance it was before the forest.
 
@@ -30,13 +30,13 @@ He opened the door.
 
 Sisi.
 
-She had her coat on, as if she'd come from outside or was about to go out. Hands in her pockets. She wasn't leaning against the doorframe, she stood without support, which Oliver had learned to read as a specific state in her: present, alert, not comfortable. The posture of someone who's made a decision and is checking whether it was a good idea.
+She had her coat on, as if she'd come from outside or was about to go out. Hands in her pockets. She wasn't leaning against the doorframe, she stood without support, which Oliver had learned to read as a specific state in her, present, alert, not comfortable. The posture of someone who's made a decision and is checking whether it was a good idea.
 
 She'd come to his door. It had happened once before, under different circumstances. It wasn't something Sisi did by default.
 
 With anyone else at the Center, Oliver would have had the Registry to fill in what he saw, the Domain's passive frequency, the Odem density, the small map of tension that gave context to what a face didn't show. With Sisi he had none of that. Mind's Domain had no outward expression, no readable channel, no frequency to catch. Sisi was the one person in the building the Registry simply couldn't reach, and standing in her doorway at ten at night, that fact registered more than it ever did in any training session.
 
-He had only what he had: posture, hands he couldn't see, whether or not she made eye contact.
+He had only what he had, posture, hands he couldn't see, whether or not she made eye contact.
 
 "I need to talk to you," she said. Not a question.
 
@@ -106,7 +106,7 @@ Sisi nodded again. This time with something different, not confirmation of a var
 
 There was a silence that wasn't uncomfortable.
 
-Sisi looked at the window. Outside was mountain darkness, no city to soften it, no streetlight, only the differentiated black of the sky and the darker silhouette of the ridgelines against it. Oliver wondered how long it had been since he'd seen anything through a window besides this: mountain and Center and the same fifty-meter radius repeated under different light conditions.
+Sisi looked at the window. Outside was mountain darkness, no city to soften it, no streetlight, only the differentiated black of the sky and the darker silhouette of the ridgelines against it. Oliver wondered how long it had been since he'd seen anything through a window besides this, mountain and Center and the same fifty-meter radius repeated under different light conditions.
 
 Seven months in the system for Sisi, four of them here. Six for him at the Center, almost seven.
 
@@ -120,9 +120,9 @@ That was the vulnerability. Not the information, she'd have said that to Pier or
 
 Oliver thought about the bench in the square.
 
-The man, Martin, or whatever his real name was, had said: *she's been in that kind of system longer than anyone should have to be. I've seen earlier versions of the same thing.* He'd said it with the same flat cadence Sisi was using now. As if he knew it firsthand, or close enough that the difference didn't matter.
+The man, Martin, or whatever his real name was, had said, *she's been in that kind of system longer than anyone should have to be. I've seen earlier versions of the same thing.* He'd said it with the same flat cadence Sisi was using now. As if he knew it firsthand, or close enough that the difference didn't matter.
 
-He had the information. He could give it to her: not all of it, not the name, not the impossible signature, not what he knew about the Registry, but enough for her to know that someone outside the Center had seen her situation exactly and named it without euphemism. He could tell her that. It would have been honest, and it would have been useful, and it would have been the opposite of what he'd spent nine days doing.
+He had the information. He could give it to her, not all of it, not the name, not the impossible signature, not what he knew about the Registry, but enough for her to know that someone outside the Center had seen her situation exactly and named it without euphemism. He could tell her that. It would have been honest, and it would have been useful, and it would have been the opposite of what he'd spent nine days doing.
 
 He chose not to.
 
@@ -136,7 +136,7 @@ Sisi took a moment before answering. The kind of pause that isn't doubt about th
 
 "Find out if there's any version of this where I get more room. Don't tell me yes or no right now." A fraction of a second. "Find out for real, and tell me what you find."
 
-It wasn't rescue. It was honest information about what existed. The difference mattered: rescue assumed Oliver could pull her out of the system, honest information assumed the system was what it was and she needed to know it exactly in order to make her own decisions.
+It wasn't rescue. It was honest information about what existed. The difference mattered, rescue assumed Oliver could pull her out of the system, honest information assumed the system was what it was and she needed to know it exactly in order to make her own decisions.
 
 Oliver understood that.
 
@@ -148,7 +148,7 @@ Sisi got up from the desk. Nothing more happened, no hug, no verbal confirmation
 
 Oliver didn't move for a moment.
 
-The commitment, all right, I'm not going to ignore this, find out for real, had a concrete weight his earlier versions of help hadn't had. Tomorrow he'd talk to Voss. The conversation with Voss had a predictable shape: Voss would answer exactly enough, Oliver would carry the answer back to Sisi, and the likely answer was that the protocol wasn't changing. Not while Mind's Domain had no standardized evaluation. Not while AMAT didn't know what to do with something that operated where it couldn't read it.
+The commitment, all right, I'm not going to ignore this, find out for real, had a concrete weight his earlier versions of help hadn't had. Tomorrow he'd talk to Voss. The conversation with Voss had a predictable shape. Voss would answer exactly enough, Oliver would carry the answer back to Sisi, and the likely answer was that the protocol wasn't changing. Not while Mind's Domain had no standardized evaluation. Not while AMAT didn't know what to do with something that operated where it couldn't read it.
 
 If that was the answer, Oliver would give it to her. That was what he'd promised.
 
@@ -158,7 +158,7 @@ Below, the inner courtyard was empty except for the security lights along the ed
 
 He could knock on that door right now.
 
-Not as a dramatic gesture. As what it actually was, operationally: relevant information he'd spent nine days not passing along. The man from the square had a signature Oliver couldn't classify. He knew specific things about the Registry nobody outside the Center should know. He'd mentioned Sisi without Oliver having said her name. Any one of those three things alone was enough for a report. All three together were exactly the kind of variable Park and Voss had spent months trying to place, something moving near the Center with too much knowledge and too much precision.
+Not as a dramatic gesture. As what it actually was, operationally, relevant information he'd spent nine days not passing along. The man from the square had a signature Oliver couldn't classify. He knew specific things about the Registry nobody outside the Center should know. He'd mentioned Sisi without Oliver having said her name. Any one of those three things alone was enough for a report. All three together were exactly the kind of variable Park and Voss had spent months trying to place, something moving near the Center with too much knowledge and too much precision.
 
 Park would listen. Oliver could give him the false name, the description, the signature in Registry terms. Park would do something with that, fast, direct, without Oliver having to keep carrying the weight of having known and not said.
 
@@ -166,11 +166,11 @@ He thought it through in enough detail that it stopped being hypothetical. The w
 
 Then he thought about what would happen after.
 
-The man from the square would become an operational thread. Operational threads got managed at the speed and in the direction Park thought correct, and Park was effective the way he was effective: no friction, no unnecessary margin. Sisi's situation, a variable in that thread, the objective the man had mentioned, would get managed within the same motion. Sisi's protocol was already the most restrictive at the Center; under an active-threat protocol, the natural direction was more restriction, not less.
+The man from the square would become an operational thread. Operational threads got managed at the speed and in the direction Park thought correct, and Park was effective the way he was effective, no friction, no unnecessary margin. Sisi's situation, a variable in that thread, the objective the man had mentioned, would get managed within the same motion. Sisi's protocol was already the most restrictive at the Center; under an active-threat protocol, the natural direction was more restriction, not less.
 
 He'd promised to find out if there was more room. The likely answer was already no. Under active-threat protocol, the answer would be no with even less chance of review.
 
-That was also a justification. Oliver knew it while he built it, the second one in an hour, more solid than the first but not fundamentally different. The first had been *telling Sisi complicates the conversation.* This one was *telling Park complicates what I promised Sisi.* Both arrived at the same result: Oliver holding back information because letting it go cost him something he wasn't ready to pay yet.
+That was also a justification. Oliver knew it while he built it, the second one in an hour, more solid than the first but not fundamentally different. The first had been *telling Sisi complicates the conversation.* This one was *telling Park complicates what I promised Sisi.* Both arrived at the same result. Oliver holding back information because letting it go cost him something he wasn't ready to pay yet.
 
 The north-wing window was still lit.
 

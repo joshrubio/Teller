@@ -1,22 +1,22 @@
-# Capítulo 116 — Ronda Final — Parte 2
+# Capítulo 116 — ¡Seguid así!
 
 ---
 
 Un sonido estridente, ríspido, rodó desde lo alto de las gradas, un instrumento entero rompiendo sus propias cuerdas de golpe, cargado de algo que no era música ni quería serlo.
 
-—¡DAAAX! —el grito de Yegor llegó un segundo después, desde el punto exacto donde había aterrizado tras salir volando, el viento arremolinándose a su alrededor bajo la presión de su propio Odem, demasiada de golpe para un solo cuerpo.
+-¡DAAAX! -el grito de Yegor llegó un segundo después, desde el punto exacto donde había aterrizado tras salir volando, el viento arremolinándose a su alrededor bajo la presión de su propio Odem, demasiada de golpe para un solo cuerpo.
 
 Oliver lo detectó primero con el Registro, y solo después con los ojos, una cantidad de Odem que se extendía sobre las gradas enteras como el agua cubriendo la arena, más rápido de lo que ningún gesto de Yegor hasta esa noche había dejado ver. Un rugido subió detrás, cientos de chirridos de metal doblándose y cediendo a la vez, asientos plegables y tramos de barandilla arrancándose de sus anclajes por todo el perímetro del estadio.
 
 Fue entonces cuando Oliver entendió lo que estaba a punto de pasar.
 
-—No —se le escapó, un pie ya un paso por delante del otro, a media zancada hacia ninguna parte útil.
+-No -se le escapó, un pie ya un paso por delante del otro, a media zancada hacia ninguna parte útil.
 
 No había tiempo de correr. Cientos de asientos, fragmentos de baranda y piezas sueltas de la propia estructura se elevaron a la vez sobre las gradas, y un instante después empezaron a caer sobre el campo entero como una tormenta que Yegor mismo dirigía, cada fragmento cargado, cada uno con destino propio.
 
 Oliver no pensó.
 
-Activó Canje contra alguien del grupo de Johanna, la más cerca de la trayectoria más densa, y los dos se intercambiaron sin ruido. Ella, un instante antes en el centro exacto de la lluvia, apareció sobre la pared de contención sobre la que Oliver estaba parado un segundo antes. Antes de que el hueco dejado por ese intercambio terminara de cerrarse, Oliver ya tenía la vista puesta en otro objetivo: uno de los reclutados de Yegor, paralizado bajo una fila entera de asientos que caía directo sobre él, y lo sacó de ahí con el mismo gesto, apareciendo el chico a diez metros, ileso, sin tiempo de entender qué acababa de salvarlo.
+Activó Canje contra alguien del grupo de Johanna, la más cerca de la trayectoria más densa, y los dos se intercambiaron sin ruido. Ella, un instante antes en el centro exacto de la lluvia, apareció sobre la pared de contención sobre la que Oliver estaba parado un segundo antes. Antes de que el hueco dejado por ese intercambio terminara de cerrarse, Oliver ya tenía la vista puesta en otro objetivo, uno de los reclutados de Yegor, paralizado bajo una fila entera de asientos que caía directo sobre él, y lo sacó de ahí con el mismo gesto, apareciendo el chico a diez metros, ileso, sin tiempo de entender qué acababa de salvarlo.
 
 Un tercer intercambio, un cuarto, un quinto, Oliver perdiendo la cuenta de a quién movía y hacia dónde, solo la certeza fría de que cada Canje costaba más tiempo del que tenía. Y entonces, sin pretenderlo, lo hizo. Diez, doce, tal vez más, al mismo tiempo. Los cuerpos intercambiados por mobiliario tan lejos como fuese posible.
 
@@ -28,13 +28,13 @@ Yegor atravesó la distancia, el cuerpo disparado como un proyectil, el puño ca
 
 En medio del cruce, una fuerza que Oliver reconoció al instante empujó ambos cuerpos contra el suelo, intentando aplastarlos a ambos. Era Pier.  
 
-—¡AHORA! —La voz ronca, desde lo profundo de la garganta. 
+-¡AHORA! -La voz ronca, desde lo profundo de la garganta. 
 
 Al instante, Asha y Riku saltaron, cada uno por un extremo. Los cuerpos cargados de Odem un segundo, y el peso del área desapareció. El instante exacto para que sus golpes asestaran, de lleno, en ambos objetivos. El cuerpo de Yegor salió volando, trazando una curva en el aire. El de Dax, no. La expresión de Asha cambió más rápido que su postura, apretó los dientes. El puño, más rápido de lo que podría haber anticipado, un gancho y, el chisporroteo vino a través de la nube de polvo.
 
 Asestó el gancho justo al hígado, cargado de electricidad. Era Riku. El cuerpo de Dax se sacudió por un instante. La expresión oscurecida por el dolor, los ojos aguzando por el rabillo vieron al joven de cabellos negros, el terror invadiéndole el rostro a pesar del éxito. Dax sonrió, y lo que debió de haberlo paralizado por un par de segundos demostró ser, no suficiente. El propio golpe que había cargado un segundo antes para el enemigo en frente se convirtió en otra cosa. Algo más parecido a un látigo alcanzó a Riku, el brazo de Dax, convertido en un borrón, lo golpeó con el dorso de la mano, el Odem focalizado en el punto exacto, y el cuerpo de Riku salió despedido contra el césped, revolcándose varios metros antes de que la inercia dejara de hacer su trabajo. Suficiente margen para que Asha descargara un segundo golpe contra su mandíbula, un tercero al cuerpo, un cuarto al antebrazo, un quinto directamente hacia la mano del hombre, un sexto hacia la mano libre. Ambas extremidades atrapadas.
 
-—Bien jugado —dijo Dax, estampando su cabeza contra la de la chica, las fuerzas abandonándole el cuerpo a ella.
+-Bien jugado -dijo Dax, estampando su cabeza contra la de la chica, las fuerzas abandonándole el cuerpo a ella.
 
 Asha cayó sin llegar a completar el séptimo golpe, la mano que un instante antes buscaba la muñeca de Dax quedando floja contra el césped.
 
@@ -46,9 +46,9 @@ Corrió hacia el centro, y llegó justo cuando Nadia también lo hacía desde el
 
 Dax absorbió el golpe girando con él, la misma economía de siempre, y devolvió un codo que Nadia apenas alcanzó a bloquear con el antebrazo, el hueso aguantó, pero el brazo entero se le durmió de golpe, colgando inútil un segundo antes de que ella misma decidiera seguir peleando con el otro.
 
-—DARA! —gritó Oliver, la chica ya a media carrera. Los ojos se la chica se afianzaron sobre su objetivo. Dax apenas pudo girarse, no lo suficientemente rapido.
+-DARA! -gritó Oliver, la chica ya a media carrera. Los ojos se la chica se afianzaron sobre su objetivo. Dax apenas pudo girarse, no lo suficientemente rapido.
 
-— LO SE! —
+-LO SE!
 
 Dara llegó por detrás, y no una vez. Dos Dobles y ella misma cerraron sobre Dax desde tres ángulos a la vez, el mismo truco que había funcionado en el parking de Sant'Ambrogio. Salvo que Dax no era un candidato cualquiera cegado por una luz. Leyó las tres siluetas en el mismo instante, descartó las dos falsas por algo que ninguno de ellos llegó a ver, un detalle de postura, de peso, de algo que un Doble no podía copiar del todo, y fue directo a la Dara real, un solo instante, el Odem en sus pies haciendo todo el trabajo. Golpe al plexo llegó antes de que ella pudiese leer el movimiento entero, y la dejó sin aire, de rodillas. Una de las copias se le enroscó a Dax por la espalda, en una llave, la otra en las piernas, intentando tirarle. La expresión de la Dara real resistiéndose, la consciencia apenas ahí.
 
@@ -56,15 +56,15 @@ Pier intentó una vez más lo que ya le había funcionado contra Yegor. Lastró 
 
 Oliver fue el último en llegar al alcance real. Ancla primero, el cuerpo de Dax ejó de resistirse por un segundo. La misma sorpresa genuina cruzándole la cara que Oliver ya había visto antes. Cargó ambos puños con Odem, uno primero, otro después, ambos golpes hicieron sacudir la cabeza de Dax como una pera de boxeo. Una linea de sangre le brotó de la boca, la sonrisa aún ahí. La expresión de Oliver se torció, algo parecido al enojo cruzándole la cara. Preparó un tercer golpe, pero antes de que pudiera acestarlo, tenía las dos manos de Dax sujetándole la ropa. 
 
-— Qu— no acabó a terminar la frase cuando se dio cuenta, ambas copias deshaciéndose, Dara había perdido la consciencia. Y entonces era demasiado tarde. 
+-Qu- no acabó a terminar la frase cuando se dio cuenta, ambas copias deshaciéndose, Dara había perdido la consciencia. Y entonces era demasiado tarde. 
 
 La rodilla de Dax le alcanzó en el estomago sacándole todo el aire y, por un segundo, recordó el enfrentamiento contra él en el foso. Le había pegado con tanta fuerza que, por un segundo, sintió que iba a devolver lo poco que tenía en el estomago. 
 
 Se tambaleó un segundo, pasos torpes hacia atrás, la mirada de Dax desde arriba, divertida, le observaba. 
 
-—Dame más, si ¡Seguid así! —dijo Dax, casi eufórico, era la primera vez que lo veía así. Y en ese instante, notó algo que no había notado hasta entonces. Los ojos llenos de un brillo casi sanguíneo, los caninos en su boca ligeramente más alargados que antes. Y en ese momento sintió el peso de su cuerpo por diez veces, empujándolo al suelo. Era pier. 
+-Dame más, si ¡Seguid así! -dijo Dax, casi eufórico, era la primera vez que lo veía así. Y en ese instante, notó algo que no había notado hasta entonces. Los ojos llenos de un brillo casi sanguíneo, los caninos en su boca ligeramente más alargados que antes. Y en ese momento sintió el peso de su cuerpo por diez veces, empujándolo al suelo. Era pier. 
 
-—ARRIBA —le gritó Pier, a la carrera, tocándole el hombro al pasar. El peso se alivió por un segundo. 
+-ARRIBA -le gritó Pier, a la carrera, tocándole el hombro al pasar. El peso se alivió por un segundo. 
 
 ---
 
@@ -74,7 +74,7 @@ El primer intercambio lo decidió la inercia sola, dos cuerpos lastrados encontr
 
 Pier no le dio tiempo a recuperar el aire del todo. Cargó el propio puño de peso extra, el mismo principio que usaba contra el suelo ajeno ahora vuelto sobre su propia mano, y soltó un gancho corto que Dax bloqueó con el antebrazo, el hueso aguantó, pero el impacto lo hizo retroceder un paso entero, algo que ningún golpe de Asha ni de Nadia había conseguido en toda la noche.
 
-—Eso —dijo Dax, casi para sí mismo, algo parecido al respeto cruzándole la cara— justo así.
+-Eso -dijo Dax, casi para sí mismo, algo parecido al respeto cruzándole la cara- justo así.
 
 No le dio tiempo a decir nada más. Riku llegó por el flanco, medio rostro hinchado y cubierto de tierra, el impulso de apoyo llevándolo directo al costado con un golpe cargado que se metió en el punto de contacto igual que el primero de la noche. Oliver, todavía con el sabor a bilis en la boca, cerró el otro flanco casi al mismo tiempo, los puños esta vez cargados de Inercia acumulada.
 
@@ -92,14 +92,14 @@ Riku cayó, frenándose contra el cuerpo de Dax, espalda contra espalda, y Dax s
 
 Ambos jovenes quedaron uno frente al otro por un momento, el rostro de Riku magullado, la postura de Oliver descuadrada por el dolor. 
 
-—Te vez terrible —dijo Riku con algo parecido a sorna.
+-Te vez terrible -dijo Riku con algo parecido a sorna.
 
-—Y tu tienes la cara echa mierda —respondió Oliver. 
+-Y tu tienes la cara echa mierda -respondió Oliver. 
 
 
 ---
 
-Yegor volvió cojeando, por su propia cuenta, y con la expresión cargada de dolor.Lukas llegó desde el otro extremo del campo casi al mismo tiempo, la respiración pesada, el único de su propio grupo todavía en pie, y por la forma en que los dos se miraron un segundo antes de moverse, ninguno necesitó proponerlo en voz alta. Dos bandos que se habían pasado la semana entera sin dirigirse la palabra, ahora con el mismo cálculo frío hecho al mismo tiempo: solos, ninguno de los dos llegaba a nada. Juntos, todavía quedaba algo que sacar de esa noche.
+Yegor volvió cojeando, por su propia cuenta, y con la expresión cargada de dolor.Lukas llegó desde el otro extremo del campo casi al mismo tiempo, la respiración pesada, el único de su propio grupo todavía en pie, y por la forma en que los dos se miraron un segundo antes de moverse, ninguno necesitó proponerlo en voz alta. Dos bandos que se habían pasado la semana entera sin dirigirse la palabra, ahora con el mismo cálculo frío hecho al mismo tiempo, solos, ninguno de los dos llegaba a nada. Juntos, todavía quedaba algo que sacar de esa noche.
 
 Fueron directo a lo que quedaba de Valais, no a Dax.
 
@@ -113,9 +113,9 @@ Llegaron juntos, Riku golpeó primero, un puñetazo seco al antebrazo de Lukas d
 
 A unos metros, cuando Oliver se giró el amague de Yegor ya estaba a medio camino, Oliver lo leyó casi por reflejo y encajó un cruzado imaginario que ya no llegó a ser real, Yegor reiteró por debajo con el brazo contrario, un golpe corto a las costillas que le sacó el aire. Oliver no cayó. Devolvió con el codo, directo a la sien, y Yegor apenas giró lo suficiente para que el golpe le abriera la ceja en vez de dejarlo en el suelo.
 
-—Yegor —dijo Oliver, casi con sorpresa. 
+-Yegor -dijo Oliver, casi con sorpresa. 
 
-—Yo —respondió Yegor, la expresión sanguinaria.
+-Yo -respondió Yegor, la expresión sanguinaria.
 
 Riku insistió en el mismo brazo, el segundo puñetazo cayendo justo donde había caído el primero, y esta vez algo cedió de verdad, un chasquido distinto al anterior, más alto, y Lukas gritó. La voz rota y casi gutural. Nadia aprovechó el grito para meter el codo otra vez, más alto, buscando el hombro, y Lukas, sin soltar a Pier todavía, giró el cuerpo entero para apartarla de un empujón que la mandó rodando por el césped.
 
@@ -131,7 +131,7 @@ Lukas ya se giraba hacia allá antes de que el grito terminara de salir. Riku, t
 
 ---
 
-Nadia los vio venir a los dos a la vez y no se quedó quieta. Bloqueó el primer golpe de Yegor con el antebrazo bueno, el impacto subiéndole entero por el hueso, y giró para poner distancia antes de que Lukas cerrara el otro flanco, pero Lukas, con un solo brazo, no necesitaba dos para lo que hizo falta: la sujetó del hombro con el que le quedaba sano, deteniéndola en seco, el tiempo justo para que el puño de Yegor llegara sin nada que lo detuviera. El brazo bueno de Nadia, el único que le quedaba entero, cedió con el mismo sonido que el de Lukas un momento antes, y ella cayó sin poder levantar ninguno de los dos. Ambas piernas cediendo con el dolor.
+Nadia los vio venir a los dos a la vez y no se quedó quieta. Bloqueó el primer golpe de Yegor con el antebrazo bueno, el impacto subiéndole entero por el hueso, y giró para poner distancia antes de que Lukas cerrara el otro flanco, pero Lukas, con un solo brazo, no necesitaba dos para lo que hizo falta, la sujetó del hombro con el que le quedaba sano, deteniéndola en seco, el tiempo justo para que el puño de Yegor llegara sin nada que lo detuviera. El brazo bueno de Nadia, el único que le quedaba entero, cedió con el mismo sonido que el de Lukas un momento antes, y ella cayó sin poder levantar ninguno de los dos. Ambas piernas cediendo con el dolor.
 
 Riku y Oliver convergieron sobre Lukas en el mismo instante, sin necesitar decírselo, Riku cargando el último impulso de apoyo que le quedaba, Oliver soltando la Inercia acumulada de todo el intercambio con Yegor en un solo golpe concentrado.
 
@@ -153,6 +153,6 @@ Yegor cayó de rodillas, pero no del todo. Y cuando Oliver activó Canje una vez
 
 Oliver vio caer a Riku y no se detuvo a procesarlo. Activó Canje, su posición por la de Yegor una vez más, el hombre, todavía de rodillas, ni siquiera tuvo tiempo de levantar el brazo bueno. El golpe final le cerró los ojos antes de que el cuerpo terminara de caer de lado sobre el césped. Un puñetazo a la mandibula que le hizo sacudir el cuerpo, ya inconsciente, contra el césped.
 
-Oliver se quedó de pie, solo, la respiración quemándole el pecho, y miró alrededor: Asha, Nadia, Dara, Pier, Riku, Lukas, Yegor. Todos en el suelo, en distintos grados de consciencia, ninguno ya capaz de levantarse a tiempo de nada.
+Oliver se quedó de pie, solo, la respiración quemándole el pecho, y miró alrededor, Asha, Nadia, Dara, Pier, Riku, Lukas, Yegor. Todos en el suelo, en distintos grados de consciencia, ninguno ya capaz de levantarse a tiempo de nada.
 
 Estaba solo.

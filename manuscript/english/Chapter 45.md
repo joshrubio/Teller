@@ -1,4 +1,4 @@
-# Chapter 45 — What the Shackle Couldn't Pay
+# Chapter 45 — Tell Katalin She Did Learn
 
 The Buda end of the bridge opened onto a narrow street of nineteenth-century facades, most of them dark at that hour, a small corner shop still lit. Zoltán ran straight for it, and Park followed eighteen meters back, closing ground slowly, not spending what he had left to reach him before it was time.
 
@@ -50,9 +50,9 @@ Katalin, still trailing them a hundred meters back, had to drag a second bystand
 
 "Give it time," Zoltán said, and something in his tone had stopped sounding like a threat. It sounded like a sincere warning, the kind only someone who knows exactly what comes next, and can't do a thing to stop it, can give.
 
-He closed distance again, faster than the last exchange, the pattern Park had already seen on the bridge, every approach leaving less room to react than the one before. This time the attack came combined: the transformed arm low, going for the legs, the right hand high, going for the face, both at once.
+He closed distance again, faster than the last exchange, the pattern Park had already seen on the bridge, every approach leaving less room to react than the one before. This time the attack came combined, the transformed arm low, going for the legs, the right hand high, going for the face, both at once.
 
-Park couldn't block both. He chose the high one, losing his face wasn't an option, losing his balance was, and let the transformed arm wrap around his ankle. What he did next cost him something: instead of pulling back to break free, he shoved his whole weight forward, using the grip itself as a fixed point, and spun in the air so the right-hand punch passed over his head instead of through it.
+Park couldn't block both. He chose the high one, losing his face wasn't an option, losing his balance was, and let the transformed arm wrap around his ankle. What he did next cost him something, instead of pulling back to break free, he shoved his whole weight forward, using the grip itself as a fixed point, and spun in the air so the right-hand punch passed over his head instead of through it.
 
 He came down on Zoltán elbow-first. The impact sounded like something cracking that wasn't asphalt.
 
@@ -102,7 +102,7 @@ Zoltán pushed himself up using the transformed arm like a third leg, something 
 
 Zoltán laughed, a sound broken halfway through, and charged one last time, not a calculated attack, something desperate, everything he had left put into a single strike with the whole transformed arm, meant to split Park in half if it landed clean.
 
-Park let it come. Not because he couldn't dodge it, because he'd spent two full exchanges waiting for exactly this: the strike where Zoltán, finally, would put everything he had left into one point, holding nothing back for whatever came next. He crossed both forearms, the same guard he'd watched Zoltán use against him on the bridge, and absorbed the full blow with Momentum, all of it, no redirecting, no waste, holding it whole in his body for the first and only time that night.
+Park let it come. Not because he couldn't dodge it, because he'd spent two full exchanges waiting for exactly this, the strike where Zoltán, finally, would put everything he had left into one point, holding nothing back for whatever came next. He crossed both forearms, the same guard he'd watched Zoltán use against him on the bridge, and absorbed the full blow with Momentum, all of it, no redirecting, no waste, holding it whole in his body for the first and only time that night.
 
 The impact drove him back two meters, the bones in both arms protesting under the Class-R already gone nearly translucent at the edges. But he stayed on his feet, and for the first time all night felt the full reserve, his own, built up since the pumping station, plus what he'd just swallowed whole from Zoltán himself, gathered in one place, waiting for an exit.
 
@@ -120,7 +120,7 @@ Zoltán fell backward before the sound of it fully reached Park's ears. He didn'
 
 Park stood for one full second, his fist still extended, not knowing what to do with his hands now that there was nothing left to hit. What was in front of him wasn't a fight anymore. It was a man bleeding out on the cracked asphalt, his breath short and wet, his right hand, the only one he had left, pressing on a shoulder that had nothing left to press back against.
 
-"That wasn't what—" Park started, and didn't finish, because there was no way to finish it that sounded like anything he'd actually wanted.
+"That wasn't what..." Park started, and didn't finish, because there was no way to finish it that sounded like anything he'd actually wanted.
 
 Katalin ran up, her good arm out front, and didn't hesitate a second before dropping to her knees in the blood.
 

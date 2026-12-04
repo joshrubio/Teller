@@ -114,7 +114,7 @@ Cierre del arco y de la trilogía original de LoD. Cuarenta y siete minutos de b
 ## Notas
 
 <!-- canonical -->
-- Voss a Park (numeración fusionada, dentro de "El Aprendiz y el Agente" Cap28 "Altitud"): "Los otros casos copiaron la amenaza. Oliver copió la curiosidad."
+- Voss a Park (numeración fusionada, dentro de "El Aprendiz y el Agente" Cap28 "Solo estar"): "Los otros casos copiaron la amenaza. Oliver copió la curiosidad."
 - Anke = Caso 3. Voss la conoció. Kaspar la observó 11 años. Los números son los mismos. Oliver no sabe que Voss sabe el desenlace.
 - Cap66 tiene título pendiente de decidir en el archivo real (aparece como "Por definir") — la versión pre-fusión de este documento lo llamaba "Suelo"; no retitulado todavía en prosa, no asumir sin confirmar contra `Capitulo 62.md`.
 - Este arco reemplaza la sección "Arc 3 — Campo" que vivía en `plot/arcs.md` (retirada de ahí) — mismo movimiento que El Cobro/Aprendiz y Agente/Training Arc/Final Exam/Cierre de líneas. Con esto, todos los arcos de la obra tienen archivo propio.

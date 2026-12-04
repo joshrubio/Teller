@@ -1,6 +1,6 @@
-Capítulo 178 — Campo roto
+Capítulo 178 — Os he contado
 
-*18 de julio, 07:16 — ladera sur de la cuenca*
+*18 de julio, 07:16, ladera sur de la cuenca*
 
 Subió los ciento tres escalones contándolos, porque le gustaba contar. Lo había aprendido pronto. Lo que se cuenta se queda, y casi todo lo demás se va.
 
@@ -22,7 +22,7 @@ Mucha gente, le habían dicho. Era verdad, y se estaban escondiendo. Sonrió. Ha
 
 ---
 
-*18 de julio, 07:21 — campo roto*
+*18 de julio, 07:21, campo roto*
 
 Whitfield lo vio venir durante casi cinco minutos, y esa fue la peor parte.
 
@@ -36,13 +36,13 @@ A cincuenta pasos el joven levantó la vista, y miró a Whitfield, y sonrió.
 
 A treinta pasos se detuvo en un montón de piedras, un poco más abajo que ellos, y fue de uno en uno por la línea, con los ojos pálidos. Pier. Lev. Sabine. Harlan. Whitfield había sido uno de los nueve a los que miró a las cinco, y sabía lo que eran aquellos ojos. No reconocían. Contaban.
 
-—Me dijeron que erais muchos —dijo.
+-Me dijeron que erais muchos -dijo.
 
-—Lo somos —contestó Whitfield—. No todos estamos aquí.
+-Lo somos -contestó Whitfield-. No todos estamos aquí.
 
 El joven lo miró un rato largo. Whitfield no apartó los ojos, ni a la izquierda ni a la derecha, y sintió el peso de siempre en el costado, ese que tanto tiempo llevaba sin ponerle nombre.
 
-—Lo sé —dijo al fin el joven, y sonrió, y era una sonrisa de verdad, con una especie de alegría limpia—. Os he contado. Quiero ver a los que faltan.
+-Lo sé -dijo al fin el joven, y sonrió, y era una sonrisa de verdad, con una especie de alegría limpia-. Os he contado. Quiero ver a los que faltan.
 
 Echó a andar. Un paso, otro, hacia el campo, con las manos sueltas y la cabeza ladeada, hacia el hombre de las mangas de camisa.
 
@@ -86,15 +86,15 @@ Algo se movió dentro.
 
 El joven se levantó despacio, a cuarenta metros, entre las piedras que habían quedado de las terrazas. Tenía la cabeza caída sobre el hombro en un ángulo que ningún cuello admite, la camisa en jirones y la piel arañada de arriba abajo, cientos de rasguños finos de arar la roca con el cuerpo. Se cogió la cabeza con las dos manos y la puso derecha. Hubo un chasquido de rama húmeda. Movió la mandíbula a un lado y a otro, y miró a Park.
 
-—¡Tú! —dijo, con una emoción tan limpia que dolía mirarla—. Has vuelto.
+-¡Tú! -dijo, con una emoción tan limpia que dolía mirarla-. Has vuelto.
 
 Se rió, y la risa le salió un poco ronca.
 
-—Casi no me ha dolido. Apenas nada.
+-Casi no me ha dolido. Apenas nada.
 
 Park no sabía a quién veía. Sabía a quién no veía, y no lo corrigió.
 
-—Era solo una distracción —dijo.
+-Era solo una distracción -dijo.
 
 El joven ladeó la cabeza, ya derecha. Y Kiki salió de las piedras.
 
@@ -108,15 +108,15 @@ Sangraba. Roja, caliente, normal. La sangre le bajó del muñón y goteó sobre 
 
 El joven se agachó, lo recogió con la mano que le quedaba, lo acercó a la cara y lo miró como se mira un trozo de la propia infancia que uno había dado por perdido.
 
-—Ah —dijo.
+-Ah -dijo.
 
 Se pasó la lengua por la muñeca. Hizo un gesto con los labios, como si probara algo.
 
-—Esto sí —dijo—. Esto sí que lo conozco.
+-Esto sí -dijo-. Esto sí que lo conozco.
 
 Miró a Kiki, que ya estaba a diez metros, con Zanma baja y la respiración entera, y miró la hoja, y por un momento la alegría limpia de su cara fue otra cosa.
 
-—Es de él —dijo.
+-Es de él -dijo.
 
 Kiki no contestó.
 
@@ -126,31 +126,31 @@ Park había visto muchos hombres sorprendidos. Ese no lo estaba. Era un hombre q
 
 Alzó la vista y miró a los demás, de uno en uno, con los ojos pálidos, sin ninguna prisa.
 
-—¿Otra vez? —preguntó.
+-¿Otra vez? -preguntó.
 
 *Funciona una vez*, dijo Voronin por el Coro, y era la primera vez que Park le oía la voz sin ninguna ironía. *Ya se ha gastado. Que nadie la repita. Siete, tuyo. Los demás, a lo vuestro.*
 
 Whitfield, a veinte pasos, plantó los pies como quien entra en un ring.
 
-—Muchacho —dijo, con aquel acento de párroco inglés que parecía de otro siglo—, aquí.
+-Muchacho -dijo, con aquel acento de párroco inglés que parecía de otro siglo-, aquí.
 
 El joven ladeó la cabeza.
 
 ---
 
-*18 de julio, 07:23 — campo roto*
+*18 de julio, 07:23, campo roto*
 
 Whitfield supo que cinco segundos eran pocos.
 
 Lo supo como se sabe en la oscuridad que falta un escalón. El joven vino hacia él sin prisa, descalzo sobre la grava, con la mano derecha suelta y el muñón del otro brazo goteando, y se detuvo a seis pasos. Lo miró como se mira a un viejo que ha salido a la puerta de su casa.
 
-—Usted es el de antes —dijo—. El que contaba.
+-Usted es el de antes -dijo-. El que contaba.
 
-—Whitfield. Thomas.
+-Whitfield. Thomas.
 
-—Thomas. —El joven probó el nombre en la boca—. ¿Qué cuenta, Thomas?
+-Thomas. -El joven probó el nombre en la boca-. ¿Qué cuenta, Thomas?
 
-—Hasta cinco.
+-Hasta cinco.
 
 Detrás de él, a quince pasos cuesta arriba, empezaba el bosque. A su izquierda, sobre una roca plana, seguía la chaqueta que se había quitado. Delante, seis pasos de grava y un hombre que sonreía. Y por el flanco de ese hombre en el que ya no había brazo, a ras de piedra y sin ruido, Kiki había empezado a rodear. Whitfield no la miró. Quien mira un flanco demasiado tiempo acaba señalándolo.
 
@@ -160,13 +160,13 @@ El costado le avisó, sin palabras. Cinco.
 
 La mano del joven iba a subir abierta hacia su cara, para tocarle la mejilla como se toca a un animal. Cuatro. Whitfield amagó con la izquierda al rostro, para ver si el joven miraba la mano o miraba el cuerpo. El joven miró la mano. Tres. La suya subió, y Whitfield giró el cuello medio palmo, sin que nadie se lo hubiera enseñado nunca, y los dedos pasaron de largo. Dos. Uno.
 
-—Mire el hombro, no las manos —dijo, entre dientes, y entró con un gancho al hígado.
+-Mire el hombro, no las manos -dijo, entre dientes, y entró con un gancho al hígado.
 
 El puño llegó seco, en el sitio exacto, y el cuerpo entero del joven se dobló alrededor de él. El aire llegó detrás, con una palmada hueca de portón que el viento cierra, y la camisa se pegó a las costillas con su forma exacta. Los pies descalzos patinaron hacia atrás por la grava, dos surcos de un metro, y en torno a los dos una corona de polvo se abrió hacia fuera y llegó a las botas de Whitfield.
 
 El joven se enderezó con la boca abierta, sin aire, y cuando lo encontró fue para reírse.
 
-—¡Otro!
+-¡Otro!
 
 Whitfield le dio otro. Mismo sitio, mismo ángulo, un poco más abajo. El joven bajó el codo sobre el hígado, y en ese mismo segundo, por el lado del muñón, donde no había codo que bajar, Zanma le entró en la corva. Kiki había rebotado contra una roca con la suela, y la inercia del rebote la había traído hasta allí sin un paso de más. El joven dobló la pierna para sacarla de la línea, y el codo bajó tarde. El puño pasó por encima del hueso y entró igual, y el joven se fue tres pasos atrás, sacudiendo el brazo como se sacude una mano que ha tocado una olla, con la palmada del aire levantando polvo a su alrededor. Kiki ya no estaba. Diez metros más allá giraba hacia otro ángulo, con una línea roja en la hoja.
 
@@ -178,11 +178,11 @@ Cambió. Un recto a la cara con la derecha, para obligarlo a subir la cabeza, y 
 
 Whitfield sacó el aire que llevaba dentro. La mano derecha le temblaba. Dos.
 
-—¿Qué es eso, Thomas? —preguntó el joven, todavía doblado, con la voz de quien pregunta el nombre de una flor—. Lo que va más deprisa que el brazo.
+-¿Qué es eso, Thomas? -preguntó el joven, todavía doblado, con la voz de quien pregunta el nombre de una flor-. Lo que va más deprisa que el brazo.
 
-—Una cosa que se enseña. Despacio.
+-Una cosa que se enseña. Despacio.
 
-—Yo aprendo deprisa.
+-Yo aprendo deprisa.
 
 Whitfield no contestó, porque ya miraba dentro de los cinco segundos siguientes.
 
@@ -192,7 +192,7 @@ Había visto acercarse otras cosas, en otras épocas, y sabía que a veces lo ú
 
 El joven vino con el brazo derecho ya cerrado, con la concentración total de un niño que copia una letra. Whitfield vio cómo adelantaba el hombro y soltaba el brazo con una velocidad que el brazo no debía tener. Lo había copiado en dos golpes. Lo hacía mejor.
 
-—¿Así, Thomas?
+-¿Así, Thomas?
 
 Tres. Dos.
 
@@ -206,6 +206,6 @@ Había perdido el aire, y el termo, que se le había abollado contra la cadera y
 
 *Siete*, dijo Voronin por el Coro, y la palabra le llegó detrás de los dientes, seca, sin ninguna ironía. *Siete, contesta.*
 
-—Vivo —dijo él. Decirlo le costó una costilla.
+-Vivo -dijo él. Decirlo le costó una costilla.
 
 Entre las copas rotas había entrado un trozo de cielo que antes no estaba. Desde allí no veía el campo, solo oía, y lo que oyó, muy lejos, fue una risa contenta, la de alguien que acaba de aprender algo.

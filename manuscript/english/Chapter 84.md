@@ -1,4 +1,4 @@
-# Chapter 84 — First Day
+# Chapter 84 — This Doesn't Change What You Do Tomorrow
 
 ---
 
@@ -18,7 +18,7 @@ He still didn't know whether that made him stronger, or just more alone.
 
 ---
 
-They called everyone in, no exceptions, to a hangar none of the Valais group had seen until that morning, high ceiling, polished concrete floor, and an entire wall covered in screens nobody had turned on yet. Oliver counted heads as they filed in, not getting far: the space filled faster than he could track, row after row of candidates he didn't recognize, different uniforms, different accents, until counting stopped making sense.
+They called everyone in, no exceptions, to a hangar none of the Valais group had seen until that morning, high ceiling, polished concrete floor, and an entire wall covered in screens nobody had turned on yet. Oliver counted heads as they filed in, not getting far, the space filled faster than he could track, row after row of candidates he didn't recognize, different uniforms, different accents, until counting stopped making sense.
 
 "Two hundred fourteen," Riku said, reading something off a sign by the door that Oliver hadn't noticed. "There are two hundred fourteen of us in the whole complex. I didn't know there were this many."
 
@@ -26,7 +26,7 @@ The screens lit up all at once, no ceremony, and the whole hangar went quiet bef
 
 It was a list. Names, in order, no photos, each one with a number beside it that didn't bother explaining what it meant yet. It took Oliver a moment to find the point where it started to matter to him, scanning the column top to bottom with the same feeling of hunting for his own name on a list of who'd passed, already knowing it wasn't going to be where he wanted it.
 
-Higher up than he'd expected, well above any of the others, a name he recognized immediately, **Asha, #45**. It didn't entirely surprise him: he'd watched her listen to every conversation in the group with an attention that never seemed to run out, the kind of person who absorbs information without the effort ever showing. Several spots lower, **Pier, #58**, lower than Oliver would have guessed, given what he already knew about his years of experience, though maybe experience and the raw power the Board measured weren't, after all, the same thing. Lower still, **Petra, #103**. His own name came after that, **Oliver, #109**, and behind his, **Dara, #167**, and **Riku, #172**, and, almost brushing the very end of the list, **Nadia, #211**, barely three spots ahead of being the last person out of two hundred fourteen.
+Higher up than he'd expected, well above any of the others, a name he recognized immediately, **Asha, #45**. It didn't entirely surprise him, he'd watched her listen to every conversation in the group with an attention that never seemed to run out, the kind of person who absorbs information without the effort ever showing. Several spots lower, **Pier, #58**, lower than Oliver would have guessed, given what he already knew about his years of experience, though maybe experience and the raw power the Board measured weren't, after all, the same thing. Lower still, **Petra, #103**. His own name came after that, **Oliver, #109**, and behind his, **Dara, #167**, and **Riku, #172**, and, almost brushing the very end of the list, **Nadia, #211**, barely three spots ahead of being the last person out of two hundred fourteen.
 
 Nobody said anything for a moment. Nobody needed it explained, what it meant to see your own name a hair from the bottom of two hundred fourteen.
 
@@ -34,9 +34,9 @@ Nobody said anything for a moment. Nobody needed it explained, what it meant to 
 
 Nadia said nothing. Oliver, out of the corner of his eye, watched her read her own name twice, as if the second reading might change something, and then look away toward the hangar ceiling with the same quick, false smile he'd already seen her use on the clearing, three days earlier, with her collarbone still fractured. Nobody asked her if she was okay. She didn't offer the answer either.
 
-Oliver kept reading, without quite meaning to, past the names he already knew. Just below the top spot, a name he'd been seeing without a label for days: **Iker Zabala, #2**, the Spanish-accented man from Dax's group, the one whose fingers sparked. Second on the whole list, close enough to the top that he barely needed looking for. Farther down, near the middle, he found the other name he'd been missing: **Noa Shapira, #104**, from Johanna's group, the candidate with the inherited calm, the one who'd ended the rope argument without raising her voice. Seeing them written there, with surname, number, and all, felt like closing a gap that had been open for days without anyone mentioning it.
+Oliver kept reading, without quite meaning to, past the names he already knew. Just below the top spot, a name he'd been seeing without a label for days, **Iker Zabala, #2**, the Spanish-accented man from Dax's group, the one whose fingers sparked. Second on the whole list, close enough to the top that he barely needed looking for. Farther down, near the middle, he found the other name he'd been missing, **Noa Shapira, #104**, from Johanna's group, the candidate with the inherited calm, the one who'd ended the rope argument without raising her voice. Seeing them written there, with surname, number, and all, felt like closing a gap that had been open for days without anyone mentioning it.
 
-"This doesn't change what you do tomorrow," said the same gray-uniformed man as always, Reber, standing in front of the hangar with no need for a microphone. "It changes exactly one thing: starting today, everything you do in Combat, Knowledge, and Field Evaluation shows up here, in real time. There's no single exam. There's this" — he gestured at the wall of screens without looking at it — "updating every day you're here."
+"This doesn't change what you do tomorrow," said the same gray-uniformed man as always, Reber, standing in front of the hangar with no need for a microphone. "It changes exactly one thing, starting today, everything you do in Combat, Knowledge, and Field Evaluation shows up here, in real time. There's no single exam. There's this," he gestured at the wall of screens without looking at it, "updating every day you're here."
 
 Nobody asked what happened to the ones at the bottom of the list. Nobody had to.
 
@@ -52,7 +52,7 @@ The one that stuck was Dax against Johanna, #1 and #3 on the entire list, respec
 
 There was no special announcement, no instructor raising his voice to declare that this one mattered more than the others, but something in the way the rest of the instructors drifted toward the pit's railing, dropping the pretense of looking at their tablets, told Oliver they'd all known ahead of time this one would be different.
 
-Dax walked in unhurried, the same almost animal stillness Oliver already knew from a distance. Johanna entered from the opposite side empty-handed, nothing to activate, no Domain Oliver could expect to see light up, and yet, the moment the instructor gave the start signal, the Registry registered something anyway: not a pattern, not a layered structure with an anchor point, but a kind of background, dense and constant, as if Johanna herself were, all on her own, a room full of people breathing at once.
+Dax walked in unhurried, the same almost animal stillness Oliver already knew from a distance. Johanna entered from the opposite side empty-handed, nothing to activate, no Domain Oliver could expect to see light up, and yet, the moment the instructor gave the start signal, the Registry registered something anyway, not a pattern, not a layered structure with an anchor point, but a kind of background, dense and constant, as if Johanna herself were, all on her own, a room full of people breathing at once.
 
 Dax moved first, fast, closing distance with the kind of efficiency that left nothing loose, and Oliver, watching from above, caught the edge of a mode shift, brief, barely a flicker in the way the air around Dax seemed, for a second, to hold something that hadn't been there an instant before. It wasn't Focus crystallized into a Domain with readable layers, like Nadia's or Riku's. It was closer to a gate slamming shut and open very fast, a mode switching in and out before the Registry could finish fixing on it.
 
@@ -62,7 +62,7 @@ Dax switched modes again, faster this time, the tell barely a flicker, one secon
 
 They traded off like that for several more minutes, neither one letting go of what they really had, Oliver noticed it in Dax by the way he never finished completing a mode switch, cutting it off halfway every time, as if some part of him didn't trust letting it run all the way through, and in Johanna by something harder to name, a stillness between hits that felt less like fatigue than decision. Neither of them seemed willing to be the first to show everything they had, and at some point Oliver stopped being sure whether he was watching a fight or two people sizing each other up with far more care than the pit seemed to deserve.
 
-The instructor cut the fight before either fell. Nobody protested. Both stepped back with the same cold courtesy they'd started with, and the scoreboard, somewhere Oliver couldn't see from the gallery, must have logged what everyone in the room already knew without needing a number: a draw.
+The instructor cut the fight before either fell. Nobody protested. Both stepped back with the same cold courtesy they'd started with, and the scoreboard, somewhere Oliver couldn't see from the gallery, must have logged what everyone in the room already knew without needing a number, a draw.
 
 ---
 

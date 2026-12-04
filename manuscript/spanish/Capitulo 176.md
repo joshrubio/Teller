@@ -1,16 +1,16 @@
-Capítulo 176 — Pasarelas del Sur
+Capítulo 176 — Es peor si te mueves
 
-*18 de julio, 07:12 — pasarelas del sur*
+*18 de julio, 07:12, pasarelas del sur*
 
 Oliver, con la palma todavía en la barandilla, vio cómo los once chalecos miraban primero al tejado, a lo que llevaban dos minutos sin ver a su espalda. Asomaba el casco del soldado y, detrás, a lo largo de la cumbrera, otros. Después bajaron los ojos a la escalera, a los escudos plantados y a los fusiles. La mujer de la trenza miró el mosquetón en la rejilla, y luego a Voss, sin dureza, como se mira a alguien que ha llegado por la espalda.
 
-—Estaban arriba —dijo.
+-Estaban arriba -dijo.
 
-—Señora —empezó Voss.
+-Señora -empezó Voss.
 
 Ella levantó la mano y enhebró el aire con dos dedos.
 
-—Ahora —dijo, con la misma voz amable.
+-Ahora -dijo, con la misma voz amable.
 
 Los hilos subieron.
 
@@ -18,7 +18,7 @@ Los primeros fueron a los tejados. Dos líneas de luz fría treparon por los ale
 
 Se oyó un chasquido largo, de cuerda de arpa, y el cuello de la pasarela se llenó de luz fría. Eran decenas, a la altura del tobillo y de la rodilla, de barandilla a barandilla, y los primeros se estiraron sobre la plataforma como un dedo que busca. Delante de Oliver, un soldado dio un paso con el escudo y la bota se le abrió en dos mitades limpias, con el pie dentro. Aulló. Se sentó y no se levantó.
 
-—¡Rodilla y tobillo! —gritó Oliver—. ¡Nada entre la segunda y la tercera barandilla!
+-¡Rodilla y tobillo! -gritó Oliver-. ¡Nada entre la segunda y la tercera barandilla!
 
 Se lo pasaron entre ellos, de boca en boca. Nadie más pisó donde no debía.
 
@@ -28,7 +28,7 @@ La mujer pequeña volcó de una patada el cubo de aceite de lámpara que tenía 
 
 Un chaleco de cuello ancho sacó de la cintura un gancho de estibador y lo lanzó. Se clavó en la bota de otro soldado y el hombre se fue arrastrado por la rejilla hacia la luz fría, con los dedos buscando una junta. Oliver no vio cómo acababa. Vio rodar un casco.
 
-—¡Nadia!
+-¡Nadia!
 
 Ella ya lo había visto. Con la palma abierta lanzó dos veces un empujón sin contacto, recto y limpio, y dos soldados que se deslizaban hacia el borde se quedaron clavados contra la pared de escudos. Las botas de ER-5 rascaban el aceite como dedos en una pizarra.
 
@@ -56,7 +56,7 @@ El calvo se fue hacia atrás con las manos todavía abiertas, y el mundo volvió
 
 Fusiles. Gritos. El aullido de un hombre con el pie cortado. El crujido del aceite bajo las botas.
 
-—¡Se acabó el silencio! —gritó alguien, con una voz enorme, y era la suya.
+-¡Se acabó el silencio! -gritó alguien, con una voz enorme, y era la suya.
 
 Riku se limpió la ceja con el dorso de la mano. El calvo seguía en el suelo, boca arriba, con la mandíbula torcida, y no se movía.
 
@@ -74,11 +74,11 @@ Al fondo de la fila, el chico de los cubos dejó el segundo en el suelo y abrió
 
 Oliver sintió el pasillo, y la puerta, y el contenedor sellado que había bajo los últimos soldados de la escalera. El suelo desapareció de golpe. Cinco soldados cayeron a un cuarto cerrado, con sus escudos, y la tapa se cerró sobre ellos sin ruido.
 
-—Voss.
+-Voss.
 
-—Lo sé. —Voss había apoyado la palma en el travesaño de acero del rellano y lo miraba como se mira una herramienta que se ha dejado colgada demasiado tiempo—. No puedo con las puertas y con lo otro a la vez. Mire los hilos. Dígame qué hacen.
+-Lo sé. -Voss había apoyado la palma en el travesaño de acero del rellano y lo miraba como se mira una herramienta que se ha dejado colgada demasiado tiempo-. No puedo con las puertas y con lo otro a la vez. Mire los hilos. Dígame qué hacen.
 
-—Sí.
+-Sí.
 
 Oliver se movió. Rodeó el charco de aceite por el lado seco, pegado a la pared de escudos, hasta el borde de la plataforma, y miró.
 
@@ -88,7 +88,7 @@ Tenía la trenza al hombro. La desató.
 
 Un cabo de cabello castaño, grueso como un puño, del que salían más hilos, tras hilos, brillantes, a derecha y a izquierda. Se anudaban en las barandillas con exactitud de telar. Un soldado dio un paso y la bota se le abrió. Asha se llevó la mano al antebrazo y la apartó con un siseo, y de la manga le goteaba una línea roja.
 
-—A la derecha —gritó Oliver—. Los hilos suben. Atrás, atrás.
+-A la derecha -gritó Oliver-. Los hilos suben. Atrás, atrás.
 
 Se lo dijeron entre sí. Retrocedieron dos pasos.
 
@@ -118,7 +118,7 @@ No lo hizo.
 
 La mujer llegó hasta el borde de la red, de espaldas a la plataforma y de cara a él, con las manos levantadas. Era una mujer de cuarenta años con un acento del interior de los que se aprenden, el pelo suelto sobre los hombros y los ojos cansados. No tenía prisa. Los hilos que salían de su cabello se movían en el aire, a derecha y a izquierda, sin ruido.
 
-—Quédate quieto —dijo, con la misma voz amable—. Es peor si te mueves.
+-Quédate quieto -dijo, con la misma voz amable-. Es peor si te mueves.
 
 Oliver no se movió. Detrás de él, los soldados no podían pasar, y Voss, con la palma en un travesaño, estaba ocupado con las puertas. Una gota de sudor le bajó por la sien. A un palmo de su garganta, y nadie la había visto subir, había un hilo.
 

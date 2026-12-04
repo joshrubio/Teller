@@ -1,4 +1,4 @@
-# Chapter 113 — Pattern Revealed
+# Chapter 113 — There's a Pattern I Don't Like
 
 ---
 
@@ -34,7 +34,7 @@ No one asked why. Reber went back to the map without further comment, and Anka w
 
 Several kilometers away, Johanna's group moved in silence down an already-closed commercial street, five people spread through a pattern no one had taught them and that they executed flawlessly anyway, two in front, two on the flanks, Johanna at the center, coordinating with gestures that needed no words.
 
-They'd spent four days hunting like this, with the same discipline Johanna applied to everything else, and the results showed: thirty-four badges among the five of them, no losses of their own, the same methodical pace that put them, alongside the fight club, among the most feared groups in the entire exam.
+They'd spent four days hunting like this, with the same discipline Johanna applied to everything else, and the results showed, thirty-four badges among the five of them, no losses of their own, the same methodical pace that put them, alongside the fight club, among the most feared groups in the entire exam.
 
 Noa led her own group through another part of the city, smaller, more aggressive, three people, including her, moving fast and with far less patience than Johanna's. Her edge wasn't coordination. It was her, every direct confrontation ended the same way, no Domain required, just the same inherited technique that had made her champion of her own group weeks earlier at St. Gotthard. Twenty-two badges in four days, fewer than Johanna, but many more than the seventeen Valais, as a whole, not counting Oliver, had gathered among its five in the same time. A hundred twenty-eight candidates remained that afternoon, and the distance between one group and another was starting to show as much as the distance between them and the ones who'd already fallen out completely.
 
@@ -48,7 +48,7 @@ He had five badges of his own, the ones from the night before, the first since h
 
 He got a third badge that same afternoon, ambushing another candidate running in the same direction as the first two, with the same marks of having narrowly escaped something. Three, without having crossed paths with the fight club directly yet.
 
-He let a full day pass after that without going anywhere near the fight club, moving alone through the rest of the city, learning the rhythm of other candidates before deciding he already knew enough about this one. That new day, the fifth since the exam began, brought him nine more badges, none the same way: two from a candidate sleeping in the open with no watch set, three from a small group that scattered the moment they saw him coming and never managed to regroup in time, one from someone who practically offered it up on his own once he found himself cornered with no way out, and three more from a couple arguing too loudly in an alley who never heard him coming until it was too late. Seventeen, counting everything before.
+He let a full day pass after that without going anywhere near the fight club, moving alone through the rest of the city, learning the rhythm of other candidates before deciding he already knew enough about this one. That new day, the fifth since the exam began, brought him nine more badges, none the same way, two from a candidate sleeping in the open with no watch set, three from a small group that scattered the moment they saw him coming and never managed to regroup in time, one from someone who practically offered it up on his own once he found himself cornered with no way out, and three more from a couple arguing too loudly in an alley who never heard him coming until it was too late. Seventeen, counting everything before.
 
 He followed them the rest of the day, letting them do the work of finding targets and limiting himself to collecting what they dropped, until, at dusk, the trail led him toward Scalo Farini, the old rail yard Milan had spent years promising to redevelop without ever finishing the job. By day, a half-done construction site. By night, a real void inside the city itself, abandoned freight sheds, rusted dead-end tracks, not a single civilian in sight once you crossed the perimeter fence, half collapsed in several stretches.
 
@@ -56,7 +56,7 @@ That was where he understood who the fight club was hunting that night.
 
 He recognized Noa's group entering from the opposite end of the yard, three shapes moving in the same disciplined formation as always between two rows of rusted freight cars, following two of Milan's people who'd gone ahead as decoys, unaware that Milan and the rest of his group had already been positioned among the sheds for some time, waiting for the exact angle to cut off their path.
 
-The decoys showed themselves just long enough for Noa to quicken her pace, following them toward the exact gap between two sheds where the rest of the fight club waited. Oliver, crouched on an overturned freight car fifteen meters up, high enough to see the whole yard at once, calculated the moment, a little closer, and he could do to Milan what he'd already done to the other three: steal the work before they finished it.
+The decoys showed themselves just long enough for Noa to quicken her pace, following them toward the exact gap between two sheds where the rest of the fight club waited. Oliver, crouched on an overturned freight car fifteen meters up, high enough to see the whole yard at once, calculated the moment, a little closer, and he could do to Milan what he'd already done to the other three, steal the work before they finished it.
 
 The two groups met at the exact center of the yard, between the two empty sheds, the distance closing from both sides at once.
 
@@ -82,7 +82,7 @@ A blow aimed at her. The curly-haired kid intercepted it first, and didn't fall,
 
 The first switch of sides came without warning.
 
-The stocky one saw Noa busy with the freight car and caught the braided woman across the face, a hit that had nothing to do with Conti. She dropped sideways. The curly-haired kid, still close by, didn't hesitate: he broke off from Conti himself mid-step and came down on the stocky one with all his weight concentrated in an elbow, taking advantage of the fact that the stocky one, already off-guard from his own hit, had nothing left to answer with. Not out of loyalty to anyone on his own side. Because the gap was there and no one else had seen it in time.
+The stocky one saw Noa busy with the freight car and caught the braided woman across the face, a hit that had nothing to do with Conti. She dropped sideways. The curly-haired kid, still close by, didn't hesitate, he broke off from Conti himself mid-step and came down on the stocky one with all his weight concentrated in an elbow, taking advantage of the fact that the stocky one, already off-guard from his own hit, had nothing left to answer with. Not out of loyalty to anyone on his own side. Because the gap was there and no one else had seen it in time.
 
 The stocky one went down, and the curly-haired kid didn't get to enjoy it, the thin one, seeing his own side fall, threw himself at him before he could recover. Payback, though not from the one who'd taken the first hit.
 
@@ -128,11 +128,11 @@ The rusted siding had torn his shirt clean off his back going through it, a line
 
 Noa didn't back off. She tore a loose length of beam off the ground and used it to split the first big fragment in two, dodged the second by twisting her whole body, and reached Oliver with the beam still in her hands.
 
-First exchange: Focus concentrated at the tip of the beam, a hit Oliver blocked by crossing his arms, the impact traveling straight up through the bone. Second exchange: a feint to the side, real this time, and Oliver barely managed to deflect it enough that it didn't break anything.
+First exchange. Focus concentrated at the tip of the beam, a hit Oliver blocked by crossing his arms, the impact traveling straight up through the bone. Second exchange, a feint to the side, real this time, and Oliver barely managed to deflect it enough that it didn't break anything.
 
 He wasn't going to win that exchange clean, and he knew it before Noa finished her third move. Swap pulled him out of there before it landed.
 
-He reappeared in the middle of an entirely different exchange, the tattooed one, still tangled up with the braided woman, spinning toward the new threat the instant he felt Oliver appear at his side, with no time to finish what he'd started. Oliver blocked the first hit. The tattooed one didn't stop there: he chained a second before Oliver finished recovering his guard, and that one landed full on his shoulder, a dull crack, not quite broken bone but close, a bruise that was going to take days to fade already forming right there. The third came already loaded with more force than the first two, reading that Oliver hadn't fully recovered, and it was on that exact attempt, arm fully extended, that Oliver fixed him with Anchor.
+He reappeared in the middle of an entirely different exchange, the tattooed one, still tangled up with the braided woman, spinning toward the new threat the instant he felt Oliver appear at his side, with no time to finish what he'd started. Oliver blocked the first hit. The tattooed one didn't stop there, he chained a second before Oliver finished recovering his guard, and that one landed full on his shoulder, a dull crack, not quite broken bone but close, a bruise that was going to take days to fade already forming right there. The third came already loaded with more force than the first two, reading that Oliver hadn't fully recovered, and it was on that exact attempt, arm fully extended, that Oliver fixed him with Anchor.
 
 That gave him the room he needed. Three hits, four, all loaded with Momentum and released in a burst, faster than the tattooed one could process with only one free arm to cover himself, though he took the first two without going down, something in him as stubborn as Milan himself about giving up.
 
@@ -142,7 +142,7 @@ He moved before the dust settled, crossing the yard toward where the stocky one,
 
 Third.
 
-The braided woman was last, found halfway between two freight cars, still recovering from the tall one's hit but far from finished: she threw the remains of a rail fragment at him, Focus concentrated the moment she saw him coming, and Oliver had to break it mid-flight with a well-aimed Momentum strike before it reached his chest, a loose sliver still opened a short line across his forearm on its way past. She used that second of distraction to try a hit of her own, fast, almost clean, Oliver read the feint an instant before it fully committed, and closed the distance just as she finished committing to the wrong move.
+The braided woman was last, found halfway between two freight cars, still recovering from the tall one's hit but far from finished, she threw the remains of a rail fragment at him, Focus concentrated the moment she saw him coming, and Oliver had to break it mid-flight with a well-aimed Momentum strike before it reached his chest, a loose sliver still opened a short line across his forearm on its way past. She used that second of distraction to try a hit of her own, fast, almost clean, Oliver read the feint an instant before it fully committed, and closed the distance just as she finished committing to the wrong move.
 
 Fourth.
 

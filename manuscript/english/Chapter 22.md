@@ -1,4 +1,4 @@
-# Chapter 22 — First Contact
+# Chapter 22 — Class-R
 
 The sector two team was three people.
 
@@ -6,17 +6,17 @@ They'd gone out at 02:15. Seo up front, Kim and Bak behind, three meters of spac
 
 Twenty minutes in, Seo raised her fist.
 
-The gwisin was in the clearing, about twelve meters off. Standing, still. Seo had been seeing gwisin in Korea since she was nineteen and had spent twelve weeks on this specific island, and there was still something about the ones in sector two that took her a second to absorb: the face was too much of a face. Not an approximation of a human face, the features of an actual person, the specific shape of the nose, the lines around the eyes, the particular weight of the jaw. It wore clothes from the fifties, dark wool fabric, and the clothes were also too much clothes: the folds fell where folds fall, the hem had the fraying of use. The first time Seo had seen one in this zone, it had taken her three seconds to activate the protocol because her brain was trying to find the person behind the shape. There was no person. That was exactly the problem.
+The gwisin was in the clearing, about twelve meters off. Standing, still. Seo had been seeing gwisin in Korea since she was nineteen and had spent twelve weeks on this specific island, and there was still something about the ones in sector two that took her a second to absorb, the face was too much of a face. Not an approximation of a human face, the features of an actual person, the specific shape of the nose, the lines around the eyes, the particular weight of the jaw. It wore clothes from the fifties, dark wool fabric, and the clothes were also too much clothes, the folds fell where folds fall, the hem had the fraying of use. The first time Seo had seen one in this zone, it had taken her three seconds to activate the protocol because her brain was trying to find the person behind the shape. There was no person. That was exactly the problem.
 
 The gwisin didn't move. It watched.
 
-Seo pointed at Kim, who had the containment unit. Standard process: Kim advances, deploys the field, Bak covers the flanks, Seo controls the distance. They'd done this dozens of times. Kim opened the unit and the field began to extend —
+Seo pointed at Kim, who had the containment unit. Standard process, Kim advances, deploys the field, Bak covers the flanks, Seo controls the distance. They'd done this dozens of times. Kim opened the unit and the field began to extend...
 
 The second one appeared to the left.
 
 Fifteen meters, between two trees. The same fifties clothing, a different face, this one a man's, older, hands hanging at his sides. It wasn't looking at the first gwisin. It was looking at them.
 
-Bak saw it while Seo was still counting. Sector two: territory of individual gwisin, a known presence pattern. Two in proximity was rare but not unheard of if they shared a zone of origin. Seo was about to give the signal to continue with the first one when the reader beeped.
+Bak saw it while Seo was still counting. Sector two, territory of individual gwisin, a known presence pattern. Two in proximity was rare but not unheard of if they shared a zone of origin. Seo was about to give the signal to continue with the first one when the reader beeped.
 
 The third one was behind them. Thirty meters. Between the team and the way back.
 
@@ -24,7 +24,7 @@ There was no signal between the three. They hadn't interacted, no visible commun
 
 "First one," she said, and Kim finished the containment of the first gwisin before the other two had finished repositioning.
 
-The unit closed. Reading on the screen: Level 3.
+The unit closed. Reading on the screen, Level 3.
 
 The sector marked Level 2.
 
@@ -50,7 +50,7 @@ Park hadn't heard the team arrive. What he heard was the shift in tone of voices
 
 Ji-ho was already at the operations center.
 
-Not freshly woken, he'd been standing for a while, or he hadn't slept, or he slept the way some field agents learn to sleep: available. He stood by the reading table, the sector two containment unit in front of him. He wasn't looking at it. He was looking at the agent who'd brought it in.
+Not freshly woken, he'd been standing for a while, or he hadn't slept, or he slept the way some field agents learn to sleep, available. He stood by the reading table, the sector two containment unit in front of him. He wasn't looking at it. He was looking at the agent who'd brought it in.
 
 "Sector two was flagged," he said. Not loud. In the register of someone who's already said the same thing enough times that it no longer needs volume.
 
@@ -122,7 +122,7 @@ The Class-R came in rolls. Fabric compressed in dark indigo, nearly black in sha
 
 "Left arm and right leg is the standard for your Domain profile. The material activates with body heat, in thirty seconds you're going to feel like the joint has more support than it should have from the outside. That's correct. Don't take it off in the field even if it feels like you don't need it."
 
-He applied it without further explanation. The arm first: from wrist to elbow, two layers, steady pressure. The first twenty seconds were texture and neutral temperature. Then the Odem in the material activated, the edges of the wrap turned slightly translucent, as if the material and the skin were deciding where one ended and the other began. Through the translucent edge you could see, briefly, the muscle structure underneath, the radius, the tendons, the tissue that had been compensating for weeks. One second, two. Then the translucence settled into something more opaque and the arm was left with the support coming from inside, not outside.
+He applied it without further explanation. The arm first, from wrist to elbow, two layers, steady pressure. The first twenty seconds were texture and neutral temperature. Then the Odem in the material activated, the edges of the wrap turned slightly translucent, as if the material and the skin were deciding where one ended and the other began. Through the translucent edge you could see, briefly, the muscle structure underneath, the radius, the tendons, the tissue that had been compensating for weeks. One second, two. Then the translucence settled into something more opaque and the arm was left with the support coming from inside, not outside.
 
 Park looked at it for a moment.
 
@@ -130,7 +130,7 @@ Park looked at it for a moment.
 
 The right leg, from ankle to mid-thigh. The same process, the translucent edges, the visible structure for two seconds, the settling.
 
-Park came out of the checkup in sleeveless tactical gear, the dark indigo of the Class-R visible on his left arm, uncovered. Crossing the central area toward the rally point, he noticed most of the unit's agents wore the same material on some limb, at different degrees of activation depending on how long they'd had it on: the ones who'd equipped earlier had fully opaque, settled edges. The recently applied ones were still translucent at the rim.
+Park came out of the checkup in sleeveless tactical gear, the dark indigo of the Class-R visible on his left arm, uncovered. Crossing the central area toward the rally point, he noticed most of the unit's agents wore the same material on some limb, at different degrees of activation depending on how long they'd had it on, the ones who'd equipped earlier had fully opaque, settled edges. The recently applied ones were still translucent at the rim.
 
 Kiki was waiting for him at the rally point with the gear. She wore the Class-R on both arms, both of them, not standard, the doctor would have given her the same argument about Domain profile. Kiki wouldn't have changed her mind because the doctor asked her to.
 
@@ -148,7 +148,7 @@ Kiki considered that a second.
 
 Park hadn't thought it was anything else. But it was useful to know Kiki had thought about it enough to say so.
 
-The unit formed up. Twelve operatives plus Park and Kiki. Ji-ho wasn't in the formation, he stood off to the side, the dagger in his left hand the way someone holds their keys: without deciding to. Supervision, not field.
+The unit formed up. Twelve operatives plus Park and Kiki. Ji-ho wasn't in the formation, he stood off to the side, the dagger in his left hand the way someone holds their keys, without deciding to. Supervision, not field.
 
 Park looked at him for a second. Ji-ho didn't return the look, he was looking at the island map spread on a folding table, tracing something with a finger that left no mark.
 
@@ -158,11 +158,11 @@ The unit headed out toward the sector.
 
 The interior vegetation of the island was dense in a way the maps didn't convey. It didn't block the path, there were trails from previous operations, ground trodden by decades of agent rotation, a network of paths that weren't marked but existed because the weight of hundreds of boots on the same soil over seventy years leaves a kind of imprint vegetation doesn't fully recover from. The trails were a body and a half wide. Enough to advance single file without branches brushing, not enough for more.
 
-To the sides, where boots hadn't reached, the green was opaque. At ten meters, the vegetation absorbed the background and what lay beyond was guesswork. At twenty, nothing. Park had read that the interior hadn't been touched in decades except by the operations, no agriculture, no industry, nothing keeping the terrain open. Seventy years of vegetation that had grown around the one thing the island had: the operation, and what the operation contained.
+To the sides, where boots hadn't reached, the green was opaque. At ten meters, the vegetation absorbed the background and what lay beyond was guesswork. At twenty, nothing. Park had read that the interior hadn't been touched in decades except by the operations, no agriculture, no industry, nothing keeping the terrain open. Seventy years of vegetation that had grown around the one thing the island had, the operation, and what the operation contained.
 
-The trail showed signs of recent use in some stretches, turned earth, a broken branch that hadn't fallen yet. At one point, a mark on a tree trunk at eye height: three horizontal lines in ink, the kind of signal that means something to whoever put it there and nothing to anyone who wasn't there. The unit passed it without anyone pointing it out.
+The trail showed signs of recent use in some stretches, turned earth, a broken branch that hadn't fallen yet. At one point, a mark on a tree trunk at eye height, three horizontal lines in ink, the kind of signal that means something to whoever put it there and nothing to anyone who wasn't there. The unit passed it without anyone pointing it out.
 
-Park walked in the second line. The agent at point carried the Odem reader, real-time readings, northeast sector, advance zone. Base density: high. AMAT-KR's reader marked on a scale AMAT-NA's wouldn't have had the gradations to represent. Park carried his own in his pocket but hadn't taken it out, the point agent's was enough, and duplicating the reading added no information.
+Park walked in the second line. The agent at point carried the Odem reader, real-time readings, northeast sector, advance zone. Base density, high. AMAT-KR's reader marked on a scale AMAT-NA's wouldn't have had the gradations to represent. Park carried his own in his pocket but hadn't taken it out, the point agent's was enough, and duplicating the reading added no information.
 
 Kiki was to his right, one step back. She didn't talk. She carried only field gear and the small case on her belt, her right hand near it without touching it. Park had noticed the case at the rally point. He hadn't asked. Kiki hadn't offered.
 

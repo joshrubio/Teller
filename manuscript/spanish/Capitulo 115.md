@@ -1,4 +1,4 @@
-# Capítulo 115 — Ronda Final — Parte 1
+# Capítulo 115 — Alguien quiere que la vean
 
 ---
 
@@ -6,21 +6,21 @@ Llevaban corriendo a un grupo de tres por medio Milán desde media tarde, y Joha
 
 Dos habían caído ya, uno tras otro, en dos calles distintas separadas por apenas cien metros, el primero atrapado en un callejón sin salida real, el segundo demasiado cansado para seguir corriendo después de casi una hora de ventaja perdida poco a poco. El tercero seguía suelto, y era el más rápido de los tres con diferencia, doblando esquinas que ninguno del grupo de Johanna conocía tan bien como él.
 
-—Lo tengo —dijo una voz por el comunicador, entrecortada por la propia carrera—. Casi. No lo pierdo de vista.
+-Lo tengo -dijo una voz por el comunicador, entrecortada por la propia carrera-. Casi. No lo pierdo de vista.
 
-Johanna no respondió enseguida, ahorrando el aire para sus propias piernas. Hizo la cuenta mientras corría, la misma cuenta que llevaba haciendo cada hora desde el amanecer: treinta y una placas entre los cinco, un número que debería haber bastado hacía días y que, con la caída brutal del tablero en las últimas horas, ya no bastaba con la misma seguridad. Dos de su grupo seguían fuera del top veinticinco por un margen que todavía podía cerrarse o abrirse en cualquier dirección.
+Johanna no respondió enseguida, ahorrando el aire para sus propias piernas. Hizo la cuenta mientras corría, la misma cuenta que llevaba haciendo cada hora desde el amanecer, treinta y una placas entre los cinco, un número que debería haber bastado hacía días y que, con la caída brutal del tablero en las últimas horas, ya no bastaba con la misma seguridad. Dos de su grupo seguían fuera del top veinticinco por un margen que todavía podía cerrarse o abrirse en cualquier dirección.
 
 El comunicador volvió a sonar, esta vez sin palabras, solo la respiración de quien ha dejado de correr porque ya no hace falta.
 
-—Cuatro —dijo la voz, al fin, sin aliento de sobra para nada más—. Cuatro placas nuestras. El tercero no va a levantarse en un rato.
+-Cuatro -dijo la voz, al fin, sin aliento de sobra para nada más-. Cuatro placas nuestras. El tercero no va a levantarse en un rato.
 
 Fue entonces, doblando hacia una plaza que Johanna tampoco reconocía del todo, cuando el cielo cambió al norte de la ciudad, una columna de luz blanca subiendo de golpe entre los edificios, demasiado intensa para ser cualquier cosa normal a esas horas.
 
 Johanna se detuvo en seco, el resto de su grupo haciendo lo mismo un segundo después.
 
-—Eso no es un edificio con las luces encendidas —dijo alguien.
+-Eso no es un edificio con las luces encendidas -dijo alguien.
 
-No lo era. Johanna lo supo con la misma certeza con la que sabía leer cualquier otra cosa que llevara semanas aprendiendo a leer: alguien acababa de encender una baliza, y toda la ciudad que quedaba en pie iba a verla igual de bien que ellos.
+No lo era. Johanna lo supo con la misma certeza con la que sabía leer cualquier otra cosa que llevara semanas aprendiendo a leer, alguien acababa de encender una baliza, y toda la ciudad que quedaba en pie iba a verla igual de bien que ellos.
 
 ---
 
@@ -28,15 +28,15 @@ Asha contó las cabezas dos veces antes de aceptar el número.
 
 Tres. De los cinco que habían salido esa tarde a comprobar un rumor sobre un grupo grande escondido cerca de Porta Romana, solo tres habían llegado hasta ese callejón, el rumor había resultado cierto, pero el grupo grande había resultado más grande y más rápido de lo que nadie había calculado, y la retirada se había deshecho en el camino, cada uno tomando la salida que tenía más cerca en el momento en que quedó claro que quedarse a pelear no valía el riesgo.
 
-—Riku y Dara siguen sin responder —dijo Nadia, el comunicador pegado a la oreja, la voz más tensa de lo que quería dejar ver.
+-Riku y Dara siguen sin responder -dijo Nadia, el comunicador pegado a la oreja, la voz más tensa de lo que quería dejar ver.
 
-—Van a estar bien —dijo Pier, sin la misma certeza que ponía normalmente en esa clase de frases—. Saben cuidarse solos. Lo hemos entrenado toda la semana sin querer.
+-Van a estar bien -dijo Pier, sin la misma certeza que ponía normalmente en esa clase de frases-. Saben cuidarse solos. Lo hemos entrenado toda la semana sin querer.
 
 Veinticuatro placas, repartidas ahora entre tres personas en vez de cinco, no significaban lo mismo que veinticuatro placas repartidas entre cinco. Asha lo sabía sin necesitar decirlo en voz alta, y por la cara de los otros dos, ellos también.
 
 Fue Nadia quien vio la luz primero, un resplandor blanco creciendo sobre los tejados hacia el norte, demasiado uniforme y demasiado intenso para ser un incendio o una obra nocturna.
 
-—Eso es una señal —dijo, bajando el comunicador despacio—. Alguien quiere que la vean.
+-Eso es una señal -dijo, bajando el comunicador despacio-. Alguien quiere que la vean.
 
 Nadie discutió eso. Los tres se quedaron un momento mirando la luz, cada uno haciendo su propia versión de la misma cuenta imposible, antes de que Asha diera el primer paso hacia allá.
 
@@ -50,7 +50,7 @@ Vacío. O casi.
 
 En el centro exacto, solo, como lo había estado toda la semana, Dax esperaba de pie, sin ninguna prisa, mirando hacia las gradas altas como si ya supiera exactamente qué iba a llegar por ellas y solo le hiciera falta tener paciencia.
 
-Oliver hizo su propia cuenta mientras observaba, la única cuenta que de verdad le importaba ya: cuánta gente quedaba en pie en toda la ciudad, cuántos de ellos iban a converger ahí esa misma noche, y cuánto de lo que él mismo había reunido toda la semana iba a decidirse en las próximas horas, no en ningún cálculo hecho de antemano. Esto no era una emboscada que pudiera evitar ni un objetivo que pudiera elegir no perseguir. Era el final, llegando de todos los lados a la vez, y lo único que quedaba por decidir era desde dónde entrar en él.
+Oliver hizo su propia cuenta mientras observaba, la única cuenta que de verdad le importaba ya, cuánta gente quedaba en pie en toda la ciudad, cuántos de ellos iban a converger ahí esa misma noche, y cuánto de lo que él mismo había reunido toda la semana iba a decidirse en las próximas horas, no en ningún cálculo hecho de antemano. Esto no era una emboscada que pudiera evitar ni un objetivo que pudiera elegir no perseguir. Era el final, llegando de todos los lados a la vez, y lo único que quedaba por decidir era desde dónde entrar en él.
 
 ---
 
@@ -64,7 +64,7 @@ El de Johanna entró primero, cinco figuras moviéndose con la misma disciplina 
 
 Valais llegó descosido, no en un solo bloque.
 
-Asha entró primero, por el lado opuesto, Pier y Nadia un paso detrás de ella, los tres juntos, pero solo tres. Oliver los tenía a los tres localizados en el dispositivo desde hacía días sin necesitar mirar dos veces: Asha veintisiete, Pier veintinueve, Nadia treinta y seis. Fuera del corte, los tres, y el hueco se notaba en cómo se movían, más cerca los unos de los otros de lo normal.
+Asha entró primero, por el lado opuesto, Pier y Nadia un paso detrás de ella, los tres juntos, pero solo tres. Oliver los tenía a los tres localizados en el dispositivo desde hacía días sin necesitar mirar dos veces, Asha veintisiete, Pier veintinueve, Nadia treinta y seis. Fuera del corte, los tres, y el hueco se notaba en cómo se movían, más cerca los unos de los otros de lo normal.
 
 Riku llegó por su cuenta minutos después, por una boca de acceso completamente distinta, y algo en los hombros de Nadia bajó un grado en cuanto lo vio cruzar el campo hacia ellos. Treinta y tres, recordó Oliver del tablero, tampoco dentro, pese a todo lo aprendido.
 
@@ -86,15 +86,15 @@ Treinta y ocho pasó a treinta y siete, en algún punto de la ciudad que ninguno
 
 Fue Yegor quien rompió el silencio primero.
 
-—Dax —dijo, la voz llevándose sin esfuerzo por el campo entero, el acento marcado tan afilado como siempre—. Mírate ahí parado, como si nada pudiera tocarte. Vamos a ver cuánto de eso es cierto, y cuánto es que nadie se ha atrevido.
+-Dax -dijo, la voz llevándose sin esfuerzo por el campo entero, el acento marcado tan afilado como siempre-. Mírate ahí parado, como si nada pudiera tocarte. Vamos a ver cuánto de eso es cierto, y cuánto es que nadie se ha atrevido.
 
 Dax no respondió. No giró siquiera la cabeza hacia donde venía la voz.
 
 Eso, más que cualquier insulto directo, fue lo que encendió a Yegor de verdad. Cruzó el campo hacia el centro sin esperar a nadie, ni a los suyos ni a nadie más, la rabia llevándolo más rápido de lo que su propio grupo pudo seguirle.
 
-—Contesta —dijo, ya cerca, casi a gritos.
+-Contesta -dijo, ya cerca, casi a gritos.
 
-—No —dijo Dax, sin alzar la voz, la misma economía de siempre.
+-No -dijo Dax, sin alzar la voz, la misma economía de siempre.
 
 El golpe que Yegor lanzó a medio grito no llegó a completarse. Dax se movió, no rápido en el sentido en que Oliver conocía la rapidez, sino de un modo distinto, un movimiento que su propio Registro apenas alcanzó a leer antes de que ya hubiera terminado, y Yegor salió despedido hacia atrás, un cuerpo entero volando sobre el césped, tan rápido que la mitad del campo ni siquiera llegó a ver el impacto que lo había causado, solo el resultado.
 
@@ -104,7 +104,7 @@ Nadie necesitó una señal más clara que esa.
 
 Se lanzaron todos a la vez.
 
-Dax cambió de modo en el mismo segundo en que el primero llegó a su alcance, Oliver, con el Registro abierto, vio la estructura reordenarse entera: la mirada cerrándose sobre un único punto cada vez, la postura bajando un grado, la respiración larga donde un momento antes había sido corta. Caza. La primera vez que Oliver lo veía usarlo de verdad, sin cortar el cambio a la mitad como en el foso semanas atrás.
+Dax cambió de modo en el mismo segundo en que el primero llegó a su alcance, Oliver, con el Registro abierto, vio la estructura reordenarse entera, la mirada cerrándose sobre un único punto cada vez, la postura bajando un grado, la respiración larga donde un momento antes había sido corta. Caza. La primera vez que Oliver lo veía usarlo de verdad, sin cortar el cambio a la mitad como en el foso semanas atrás.
 
 El primero en llegar, uno de los reclutas de Yegor, conectó un golpe real, de lleno en el hombro de Dax, y no le sirvió de nada. Dax absorbió el contacto sin apenas moverse y respondió con un codazo corto a la garganta que lo dejó en el suelo sin aire, convulsionando una vez antes de quedarse quieto del todo. El segundo, más precavido, intentó rodearlo por detrás; Dax giró sobre el propio talón sin necesitar verlo venir del todo, un puñetazo directo al plexo que lo dobló en dos y lo envió contra el césped a rodar.
 
@@ -116,7 +116,7 @@ Dax siguió cayendo cuerpos, uno tras otro, ninguno de la misma forma que el ant
 
 Nadie que quedara en pie discutía ya si intervenir. La única pregunta era cuánto iba a costar.
 
-De esa forma, uno tras otro se fueron sumando, y de algún modo lo que antes parecía una serie de ataques desordenados, caóticos, se convirtió en algo más parecido a una jauría coordinada con un solo objetivo: tragarse a Dax. 
+De esa forma, uno tras otro se fueron sumando, y de algún modo lo que antes parecía una serie de ataques desordenados, caóticos, se convirtió en algo más parecido a una jauría coordinada con un solo objetivo, tragarse a Dax. 
 
 Fue allí cuando lo vio, en medio del desorden, primero fue uno, sujetando a Dax por un brazo, luego otro más grande, el mismo Lukas, que logró encerrarlo en una llave desde atrás. Y luego otro, y otro. Desde su sitio, movido por algo más parecido a la empatía que el reflejo, viendo como la jauría se hacía con su presa, Oliver dio un paso hacia adelante. Entendió tarde, que lo que estaba viendo no era, ni por asomos, el final de Dax. 
 

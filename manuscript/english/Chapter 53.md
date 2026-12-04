@@ -1,4 +1,4 @@
-# Chapter 53 — What People Carry
+# Chapter 53 — That Thing Up There Breathes
 
 Rosaura left that same night with the promise that someone would come back for her in a couple of days, and Park spent the next forty-eight hours understanding that in Yaracuy, that promise meant something different than it meant in any other country he'd worked in. There was no operations room waiting for him, no file to review behind a closed door. There were houses. Lines. People.
 
@@ -74,7 +74,7 @@ The conversation at the table drifted, the way a night without electricity and w
 
 Someone, further down the table, laughed under his breath, not at the story, but at how seriously everyone else was taking it, and that was when the woman who'd crossed herself earlier raised her voice a little, with the kind of firmness only people who truly believe what they're saying carry.
 
-"Laugh if you want, but I rebuke those things in the name of Jesus every time they get mentioned, and you should too," she said, looking at the man who'd laughed. "I cover myself with the blood of Christ every night before bed, every single night, since all this started getting worse. That's the thing that has real power. The rest of it" — she made a vague gesture toward the dark beyond the awning, toward the hills none of them named in the direction of Sorte — "the rest of it is what's left when people stop covering themselves with what actually works."
+"Laugh if you want, but I rebuke those things in the name of Jesus every time they get mentioned, and you should too," she said, looking at the man who'd laughed. "I cover myself with the blood of Christ every night before bed, every single night, since all this started getting worse. That's the thing that has real power. The rest of it," she made a vague gesture toward the dark beyond the awning, toward the hills none of them named in the direction of Sorte, "the rest of it is what's left when people stop covering themselves with what actually works."
 
 No one argued with that out loud. Ovidio set down another tile, and the game went on as if the sentence had simply hung in the air with no one needing to answer it, while Park, quiet at the edge of the porch, thought that this woman, without knowing it, had just described, more precisely than any AMAT report, the exact difference between what he'd seen glowing in Casimira's house and whatever it was that breathed, slowly, somewhere on that mountain.
 

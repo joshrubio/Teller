@@ -1,4 +1,4 @@
-# Chapter 119 — The Quay
+# Chapter 119 — I'm Not Training
 
 ---
 
@@ -10,13 +10,13 @@ Above all, he kept never having seen St. Gotthard again.
 
 Nobody took him back to collect anything. A bag with his things turned up already packed at the foot of a bed that wasn't his, in a room that wasn't his either, and that was the whole of the explanation he got for the fact that the center where he'd spent a full month of his life had closed behind him without his noticing it shut.
 
-The transfer itself he remembered better than the rest, because by then he was awake enough to pay attention: a windowless van to a small airfield, a short flight, another car, and roads that dropped from the mountains toward something green and flat that none of the six of them recognized. No one explained the destination on the way. Someone, Hana, over the radio, the only institutional voice left on the other end of all this, said just a name, twice, as if repeating it would make it less strange the second time.
+The transfer itself he remembered better than the rest, because by then he was awake enough to pay attention, a windowless van to a small airfield, a short flight, another car, and roads that dropped from the mountains toward something green and flat that none of the six of them recognized. No one explained the destination on the way. Someone, Hana, over the radio, the only institutional voice left on the other end of all this, said just a name, twice, as if repeating it would make it less strange the second time.
 
 The Quay.
 
 Officially it was the Lake Léman Center, a private medical research institute with a discreet plaque beside the gate, the kind of place nobody looks at twice from the road. A villa from before the First World War, with high walls and gardens that blocked any view from outside, and a private dock on a lake Oliver had only ever seen in photographs of other people's autumns. AMAT had bought it seventy years ago, when the market for large properties collapsed and no one else wanted a villa that size. By the little anyone had bothered to tell them, it served as a way station, the last step before a normal candidate, a European with years of training behind them, earned official access to AMAT.
 
-The Valais group didn't fit that description, and all of them knew it from the first day. They hadn't come as candidates for anything. They'd come as what was left of a center that no longer existed, with no clear category to put them in, and that, more than the lake, more than the gardens with no fence, was the first thing Oliver understood about the place: nobody here knew quite what to do with them, and for once that uncertainty wasn't dressed up as protocol.
+The Valais group didn't fit that description, and all of them knew it from the first day. They hadn't come as candidates for anything. They'd come as what was left of a center that no longer existed, with no clear category to put them in, and that, more than the lake, more than the gardens with no fence, was the first thing Oliver understood about the place, nobody here knew quite what to do with them, and for once that uncertainty wasn't dressed up as protocol.
 
 ---
 
@@ -124,7 +124,7 @@ A bird crossed low over the water without touching it.
 
 Asha had organized a laundry schedule nobody had asked for.
 
-It was taped to the door of the annex: six names, six days, one column for sheets and another for everything else. When Oliver read it a second time, she appeared behind him with someone else's clothes folded under her arm.
+It was taped to the door of the annex, six names, six days, one column for sheets and another for everything else. When Oliver read it a second time, she appeared behind him with someone else's clothes folded under her arm.
 
 "There are four machines for the whole building," she said, before he could say anything. "With the people who are left, we don't need a schedule. With the people who were here last week, we did, and we didn't have one. Someone should have set it up then."
 
@@ -190,7 +190,7 @@ Nobody answered, but nobody moved to hide, either. The six of them stood watchin
 
 Oliver recognized them before the skids touched down, the signature didn't lie, even at that distance. Voss. Maren.
 
-"It's Voss," he said, and something in his own voice surprised him: relief, pure and unfiltered, the same one he felt run through the rest of the group at nearly the same moment, as if the simple fact that someone they knew had come for them were an answer in itself.
+"It's Voss," he said, and something in his own voice surprised him, relief, pure and unfiltered, the same one he felt run through the rest of the group at nearly the same moment, as if the simple fact that someone they knew had come for them were an answer in itself.
 
 They stood up. Someone, Dara, took a few steps toward the airstrip before the rest followed, all of them with the same held-in hurry of people who have spent ten days waiting for something, anything, to come and tell them what they were now.
 

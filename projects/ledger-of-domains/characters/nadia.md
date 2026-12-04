@@ -48,7 +48,7 @@ Demostró el juego junto a Sabine antes de que Oliver participara. Ganó la prim
 ## Libro 2, Cap 82 (San Gotardo)
 
 <!-- canonical -->
-Ejercicio de campo contra un candidato del grupo de Dax — el Impulso no basta, el candidato lee y neutraliza el patrón en tres intercambios. Nadia sale herida de verdad (clavícula fisurada, corte sobre la ceja) al golpear contra una estructura de contención sin acolchar; Petra la salva de un segundo impacto swapeándola con una caja de equipamiento (ver `characters/petra.md`). Delante del grupo finge estar bien ("ha sido peor el susto que el golpe"); a solas con Petra, en el pasillo de la enfermería, admite que el miedo real no fue el golpe — fue pensar, en el suelo, si quedarse valía lo que estaba costando, y no tener otro sitio adonde ir desde que su padre [hilo abierto, referencia a Cap 98 "El expediente de mi padre"].
+Ejercicio de campo contra un candidato del grupo de Dax — el Impulso no basta, el candidato lee y neutraliza el patrón en tres intercambios. Nadia sale herida de verdad (clavícula fisurada, corte sobre la ceja) al golpear contra una estructura de contención sin acolchar; Petra la salva de un segundo impacto swapeándola con una caja de equipamiento (ver `characters/petra.md`). Delante del grupo finge estar bien ("ha sido peor el susto que el golpe"); a solas con Petra, en el pasillo de la enfermería, admite que el miedo real no fue el golpe — fue pensar, en el suelo, si quedarse valía lo que estaba costando, y no tener otro sitio adonde ir desde que su padre [hilo abierto, referencia a Cap 98 "Gente aburrida siguiendo cinco pasos"].
 
 ## Libro 2, Cap 90 (Val Bedretto)
 

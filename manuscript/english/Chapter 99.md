@@ -1,4 +1,4 @@
-# Chapter 99 — What's Left Over
+# Chapter 99 — Is It What You Want?
 
 ---
 
@@ -44,13 +44,13 @@ Pier didn't answer right away. He finished the knot in his hands, undid it, and 
 
 "And if you'd left before realizing that?"
 
-"Then I'd have spent the rest of my life wondering," Pier said. "Which is, maybe, the one thing I can tell you for certain: the question you don't ask in time doesn't go away. It just waits."
+"Then I'd have spent the rest of my life wondering," Pier said. "Which is, maybe, the one thing I can tell you for certain, the question you don't ask in time doesn't go away. It just waits."
 
 Petra didn't answer that. She stayed a while longer, watching him work, and left without saying whether the real question already had an answer or not.
 
-She walked back to her room the long way, the one that circled the archive wing instead of cutting straight through the main hallway, giving herself the time she knew she'd need. She thought about the two versions of herself she'd spent weeks failing to fully reconcile: the one who'd spent two whole years learning to be useful inside AMAT without stopping being herself in the process, and the one who, at some point during those two years, without fully deciding to on purpose, had started building something that belonged to no one else, not her mother, not AMAT, not even the idea she herself had of who a diplomat's daughter was supposed to become.
+She walked back to her room the long way, the one that circled the archive wing instead of cutting straight through the main hallway, giving herself the time she knew she'd need. She thought about the two versions of herself she'd spent weeks failing to fully reconcile, the one who'd spent two whole years learning to be useful inside AMAT without stopping being herself in the process, and the one who, at some point during those two years, without fully deciding to on purpose, had started building something that belonged to no one else, not her mother, not AMAT, not even the idea she herself had of who a diplomat's daughter was supposed to become.
 
-It wasn't that the Valais Center, or St. Gotthard now, had given her a better life than the one Vienna could offer. It was simpler and harder to explain than that: for the first time, the question of what she wanted to do with her own life had no ready-made answer, inherited, waiting for her since before she was old enough to ask it. She had to build it herself, no template, and that construction, clumsy, slow, hers, was exactly what she wasn't ready to give up yet for a post, however well earned it was.
+It wasn't that the Valais Center, or St. Gotthard now, had given her a better life than the one Vienna could offer. It was simpler and harder to explain than that, for the first time, the question of what she wanted to do with her own life had no ready-made answer, inherited, waiting for her since before she was old enough to ask it. She had to build it herself, no template, and that construction, clumsy, slow, hers, was exactly what she wasn't ready to give up yet for a post, however well earned it was.
 
 ---
 
@@ -58,11 +58,11 @@ While Petra was talking to Pier in the rope room, at the other end of the comple
 
 "Today you're not going to hold up standing still," Anka said, no preamble. "Today you're going to push."
 
-She explained the exercise with her usual economy: what had dropped them to their knees that first class of hers, Odem expanded outward from the body, instead of contained inward, wasn't just a weapon she could use against them. It was a technique, trainable, with its own name in the vocabulary AMAT taught any Awakened, with or without a Domain. Pressure, she called it.
+She explained the exercise with her usual economy, what had dropped them to their knees that first class of hers, Odem expanded outward from the body, instead of contained inward, wasn't just a weapon she could use against them. It was a technique, trainable, with its own name in the vocabulary AMAT taught any Awakened, with or without a Domain. Pressure, she called it.
 
-Four rows of metal chimes hung from the ceiling of the pit, each one farther than the last, three meters, five, seven, and a fourth at ten that Anka pointed to without extra comment. Few people reached that far, she said, Johanna was one of the few names she cited, giving no detail of when or how. The goal was simple to say, not to do: make a row ring without touching it, using only Odem pushed outward from the body, without using your own Domain if you had one.
+Four rows of metal chimes hung from the ceiling of the pit, each one farther than the last, three meters, five, seven, and a fourth at ten that Anka pointed to without extra comment. Few people reached that far, she said, Johanna was one of the few names she cited, giving no detail of when or how. The goal was simple to say, not to do, make a row ring without touching it, using only Odem pushed outward from the body, without using your own Domain if you had one.
 
-The first of the five strangers took four tries to make the three-meter row shiver enough for a barely audible sound. The second, none, he gave up red-faced with effort, the nearest chimes completely still. Riku managed it on the third try: the three-meter row rang clean, a short peal, and for the first time in weeks he looked genuinely surprised at himself instead of just relieved.
+The first of the five strangers took four tries to make the three-meter row shiver enough for a barely audible sound. The second, none, he gave up red-faced with effort, the nearest chimes completely still. Riku managed it on the third try, the three-meter row rang clean, a short peal, and for the first time in weeks he looked genuinely surprised at himself instead of just relieved.
 
 "Interesting," Anka said, when it was Oliver's turn. "You've got the Domain least compatible with this in the whole room. The Registry reads inward. It's never had to push anything outward."
 
@@ -104,7 +104,7 @@ Dara didn't answer right away. Oliver, still by the fountain, couldn't see her f
 
 Anka didn't answer right away. When she did, her voice dropped again, and Oliver only caught the end of the sentence.
 
-"...someone I knew, a long time ago, had a Domain that left two signatures where there should have been one. I never learned to tell them apart fully" — Oliver wasn't sure he'd heard that part right, the wind shifted again — "until there stopped being two."
+"...someone I knew, a long time ago, had a Domain that left two signatures where there should have been one. I never learned to tell them apart fully," Oliver wasn't sure he'd heard that part right, the wind shifted again, "until there stopped being two."
 
 Dara didn't ask what that meant. She stood looking at Anka a moment longer, something in her face stiller than before, and when she came back to the group she said nothing about what they'd just discussed, not the reserve, not the double signature that wasn't hers. Oliver didn't ask either. But he filed the two sentences away where he kept everything he still didn't know how to fully read.
 

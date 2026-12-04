@@ -1,4 +1,4 @@
-# Capítulo 63 — Frecuencia Propia
+# Capítulo 63 — No es degradación
 
 La primera noche que Oliver prestó atención de verdad, no encontró nada.
 
@@ -6,13 +6,13 @@ Eran las once y veinte. La habitación estaba oscura excepto por la luz que entr
 
 *Busca el tuyo.* Sin más instrucción que esa.
 
-Oliver buscó. El Odem de la habitación llegó inmediato, los contornos de la cama, del techo, la firma débil de Pier dos plantas más abajo. Eso era lo que el Registro sabía hacer. Lo que Park quería era anterior a todo eso: el propio. El material desde el que partía el Registro antes de señalar a nadie.
+Oliver buscó. El Odem de la habitación llegó inmediato, los contornos de la cama, del techo, la firma débil de Pier dos plantas más abajo. Eso era lo que el Registro sabía hacer. Lo que Park quería era anterior a todo eso, el propio. El material desde el que partía el Registro antes de señalar a nadie.
 
 No lo encontró. Se durmió sin resolverlo.
 
 La segunda noche entendió por qué. El Registro miraba hacia afuera, lo había construido así semanas de práctica, meses de instinto, el hábito constante de leer antes de decidir leer. Buscar hacia adentro requería ir contra la corriente natural. Era como intentar ver el ojo que ve.
 
-Anotó en el cuaderno: *La única dirección que funciona es hacia adentro. Lev lo dijo así.* Y luego, debajo: *¿qué significa eso exactamente?*
+Anotó en el cuaderno, *La única dirección que funciona es hacia adentro. Lev lo dijo así.* Y luego, debajo, *¿qué significa eso exactamente?*
 
 La tercera noche, Oliver no anotó nada todavía. Se quedó tumbado en la oscuridad y dejó que las voces vinieran.
 
@@ -20,7 +20,7 @@ No fue deliberado al principio. Era el tipo de pensamiento que ocurre cuando el 
 
 *No estás buscando*, diría Park. *Estás esperando que suceda.*
 
-Oliver corrigió: activo. Intentó buscar activamente — concentración dirigida, intención hacia adentro. Nada perceptible.
+Oliver corrigió, activo. Intentó buscar activamente, concentración dirigida, intención hacia adentro. Nada perceptible.
 
 *Más despacio*, seguiría Park, con esa economía de palabras que no admitía respuesta. *El Registro identifica firmas ajenas porque las ajenas tienen forma. La tuya no tiene forma para ti. No sabe qué buscar, porque nunca ha tenido que hacerlo.*
 
@@ -32,7 +32,7 @@ Seguía en la cama.
 
 *El cuerpo ya lleva tiempo haciendo esto*, intentó con Yusuf. Sonaba bien. Sonaba a algo que Yusuf diría.
 
-Salvo que no era lo que Yusuf diría. Oliver se corrigió en tiempo real. Eso era algo que él proyectaba en Yusuf porque quería que alguien del grupo tuviera ese tipo de claridad directa, esa confianza en lo físico antes que en el análisis. Lo que Yusuf habría dicho de verdad era probablemente mucho más breve. Probablemente: *Para.* Y nada más.
+Salvo que no era lo que Yusuf diría. Oliver se corrigió en tiempo real. Eso era algo que él proyectaba en Yusuf porque quería que alguien del grupo tuviera ese tipo de claridad directa, esa confianza en lo físico antes que en el análisis. Lo que Yusuf habría dicho de verdad era probablemente mucho más breve. Probablemente, *Para.* Y nada más.
 
 Oliver paró.
 
@@ -42,27 +42,27 @@ Lev no habría dicho nada. Eso lo entendió ahora. Lev había dicho *la única d
 
 Sostuvo el silencio.
 
-Entonces pensó en lo que Voss habría dicho, si Voss lo explicara sin filtro: *El Registro no tiene mecanismo nativo para apuntar al operador. Es un instrumento de lectura externa, diseñado para afuera, construido en afuera, practicado en afuera. Lo que Park te pide no es usar el Registro. Es encontrar lo que el Registro usa para funcionar.*
+Entonces pensó en lo que Voss habría dicho, si Voss lo explicara sin filtro, *El Registro no tiene mecanismo nativo para apuntar al operador. Es un instrumento de lectura externa, diseñado para afuera, construido en afuera, practicado en afuera. Lo que Park te pide no es usar el Registro. Es encontrar lo que el Registro usa para funcionar.*
 
 Eso llegó de otra manera.
 
 No fue tumbado en la cama. Fue cuando se levantó.
 
-Oliver no había planeado levantarse. Fue el pensamiento de Voss el que lo sacó de la cama, casi sin decidirlo: si el Registro era un instrumento de lectura externa, y lo que Park pedía era encontrar lo que el Registro usaba para funcionar, entonces seguir tumbado buscando hacia adentro con el mismo instrumento era el error. El instrumento necesitaba moverse para que él pudiera separar el ruido de la señal.
+Oliver no había planeado levantarse. Fue el pensamiento de Voss el que lo sacó de la cama, casi sin decidirlo, si el Registro era un instrumento de lectura externa, y lo que Park pedía era encontrar lo que el Registro usaba para funcionar, entonces seguir tumbado buscando hacia adentro con el mismo instrumento era el error. El instrumento necesitaba moverse para que él pudiera separar el ruido de la señal.
 
 Se puso de pie en la oscuridad. La habitación era pequeña, cuatro pasos en cualquier dirección. Los pies en el suelo de piedra, frío incluso con los calcetines.
 
 Empezó con la secuencia de Park.
 
-No la había copiado, había leído la estructura, lo que era diferente. Pero la estructura llevaba semanas en la memoria y en el cuerpo, y los movimientos llegaron sin esfuerzo: el peso distribuido, la traslación del centro de gravedad que Park hacía antes de cualquier activación, el ritmo que Oliver había tardado semanas en entender que no era técnica sino escucha. Park no movía el cuerpo para preparar el Domain. Movía el cuerpo para saber dónde estaba el Odem antes de usarlo.
+No la había copiado, había leído la estructura, lo que era diferente. Pero la estructura llevaba semanas en la memoria y en el cuerpo, y los movimientos llegaron sin esfuerzo, el peso distribuido, la traslación del centro de gravedad que Park hacía antes de cualquier activación, el ritmo que Oliver había tardado semanas en entender que no era técnica sino escucha. Park no movía el cuerpo para preparar el Domain. Movía el cuerpo para saber dónde estaba el Odem antes de usarlo.
 
 Oliver movió los pies. Distribuyó el peso. Buscó el ritmo.
 
-Luego añadió lo de Yusuf, no la secuencia completa, sino el principio que Yusuf había repetido en tres entrenamientos distintos sin nombrarlo así: *el suelo siempre sabe más que tú*. Presión en los pies. Atención al peso, no a la postura. Dejar que la gravedad hiciera la mitad del trabajo.
+Luego añadió lo de Yusuf, no la secuencia completa, sino el principio que Yusuf había repetido en tres entrenamientos distintos sin nombrarlo así, *el suelo siempre sabe más que tú*. Presión en los pies. Atención al peso, no a la postura. Dejar que la gravedad hiciera la mitad del trabajo.
 
 La firma de Pier seguía abajo, dos plantas. La de Riku, a su derecha. El Registro procesando sin que Oliver lo hubiera pedido.
 
-Pero debajo de eso — debajo del hábito, debajo del Registro, debajo de las dieciocho semanas —
+Pero debajo de eso, debajo del hábito, debajo del Registro, debajo de las dieciocho semanas...
 
 Algo.
 
@@ -70,7 +70,7 @@ No era la firma de nadie. Era anterior a cualquier firma, anterior al hábito, a
 
 Oliver paró. Se quedó de pie en la oscuridad con los pies en el frío del suelo y no hizo nada más con eso. Lo notó. Lo dejó estar.
 
-En el cuaderno, a la mañana siguiente, escribió una sola línea: *Creo que lo encontré. No sé qué hacer con ello todavía.*
+En el cuaderno, a la mañana siguiente, escribió una sola línea, *Creo que lo encontré. No sé qué hacer con ello todavía.*
 
 ---
 
@@ -88,7 +88,7 @@ La tarde bajó temperatura antes de las cuatro, como siempre. Oliver recogió el
 
 Desde la ventana del corredor, el valle era una expansión blanca que parecía de otra escala. Pier le había dicho una vez que en verano se veían las granjas del fondo. Oliver llevaba aquí la mayor parte del invierno y no se había dado cuenta de que no conocía el Centro en ninguna otra estación.
 
-En el patio exterior, dos plantas más abajo y a la derecha, Riku y Park seguían en sesión. Llevaban ahí desde antes del mediodía, Oliver los había visto salir. Desde esta distancia no se veía mucho: Park parado, Riku en movimiento, el campo de Estática deformando el aire en un radio visible solo si sabías qué buscar. El frío recortaba las sesiones de todo el mundo menos las de ellos dos.
+En el patio exterior, dos plantas más abajo y a la derecha, Riku y Park seguían en sesión. Llevaban ahí desde antes del mediodía, Oliver los había visto salir. Desde esta distancia no se veía mucho, Park parado, Riku en movimiento, el campo de Estática deformando el aire en un radio visible solo si sabías qué buscar. El frío recortaba las sesiones de todo el mundo menos las de ellos dos.
 
 Pensó en eso un momento más de lo que había pensado en nada en todo el día.
 
@@ -112,49 +112,49 @@ O lo sabía perfectamente y no le importaba. Con Riku nunca era del todo claro.
 
 Cuando la conversación se dispersó hacia el café, Riku inclinó la cabeza levemente.
 
-—El martes en el exterior —dijo en voz baja—. ¿Costaba más de lo que se veía?
+-El martes en el exterior -dijo en voz baja-. ¿Costaba más de lo que se veía?
 
-— Sí. El campo se dispersaba antes de estabilizarse. En interior ese ajuste casi no existe.
+-Sí. El campo se dispersaba antes de estabilizarse. En interior ese ajuste casi no existe.
 
-—Ya. —Riku tamborileó una vez con el dedo—. Maren dice treinta por ciento menos de rendimiento en exterior.
+-Ya. -Riku tamborileó una vez con el dedo-. Maren dice treinta por ciento menos de rendimiento en exterior.
 
-— Creo que es optimista.
+-Creo que es optimista.
 
 Riku lo miró de lado.
 
-—Gracias —dijo, con el tono exacto de quien no está agradeciendo nada.
+-Gracias -dijo, con el tono exacto de quien no está agradeciendo nada.
 
 Oliver no pudo evitarlo, se rió, brevemente, lo suficiente para que Riku lo oyera y no tanto como para que los demás se giraran. Riku volvió la vista a la mesa con algo que no era una sonrisa pero ocupaba el mismo espacio.
 
-—La próxima vez —dijo—, dime en tiempo real. No cuando ya hayas hecho el informe mental completo.
+-La próxima vez -dijo-, dime en tiempo real. No cuando ya hayas hecho el informe mental completo.
 
-— Pensé que te distraería.
+-Pensé que te distraería.
 
-— Me distraería menos que descubrir después que perdí treinta por ciento y nadie me lo dijo mientras pasaba.
+-Me distraería menos que descubrir después que perdí treinta por ciento y nadie me lo dijo mientras pasaba.
 
-— Cuarenta, probablemente.
+-Cuarenta, probablemente.
 
 Riku no respondió a eso. Volvió la vista al café.
 
-—De acuerdo —dijo Oliver.
+-De acuerdo -dijo Oliver.
 
 Hubo una pausa breve. Riku no se levantó todavía.
 
-—Esta noche —dijo, casi como si lo recordara—. Si tienes tiempo.
+-Esta noche -dijo, casi como si lo recordara-. Si tienes tiempo.
 
 Oliver tardó un segundo.
 
-— ¿Revancha de ajedrez?
+-¿Revancha de ajedrez?
 
-— Llevas cuatro partidas perdidas.
+-Llevas cuatro partidas perdidas.
 
-— Tres.
+-Tres.
 
-— La del martes terminó antes de que te rindieras formalmente. Pero terminó.
+-La del martes terminó antes de que te rindieras formalmente. Pero terminó.
 
 Oliver no rebatió eso porque probablemente era verdad.
 
-—Esta noche —dijo.
+-Esta noche -dijo.
 
 La conversación general los reclamó. Oliver miró la mesa un momento, el café de Pier en el mismo sitio de siempre, el gesto de Asha cuando gesticula, el índice de Riku todavía levantado sin que Riku lo supiera. O con perfecta consciencia. Seguía sin estar claro.
 
@@ -166,7 +166,7 @@ En la sala común del primer piso, al pasar, Sisi estaba sentada con Asha en el 
 
 En algún momento dijo algo en voz baja que Oliver no alcanzó a escuchar desde el pasillo, y Asha se rió, y Sisi no se rió exactamente pero algo en esa dirección, una ligera apertura, un instante sin calcular.
 
-Oliver siguió andando sin detenerse. Pero se quedó con esa imagen el resto del trayecto: Sisi dos semanas después de llegar, ocupando un sofá como si llevara tiempo ocupándolo.
+Oliver siguió andando sin detenerse. Pero se quedó con esa imagen el resto del trayecto. Sisi dos semanas después de llegar, ocupando un sofá como si llevara tiempo ocupándolo.
 
 ---
 
@@ -178,43 +178,43 @@ Levantó los ojos antes de que Oliver dijera nada.
 
 Oliver se apoyó en el umbral.
 
-—Las firmas pasivas son más difíciles de bajar —dijo—. Las de la gente que llevo más tiempo viendo. No desaparecen cuando dejo de prestar atención.
+-Las firmas pasivas son más difíciles de bajar -dijo-. Las de la gente que llevo más tiempo viendo. No desaparecen cuando dejo de prestar atención.
 
 Pier lo miró con la expresión de quien recibe confirmación de algo que ya calculaba.
 
-—Al principio el Peso era algo que hacía. —Lo dijo despacio, con el cuidado de quien ha elegido esas palabras ya antes—. Luego fue algo que siempre estaba haciendo. Luego fue algo que no podía imaginar no hacer. —Una pausa—. No es pérdida de control. Es integración. La diferencia importa.
+-Al principio el Peso era algo que hacía. -Lo dijo despacio, con el cuidado de quien ha elegido esas palabras ya antes-. Luego fue algo que siempre estaba haciendo. Luego fue algo que no podía imaginar no hacer. -Una pausa-. No es pérdida de control. Es integración. La diferencia importa.
 
-— ¿Hay forma de moderarlo?
+-¿Hay forma de moderarlo?
 
-—Sí. —Pier volvió al libro—. Pero primero hay que entender qué se está moderando. Ahí es donde Maren puede ayudarte.
+-Sí. -Pier volvió al libro-. Pero primero hay que entender qué se está moderando. Ahí es donde Maren puede ayudarte.
 
 Oliver no se fue de inmediato. Se apoyó mejor en el umbral.
 
-— ¿Qué lees?
+-¿Qué lees?
 
 Pier miró el libro como si lo hubiera olvidado.
 
-—Biografía. —Lo volvió para mostrar la cubierta—. Évariste Galois. Matemático del siglo diecinueve.
+-Biografía. -Lo volvió para mostrar la cubierta-. Évariste Galois. Matemático del siglo diecinueve.
 
 Oliver no sabía qué esperaba, pero no era eso.
 
-— ¿Alguna razón en particular?
+-¿Alguna razón en particular?
 
-—Murió a los veinte años en un duelo. —Pier volvió el libro hacia sí—. La noche antes escribió los fundamentos de lo que hoy se llama teoría de grupos. Dejó notas en los márgenes: *no tengo tiempo, no tengo tiempo*. —Una pausa breve—. Me interesan las personas que saben con exactitud cuánto tiempo tienen y lo usan bien.
+-Murió a los veinte años en un duelo. -Pier volvió el libro hacia sí-. La noche antes escribió los fundamentos de lo que hoy se llama teoría de grupos. Dejó notas en los márgenes, *no tengo tiempo, no tengo tiempo*. -Una pausa breve-. Me interesan las personas que saben con exactitud cuánto tiempo tienen y lo usan bien.
 
 Oliver miró el libro. Luego a Pier.
 
-— ¿Cuántas veces lo has leído?
+-¿Cuántas veces lo has leído?
 
-—Tres. —Pier abrió el libro por donde tenía el marcador—. La primera para entender la matemática. La segunda para entender el duelo. —Lo cerró con calma—. Esta vez no sé todavía para qué.
+-Tres. -Pier abrió el libro por donde tenía el marcador-. La primera para entender la matemática. La segunda para entender el duelo. -Lo cerró con calma-. Esta vez no sé todavía para qué.
 
 Era la primera vez que Oliver escuchaba a Pier decir que no sabía algo sobre sí mismo. No lo dijo como confesión, lo dijo como quien enuncia un dato pendiente de clasificar, con la misma neutralidad con que diría cualquier otra cosa. Pero estaba ahí.
 
 Oliver se separó del umbral y se sentó en la silla al otro lado de la mesa. Cogió el primero que tenía a mano del estante lateral sin mirar el título. Resultó ser *Flora de los Alpes Occidentales*, edición de los años cuarenta, con el lomo desgastado y las páginas levemente amarillas.
 
-—¿Lo has leído? —dijo, porque parecía exactamente lo contrario de algo que querría leer.
+-¿Lo has leído? -dijo, porque parecía exactamente lo contrario de algo que querría leer.
 
-—Sí. —Pier bebió del café—. Hay un capítulo sobre plantas que solo crecen por encima de los mil ochocientos metros. Nada más bajo ni más alto. Solo ahí. —Una pausa—. No hay muchas cosas que solo puedan existir en un sitio exacto del mundo. Me pareció digno de atención.
+-Sí. -Pier bebió del café-. Hay un capítulo sobre plantas que solo crecen por encima de los mil ochocientos metros. Nada más bajo ni más alto. Solo ahí. -Una pausa-. No hay muchas cosas que solo puedan existir en un sitio exacto del mundo. Me pareció digno de atención.
 
 Oliver miró el libro. Luego a Pier.
 
@@ -226,31 +226,31 @@ La conversación continuó.
 
 Maren tenía el laboratorio de evaluación en segunda planta. Oliver llegó a la sesión con la sensación de que ya conocía la forma de lo que iba a escuchar, aunque no el vocabulario exacto.
 
-— ¿Cómo estás?
+-¿Cómo estás?
 
-— Las firmas de Riku, Asha y Pier están ahí aunque no preste atención. Esta semana es más claro que la anterior.
+-Las firmas de Riku, Asha y Pier están ahí aunque no preste atención. Esta semana es más claro que la anterior.
 
 Maren asintió. Documentando mientras él hablaba, con el ritmo de quien confirma algo medido por otra vía.
 
-—Lo detecté hace tres semanas en las lecturas de baseline. —Dejó el bolígrafo—. No es degradación, Oliver. Es lo contrario. El umbral de procesamiento pasivo se ha movido. Las firmas que llevas meses leyendo han cruzado un punto en el que ya no necesitan activación activa para estar presentes. El Registro procesa más de lo que tú decides.
+-Lo detecté hace tres semanas en las lecturas de baseline. -Dejó el bolígrafo-. No es degradación, Oliver. Es lo contrario. El umbral de procesamiento pasivo se ha movido. Las firmas que llevas meses leyendo han cruzado un punto en el que ya no necesitan activación activa para estar presentes. El Registro procesa más de lo que tú decides.
 
 Oliver pensó en las tres noches buscando el Odem propio. En el impulso constante hacia afuera.
 
-— ¿Es reversible?
+-¿Es reversible?
 
-—No lo sé —dijo Maren, sin suavizarlo—. Los casos anteriores no llegaron a esta fase con documentación suficiente. —Lo miró—. Lo que sí sé es que hay una técnica: no apagarlo, sino elegir activamente dónde va la atención en cada momento.
+-No lo sé -dijo Maren, sin suavizarlo-. Los casos anteriores no llegaron a esta fase con documentación suficiente. -Lo miró-. Lo que sí sé es que hay una técnica, no apagarlo, sino elegir activamente dónde va la atención en cada momento.
 
 Oliver pensó en Park. En el exterior, la semana pasada, *¿cuerpo o Odem? ¿cuál de los dos usas cuando lees la firma de alguien?* La pregunta había parecido lateral entonces. Ahora no.
 
-—Park plantó algo parecido la semana pasada —dijo—. Sin explicar para qué.
+-Park plantó algo parecido la semana pasada -dijo-. Sin explicar para qué.
 
 Maren lo miró con la atención que Oliver reconocía ya como *esto lo archivo*.
 
-—Park llegó al ejercicio correcto por lo que ve —dijo, casi para sí misma—. No por lo que le dijeron.
+-Park llegó al ejercicio correcto por lo que ve -dijo, casi para sí misma-. No por lo que le dijeron.
 
 Dejó el bolígrafo.
 
-—Una cosa más. Dieciocho semanas. Llegas a este punto antes que cualquier caso documentado. El más cercano tardó catorce meses. —Una pausa—. Eso significa que podemos acompañar el proceso en tiempo real. No hay precedente exacto, pero hay margen. Y hay gente que sabe lo que está mirando.
+-Una cosa más. Dieciocho semanas. Llegas a este punto antes que cualquier caso documentado. El más cercano tardó catorce meses. -Una pausa-. Eso significa que podemos acompañar el proceso en tiempo real. No hay precedente exacto, pero hay margen. Y hay gente que sabe lo que está mirando.
 
 Oliver salió del laboratorio cuando el valle ya era negro y sin forma detrás de las ventanas del norte.
 

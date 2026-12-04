@@ -1,10 +1,10 @@
-# Chapter 21 — The Island
+# Chapter 21 — It's the Family's Island
 
 Chukgi is practiced before dawn.
 
-Park had learned it in the context of a technical conversation with an AMAT-KR instructor who didn't call it Chukgi, he called it "receptivity practice," which was the term the manual used, but the Korean name had survived because it was more precise: accumulation, not receptivity. The difference mattered. Receptivity was passive. Accumulation had direction.
+Park had learned it in the context of a technical conversation with an AMAT-KR instructor who didn't call it Chukgi, he called it "receptivity practice," which was the term the manual used, but the Korean name had survived because it was more precise, accumulation, not receptivity. The difference mattered. Receptivity was passive. Accumulation had direction.
 
-The sequence lasted between twenty and forty minutes depending on the time available. Slow, deliberate movements, designed to maximize the surface of contact between the body and the ambient Odem of the environment: postures held for several breath cycles, transitions that always ended inward rather than outward. The effect wasn't visible. It didn't generate inertia, that was a common misunderstanding, it optimized the rate at which the body absorbed the passive Odem of the surrounding substrate. The difference between three days of accumulation and two.
+The sequence lasted between twenty and forty minutes depending on the time available. Slow, deliberate movements, designed to maximize the surface of contact between the body and the ambient Odem of the environment, postures held for several breath cycles, transitions that always ended inward rather than outward. The effect wasn't visible. It didn't generate inertia, that was a common misunderstanding, it optimized the rate at which the body absorbed the passive Odem of the surrounding substrate. The difference between three days of accumulation and two.
 
 With his left arm still in recovery, some positions weren't possible. Park adapted them. The right arm compensated for the range the left couldn't reach. The result was less efficient than the full sequence, which was better than not doing it.
 
@@ -34,7 +34,7 @@ Kiki was leaning against the entrance post of the main tent, phone in hand. She 
 
 She left it there, as if it were information Park could use or not, and started walking toward the interior of the base without waiting for him to decide. Park followed.
 
-The operations center was spread across the only flat stretch of the northern tip: large tents for operations and logistics, smaller prefab cabins for equipment and rest, a communications structure with antennas visible from the helipad. All of it settled on ground that sloped down to the east, where the forest began without transition. Kiki crossed it with the stride of someone who'd spent the last twenty-four hours learning what was where.
+The operations center was spread across the only flat stretch of the northern tip, large tents for operations and logistics, smaller prefab cabins for equipment and rest, a communications structure with antennas visible from the helipad. All of it settled on ground that sloped down to the east, where the forest began without transition. Kiki crossed it with the stride of someone who'd spent the last twenty-four hours learning what was where.
 
 "Kitchen's over there," she said, pointing at a cabin on the perimeter without stopping. "At night they cook outside. They don't announce it, it's just what they do."
 
@@ -60,7 +60,7 @@ The tone she said it in was the tone of someone who knows the difference between
 
 Kiki glanced sideways at him. The question wasn't about the island.
 
-"Sixteen months. Continuous evaluation." And then, before Park said anything else: "Yeah, I know."
+"Sixteen months. Continuous evaluation." And then, before Park said anything else, "Yeah, I know."
 
 Park hadn't said anything. What he knew was that sixteen months at sixteen years old was a specific quantity of time someone had calculated, and that someone was his father, and Kiki knew that too, and that was probably why there was no room in the sentence to discuss it.
 
@@ -88,7 +88,7 @@ Park went in.
 
 ---
 
-The main tent had the look of an operation that had been running for a while: maps on the walls with annotations layered over weeks, screens with updated readings, the kind of clutter that has an internal order only readable by people who've been there long enough. Two senior AMAT-KR agents ran the briefing. Standard data: Authority density by sector, eighty percent already cleared, the ten percent they'd cover in this phase. Expected levels between 2 and 3. No behavioral anomalies logged in the past four weeks.
+The main tent had the look of an operation that had been running for a while, maps on the walls with annotations layered over weeks, screens with updated readings, the kind of clutter that has an internal order only readable by people who've been there long enough. Two senior AMAT-KR agents ran the briefing. Standard data. Authority density by sector, eighty percent already cleared, the ten percent they'd cover in this phase. Expected levels between 2 and 3. No behavioral anomalies logged in the past four weeks.
 
 Park followed the briefing. Everything they said was technically correct. The language was the right language for what it described. The pattern the data suggested if you read it with a different frame of reference didn't appear on any slide.
 
@@ -116,7 +116,7 @@ The operation was scheduled for noon the following day.
 
 ---
 
-The island's operations center had between a hundred and a hundred twenty people on rotation. Field tents, prefab cabins for equipment, a central structure with the communications and monitoring systems, a kitchen cabin on the perimeter. At nightfall, the kitchen moved outside: large grills near the central area, improvised tables, people sitting in groups that formed and reformed without visible protocol. Food passed from hand to hand. The noise was the noise of an operation that had been running long enough to know how to handle the night before an active phase.
+The island's operations center had between a hundred and a hundred twenty people on rotation. Field tents, prefab cabins for equipment, a central structure with the communications and monitoring systems, a kitchen cabin on the perimeter. At nightfall, the kitchen moved outside, large grills near the central area, improvised tables, people sitting in groups that formed and reformed without visible protocol. Food passed from hand to hand. The noise was the noise of an operation that had been running long enough to know how to handle the night before an active phase.
 
 Ji-ho was at the center of it all.
 

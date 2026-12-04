@@ -1,4 +1,4 @@
-# Chapter 92 — The One in the Car
+# Chapter 92 — Not One More Night Here
 
 ---
 
@@ -10,13 +10,13 @@ They'd been in that apartment eight days. The longest since they'd left, the two
 
 "Your turn," she said, without looking away from the window, where she'd been sitting for the last half hour in the chair they'd moved two hand-spans to the left on the second day, the exact angle to see the street without the street being able to see her.
 
-Lev sat down. She didn't need to tell him twice, the watch shift passed between them without negotiation, like everything else in that house: who threw the second bolt on the door, who checked the go-bag before sleeping, who spoke first when something was wrong. It wasn't a relationship built on grand gestures. It was a relationship built on who did what, when, without the other having to ask.
+Lev sat down. She didn't need to tell him twice, the watch shift passed between them without negotiation, like everything else in that house, who threw the second bolt on the door, who checked the go-bag before sleeping, who spoke first when something was wrong. It wasn't a relationship built on grand gestures. It was a relationship built on who did what, when, without the other having to ask.
 
 "Nothing," he said, after a while, his eyes on the sidewalk across the street.
 
 "I know it's nothing," Sabine said. "I'm asking you, not the street."
 
-It was a distinction Sabine made often, one that had taken Lev weeks to fully understand. For her it wasn't enough that the street was empty, the person looking at it had to confirm they'd actually looked, not just that their eyes had passed over it. Years of restraint, of fixing objects and people with absolute precision, had left her with that habit: nothing counted as observed until someone declared it observed out loud.
+It was a distinction Sabine made often, one that had taken Lev weeks to fully understand. For her it wasn't enough that the street was empty, the person looking at it had to confirm they'd actually looked, not just that their eyes had passed over it. Years of restraint, of fixing objects and people with absolute precision, had left her with that habit, nothing counted as observed until someone declared it observed out loud.
 
 "The baker changed the sign in the window," Lev said, giving in. "Yesterday's bread for a new one. The couple on the third floor took out the trash eleven minutes later than last night. And the man on the corner bench has been there since I sat down, not moving, not looking at his phone, not doing anything a man sitting on a bench usually does."
 
@@ -28,7 +28,7 @@ Sabine turned, only a little, just enough to verify without it looking like veri
 
 "Then it doesn't count," she said, though the tension in her back didn't fully ease. "He could've been there all morning for any reason. Write it down anyway."
 
-They kept a small notebook, no name on the cover, where they wrote down patterns, not suspicions, patterns. A car seen twice was nothing. A car seen three times, from different angles, was. It was the only method they'd found to keep from going mad with fear or careless with exhaustion: everything got written, nothing got decided on pure instinct, not even the instinct of two people who'd spent half their lives training their bodies to read danger before it arrived.
+They kept a small notebook, no name on the cover, where they wrote down patterns, not suspicions, patterns. A car seen twice was nothing. A car seen three times, from different angles, was. It was the only method they'd found to keep from going mad with fear or careless with exhaustion, everything got written, nothing got decided on pure instinct, not even the instinct of two people who'd spent half their lives training their bodies to read danger before it arrived.
 
 Lev didn't answer right away. He ran a hand over several days' worth of beard, a gesture that meant nothing except that he was thinking about something he didn't want to say yet.
 
@@ -88,7 +88,7 @@ He left before his hands shook too badly to close the door normally.
 
 The next day, the meeting with Aurelio was in the back room of an auto parts shop, at the hour when the owner had already left and only Aurelio remained, a man in his fifties with hands always stained with grease and a generic distrust of everyone that didn't include, for some reason, Sabine.
 
-"Documents, like you asked," he said, sliding an envelope across the counter. "And this too"—a second envelope, thinner, cash. "Less than usual. Things are more expensive this month. Don't ask why, I don't fully know either."
+"Documents, like you asked," he said, sliding an envelope across the counter. "And this too," a second envelope, thinner, cash. "Less than usual. Things are more expensive this month. Don't ask why, I don't fully know either."
 
 "We never ask," Sabine said, with the trained calm of someone who'd spent half her life learning not to give anything away with her face.
 
@@ -104,7 +104,7 @@ Sabine's face didn't change. Neither did Lev's. But something between the two of
 
 "I don't know. Suited, but not expensive-suit. Asked strange questions. I told him I didn't know anything, that all I sell here is screws and belts. He left."
 
-They left the shop separately, five minutes apart, as always. Sabine was the first to notice it, half a street later: the same gray car, less careful about hiding this time, parked right in front of the back exit she'd just taken.
+They left the shop separately, five minutes apart, as always. Sabine was the first to notice it, half a street later, the same gray car, less careful about hiding this time, parked right in front of the back exit she'd just taken.
 
 She didn't run. Running was the first thing that gave someone away. She walked at her usual pace, turned at the corner that didn't lead home, and waited two blocks before letting her heart race for real.
 
@@ -112,7 +112,7 @@ They met, as planned for any emergency, at the small train station on the outski
 
 "They've found us," Sabine said, still out of breath. "Or they're close. The car was right at the exit I took. That's not coincidence, twice in one day isn't coincidence."
 
-Lev didn't waste time arguing whether she was right. They'd spent months building an exact system for this moment, and the system said: move, don't think twice.
+Lev didn't waste time arguing whether she was right. They'd spent months building an exact system for this moment, and the system said, move, don't think twice.
 
 "We have the bag at the apartment," he said. "Just enough. We can buy the rest in the next city."
 

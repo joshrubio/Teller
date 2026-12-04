@@ -1,8 +1,8 @@
-Capítulo 147 — Okuri
+Capítulo 147 — Porque son míos
 
 Contaron nueve cuerpos y una columna.
 
-Los nueve estaban donde habían caído: cinco hombres del uniforme de Morioka bajo las losas del lado norte, dos *yamabushi* de blanco y verde cogidos todavía de la mano, un francotirador de veintiséis años sentado contra un pilar con el fusil en las rodillas y un capitán con la cara lisa como una máscara. La columna era de ámbar. Se alzaba en el centro de la caverna con los brazos en alto y la espalda curvada, sosteniendo diez toneladas de granito, y dentro de la miel, quietos, había cientos de cuerpos de insectos muertos hacía ochenta y seis millones de años.
+Los nueve estaban donde habían caído, cinco hombres del uniforme de Morioka bajo las losas del lado norte, dos *yamabushi* de blanco y verde cogidos todavía de la mano, un francotirador de veintiséis años sentado contra un pilar con el fusil en las rodillas y un capitán con la cara lisa como una máscara. La columna era de ámbar. Se alzaba en el centro de la caverna con los brazos en alto y la espalda curvada, sosteniendo diez toneladas de granito, y dentro de la miel, quietos, había cientos de cuerpos de insectos muertos hacía ochenta y seis millones de años.
 
 Kamiya los contó en voz alta. Lo hizo en japonés, nombre por nombre, caminando entre las losas con una linterna en la mano y el traje oscuro blanco de polvo, y cada vez que decía uno se detenía un segundo. Eran suyos. Había contratado a tres de ellos. A los otros dos los había visto jurar en una sala de Morioka con la mano sobre un papel.
 
@@ -16,7 +16,7 @@ Metió los dedos en la grieta del caparazón, sacó algo pequeño y negro del ta
 
 Oliver lo vio. Voss, de pie junto a la escalera derrumbada, también. Riku, sentado junto a la columna de Tolliver, levantó la cabeza. Nadie dijo nada. Raman cogió el siguiente caparazón, y el siguiente. A Oliver le pareció que lo hacía con el mismo cuidado con que había cerrado los ojos de Calder, y que no había en ello ni desprecio ni consuelo, sino una especie de obediencia a algo que ya no tenía a quién obedecer.
 
-—No voy a explicarlo —dijo Raman, sin volverse, cuando el cuarto vial estuvo cerrado—. Todavía no.
+-No voy a explicarlo -dijo Raman, sin volverse, cuando el cuarto vial estuvo cerrado-. Todavía no.
 
 Nadie se lo pidió.
 
@@ -44,27 +44,27 @@ Hacia el este.
 
 Oliver lo leyó sin querer. Los hilos de arrastre que durante toda la noche habían tirado del desfile hacia el mar ya no tiraban de nada. Habían perdido el extremo. Pero lo que habían arrastrado seguía andando, empujado por su propia inercia, como un tren al que se le ha apagado la locomotora.
 
-—No se para solo —dijo.
+-No se para solo -dijo.
 
-—No —dijo Kamiya.
+-No -dijo Kamiya.
 
 Estaba a su lado. Se había lavado la cara en un charco, y se había quitado la chaqueta de faena, y se había arreglado la corbata, que le quedaba torcida. Tenía las manos juntas delante, como un funcionario esperando turno.
 
-—Hay un rito —dijo—. Se llama *okuri*. Despide a los que se han quedado. Hacen falta dos cosas: los nombres de los que se despiden, y el nombre del que los trae. —Hizo una pausa que no sirvió de nada—. Esta noche habría podido decirle que no teníamos el segundo. Ya no puedo decirlo.
+-Hay un rito -dijo-. Se llama *okuri*. Despide a los que se han quedado. Hacen falta dos cosas, los nombres de los que se despiden, y el nombre del que los trae. -Hizo una pausa que no sirvió de nada-. Esta noche habría podido decirle que no teníamos el segundo. Ya no puedo decirlo.
 
 Oliver lo miró.
 
-—¿Y eso para el desfile?
+-¿Y eso para el desfile?
 
-—No. —Kamiya no desvió la vista—. Despide a los que nombro. Solo a esos. Los demás seguirán andando hasta que alguien los pare, y eso no lo hace un rito. —Miró cuesta arriba, hacia la pista, donde los camiones de Morioka habían empezado a abrir las cajas—. Eso ya lo están preparando otros.
+-No. -Kamiya no desvió la vista-. Despide a los que nombro. Solo a esos. Los demás seguirán andando hasta que alguien los pare, y eso no lo hace un rito. -Miró cuesta arriba, hacia la pista, donde los camiones de Morioka habían empezado a abrir las cajas-. Eso ya lo están preparando otros.
 
-—Entonces, ¿para qué?
+-Entonces, ¿para qué?
 
-—Porque son míos.
+-Porque son míos.
 
 Lo dijo sin valor, con precisión.
 
-—Pagaré —añadió—. No lo mismo que él. Hay una forma de decir lo que no se debe decir, y es decirlo bien, con un rito y sin reproche, a cara descubierta. La impureza sigue ahí, pero se limpia. Se limpia en el mar.
+-Pagaré -añadió-. No lo mismo que él. Hay una forma de decir lo que no se debe decir, y es decirlo bien, con un rito y sin reproche, a cara descubierta. La impureza sigue ahí, pero se limpia. Se limpia en el mar.
 
 ---
 
@@ -74,21 +74,21 @@ Lo siguieron el sacerdote Tamura, con el bastón de latón y sin voz, y los dos 
 
 Kamiya levantó la cabeza y habló.
 
-Su voz era la de siempre, la de un director de oficina de provincia: baja, clara, sin ornamento. Dijo primero el nombre del que los traía. Lo dijo entero, con respeto, como se dice una dirección. Oliver sintió que algo, muy lejos, giraba un grado hacia ellos. Kamiya no se movió. Siguió.
+Su voz era la de siempre, la de un director de oficina de provincia, baja, clara, sin ornamento. Dijo primero el nombre del que los traía. Lo dijo entero, con respeto, como se dice una dirección. Oliver sintió que algo, muy lejos, giraba un grado hacia ellos. Kamiya no se movió. Siguió.
 
-—*Hiraoka Makoto* —dijo—. *Ōta Shinji. Kuwabara Daisuke.*
+-*Hiraoka Makoto* -dijo-. *Ōta Shinji. Kuwabara Daisuke.*
 
 Los tres bomberos de Kuji. Después los nombres de los once empleados del turno de noche de la base, uno por uno, con apellido y nombre, sin equivocarse, sin vacilar. Los había escrito en un papel hacía cuatro días, en la carpa, y no necesitaba mirar. Después los de los dos ancianos que habían muerto de fiebre. Los de los ocho enfermos del hospital, cuyos nombres había ido a buscar él mismo. Después, más bajo, el de un hombre con chaleco gris, al que no había conocido. *Satō Hiroshi.*
 
 En la fila, aquí y allá, algunas figuras se detuvieron.
 
-No fue la cola entera. Fueron las que llevaban puestas las ropas de los nombrados: un bombero de casco, un hombre de mono azul, una figura pequeña con una bata de hospital. Se quedaron quietas en medio de la carretera y giraron hacia Kamiya con una lentitud que no era amenaza, sino atención. El resto pasó por los lados, sin mirarlas, y siguió andando.
+No fue la cola entera. Fueron las que llevaban puestas las ropas de los nombrados, un bombero de casco, un hombre de mono azul, una figura pequeña con una bata de hospital. Se quedaron quietas en medio de la carretera y giraron hacia Kamiya con una lentitud que no era amenaza, sino atención. El resto pasó por los lados, sin mirarlas, y siguió andando.
 
-—*Id con paz* —dijo Kamiya, en japonés, y Riku, que había bajado a la cresta y estaba al lado de Oliver, tradujo con la voz rota—. *Aquí no es vuestro arroz.*
+-*Id con paz* -dijo Kamiya, en japonés, y Riku, que había bajado a la cresta y estaba al lado de Oliver, tradujo con la voz rota-. *Aquí no es vuestro arroz.*
 
 Dijo un nombre más. Y las figuras empezaron a deshacerse.
 
-No cayeron. Se *soltaron*. Un hilo, otro, otro, que Oliver vio aflojarse uno a uno en el aire como cuerdas a las que se les quita la tensión. Los cuerpos de insectos con forma de bombero se deshicieron en polvo oscuro y el polvo cayó sobre la grava dejando una sola cosa en el suelo: un casco amarillo, vacío, con la correa suelta. Después otro. Después una bota. Un chaleco azul con las siglas de la base. Una gorra. Un mono de trabajo, doblado sobre sí mismo como una piel.
+No cayeron. Se *soltaron*. Un hilo, otro, otro, que Oliver vio aflojarse uno a uno en el aire como cuerdas a las que se les quita la tensión. Los cuerpos de insectos con forma de bombero se deshicieron en polvo oscuro y el polvo cayó sobre la grava dejando una sola cosa en el suelo, un casco amarillo, vacío, con la correa suelta. Después otro. Después una bota. Un chaleco azul con las siglas de la base. Una gorra. Un mono de trabajo, doblado sobre sí mismo como una piel.
 
 Veinticinco montones de ropa vacía sobre el asfalto. Oliver los contó dos veces.
 
@@ -102,51 +102,51 @@ Tamura le puso una manta sobre los hombros sin decir una palabra. No podía.
 
 ---
 
-Voss lo tenía todo extendido en el capó del jeep cuando Oliver se acercó: el mapa de la base, que ya no valía; una carta náutica del Pacífico, que alguien había traído de la lonja; tres hojas de papel de fax con las cabeceras de tres despachos distintos. Había pedido a Ginebra, nada más salir de la caverna, todo lo que se hubiera archivado esa semana con la palabra *anómalo* en alguna parte.
+Voss lo tenía todo extendido en el capó del jeep cuando Oliver se acercó, el mapa de la base, que ya no valía; una carta náutica del Pacífico, que alguien había traído de la lonja; tres hojas de papel de fax con las cabeceras de tres despachos distintos. Había pedido a Ginebra, nada más salir de la caverna, todo lo que se hubiera archivado esa semana con la palabra *anómalo* en alguna parte.
 
-—Me lo han mandado —dijo, sin mirarlo— porque nadie lo había leído.
+-Me lo han mandado -dijo, sin mirarlo- porque nadie lo había leído.
 
-Eran tres informes cortos. Uno, de un agente británico en Calama: *vocalización anómala de un guardián menor, tras el sellado. «Me dijeron que otros cuatro harían lo mismo esta semana. Yo era el tercero.»* Otro, de un sacerdote de Mindanao, con la letra apretada de quien escribe de pie: *línea de Odem saliendo del punto de contención en dirección sureste. «No se pierde. Se lo llevan.»* Y debajo, subrayado dos veces: *tres feligreses la vieron a simple vista, «una cuerda de luz tendida sobre el mar».* El tercero, de un reverendo anglicano de una playa de Nueva Zelanda: *el guardián habló desde el cristal. «Yo soy el menor. Hay uno más viejo que mi madre. No está con nosotros.»* Salida de Odem, rumbo noreste. *Dos pescadores y yo la seguimos con la vista hasta el horizonte.*
+Eran tres informes cortos. Uno, de un agente británico en Calama, *vocalización anómala de un guardián menor, tras el sellado. «Me dijeron que otros cuatro harían lo mismo esta semana. Yo era el tercero.»* Otro, de un sacerdote de Mindanao, con la letra apretada de quien escribe de pie, *línea de Odem saliendo del punto de contención en dirección sureste. «No se pierde. Se lo llevan.»* Y debajo, subrayado dos veces, *tres feligreses la vieron a simple vista, «una cuerda de luz tendida sobre el mar».* El tercero, de un reverendo anglicano de una playa de Nueva Zelanda, *el guardián habló desde el cristal. «Yo soy el menor. Hay uno más viejo que mi madre. No está con nosotros.»* Salida de Odem, rumbo noreste. *Dos pescadores y yo la seguimos con la vista hasta el horizonte.*
 
 Voss los había puesto en fila sobre el capó, uno al lado de otro, y los miraba como se mira una columna de cifras que se sabe que suma.
 
-—Cinco —dijo—. Venezuela, Kuji, Calama, Mindanao, Foxton. Lo que me interesa no es la dirección. —Tocó el segundo informe con un dedo—. Aquí la ven.
+-Cinco -dijo-. Venezuela, Kuji, Calama, Mindanao, Foxton. Lo que me interesa no es la dirección. -Tocó el segundo informe con un dedo-. Aquí la ven.
 
-—¿Quién?
+-¿Quién?
 
-—Feligreses. Pescadores. Gente. En Kuji, esta noche, a la una y cuarenta, cuatro declaraciones del puerto: *hilos sobre el agua.* —Levantó la cabeza—. El Odem no se ve, Webb. No para la gente. Usted es la excepción, y por eso lo trajimos. Cuando se ve es porque alguien lo ha juntado tanto que ya no cabe en lo invisible. Lo que se está llevando de esos sitios es mucho. Mucho más de lo que ninguno de ellos habría podido tener por sí solo.
+-Feligreses. Pescadores. Gente. En Kuji, esta noche, a la una y cuarenta, cuatro declaraciones del puerto, *hilos sobre el agua.* -Levantó la cabeza-. El Odem no se ve, Webb. No para la gente. Usted es la excepción, y por eso lo trajimos. Cuando se ve es porque alguien lo ha juntado tanto que ya no cabe en lo invisible. Lo que se está llevando de esos sitios es mucho. Mucho más de lo que ninguno de ellos habría podido tener por sí solo.
 
 Oliver no dijo nada. Pensó en la bahía vaciándose de un trago.
 
-—Dígame qué ve usted —dijo Voss—. Desde aquí. Hasta donde llegue.
+-Dígame qué ve usted -dijo Voss-. Desde aquí. Hasta donde llegue.
 
 Oliver no cerró los ojos. Con los ojos cerrados la lectura llegaba, pero llegaba sin bordes, y esa mañana necesitaba bordes. Subió al capó del jeep, se apoyó en el techo y miró al este.
 
 Allí estaban. Los hilos de Kuji, gruesos como cables de puente, salían de la bahía y se tendían sobre el agua que volvía. Al principio los vio juntos, haciendo un solo manojo. Luego, más lejos, los vio abrirse un poco, y seguir. Los siguió hasta donde sus ojos podían ir. A treinta kilómetros, quizá cuarenta, la calima del horizonte se los comía.
 
-—Este —dijo—. Un poco al sur. No se desvían. Hasta donde llego, no se desvían.
+-Este -dijo-. Un poco al sur. No se desvían. Hasta donde llego, no se desvían.
 
-—¿Y después?
+-¿Y después?
 
-—No lo sé. No veo después.
+-No lo sé. No veo después.
 
-Voss asintió, como si no hubiera esperado otra cosa. Sacó un lápiz del bolsillo y una regla de acero, y trazó cinco líneas sobre la carta del Pacífico, una desde cada punto, con la precisión de un hombre que ha pasado una vida calculando proporciones. Las líneas cruzaban el océano más grande del mundo. Se acercaban. No se tocaban en un punto: se cruzaban en una mancha, un cuadro de seiscientos kilómetros de lado en el Pacífico oriental, a pocos grados al norte del ecuador, frente a Centroamérica.
+Voss asintió, como si no hubiera esperado otra cosa. Sacó un lápiz del bolsillo y una regla de acero, y trazó cinco líneas sobre la carta del Pacífico, una desde cada punto, con la precisión de un hombre que ha pasado una vida calculando proporciones. Las líneas cruzaban el océano más grande del mundo. Se acercaban. No se tocaban en un punto, se cruzaban en una mancha, un cuadro de seiscientos kilómetros de lado en el Pacífico oriental, a pocos grados al norte del ecuador, frente a Centroamérica.
 
-—Agua —dijo Voss—. Casi toda.
+-Agua -dijo Voss-. Casi toda.
 
 Dio una vuelta al lápiz entre los dedos y puso la punta en un punto minúsculo, dentro del cuadro, que no era agua.
 
-—Costa Rica. Una isla. Deshabitada, salvo un puesto de guardaparques. Isla del Coco. —Retiró el lápiz—. Podría ser un error de mi regla.
+-Costa Rica. Una isla. Deshabitada, salvo un puesto de guardaparques. Isla del Coco. -Retiró el lápiz-. Podría ser un error de mi regla.
 
 Nadie dijo nada. Voss cogió un trozo de papel de fax en blanco y escribió el nombre en una esquina, sin prisa, con letra pequeña, y se lo guardó en el bolsillo del abrigo.
 
 Un técnico de Morioka, con la cara blanca, le tendió un último parte. Voss lo leyó sin cambiar la expresión.
 
-—El refuerzo ha aterrizado en Hachinohe —dijo—. Hora local, cuatro y cincuenta y dos. Va camino de aquí en furgoneta.
+-El refuerzo ha aterrizado en Hachinohe -dijo-. Hora local, cuatro y cincuenta y dos. Va camino de aquí en furgoneta.
 
 Miró el reloj. Miró la carretera, donde la cola seguía pasando.
 
-—Con Conti hay medios para pararlo —dijo—. Hasta que llegue, nadie se acerca a esa línea. Nadie.
+-Con Conti hay medios para pararlo -dijo-. Hasta que llegue, nadie se acerca a esa línea. Nadie.
 
 Lo dijo a todos y a nadie. Oliver bajó del capó.
 
@@ -156,21 +156,21 @@ Encontró a Riku junto a una pila de ropa de bombero, a la orilla de la carreter
 
 Estaba sentado en el suelo con las rodillas contra el pecho y el pañuelo de la oreja ya negro de sangre seca. Miraba, a veinte metros, a un chico solo sobre una roca. Mizuno no había movido los hombros desde que bajaron. Había dejado la linterna a un lado. Tenía la ceniza gris hasta los codos y los hombros hundidos, y a su alrededor, en la grava, la gente que pasaba con camillas y con mantas rodeaba la roca sin mirar.
 
-—No lo han limpiado —dijo Riku.
+-No lo han limpiado -dijo Riku.
 
-—No hay quien lo limpie. Kamiya dice que…
+-No hay quien lo limpie. Kamiya dice que…
 
-—Ya lo sé. —Riku se frotó la cara con la mano buena—. Se lo he oído. *Decirlo bien, con un rito.* Él no lo dijo bien. Lo dijo con los dientes apretados, en un hueco, mientras la voz de mi padre le cantaba.
+-Ya lo sé. -Riku se frotó la cara con la mano buena-. Se lo he oído. *Decirlo bien, con un rito.* Él no lo dijo bien. Lo dijo con los dientes apretados, en un hueco, mientras la voz de mi padre le cantaba.
 
-—Riku.
+-Riku.
 
-—Lo sé.
+-Lo sé.
 
 Se levantó. Caminó por la grava, sin prisa, hasta la roca. Se detuvo a un paso. Mizuno levantó la cabeza. Tenía los ojos rojos y la boca abierta para decir algo que no le salió.
 
-—Yo no quería —dijo, al fin—. Yo no… Hayashi-san me…
+-Yo no quería -dijo, al fin-. Yo no… Hayashi-san me…
 
-—Lo sé —dijo Riku.
+-Lo sé -dijo Riku.
 
 No dijo más. Le puso la mano en el hombro.
 
@@ -182,7 +182,7 @@ Kiki bajó de la piedra a las cinco y diez.
 
 No había dicho nada a nadie. No había mirado a Voss, que estaba a veinte metros con la radio al oído, ni a los técnicos, que acababan de cerrar el último cajón. Se colgó la katana al hombro, todavía enfundada, con la tira de papel de la empuñadura ya deshecha, y echó a andar cuesta abajo, hacia la carretera.
 
-—Ki-yeon —dijo Voss, sin apartar la radio.
+-Ki-yeon -dijo Voss, sin apartar la radio.
 
 Ella no se volvió.
 
@@ -196,7 +196,7 @@ Oliver no recordaría la carretera en orden. Recordaría el principio, la katana
 
 A las diez de la mañana el sol estaba alto y la carretera de la costa era una sola mancha negra y amarilla de un kilómetro.
 
-Habían dejado de moverse todos. Al dejar de moverse habían dejado de ser figuras: cuerpos de insectos grandes como remolques, patas arriba, abiertos, con las ropas de los desaparecidos todavía enganchadas en las articulaciones, un chaleco, un casco, la manga de un mono. Los ciempiés yacían cortados en tramos. Las arañas, plegadas sobre sí mismas, como cuando se les quitaba algo. Sobre el asfalto, entre los cuerpos, los veinticinco montones de ropa que Kamiya había dejado seguían donde estaban, intactos, sin una huella, como si la carretera hubiera sabido pasar por encima.
+Habían dejado de moverse todos. Al dejar de moverse habían dejado de ser figuras, cuerpos de insectos grandes como remolques, patas arriba, abiertos, con las ropas de los desaparecidos todavía enganchadas en las articulaciones, un chaleco, un casco, la manga de un mono. Los ciempiés yacían cortados en tramos. Las arañas, plegadas sobre sí mismas, como cuando se les quitaba algo. Sobre el asfalto, entre los cuerpos, los veinticinco montones de ropa que Kamiya había dejado seguían donde estaban, intactos, sin una huella, como si la carretera hubiera sabido pasar por encima.
 
 Los camiones de Morioka avanzaban despacio, con lonas, con rastrillos, con hombres de mascarilla. Nadie hablaba en voz alta.
 
@@ -206,27 +206,27 @@ Había llegado a Kuji a las seis y cuarto. Con él habían llegado los medios.
 
 Oliver estaba sentado en una roca de la orilla, con la sal secándosele en la cara, y a su lado Riku, con la mano vendada, miraba el mar. Kiki estaba de pie, con la katana todavía enfundada y el teléfono en la mano. Había recibido señal al volver y nadie lo había notado.
 
-—Park —dijo ella, sin mirarlos.
+-Park -dijo ella, sin mirarlos.
 
-Tenía el mensaje abierto. Escrito en coreano, corto, sin saludo, con la economía de quien no escribe nunca:
+Tenía el mensaje abierto. Escrito en coreano, corto, sin saludo, con la economía de quien no escribe nunca.
 
 *Ji-ho está vivo. Maldito, quieto, en Macuto. Pregunta por ti.*
 
 *Dice que lo de Fukushima en 2011 fue algo parecido. Que lo que hubo allí no se despide. Se aplaza.*
 
-*Cuéntamelo todo cuando puedas. —J.*
+*Cuéntamelo todo cuando puedas., J.*
 
 Kiki lo leyó dos veces. Después le tendió el teléfono a Oliver sin que él lo pidiera. Leyó las tres líneas. Riku, por encima de su hombro, leyó la segunda dos veces.
 
-—*Se aplaza* —dijo Riku, bajo—. Es de despedida. De *okuri*.
+-*Se aplaza* -dijo Riku, bajo-. Es de despedida. De *okuri*.
 
-—Algo parecido —dijo Oliver.
+-Algo parecido -dijo Oliver.
 
-—A esto —dijo Riku.
+-A esto -dijo Riku.
 
 Kiki recuperó el teléfono. Miró la carretera, y el kilómetro de cuerpos que ya nadie miraba, y el mar, que había vuelto a su sitio. Después levantó la vista hacia el este, hacia la línea pálida donde el cielo y el agua se confundían.
 
-—Quince años —dijo—. Y ni una palabra.
+-Quince años -dijo-. Y ni una palabra.
 
 Nadie contestó. Riku se sentó a su lado, en la piedra, y Oliver se quedó de pie. Oliver sintió algo moverse al fondo de sí mismo, a miles de kilómetros, una cosa vieja, que había cambiado de postura al otro lado del Pacífico.
 

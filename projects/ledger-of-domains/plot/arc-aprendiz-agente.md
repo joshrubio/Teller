@@ -114,7 +114,7 @@ Sinopsis de enlace por tramo (el proyecto `by-strength-alone` que tenía el deta
 
 ## Puente de cierre (Cap 57)
 
-Park recibe la llamada de Voss camino a Caracas — según el lector de BSA sabe (pero Park no todavía), fue *colocado* ahí por Voss, no asignado por rutina de AMAT-NA. Cierra el spinoff BSA en el instante exacto en que abre Libro1 Arc3/Libro2 Cap58 ("Reconocimiento") — las dos líneas, once años de historia narrativa entre ambas, se tocan por primera vez en persona.
+Park recibe la llamada de Voss camino a Caracas — según el lector de BSA sabe (pero Park no todavía), fue *colocado* ahí por Voss, no asignado por rutina de AMAT-NA. Cierra el spinoff BSA en el instante exacto en que abre Libro1 Arc3/Libro2 Cap58 ("Tu Domain asusta") — las dos líneas, once años de historia narrativa entre ambas, se tocan por primera vez en persona.
 
 ---
 

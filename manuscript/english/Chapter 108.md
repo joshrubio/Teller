@@ -1,8 +1,8 @@
-﻿# Chapter 108 — Hunter and Prey
+﻿# Chapter 108 — Hiding Is a Tactic of the Body
 
 ---
 
-"Hiding is a tactic of the body," Anka had said, weeks earlier, in a windowless room in the massif. "A wall, a distance. Void is something else: shutting off the entire signature for anyone tracking you through Odem. The cost is that once you're off, there's nothing else you can turn on, no Registry, no Domain, until you come out of Void. And coming out has one instant of total vulnerability, before you get any other advantage back."
+"Hiding is a tactic of the body," Anka had said, weeks earlier, in a windowless room in the massif. "A wall, a distance. Void is something else, shutting off the entire signature for anyone tracking you through Odem. The cost is that once you're off, there's nothing else you can turn on, no Registry, no Domain, until you come out of Void. And coming out has one instant of total vulnerability, before you get any other advantage back."
 
 At the time it had sounded like a theory exercise, one more technique on a list of four. Crouched by a park wall in Milan, his pulse still high from the run there, Oliver understood for the first time that Anka hadn't been teaching a class. She'd been giving a survival instruction weeks ahead of schedule.
 
@@ -12,7 +12,7 @@ Riku turned his head so fast that for an instant all Oliver saw was the back of 
 
 "Where?"
 
-Oliver narrowed his eyes, letting the Registry settle over the whole clearing instead of just Dax. And he saw it, further back, between two trees about fifteen meters east of the clearing, something that didn't fit: an outline too still to be a branch, too warm to be a stone. And another, further south, crouched behind a toppled bench.
+Oliver narrowed his eyes, letting the Registry settle over the whole clearing instead of just Dax. And he saw it, further back, between two trees about fifteen meters east of the clearing, something that didn't fit, an outline too still to be a branch, too warm to be a stone. And another, further south, crouched behind a toppled bench.
 
 "There," he said, tipping his chin barely. "And there. Not moving."
 
@@ -48,7 +48,7 @@ Dax turned and landed an elbow along the sternum before the third one completed 
 
 "I saw something change," Oliver said. "I don't know what."
 
-The fourth didn't even try. He stayed where he was, eight paces from Iker, and that stillness was all the information Oliver needed: it wasn't lack of will. It was already the lack of anyone willing to be next to test it.
+The fourth didn't even try. He stayed where he was, eight paces from Iker, and that stillness was all the information Oliver needed, it wasn't lack of will. It was already the lack of anyone willing to be next to test it.
 
 ---
 
@@ -80,7 +80,7 @@ Riku looked at him as if the question needed translating twice before it made se
 
 Oliver didn't deny it.
 
-Riku didn't answer right away. He knew he could do it, it wasn't theoretical, he'd already practiced it, a field wide enough to drown any short-range frequency in a radius of a whole block, and he also knew, with the same clarity, what using it meant: no communicator, no way to call for help, no way for Asha or Nadia to know where they were or what had happened to them until they reappeared themselves.
+Riku didn't answer right away. He knew he could do it, it wasn't theoretical, he'd already practiced it, a field wide enough to drown any short-range frequency in a radius of a whole block, and he also knew, with the same clarity, what using it meant, no communicator, no way to call for help, no way for Asha or Nadia to know where they were or what had happened to them until they reappeared themselves.
 
 "If I do this, we're really on our own," he said. "No turning back halfway."
 
@@ -98,7 +98,7 @@ There was no time to grab him. Riku swore under his breath, something short and 
 
 Dax hadn't had time to process the crackle of static that reached him from beyond the clearing, something in the air changed, one frequency fewer, though he couldn't say which, because Iker was already on him.
 
-The first exchange was pure testing: Iker threw a short field toward the chest, not to damage, to read how Dax responded to pressure. Dax absorbed it with a crossed forearm, without stepping back, and there was the data Iker needed, he was still reading the gesture, not the full vector behind it. Iker's second strike went to the same point, but this time truly loaded, and this time Dax felt it: an electric whip that ran up the bone of his arm and numbed his fingers for a full instant.
+The first exchange was pure testing. Iker threw a short field toward the chest, not to damage, to read how Dax responded to pressure. Dax absorbed it with a crossed forearm, without stepping back, and there was the data Iker needed, he was still reading the gesture, not the full vector behind it. Iker's second strike went to the same point, but this time truly loaded, and this time Dax felt it, an electric whip that ran up the bone of his arm and numbed his fingers for a full instant.
 
 Dax stepped back two paces, shaking his hand, and for the first time that night Iker smiled.
 
@@ -122,7 +122,7 @@ That was when Riku, finally reaching the exact spot where he'd seen them struggl
 
 Oliver reappeared against the trunk at the far end of the clearing, twenty meters west, the kid still tangled in the belt and completely disoriented, the Swap hadn't given him time to understand what had just happened to him before the two bodies collided with a third one waiting crouched right there.
 
-The three of them rolled through the roots, coming apart by their own momentum, and when Oliver got back up it was the second one who was in front of him, not a stranger. He recognized the face before the name: someone from Johanna's group, from St. Gotthard, though not one of the two or three she'd taken with her that same morning.
+The three of them rolled through the roots, coming apart by their own momentum, and when Oliver got back up it was the second one who was in front of him, not a stranger. He recognized the face before the name, someone from Johanna's group, from St. Gotthard, though not one of the two or three she'd taken with her that same morning.
 
 Neither of them said anything. They charged each other almost simultaneously, Focus concentrated in the fist, a first clash that sounded like bone against bone and settled nothing. The second exchange was faster, Oliver read the feint toward the shoulder, that wasn't the real attack, and shifted the angle just in time for the real blow to graze his jaw instead of landing full.
 
@@ -186,7 +186,7 @@ They ran out of the park long before their bodies finished processing what they'
 
 "You didn't do too badly yourself," Oliver said, and the comment came out with a lightness he hadn't felt in weeks.
 
-"A hook. I threw a hook at a girl who was shooting solid Odem arrows at us and I didn't even decide it, my hands decided for me—"
+"A hook. I threw a hook at a girl who was shooting solid Odem arrows at us and I didn't even decide it, my hands decided for me..."
 
 They were still laughing when they came out onto the street, and there it cut off all at once.
 

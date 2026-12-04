@@ -1,0 +1,20 @@
+{
+  "campaign_url": "https://www.patreon.com/cw/jdrubio",
+  "mode": "two-posts",
+  "publish_time": "12:00",
+  "rr_hours": [
+    {"from": 12, "to": 16, "time": "17:00"},
+    {"from": 17, "to": 44, "odd": "14:00", "even": "20:00"},
+    {"from": 45, "to": 999, "time": "17:00"}
+  ],
+  "all_tiers": ["Reader", "Advanced Reader", "Founder"],
+  "tiers": {
+    "p20": ["Advanced Reader", "Founder"],
+    "p10": ["Reader"]
+  },
+  "browser": {
+    "executable_path": "",
+    "channel": "chrome",
+    "user_data_dir": "profile"
+  }
+}

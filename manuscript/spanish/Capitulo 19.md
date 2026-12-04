@@ -1,4 +1,4 @@
-# Capítulo 19 — Arquitectura
+# Capítulo 19 — ¿En qué ala lo ponemos?
 
 El corredor tenia ciento cuatro metros. Voss los había contado a la ida, sin proponérselo, al igual que a la vuelta. Era una forma de procesar el mundo que había tenido desde que podía recordar y que AMAT había convertido en herramienta, primero con entrenamiento y luego con años de aplicación hasta que la herramienta y el hombre se habían vuelto difíciles de distinguir.
 
@@ -22,69 +22,69 @@ Voss tenía modelos para casi todo lo que los seres humanos hacían bajo presió
 
 Su asistente lo esperaba en la sala de briefing con una tableta y la expresión de alguien que tiene tres cosas pendientes y ha decidido esperar a que el jefe hable primero.
 
-—Línea segura a Ginebra —dijo Voss, antes de que ella pudiera comenzar—. Maren, si está disponible.
+-Línea segura a Ginebra -dijo Voss, antes de que ella pudiera comenzar-. Maren, si está disponible.
 
-— Son las once de la noche allí.
+-Son las once de la noche allí.
 
-— Lo sé. Si está disponible.
+-Lo sé. Si está disponible.
 
 La asistente marcó sin añadir nada más. Maren Steiger era el tipo de persona que contestaba líneas seguras a las once de la noche porque el trabajo era lo suficientemente interesante como para que el horario fuera secundario, y Voss lo sabía porque era la misma razón por la que él seguía despierto. Había trabajado con ella durante seis años en el departamento de teoría de Dominios en Ginebra, ella en el lado documental, él en el lado de campo, y la división del trabajo había funcionado bien precisamente porque ninguno de los dos necesitaba que el otro le explicara por qué algo era importante.
 
 La llamada conectó en cuarenta segundos.
 
-—Cuéntame —dijo Maren, sin preámbulo.
+-Cuéntame -dijo Maren, sin preámbulo.
 
-— La hipótesis de Registro es correcta.
+-La hipótesis de Registro es correcta.
 
 Un silencio breve.
 
-— ¿Confirmado?
+-¿Confirmado?
 
-— Todavía no en condiciones controladas. Pero el patrón de manifestación es consistente con los tres casos documentados. Percepción de Odem estructural, no superficial. Desvinculación instintiva de nodo de anclaje en primera exposición activa. Y algo más que no estaba en el expediente. El sujeto tiene capacidad de lectura de comportamiento en tiempo real. Vio cómo nacía el ataque antes de que se ejecutara.
+-Todavía no en condiciones controladas. Pero el patrón de manifestación es consistente con los tres casos documentados. Percepción de Odem estructural, no superficial. Desvinculación instintiva de nodo de anclaje en primera exposición activa. Y algo más que no estaba en el expediente. El sujeto tiene capacidad de lectura de comportamiento en tiempo real. Vio cómo nacía el ataque antes de que se ejecutara.
 
 Otro silencio, más largo.
 
-— Eso no aparece en ninguno de los tres casos documentados.
+-Eso no aparece en ninguno de los tres casos documentados.
 
-— No.
+-No.
 
-—Entonces o el Registro se desarrolla de forma distinta en cada sujeto, o los casos anteriores estaban subdesarrollados en el momento de la evaluación, o —Maren hizo la pausa del investigador que está formulando algo que no quiere decir incorrectamente— estamos mirando algo que no es exactamente lo mismo que los casos anteriores.
+-Entonces o el Registro se desarrolla de forma distinta en cada sujeto, o los casos anteriores estaban subdesarrollados en el momento de la evaluación, o -Maren hizo la pausa del investigador que está formulando algo que no quiere decir incorrectamente- estamos mirando algo que no es exactamente lo mismo que los casos anteriores.
 
-—Las tres hipótesis son compatibles entre sí —dijo Voss—. Por eso necesito que prepares su protocolo de contención en el centro.
+-Las tres hipótesis son compatibles entre sí -dijo Voss-. Por eso necesito que prepares su protocolo de contención en el centro.
 
-— ¿Hay plaza en el ala de evaluación prolongada?
+-¿Hay plaza en el ala de evaluación prolongada?
 
-— Eso es lo de menos. Tengo seis semanas. Posiblemente antes, si la negociación con NA va bien.
+-Eso es lo de menos. Tengo seis semanas. Posiblemente antes, si la negociación con NA va bien.
 
 Maren procesó eso.
 
-— ¿En qué ala lo ponemos?
+-¿En qué ala lo ponemos?
 
-—Evaluación prolongada. Formación supervisada. Acceso restringido, tres personas como máximo con contacto directo, y quiero revisar los perfiles antes de que cualquiera se acerque a él. —Voss se reclinó levemente—. El segundo caso desapareció porque demasiada gente sabía que existía y nadie tenía un protocolo claro sobre qué hacer con él. No vamos a repetir eso.
+-Evaluación prolongada. Formación supervisada. Acceso restringido, tres personas como máximo con contacto directo, y quiero revisar los perfiles antes de que cualquiera se acerque a él. -Voss se reclinó levemente-. El segundo caso desapareció porque demasiada gente sabía que existía y nadie tenía un protocolo claro sobre qué hacer con él. No vamos a repetir eso.
 
-— Entendido. ¿Cómo es?
+-Entendido. ¿Cómo es?
 
 La pregunta era más específica de lo que parecía. Maren había pasado seis años estudiando casos de Registro a través de documentos. Voss había pasado cuarenta minutos en una habitación con el primero que había visto en persona.
 
-—Analítico —dijo Voss—. Más cauto de lo que el expediente sugiere. Protege información por instinto, no por entrenamiento. —Consideró la pregunta durante un segundo más—. Veintidós años y ya sabe que cada respuesta cuesta algo.
+-Analítico -dijo Voss-. Más cauto de lo que el expediente sugiere. Protege información por instinto, no por entrenamiento. -Consideró la pregunta durante un segundo más-. Veintidós años y ya sabe que cada respuesta cuesta algo.
 
-— ¿Eso es bueno o malo para nosotros?
+-¿Eso es bueno o malo para nosotros?
 
-— Depende de lo que queramos de él.
+-Depende de lo que queramos de él.
 
 Maren no respondió a eso.
 
 Acordaron los detalles logísticos en los siguientes doce minutos, personal mínimo, protocolo de supresión pasiva adaptado porque el diseño estándar era inútil para Registro, línea de comunicación directa entre el centro y Ginebra sin pasar por la cadena de AMAT-NA. El punto más largo fue la contención en tránsito.
 
-—El Dominio no se activa en el espacio —dijo Voss—. Se activa en la observación directa. Los inhibidores perimetrales no lo contienen porque no hay nada que contener mientras no está leyendo.
+-El Dominio no se activa en el espacio -dijo Voss-. Se activa en la observación directa. Los inhibidores perimetrales no lo contienen porque no hay nada que contener mientras no está leyendo.
 
-—Entonces la contención mínima efectiva es visual —dijo Maren.
+-Entonces la contención mínima efectiva es visual -dijo Maren.
 
-—En transporte y en períodos sin supervisión técnica: una venda. Bloquear la observación antes de que pueda leer estructura. No es una solución permanente. Es el protocolo de tránsito hasta que tengamos evaluación completa de sus umbrales.
+-En transporte y en períodos sin supervisión técnica, una venda. Bloquear la observación antes de que pueda leer estructura. No es una solución permanente. Es el protocolo de tránsito hasta que tengamos evaluación completa de sus umbrales.
 
-—El resto del tiempo necesita supervisión real —dijo Maren—. No inhibidores. Alguien que sepa qué está mirando cuando mira.
+-El resto del tiempo necesita supervisión real -dijo Maren-. No inhibidores. Alguien que sepa qué está mirando cuando mira.
 
-— Por eso te lo traigo a ti.
+-Por eso te lo traigo a ti.
 
 Cuando cortaron la llamada, Voss miró su reloj y calculó que tenía exactamente la cantidad de tiempo necesaria para que la conversación con Cartwright fuera al día siguiente y no aquella noche.
 
@@ -94,27 +94,27 @@ Mejor así. Cartwright funcionaba peor cuando lo llamaban tarde.
 
 Cartwright había elegido la sala de reuniones del ala administrativa para la conversación, lo que significaba que quería testigos institucionales o quería la comodidad psicológica de un espacio que era suyo. Voss estimó que era lo segundo. Un hombre que necesitara testigos habría grabado la llamada.
 
-—Viktor —dijo Cartwright, con la cordialidad específica de quien ha decidido que la reunión va a ir bien porque no puede permitirse que vaya mal—. Cuéntame qué tienes.
+-Viktor -dijo Cartwright, con la cordialidad específica de quien ha decidido que la reunión va a ir bien porque no puede permitirse que vaya mal-. Cuéntame qué tienes.
 
 Voss le contó lo suficiente. La confirmación preliminar de Registro, la necesidad de evaluación especializada, la limitación de los protocolos estándar de AMAT-NA para este tipo de caso. Lo dijo con el tono de alguien que está compartiendo información relevante para la toma de decisiones, no de alguien que está negociando.
 
 Cartwright escuchó con la expresión de un hombre calculando cuánto le iba a costar lo que venía a continuación.
 
-—Lo que propongo —dijo Voss, cuando terminó— es un Protocolo de Evaluación Compartida. AMAT-NA mantiene la custodia nominal durante los primeros seis meses. Ginebra conduce la evaluación bajo ese paraguas. El caso permanece en los registros de tu rama como incidente Grayhaven resuelto en colaboración con evaluación europea especializada.
+-Lo que propongo -dijo Voss, cuando terminó- es un Protocolo de Evaluación Compartida. AMAT-NA mantiene la custodia nominal durante los primeros seis meses. Ginebra conduce la evaluación bajo ese paraguas. El caso permanece en los registros de tu rama como incidente Grayhaven resuelto en colaboración con evaluación europea especializada.
 
 Cartwright dejó pasar un segundo.
 
-— Custodia nominal significa que si algo sale mal, mi nombre sigue en el expediente.
+-Custodia nominal significa que si algo sale mal, mi nombre sigue en el expediente.
 
-—Custodia nominal significa que en tu informe trimestral aparece que gestionaste correctamente el primer caso de Registro activo en suelo norteamericano en cuarenta años y coordinaste con el nivel de evaluación adecuado. —Voss lo miró—. Que es exactamente lo que hiciste.
+-Custodia nominal significa que en tu informe trimestral aparece que gestionaste correctamente el primer caso de Registro activo en suelo norteamericano en cuarenta años y coordinaste con el nivel de evaluación adecuado. -Voss lo miró-. Que es exactamente lo que hiciste.
 
 Era cierto. También era la forma de presentarlo que hacía que Cartwright pudiera aceptarlo sin sentir que cedía.
 
 Cartwright miró la mesa durante un momento.
 
-—Quiero acceso a los informes de evaluación —dijo—. No el resumen. Los informes completos.
+-Quiero acceso a los informes de evaluación -dijo-. No el resumen. Los informes completos.
 
-— Los recibirás.
+-Los recibirás.
 
 Lo que Voss no añadió era que los informes de evaluación de un caso de Registro en desarrollo eran documentos de entre treinta y ochenta páginas de terminología teórica de Dominio que requerían formación específica para interpretar. Cartwright los recibiría. Los archivaría. Posiblemente los leería durante veinte minutos antes de pasárselos a alguien de su equipo que tampoco entendería la mitad. En términos prácticos, el acceso no cambiaba nada.
 
@@ -122,9 +122,9 @@ En términos institucionales, le daba a Cartwright algo que mostrar si alguien l
 
 Era un hueso limpio y bien cortado. Cartwright lo tomó con la dignidad de alguien que había decidido que había negociado bien.
 
-—Seis meses de custodia nominal —repitió—. Informes completos de evaluación. Y quiero que el traslado se documente como voluntario. Lo último que necesito es que esto aparezca como una extradición interna.
+-Seis meses de custodia nominal -repitió-. Informes completos de evaluación. Y quiero que el traslado se documente como voluntario. Lo último que necesito es que esto aparezca como una extradición interna.
 
-— Gestionaré el consentimiento del sujeto antes del traslado.
+-Gestionaré el consentimiento del sujeto antes del traslado.
 
 Cartwright asintió.
 
@@ -134,11 +134,11 @@ Voss salió de la sala de reuniones con lo que había ido a buscar y con la cert
 
 Aquella noche, en la sala que le habían asignado, Voss redactó la evaluación inicial.
 
-No el informe completo, eso llevaría semanas. Solo las notas de campo: lo que había observado, lo que había inferido, lo que permanecía sin categorizar. Era un documento que nadie más leería durante meses, posiblemente años, y eso le daba la libertad de ser preciso sin las concesiones que la prosa institucional requería.
+No el informe completo, eso llevaría semanas. Solo las notas de campo, lo que había observado, lo que había inferido, lo que permanecía sin categorizar. Era un documento que nadie más leería durante meses, posiblemente años, y eso le daba la libertad de ser preciso sin las concesiones que la prosa institucional requería.
 
 Escribió durante veinte minutos. Cuando terminó, leyó la última línea dos veces.
 
-*GRH-094-S: percepción estructural del Odem confirmada. Capacidad de desvinculación instintiva en primera exposición. Lectura de comportamiento en tiempo real, no documentado en casos previos. Evaluación de techo de capacidad: indeterminado. Nota: el sujeto protege activamente información sensible sin instrucción. Motivación no utilitaria. Requiere seguimiento.*
+*GRH-094-S, percepción estructural del Odem confirmada. Capacidad de desvinculación instintiva en primera exposición. Lectura de comportamiento en tiempo real, no documentado en casos previos. Evaluación de techo de capacidad, indeterminado. Nota, el sujeto protege activamente información sensible sin instrucción. Motivación no utilitaria. Requiere seguimiento.*
 
 La motivación no utilitaria era su forma de documentar lo que no sabía cómo clasificar. En treinta años de trabajo con agentes y sujetos anómalos, Voss había aprendido que casi toda conducta bajo presión era, en última instancia, racional. Orientada a la supervivencia, al beneficio, a la preservación de algo que el sujeto valoraba de forma medible. La cautela de Oliver al proteger el vocabulario de Park era racional. El sujeto evaluaba correctamente que ceder información podía tener consecuencias para un tercero.
 

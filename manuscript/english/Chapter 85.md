@@ -1,16 +1,16 @@
-# Chapter 85 — Dead Weight
+# Chapter 85 — It's Not a Punishment, It's a Number
 
 ---
 
 This time the notice wasn't taped to any door. Reber was already waiting for them on the clearing when they arrived, before breakfast, a list on his tablet and no intention of repeating instructions.
 
-"No Domain today," he said, no preamble. "Nobody's going to ask, but if anyone uses one, for anything, the result doesn't count. This measures exactly one thing: what the body can do."
+"No Domain today," he said, no preamble. "Nobody's going to ask, but if anyone uses one, for anything, the result doesn't count. This measures exactly one thing, what the body can do."
 
 Nobody asked what "this" was yet. Everyone understood within fifteen minutes.
 
-It started with runs, not one, several, each shorter than the last but with less rest between them, until rest stopped existing altogether and only the rhythm was left. Then came the loads: sandbags split between pairs, a course marked with cones that climbed and dropped an artificial slope built against the complex's east wall, back and forth, no announced time limit, which turned out to be worse than any limit.
+It started with runs, not one, several, each shorter than the last but with less rest between them, until rest stopped existing altogether and only the rhythm was left. Then came the loads, sandbags split between pairs, a course marked with cones that climbed and dropped an artificial slope built against the complex's east wall, back and forth, no announced time limit, which turned out to be worse than any limit.
 
-Oliver felt it within the first five minutes: the Registry had nothing to offer him here. No Domain to read, no structure to study while his body worked, just his own legs, his own chest burning in a way no shortcut was going to ease. He caught himself thinking, somewhere between the third and fourth repetition, about Anka's talk on Mantle, contain before you emit, harden whatever takes a hit, and tried, without much faith in it, holding something tight around his ribs while he ran. He noticed no real difference. Or he noticed one and couldn't tell it apart from the placebo effect of thinking about something else.
+Oliver felt it within the first five minutes, the Registry had nothing to offer him here. No Domain to read, no structure to study while his body worked, just his own legs, his own chest burning in a way no shortcut was going to ease. He caught himself thinking, somewhere between the third and fourth repetition, about Anka's talk on Mantle, contain before you emit, harden whatever takes a hit, and tried, without much faith in it, holding something tight around his ribs while he ran. He noticed no real difference. Or he noticed one and couldn't tell it apart from the placebo effect of thinking about something else.
 
 Beside him, Petra ran with her jaw clenched and her breathing perfectly controlled for the first two circuits, and visibly less controlled from the third on, she didn't complain, didn't say a word, but Oliver caught her, at one point, looking up at the top of the slope with the same expression she wore facing a diplomatic problem with no elegant way out.
 
@@ -92,7 +92,7 @@ The silence that followed carried a different weight than the one from a moment 
 
 Maren came over to the whole group when Reber moved off to organize the next round, tablet still against her chest, and for the first time spoke to all of them at once instead of privately.
 
-"I'm going to say this once, and I'm not going to repeat it in the report," she said, "because it's not a number anyone can usefully put a name on: what I saw this morning wasn't a group losing. It was an entire group deciding not to quit in an exercise literally designed to make most people want to. That doesn't show up on any Board. It should. But it doesn't."
+"I'm going to say this once, and I'm not going to repeat it in the report," she said, "because it's not a number anyone can usefully put a name on, what I saw this morning wasn't a group losing. It was an entire group deciding not to quit in an exercise literally designed to make most people want to. That doesn't show up on any Board. It should. But it doesn't."
 
 Nobody answered right away. Riku was the one who broke the silence, his voice still tired but the tone already recovering something of its usual register.
 
@@ -102,7 +102,7 @@ Nobody answered right away. Riku was the one who broke the silence, his voice st
 
 ---
 
-The hangar screens lit up that same afternoon, no ceremony, exactly as Reber had promised the first day: the general Board, updating in real time with the morning's results.
+The hangar screens lit up that same afternoon, no ceremony, exactly as Reber had promised the first day, the general Board, updating in real time with the morning's results.
 
 Oliver looked for his number before deciding whether he wanted to find it. #109 to #112. Not a dramatic fall, not enough for anyone else to notice without looking for it directly, but enough for the number to feel real in a way it hadn't when it was just a fixed figure on a dark screen.
 

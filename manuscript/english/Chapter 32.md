@@ -1,4 +1,4 @@
-# Chapter 32 — Mantle
+# Chapter 32 — Mantle Is First
 
 The hospital couldn't do anything for Bruno.
 
@@ -20,13 +20,13 @@ Ferreira, by the window, said nothing through that. When Park caught up with him
 
 "Mariana Vasconcelos." Ferreira said the name the way you'd set something down carefully on a table, without quite letting go of it. "The same one who was in Alfama the night of the mark. A family of guardians, generations before AMAT-PT even existed, they protect something in this city in a way even Salgado doesn't fully understand, and they've been doing it long enough that nobody in the branch dares tell them how. She doesn't work for us. She doesn't work against us either, as long as we don't give her a reason to."
 
-"I've already met her." Park said it without weight, but something got caught behind the sentence: the exact way Ferreira had said the full name, with the same care you use handling something that can cut you if you grip it wrong. He still didn't know how much.
+"I've already met her." Park said it without weight, but something got caught behind the sentence, the exact way Ferreira had said the full name, with the same care you use handling something that can cut you if you grip it wrong. He still didn't know how much.
 
 "Then you already know not to underestimate her." Ferreira stopped for a moment in front of the elevator doors, without pressing the button yet. "She's spent half her life teaching people in this city how to control what fell on them without their asking for it. There's no school for that, Park. She is the school."
 
 ---
 
-Mariana met them at the door of a building with nothing of a headquarters or a shelter about it: a tenement in Mouraria, its facade peeling in layers, laundry strung balcony to balcony over the interior courtyard, someone cooking on an upper floor with the window open, garlic and something Park couldn't name drifting down the stairs along with a radio turned too low to make out the lyrics. A gray cat watched them pass from the bottom step without moving.
+Mariana met them at the door of a building with nothing of a headquarters or a shelter about it, a tenement in Mouraria, its facade peeling in layers, laundry strung balcony to balcony over the interior courtyard, someone cooking on an upper floor with the window open, garlic and something Park couldn't name drifting down the stairs along with a radio turned too low to make out the lyrics. A gray cat watched them pass from the bottom step without moving.
 
 "I knew you'd come," Mariana said, no surprise in it, looking first at Ferreira and then at Park, a second longer on him. "What I didn't know was which one of you."
 
@@ -42,7 +42,7 @@ The interior courtyard held more people than Park expected for a Tuesday mid-aft
 
 "Void?" Park asked.
 
-"The name we use here is different, but the name doesn't matter. What matters is what it does: shut off the signal, become unreadable. The first thing anyone needs to learn, even though it's the last thing they learn to do well."
+"The name we use here is different, but the name doesn't matter. What matters is what it does, shut off the signal, become unreadable. The first thing anyone needs to learn, even though it's the last thing they learn to do well."
 
 One of the three, a girl with short hair and hands covered in calluses that didn't match her age, opened her eyes at the sound of the conversation, without the candle moving a millimeter for the gesture.
 
@@ -86,7 +86,7 @@ Park noted the distinction without anyone underlining it for him. Two words for 
 
 Bruno was breathing faster than normal, eyes fixed on her the way you hold onto the one solid thing in a room that won't stop moving. Behind him, without him seeing, the short-haired girl had stopped pretending to keep at her own exercise and was watching too, the candle forgotten for a moment.
 
-"Mantle is first," Mariana went on. "Covering yourself. Not outward, inward: taking what you have overflowing and laying it over yourself like a second skin, tight, still. You won't feel it less. You'll feel it contained, which isn't the same thing."
+"Mantle is first," Mariana went on. "Covering yourself. Not outward, inward, taking what you have overflowing and laying it over yourself like a second skin, tight, still. You won't feel it less. You'll feel it contained, which isn't the same thing."
 
 She set Bruno's hand on his own chest, still not fully letting go of it, guiding it.
 
@@ -98,7 +98,7 @@ Bruno closed his eyes. It took three tries, his breath catching each time, his c
 
 Park, standing behind Ferreira, felt something close to hearing a word in a language he hadn't consciously practiced in years, and realizing the body still recognized it before the mind did.
 
-Park had learned this before he'd realized what it was. Under another name, another language, another voice, another courtyard that wasn't this one, but the exact same gesture: hold before you release. It wasn't something he'd worked out on his own with the Class-R or with years of unexplained Chukgi, someone had sat down with him, the way Mariana was sitting with Bruno now, and taught him this first, before anything else. Before learning to use Momentum, before understanding how to use Mass, before understanding the true nature of what his family and AMAT called Strength, it was a memory worn thin by time, but the gesture had stayed intact.
+Park had learned this before he'd realized what it was. Under another name, another language, another voice, another courtyard that wasn't this one, but the exact same gesture, hold before you release. It wasn't something he'd worked out on his own with the Class-R or with years of unexplained Chukgi, someone had sat down with him, the way Mariana was sitting with Bruno now, and taught him this first, before anything else. Before learning to use Momentum, before understanding how to use Mass, before understanding the true nature of what his family and AMAT called Strength, it was a memory worn thin by time, but the gesture had stayed intact.
 
 "This..." Park said. "I know this. From a long time ago. Under a different name."
 
@@ -168,7 +168,7 @@ Ferreira's phone buzzed on the table, a short hum against the wood. He glanced a
 
 Ferreira turned the screen toward him without a word, his hand a little stiffer than necessary to hold a phone.
 
-It was a report from Vitória, sent from the field: a warehouse in Xabregas, broken into during the night, three security guards with Odem burns no civilian should be able to produce. A security camera had caught, for less than two seconds before failing completely, four figures leaving through the loading dock. One of them, blown up and grainy to the edge of recognition, had the slight build and the hair of a boy who, that same afternoon, hours earlier, had raised his middle finger at a candle without opening his eyes.
+It was a report from Vitória, sent from the field, a warehouse in Xabregas, broken into during the night, three security guards with Odem burns no civilian should be able to produce. A security camera had caught, for less than two seconds before failing completely, four figures leaving through the loading dock. One of them, blown up and grainy to the edge of recognition, had the slight build and the hair of a boy who, that same afternoon, hours earlier, had raised his middle finger at a candle without opening his eyes.
 
 "Rafa," Park said, the word out before he'd finished being sure.
 
@@ -186,6 +186,6 @@ Ferreira didn't answer right away, which was, in itself, an answer.
 
 Park said nothing more. He thought about the candle not moving, about the way Mariana had looked at Rafa a beat longer than necessary, and about how little he still knew, whether that boy had chosen something or something had chosen him first. There was no way to settle that question tonight, and something on Ferreira's face said he wasn't in a hurry to try either.
 
-Park thought about the courtyard, about the candle, about the three young people under the vine, about the way Mariana had looked at Rafa a beat longer than necessary. And he thought about what she herself had said an hour earlier, without his quite having asked: *I loved him once, and part of me still hasn't found a way to stop.*
+Park thought about the courtyard, about the candle, about the three young people under the vine, about the way Mariana had looked at Rafa a beat longer than necessary. And he thought about what she herself had said an hour earlier, without his quite having asked, *I loved him once, and part of me still hasn't found a way to stop.*
 
 He wondered how many of the people Mariana loved as family had already chosen, quietly, the other house.

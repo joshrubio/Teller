@@ -1,4 +1,4 @@
-# Chapter 83 — Terms
+# Chapter 83 — Now It Has a Name
 
 ---
 
@@ -24,7 +24,7 @@ He stayed sitting a moment longer, breathing, aware of the dull ache that had se
 
 ---
 
-The notice was taped to the door of their room before breakfast, a printed sheet with no letterhead: seven names, a time, a room. Oliver recognized his own, Riku's, Dara's. No one else from the Valais group.
+The notice was taped to the door of their room before breakfast, a printed sheet with no letterhead, seven names, a time, a room. Oliver recognized his own, Riku's, Dara's. No one else from the Valais group.
 
 "Leveling," Riku said, reading over Oliver's shoulder, without much enthusiasm. "Great. Just what I needed to feel better this morning."
 
@@ -44,7 +44,7 @@ Nobody asked where the name came from. Someone behind Oliver murmured "AMAT, Ank
 
 Nobody asked exactly what that meant. Nobody had to ask for long.
 
-She started with the candidate nearest the door, a thin boy Oliver didn't know, and did nothing visible, no raised hands, no change of expression, just turned her head toward him with the same unsettling confidence she'd shown walking to the center of the circle. Oliver, still at the far end of the semicircle, felt the echo of it anyway: a diffuse weight in his chest, no clear direction, like standing too close to a speaker nobody else seemed to notice. The boy lasted four seconds before his knees gave out, not a faint, something closer to a sudden weight his body hadn't had time to learn how to carry.
+She started with the candidate nearest the door, a thin boy Oliver didn't know, and did nothing visible, no raised hands, no change of expression, just turned her head toward him with the same unsettling confidence she'd shown walking to the center of the circle. Oliver, still at the far end of the semicircle, felt the echo of it anyway, a diffuse weight in his chest, no clear direction, like standing too close to a speaker nobody else seemed to notice. The boy lasted four seconds before his knees gave out, not a faint, something closer to a sudden weight his body hadn't had time to learn how to carry.
 
 "Good," Anka said, without further comment, and moved to the next one.
 
@@ -74,7 +74,7 @@ None of the three said the word floating between them, *blind*, because saying i
 
 While Anka finished taking the measure of the stragglers, on the other side of the complex, Pier and Petra had their own exercise that same morning, run by the same gray-uniformed man who'd given the orientation talk the first night. Someone called him by name out loud this time, loud enough for half the yard to hear. Reber. Nothing else, no title, as if the name alone were enough for everything there was to know about him.
 
-Reber explained the exercise exactly once, no repeats: a single rope strung between two platforms, a gap of several meters underneath with a safety net at the bottom, not invisible, but not comfortable to look at either, and only two harnesses available for six people. Ten minutes for the whole team to cross. One rule, clearer than any they'd heard so far: any use of a Domain during the crossing, for any reason, disqualified the entire team, no exceptions, no matter the cause. "This isn't a Domain exercise," he said. "It's a rope exercise."
+Reber explained the exercise exactly once, no repeats, a single rope strung between two platforms, a gap of several meters underneath with a safety net at the bottom, not invisible, but not comfortable to look at either, and only two harnesses available for six people. Ten minutes for the whole team to cross. One rule, clearer than any they'd heard so far, any use of a Domain during the crossing, for any reason, disqualified the entire team, no exceptions, no matter the cause. "This isn't a Domain exercise," he said. "It's a rope exercise."
 
 Pier and Petra ended up on the same team as a candidate neither of them had heard speak until that moment, absolute control in every movement, the kind of calm you don't learn, you either inherit it or pay a steep price for it. Nobody bothered with formal introductions; the exercise didn't leave time for that.
 
@@ -98,7 +98,7 @@ It was Johanna, already wearing a harness from an earlier exercise, who stepped 
 
 Nobody had time to decide whether to accept the proposal or argue it.
 
-Reber didn't wait for them to finish deciding. A whistle sounded once, sharp, and the clock started running whether they liked it or not, and it was exactly that, the lack of time to keep arguing, that made the team end up doing the last thing they'd heard out loud: harnesses to the two of similar level, neither the shakiest nor the steadiest, without anyone ever confirming it out loud. The first three crossed without trouble, one with a harness setting the pace. Petra crossed fourth, with no net, focused only on not looking down more than she had to.
+Reber didn't wait for them to finish deciding. A whistle sounded once, sharp, and the clock started running whether they liked it or not, and it was exactly that, the lack of time to keep arguing, that made the team end up doing the last thing they'd heard out loud, harnesses to the two of similar level, neither the shakiest nor the steadiest, without anyone ever confirming it out loud. The first three crossed without trouble, one with a harness setting the pace. Petra crossed fourth, with no net, focused only on not looking down more than she had to.
 
 It was the fifth, one of the two left without a harness, who lost his footing halfway across the rope, a clean slip, nothing dramatic, the kind of thing that happens to anyone after several minutes of tension built up in the forearms. He fell backward, arms still reaching for a rope he no longer had.
 
@@ -128,7 +128,7 @@ Anka didn't let them leave when the test ended. She asked them to gather up the 
 
 "I just measured where each of you stands," Anka said, standing in front of the semicircle, no platform, no screen. "Before I give you the vocabulary, I want you to feel it first. Close your eyes."
 
-She closed her own eyes too, the gesture changed nothing about her, but it felt ritual all the same, and something in the room loosened: an ambient weight Oliver hadn't registered as weight until it stopped being there. He'd spent the whole session feeling, in the background, a kind of low hum around her, almost indistinguishable from the rest of the room's noise. Now there was nothing. She wasn't absent, she was still standing, three meters away, but the instrument everyone had, without knowing it, been using to track her had lost its signal.
+She closed her own eyes too, the gesture changed nothing about her, but it felt ritual all the same, and something in the room loosened, an ambient weight Oliver hadn't registered as weight until it stopped being there. He'd spent the whole session feeling, in the background, a kind of low hum around her, almost indistinguishable from the rest of the room's noise. Now there was nothing. She wasn't absent, she was still standing, three meters away, but the instrument everyone had, without knowing it, been using to track her had lost its signal.
 
 "This is Void," she said, without opening her eyes. "Shutting down your own emission until you're unreadable. The simplest of the four to explain, the hardest to master well. Eyes still closed, point to where you think I am."
 

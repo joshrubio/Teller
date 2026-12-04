@@ -1,4 +1,4 @@
-# Chapter 51 — What They Channel
+# Chapter 51 — That One Has Patience
 
 The tremor didn't come back. It stayed there, in the strange stillness of trees that took almost a full minute to decide they could move again, and in the shared certainty that neither of them was going to sleep well that night pretending it had been some ordinary seismic hiccup.
 
@@ -16,13 +16,13 @@ Ronald "el Pana" Peña reached the hotel at seven in the morning, on a motorcycl
 
 "My brother was sixteen," he said, without Park asking, five minutes after they set off. "Went fishing at the river one afternoon and never came back. That's what the last people who saw him said. I don't think he drowned. Nobody around here thinks so."
 
-He knew every shortcut in the area out of necessity, not preference, dirt paths between thickets no vehicle with more than two wheels could take, wooden bridges that sounded on the verge of giving out and never did. He skipped two whole checkpoints without Park understanding how until Ronald explained, shouting over the engine: he knew the men on duty, or knew someone who knew them, which in this part of the country amounted to almost the same thing.
+He knew every shortcut in the area out of necessity, not preference, dirt paths between thickets no vehicle with more than two wheels could take, wooden bridges that sounded on the verge of giving out and never did. He skipped two whole checkpoints without Park understanding how until Ronald explained, shouting over the engine, he knew the men on duty, or knew someone who knew them, which in this part of the country amounted to almost the same thing.
 
 "You're the first person from outside who's come to ask for real," he said, at a stop in the road, pulling off his helmet to wipe the sweat. "Most just want a quote for their story and they're gone before dark. I hope you stay longer than that."
 
 Park didn't promise him anything. Ronald seemed to take that better than Park expected, as if he'd gone so long without promises he no longer knew what to do with one if it was given to him.
 
-The road kept narrowing as they approached the base of the mountain, cracked asphalt, then packed dirt, then something that no longer deserved to be called a road but was simply the gap between the trees where others had passed often enough to keep the vegetation from closing all the way. The air changed before the landscape did: more humid, more still, with a weight that reminded Park, against his will, of the first time he'd felt the pressure system in Alfama, except this had no single point of origin like a mark on a stone. This came from the whole mountain, like a background breathing that had been there longer than Park could calculate.
+The road kept narrowing as they approached the base of the mountain, cracked asphalt, then packed dirt, then something that no longer deserved to be called a road but was simply the gap between the trees where others had passed often enough to keep the vegetation from closing all the way. The air changed before the landscape did, more humid, more still, with a weight that reminded Park, against his will, of the first time he'd felt the pressure system in Alfama, except this had no single point of origin like a mark on a stone. This came from the whole mountain, like a background breathing that had been there longer than Park could calculate.
 
 "How much further?" he asked, shouting over the engine.
 
@@ -98,7 +98,7 @@ Yolanda didn't answer that. She stayed standing, near the back door, not quite l
 
 ---
 
-The inside of the house was a single large room, divided more by function than by wall: a table holding three untouched glasses of liquor, candles in at least five different colors grouped in clusters, red for one court, white for another, yellow for one Ronald couldn't name for Park afterward when he asked. In one corner, a wood carving of an indigenous man with a bow, next to another of a man in a white coat with a stethoscope, and at the center of it all, larger than the rest, a framed photo of a woman with a serpent coiled around her arm and a deer at her feet, the queen of the mountain, no doubt possible about who she was. The smoke from Casimira's cigar hung near the ceiling, never quite dispersing, as if the room's own air resisted letting it go. It smelled of rum, of melted wax, and beneath all of it, of earth, the same wet earth Park had been smelling since they entered the path.
+The inside of the house was a single large room, divided more by function than by wall, a table holding three untouched glasses of liquor, candles in at least five different colors grouped in clusters, red for one court, white for another, yellow for one Ronald couldn't name for Park afterward when he asked. In one corner, a wood carving of an indigenous man with a bow, next to another of a man in a white coat with a stethoscope, and at the center of it all, larger than the rest, a framed photo of a woman with a serpent coiled around her arm and a deer at her feet, the queen of the mountain, no doubt possible about who she was. The smoke from Casimira's cigar hung near the ceiling, never quite dispersing, as if the room's own air resisted letting it go. It smelled of rum, of melted wax, and beneath all of it, of earth, the same wet earth Park had been smelling since they entered the path.
 
 "I've spent months refusing to do something a man in uniform asked me to do," Casimira said, pouring rum into a fourth glass no one had asked for, setting it on the table without drinking it. "Other mediums in the area didn't refuse. I did, and that's why I'm still breathing, though I don't know for how much longer."
 

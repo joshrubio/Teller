@@ -32,7 +32,7 @@ Burocrático-inquietante, calculado.
 
 - "ciento cuatro metros" del corredor AMAT-NA — Cap 19
 - "variable cuyo peso no había calculado todavía" — Cap 19
-- "calcular cuánto vale la respuesta" — Cap 14 ("Firma")
+- "calcular cuánto vale la respuesta" — Cap 14 ("No puede tolerar lo que no puede nombrar")
 
 ## Watch for
 

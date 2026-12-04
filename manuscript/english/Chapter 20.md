@@ -1,12 +1,12 @@
-# Chapter 20 — Seoul - Arc 2
+# Chapter 20 — The Largest Branch
 
 Peninsulas on the Yellow Sea to the west, the Sea of Japan to the east, the Korea Strait to the south. Fourteen thousand kilometers of coastline, mountains across two-thirds of the territory, terrain that for millennia had channeled every human movement through the same passes, the same basins, the same routes. Whatever lived in that territory learned to move along the same lines.
 
-The peninsula's oldest chronicles, records from the Goryeo kingdom of the tenth century, a handful of earlier fragments attributed to the Silla tradition, described nameless entities for which the language of the time had different vocabulary. They called them *imugi* when they lived in water and their presence made rivers change course. They called them *gwisin* when they lingered in places where enough death had happened for the ground to keep the residue of it. In periods when control of the territory was contested, the chronicles described creatures that took the shape of white tigers and moved through the mountain passes, not as a threat, the texts said, but as a signal: that something in the territory was answering what the territory couldn't absorb on its own.
+The peninsula's oldest chronicles, records from the Goryeo kingdom of the tenth century, a handful of earlier fragments attributed to the Silla tradition, described nameless entities for which the language of the time had different vocabulary. They called them *imugi* when they lived in water and their presence made rivers change course. They called them *gwisin* when they lingered in places where enough death had happened for the ground to keep the residue of it. In periods when control of the territory was contested, the chronicles described creatures that took the shape of white tigers and moved through the mountain passes, not as a threat, the texts said, but as a signal, that something in the territory was answering what the territory couldn't absorb on its own.
 
 The tigers might have been tigers. They might not have been.
 
-Mythology organized what technical vocabulary would take centuries to name: that certain accumulations of Odem in the substrate don't dissipate. That if the territory feeds them, they persist. That if they persist long enough, they learn to organize toward something.
+Mythology organized what technical vocabulary would take centuries to name, that certain accumulations of Odem in the substrate don't dissipate. That if the territory feeds them, they persist. That if they persist long enough, they learn to organize toward something.
 
 The people who knew this arrived before the names did. They organized into family units, *suhoja*, guardians, because the method was too specific to transmit outside the bloodline. A suhoja of the Kim family knew how to read the substrate in the south. One from the Yoo family knew the mountain passes of the north. The Park family had operated on the west coast for what the surviving records suggested were five generations before anyone wrote them down, which meant they'd operated far longer than that. For centuries, no authority coordinated the work between the different families. They didn't need one.
 
@@ -18,15 +18,15 @@ The Korean War made visible what that vacuum had produced.
 
 Between 1950 and 1953, during the largest population displacement in the peninsula's history, three simultaneous Ruler-level entities were documented. One in the Incheon area. One in what by 1953 was northern territory, inaccessible to southern archives today, what that implied about what was still active there was a question the records didn't answer, and probably weren't going to answer anytime soon. And a third in the islands off the coast of Jeollanam-do, at the peninsula's southern tip, where decades of Odem accumulated in the marine substrate had finally found enough form to sustain a partial organization.
 
-The Jeollanam-do case took the longest to resolve. Records from the period credited the provisional closure to the Park family, who had operated on that coast for longer than any archive could document. It was provisional because it wasn't a closure at all: it was containment. The entity was still there. What they'd done was stop it from growing.
+The Jeollanam-do case took the longest to resolve. Records from the period credited the provisional closure to the Park family, who had operated on that coast for longer than any archive could document. It was provisional because it wasn't a closure at all, it was containment. The entity was still there. What they'd done was stop it from growing.
 
 That was what the records of the time said, at least. Later records were more careful with their language.
 
 The leaders of the suhoja families still operating met in Seoul in 1954. That meeting produced the structure that would become AMAT-KR sixteen years later, once the global institutional protocol formalized what the families had already been doing.
 
-There was something in Korea that institutional analysts described in their reports as substrate cultural density, and that agents who'd spent years operating there described differently. The theory held that Odem in the substrate didn't organize in a vacuum: it answered to the territory, the climate, the accumulated history of what had happened in a place. In Korea, as in every region, it also answered to something else: what people believed was there. The *imugi* of the old chronicles hadn't taken the shape they took by choice, generations of fishermen and farmers and warriors had imagined that exact shape long enough for the Odem to find it convenient. The more saturated a region's cultural memory was with these stories, myths, and ideas, the clearer their influence on how Odem manifested. Entities in Korea ended up more legible as a result, they had names, forms, behavior described for centuries, and that made them harder to extinguish: the substrate remembered them with too much precision, and the culture kept feeding them without knowing it. AMAT-KR didn't operate against anonymous entities. It operated against shapes the country had spent millennia perfecting. In other words, popular belief fed the myths of its own region.
+There was something in Korea that institutional analysts described in their reports as substrate cultural density, and that agents who'd spent years operating there described differently. The theory held that Odem in the substrate didn't organize in a vacuum, it answered to the territory, the climate, the accumulated history of what had happened in a place. In Korea, as in every region, it also answered to something else, what people believed was there. The *imugi* of the old chronicles hadn't taken the shape they took by choice, generations of fishermen and farmers and warriors had imagined that exact shape long enough for the Odem to find it convenient. The more saturated a region's cultural memory was with these stories, myths, and ideas, the clearer their influence on how Odem manifested. Entities in Korea ended up more legible as a result, they had names, forms, behavior described for centuries, and that made them harder to extinguish, the substrate remembered them with too much precision, and the culture kept feeding them without knowing it. AMAT-KR didn't operate against anonymous entities. It operated against shapes the country had spent millennia perfecting. In other words, popular belief fed the myths of its own region.
 
-AMAT-KR was the largest Asian branch of the organization. It ran out of four permanent bases: the central headquarters in Seoul, facilities in Busan, Jeju, and Gyeonggi-do, and a maritime coordination center in Incheon. The internal transport network connected the facilities to key points of public infrastructure through its own routes, restricted-access tunnels, helipads built into existing structures, systems the city's official map didn't show. The Seoul headquarters occupied a sixteen-story building in the central district. From outside, the name on the building was institutional but vague, the kind of name an administrative office might have, the kind that doesn't invite anyone to wonder what it does. Inside, the two underground floors connected to the network. The top four were classified. Between them, the daily work of an organization that had spent seventy years managing whatever the territory produced.
+AMAT-KR was the largest Asian branch of the organization. It ran out of four permanent bases, the central headquarters in Seoul, facilities in Busan, Jeju, and Gyeonggi-do, and a maritime coordination center in Incheon. The internal transport network connected the facilities to key points of public infrastructure through its own routes, restricted-access tunnels, helipads built into existing structures, systems the city's official map didn't show. The Seoul headquarters occupied a sixteen-story building in the central district. From outside, the name on the building was institutional but vague, the kind of name an administrative office might have, the kind that doesn't invite anyone to wonder what it does. Inside, the two underground floors connected to the network. The top four were classified. Between them, the daily work of an organization that had spent seventy years managing whatever the territory produced.
 
 The founding families were still part of the structure. Some of their names were on the door.
 
@@ -42,7 +42,7 @@ Then he left.
 
 ---
 
-The headquarters building was exactly what the files described, and nothing like what the files could convey. The proportions were correct, sixteen floors, a glass facade angled to catch cold light most of the day, the entrance built into the sidewalk in a way that didn't interrupt the neighborhood's flow. What the files couldn't convey was the building's presence: the sense, walking up to it, that the surrounding space organized itself around it in a way that wasn't only architecture.
+The headquarters building was exactly what the files described, and nothing like what the files could convey. The proportions were correct, sixteen floors, a glass facade angled to catch cold light most of the day, the entrance built into the sidewalk in a way that didn't interrupt the neighborhood's flow. What the files couldn't convey was the building's presence, the sense, walking up to it, that the surrounding space organized itself around it in a way that wasn't only architecture.
 
 Park had seen it in blueprints, in photographs, in the coordination memos that passed between branches. It wasn't the same. Whatever anyone might think, it wasn't about size, the northeast American branch's headquarters, in square meters, was comparable. It was something else. It was the kind of building that had spent seventy years being what it was, and had accumulated that time the same way it accumulated everything else.
 
@@ -50,9 +50,9 @@ He went in.
 
 Reception was on the second floor. The first held access control.
 
-"이름을 알려 주시겠어요?" (Could you give me your name?)
+"이름을 알려 주시겠어요?" Could you give me your name?
 
-"박준호." (Park Jun-ho.)
+"박준호." Park Jun-ho.
 
 The agent at the desk looked up from the device. What happened next was slightly different from what the files described for visiting external agents. Nothing explicit, it was in the rhythm of the next movement, in how the agent walking him to the elevator stayed a step further back than protocol required.
 
@@ -68,7 +68,7 @@ Park nodded. He found the room, dropped his bag, and went to shower.
 
 When he came out of the shower, Kiki was sitting cross-legged on his bed with a manga open on her lap that she clearly wasn't reading.
 
-He'd last seen her four years earlier, when the two of them had briefly ended up in the same place for reasons that had nothing to do with either of them. She'd grown, the correct word for what happens between twelve and seventeen, though the most immediate effect was that she occupied space exactly the way she had before: completely, without noticing it was someone else's space. She wore black baggy pants and a worn T-shirt with a dragon printed in ukiyo-e style, the colors faded from use, her hair loose at shoulder length. On the floor next to the bed sat a small backpack with enough pins to make up for the lack of a jacket: a symbol Park vaguely associated with some band, two anime characters he couldn't place, a small round mirror on a chain, a fabric patch with kanji he didn't get around to reading. Her phone lay face-up on the mattress, the case covered in stickers accumulated over enough time that the oldest ones were half peeling off. A crack ran across one corner of the screen, old, heavily repaired, thoroughly ignored.
+He'd last seen her four years earlier, when the two of them had briefly ended up in the same place for reasons that had nothing to do with either of them. She'd grown, the correct word for what happens between twelve and seventeen, though the most immediate effect was that she occupied space exactly the way she had before, completely, without noticing it was someone else's space. She wore black baggy pants and a worn T-shirt with a dragon printed in ukiyo-e style, the colors faded from use, her hair loose at shoulder length. On the floor next to the bed sat a small backpack with enough pins to make up for the lack of a jacket, a symbol Park vaguely associated with some band, two anime characters he couldn't place, a small round mirror on a chain, a fabric patch with kanji he didn't get around to reading. Her phone lay face-up on the mattress, the case covered in stickers accumulated over enough time that the oldest ones were half peeling off. A crack ran across one corner of the screen, old, heavily repaired, thoroughly ignored.
 
 "You've got plane-sleep face," she said. "Which is good, because otherwise you'd have no-sleep-at-all face, which is also possible."
 
@@ -156,7 +156,7 @@ Park didn't answer.
 
 "See?" Kiki said. She headed for the door. "That's a problem."
 
-Park followed her into the hallway. Kiki started walking, and he said:
+Park followed her into the hallway. Kiki started walking, and he said.
 
 "Your hair."
 
@@ -178,9 +178,9 @@ The comm buzzed as they were about to leave the building.
 
 Park looked at the screen. Kiki, standing beside him, didn't look, she caught the shift in Park's rhythm with the same peripheral attention she read everything with.
 
-On the screen: *Director Park. Main office. Come when you can.*
+On the screen, *Director Park. Main office. Come when you can.*
 
-Timestamp: 01:54.
+Timestamp, 01:54.
 
 "Wait here," Park said.
 
@@ -268,7 +268,7 @@ In the fourteenth-floor hallway, at 02:17 on a Wednesday, the pieces fell into t
 
 Cartwright had processed the transfer as a favor to his father. His father had asked for the favor. The island operation, which Park had known his whole life as the operation his family had been running since before he was born, the same one that had been one of AMAT-KR's three founding cases in 1954, was the instrument. Ji-ho was going to be there, which, according to his father, wasn't new information. And Ji-ho had followed Hartford from Seoul.
 
-What that implied wasn't that Ji-ho had followed the operation through official channels. The message had come in during first direct contact with the entity, before any official report described what was happening. Ji-ho had followed Hartford the same way Park had followed it from the inside: knowing what was there wasn't what the system said it was.
+What that implied wasn't that Ji-ho had followed the operation through official channels. The message had come in during first direct contact with the entity, before any official report described what was happening. Ji-ho had followed Hartford the same way Park had followed it from the inside, knowing what was there wasn't what the system said it was.
 
 He took the elevator down.
 

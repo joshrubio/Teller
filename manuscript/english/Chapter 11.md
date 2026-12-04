@@ -1,4 +1,4 @@
-# Chapter 11 — The File
+# Chapter 11 — Is the Subject Available for Direct Evaluation?
 
 
 He couldn't move either arm to sign the admission form, so a nurse signed it in his name, reading him each line aloud first, with the same patience she'd already used twice to explain why he wouldn't be able to close his right fist for weeks.
@@ -9,7 +9,7 @@ He couldn't move either arm to sign the admission form, so a nurse signed it in 
 
 "I'm not sure you do." The doctor lowered the X-rays. "I'm going to give you something for the pain and something to sleep, and I'm going to ask you not to try to prove anything to me tonight."
 
-Park didn't try to prove anything. He couldn't, in the most literal sense: both arms immobilized against his chest, the sedation dropping the temperature of his thoughts to something slower and farther away, he slept fourteen hours straight for the first time since he could remember counting the hours he slept.
+Park didn't try to prove anything. He couldn't, in the most literal sense, both arms immobilized against his chest, the sedation dropping the temperature of his thoughts to something slower and farther away, he slept fourteen hours straight for the first time since he could remember counting the hours he slept.
 
 When he woke up, someone had left a new device on the nightstand, already set up with his access, alongside a glass of water he hadn't asked for.
 
@@ -31,9 +31,9 @@ He signed his own discharge with his good hand. He left for Hartford two days la
 
 ---
 
-Voss arrived at the facility on a Tuesday, a fact he logged with no particular purpose, the same way he logged any other: time, coordinates, the angle of light coming through the lobby's side windows. The building was a converted administrative structure, thirty kilometers from Grayhaven, originally built for some other function. The geometry of the corridors said so clearly enough: they all converged on a central point that no longer existed, like spokes on a wheel with no hub. A bank, he guessed. Or something that had once needed a vault at its heart and had decided to make it invisible from the outside.
+Voss arrived at the facility on a Tuesday, a fact he logged with no particular purpose, the same way he logged any other, time, coordinates, the angle of light coming through the lobby's side windows. The building was a converted administrative structure, thirty kilometers from Grayhaven, originally built for some other function. The geometry of the corridors said so clearly enough, they all converged on a central point that no longer existed, like spokes on a wheel with no hub. A bank, he guessed. Or something that had once needed a vault at its heart and had decided to make it invisible from the outside.
 
-The custody wing was a later addition. You could tell by the change in proportions past the second door: the ceiling dropped twelve centimeters, the corridors narrowed by a measure calculated to produce a certain discomfort without being identifiable as deliberate. It was a design Voss recognized, he'd seen it in four different AMAT facilities, always in active custody wings, always with the same signature. The logic was to suppress Domain activation through passive spatial disorientation.
+The custody wing was a later addition. You could tell by the change in proportions past the second door, the ceiling dropped twelve centimeters, the corridors narrowed by a measure calculated to produce a certain discomfort without being identifiable as deliberate. It was a design Voss recognized, he'd seen it in four different AMAT facilities, always in active custody wings, always with the same signature. The logic was to suppress Domain activation through passive spatial disorientation.
 
 It worked well for almost every Domain.
 
@@ -41,19 +41,19 @@ It was irrelevant to the case he'd come to evaluate.
 
 ---
 
-The room assigned to him had a table, two chairs, and a window facing out onto a strip of dirt between two concrete walls. The window was decorative: the angles were wrong for functional lighting. Someone had calculated that a window would make the room less claustrophobic without compromising the perimeter. It was a psychological decision dressed up as architecture.
+The room assigned to him had a table, two chairs, and a window facing out onto a strip of dirt between two concrete walls. The window was decorative, the angles were wrong for functional lighting. Someone had calculated that a window would make the room less claustrophobic without compromising the perimeter. It was a psychological decision dressed up as architecture.
 
 Voss sat down and opened the file.
 
 *FILE GRH-094*
-*Classification: TRIPLE-RESTRICTED*
-*Nature of incident: Authority activation (Class III, Erasure category). Origin: sustained debt-collection mechanism, not urban infrastructure. Collateral regional blackout.*
-*Civilian subject involved: designated GRH-094-S*
-*Current status: Active custody. Evaluation in progress.*
+*Classification, TRIPLE-RESTRICTED*
+*Nature of incident. Authority activation, Class III, Erasure category. Origin, sustained debt-collection mechanism, not urban infrastructure. Collateral regional blackout.*
+*Civilian subject involved, designated GRH-094-S*
+*Current status, Active custody. Evaluation in progress.*
 
 He read the first page twice. Not because the content was difficult, but because the first read had given him the shape of the incident, and he needed the second to confirm that shape was what he thought it was.
 
-A Class III Erasure Authority, born from a lie a Breakwater moneylender had sustained for nearly three decades and activated, according to the report, by a civilian with no prior training and no history in the agency's records. The blackout had lasted twenty-four minutes exactly, the figure appeared underlined in the document, with a note in the margin reading *see normalization protocol, reconcile with prior reports for the zone*, and had affected a twelve-block radius around Breakwater. Local media had covered it as a regional substation failure. Adequate cover. What appeared in no outlet was that those twelve blocks had operated, for twenty-four minutes, under the rules of an active Domain, and that the displaced, thirty-eight confirmed in the report, though the real figure was probably higher, had reappeared with the usual marks of exposure: temporal confusion, partial loss of memory sequencing, personal items missing or displaced.
+A Class III Erasure Authority, born from a lie a Breakwater moneylender had sustained for nearly three decades and activated, according to the report, by a civilian with no prior training and no history in the agency's records. The blackout had lasted twenty-four minutes exactly, the figure appeared underlined in the document, with a note in the margin reading *see normalization protocol, reconcile with prior reports for the zone*, and had affected a twelve-block radius around Breakwater. Local media had covered it as a regional substation failure. Adequate cover. What appeared in no outlet was that those twelve blocks had operated, for twenty-four minutes, under the rules of an active Domain, and that the displaced, thirty-eight confirmed in the report, though the real figure was probably higher, had reappeared with the usual marks of exposure, temporal confusion, partial loss of memory sequencing, personal items missing or displaced.
 
 No confirmed deaths.
 
@@ -67,7 +67,7 @@ The field operation had been assigned to a single agent. Voss found that less su
 
 The field agent appeared in the body of the report exclusively as a footnote.
 
-*³ Agent J. Park, AMAT-NA. Field level 4. Undercover, Yamal case (illicit lending, Breakwater), fourteen months. No prior incidents. Protocol signals ignored during the Domain's active period, see disciplinary annex 7C. Field injuries: both shoulders, wrist fracture. Currently assigned to Hartford, CT.*
+*³ Agent J. Park, AMAT-NA. Field level 4. Undercover, Yamal case, illicit lending, Breakwater, fourteen months. No prior incidents. Protocol signals ignored during the Domain's active period, see disciplinary annex 7C. Field injuries, both shoulders, wrist fracture. Currently assigned to Hartford, CT.*
 
 Voss read the footnote twice.
 
@@ -79,13 +79,13 @@ Agent Park had been inside the Domain. He'd been with the subject through the en
 
 Voss folded that information away mentally and filed it.
 
-The North American branch had spent forty-two years operating under a mandate that had set it apart from the European one from the start: field response, containment, normalization. It was an efficient model for most incidents, Class IV and III Authorities, localized thread anomalies, the recurring cases a city like Grayhaven generated with statistical regularity. Cartwright had built his entire institutional career inside that framework, and he'd built it well. The Breakwater incident's cover story was technically flawless. Handling of the displaced, correct. The field agent contained before he could become a vector for uncontrolled information.
+The North American branch had spent forty-two years operating under a mandate that had set it apart from the European one from the start, field response, containment, normalization. It was an efficient model for most incidents, Class IV and III Authorities, localized thread anomalies, the recurring cases a city like Grayhaven generated with statistical regularity. Cartwright had built his entire institutional career inside that framework, and he'd built it well. The Breakwater incident's cover story was technically flawless. Handling of the displaced, correct. The field agent contained before he could become a vector for uncontrolled information.
 
 All exactly as it should be, right up to the point where the system had found something the model didn't account for.
 
 Voss had known Cartwright for fifteen years. They'd met at three intercontinental coordination conferences and shared one field situation in Lisbon that neither of them had documented in the level of detail the protocol recommended. The relationship was cordial in the specific way relationships are between professionals who respect each other without needing to understand each other. Cartwright managed threats. Voss evaluated categories. They were complementary functions that rarely needed to coordinate directly.
 
-The referral of case GRH-094 hadn't been Cartwright's decision. It had been an automatic trigger of the classification system: the Registry hypothesis in the report had activated the protocol for referral to a senior evaluator, and Cartwright's signature on the transfer document was that of someone who'd approved the process without pausing over its contents. Voss knew this because the attached cover note used the phrase *"non-standard field anomaly"*, the vocabulary of someone who hadn't read past the first page.
+The referral of case GRH-094 hadn't been Cartwright's decision. It had been an automatic trigger of the classification system, the Registry hypothesis in the report had activated the protocol for referral to a senior evaluator, and Cartwright's signature on the transfer document was that of someone who'd approved the process without pausing over its contents. Voss knew this because the attached cover note used the phrase *"non-standard field anomaly"*, the vocabulary of someone who hadn't read past the first page.
 
 It wasn't a criticism. It was simply a description of how AMAT-NA worked.
 
@@ -93,21 +93,21 @@ It wasn't a criticism. It was simply a description of how AMAT-NA worked.
 
 The third section was the one that had justified the trip from Geneva.
 
-*GRH-094-S: male, twenty-two. No prior AMAT history. No known markers for latent Domain. Employed within a family-run pawnshop network (Yamal's pawnshop), Breakwater. First contact with anomalous activity documented two weeks before the main incident, retrospective analysis showing sustained passive exposure to a physical anchor not identified at the time.*
+*GRH-094-S, male, twenty-two. No prior AMAT history. No known markers for latent Domain. Employed within a family-run pawnshop network, Yamal's pawnshop, Breakwater. First contact with anomalous activity documented two weeks before the main incident, retrospective analysis showing sustained passive exposure to a physical anchor not identified at the time.*
 
-*Exposure during the incident: direct contact with active Odem. Estimated duration: twenty-four minutes. Observed manifestations:*
+*Exposure during the incident, direct contact with active Odem. Estimated duration, twenty-four minutes. Observed manifestations.*
 
-*— Visual perception of Odem filaments following the surrounding urban infrastructure (onset: approximately fifteen minutes after the start of active manifestation)*
-*— Reading of the Authority's behavioral patterns through direct observation of Odem, including anticipation of attack points before their materialization*
-*— Instinctive unbinding of the Authority's anchor node, manual, with no intermediary (mechanism: not replicated under controlled conditions)*
+*Visual perception of Odem filaments following the surrounding urban infrastructure, onset, approximately fifteen minutes after the start of active manifestation*
+*Reading of the Authority's behavioral patterns through direct observation of Odem, including anticipation of attack points before their materialization*
+*Instinctive unbinding of the Authority's anchor node, manual, with no intermediary, mechanism, not replicated under controlled conditions*
 
-*Result: neutralization of the entity. Consequent regional blackout.*
+*Result, neutralization of the entity. Consequent regional blackout.*
 
-*Capability classification: PENDING. Working hypothesis: Registry Domain.*
+*Capability classification, PENDING. Working hypothesis, Registry Domain.*
 
 Voss stopped on the last paragraph.
 
-Registry Domain was a classification that appeared in the agency's internal literature in two specific contexts: as a historical category documented three times in the last eighty years, and as a warning in the evaluation protocol, *if Registry Domain is suspected, refer immediately to a senior-level evaluator*.
+Registry Domain was a classification that appeared in the agency's internal literature in two specific contexts, as a historical category documented three times in the last eighty years, and as a warning in the evaluation protocol, *if Registry Domain is suspected, refer immediately to a senior-level evaluator*.
 
 There were three senior-level evaluators in AMAT with experience in Registry classifications.
 
@@ -127,7 +127,7 @@ Voss closed the file.
 
 He sat looking at the cover for a moment.
 
-In his line of work, and "line" was a word he used more literally than most people understood, the difference between a phenomenon and a variable was simple: a phenomenon happened, a variable could be employed. Authorities were phenomena. Field agents with combat Domains were tools. What the file described in GRH-094-S was another category entirely.
+In his line of work, and "line" was a word he used more literally than most people understood, the difference between a phenomenon and a variable was simple, a phenomenon happened, a variable could be employed. Authorities were phenomena. Field agents with combat Domains were tools. What the file described in GRH-094-S was another category entirely.
 
 If Registry Domain worked the way the theory indicated, accumulation of external structure, pattern copying, functional reproduction, then GRH-094-S wasn't an anomaly to contain.
 
@@ -141,7 +141,7 @@ Voss wondered whether Cartwright had understood what he was referring to his des
 
 Probably the latter.
 
-The European branch had spent eighty years documenting Registry cases for a reason AMAT-NA had never needed to understand: all three prior historical cases had occurred on European soil, in a forty-year span running from the postwar years to the late eighties. Voss had read the full files. They made for uncomfortable reading, not for what they said about the subjects but for what they said about how the agency had handled them.
+The European branch had spent eighty years documenting Registry cases for a reason AMAT-NA had never needed to understand, all three prior historical cases had occurred on European soil, in a forty-year span running from the postwar years to the late eighties. Voss had read the full files. They made for uncomfortable reading, not for what they said about the subjects but for what they said about how the agency had handled them.
 
 The first had died during evaluation. Not from direct negligence, but because no one had understood that a Registry Domain still in its developing stage couldn't be subjected to the same suppression protocols as any other Domain, suppression didn't deactivate the Registry, it forced it to hunt for material to copy in the immediate environment, and the immediate environment was the evaluation team. The final report described the outcome in the clinical terminology the agency used to avoid saying what had actually happened.
 
@@ -161,13 +161,13 @@ He knocked on the door. From outside, his assistant, a woman with short hair Vos
 
 "Is the subject available for direct evaluation?"
 
-"Standard protocol calls for forty-eight hours of acclimation before first contact with—"
+"Standard protocol calls for forty-eight hours of acclimation before first contact with..."
 
 "I know. Is he available?"
 
 A brief pause.
 
-"Medically stable for seventy-two hours. Protocol recommends—"
+"Medically stable for seventy-two hours. Protocol recommends..."
 
 "Prepare access," Voss said, standing. "Fifteen minutes."
 
@@ -175,7 +175,7 @@ A brief pause.
 
 The custody wing's corridor ran a hundred and four meters from the briefing room to the evaluation cell. Voss walked it at a steady pace, hands crossed behind his back, the file under his arm.
 
-The corridor's geometry changed twice over that distance. Both changes were deliberate: a four-degree angle in the first curve, a twenty-centimeter narrowing in the second stretch. Mild vestibular disturbance. Enough for someone with an active Domain to feel a diffuse resistance, a subtle friction against spontaneous activation. It was the same signature he'd registered entering the wing. It was, as he'd already calculated, completely irrelevant to the kind of Domain it was meant to contain.
+The corridor's geometry changed twice over that distance. Both changes were deliberate, a four-degree angle in the first curve, a twenty-centimeter narrowing in the second stretch. Mild vestibular disturbance. Enough for someone with an active Domain to feel a diffuse resistance, a subtle friction against spontaneous activation. It was the same signature he'd registered entering the wing. It was, as he'd already calculated, completely irrelevant to the kind of Domain it was meant to contain.
 
 The Registry didn't activate in space.
 

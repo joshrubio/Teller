@@ -1,4 +1,4 @@
-# Capítulo 75 — Cuarenta y siete minutos
+# Capítulo 75 — Fue una extracción planificada
 
 ---
 
@@ -12,7 +12,7 @@ El resto, la colonia, los cinco frentes simultáneos, los corredores del ala est
 
 El silencio era de Voss.
 
-Oliver no sabía exactamente cuándo había dejado de seguir las firmas en movimiento y empezado a sostener lo que quedaba en pie. Había sido gradual: el momento en que el peso de la colonia en el ala este superó lo que podía perseguir al mismo tiempo, el momento en que Pier llamó a todos de vuelta hacia el cruce central. En algún punto, sin que nadie lo dijera en voz alta, la prioridad había cambiado.
+Oliver no sabía exactamente cuándo había dejado de seguir las firmas en movimiento y empezado a sostener lo que quedaba en pie. Había sido gradual, el momento en que el peso de la colonia en el ala este superó lo que podía perseguir al mismo tiempo, el momento en que Pier llamó a todos de vuelta hacia el cruce central. En algún punto, sin que nadie lo dijera en voz alta, la prioridad había cambiado.
 
 ---
 
@@ -34,7 +34,7 @@ Los sujetos en evaluación y la mayoría del personal de campo formaban un grupo
 
 Riku tenía el entablillado apoyado en la rodilla y miraba la fachada del Centro. Nadia y Petra estaban de pie en silencio. Dara se había sentado a un metro de Pier, que no había dicho nada desde que salieron. Asha miraba sus propias manos, las palmas hacia arriba, los dedos ligeramente curvados, la postura de alguien que está verificando que algo que hizo sigue en su sitio.
 
-Algunos preguntaban en voz baja. No muchos, no con urgencia, la clase de preguntas que se hacen sin esperar respuesta todavía:
+Algunos preguntaban en voz baja. No muchos, no con urgencia, la clase de preguntas que se hacen sin esperar respuesta todavía.
 
 ¿Dónde está Sisi?
 
@@ -44,13 +44,13 @@ Algunos preguntaban en voz baja. No muchos, no con urgencia, la clase de pregunt
 
 Maren llegó del acceso sur antes de que nadie se lo pidiera, con el informe en la mano. Once páginas redactadas mientras el caos todavía estaba activo porque era su forma de procesar lo que no podía contener de otra manera. Hana se había quedado con el personal no combativo, coordinando el inventario de daños.
 
-—Tres sujetos ausentes —dijo Maren, sin abrir las páginas—. Sisi, Lev, Sabine. Las habitaciones de Lev y Sabine están vacías. Partida planificada. Las camas estaban hechas. Tomaron lo que necesitaban.
+-Tres sujetos ausentes -dijo Maren, sin abrir las páginas-. Sisi, Lev, Sabine. Las habitaciones de Lev y Sabine están vacías. Partida planificada. Las camas estaban hechas. Tomaron lo que necesitaban.
 
 Silencio.
 
-—¿Cuándo? —dijo alguien.
+-¿Cuándo? -dijo alguien.
 
-—Sin confirmar —dijo Maren—. Durante el incidente, probablemente. Aprovecharon el movimiento.
+-Sin confirmar -dijo Maren-. Durante el incidente, probablemente. Aprovecharon el movimiento.
 
 La información aterrizó de formas distintas en personas distintas. Pier cerró los ojos un segundo, se dio la vuelta, visiblemente enojado. Lo había visto venir. Petra miró hacia el edificio. Dara no hizo nada visible, pero Oliver registró el pequeño cambio en su postura, el ajuste mínimo de alguien que recibe algo y lo coloca en el espacio mental que ya tenía preparado para recibirlo.
 
@@ -68,7 +68,7 @@ Rodeó el ala este primero, la mano rozando la piedra de la fachada durante diez
 
 Había bajado en pie sobre el mismo bloque de piedra que había desplazado para sellar el ala este. Masa en movimiento a cuarenta centímetros del nivel del suelo, sin ruido. Dio un paso cuando llegó al perímetro del grupo. Su peso hizo el resto.
 
-Se movió entre las personas con la misma mecánica con la que había leído el edificio durante cuarenta y siete minutos, masa, ángulo, posición. El Centro Valais estaba sellado a sus espaldas: una acumulación de piedra con una geometría que no correspondía a ningún plano de construcción. Se detuvo donde el espacio dejaba de abrirse y empezaba a cerrarse hacia él, en el mismo punto donde había estado antes de activar el Domain por primera vez esa noche.
+Se movió entre las personas con la misma mecánica con la que había leído el edificio durante cuarenta y siete minutos, masa, ángulo, posición. El Centro Valais estaba sellado a sus espaldas, una acumulación de piedra con una geometría que no correspondía a ningún plano de construcción. Se detuvo donde el espacio dejaba de abrirse y empezaba a cerrarse hacia él, en el mismo punto donde había estado antes de activar el Domain por primera vez esa noche.
 
 Miró a Oliver.
 
@@ -76,21 +76,21 @@ No fue una mirada larga. Fue el tipo de mirada que hace alguien que lleva cuaren
 
 Voss bajó la vista hacia Maren.
 
-—Tres bajas no combativas en personal de seguridad —dijo Maren, continuando el informe—. El resto, heridas leves, ya atendidas. Dos corredores del ala este fuera de uso hasta evaluación estructural. El acceso norte necesita revisión completa.
+-Tres bajas no combativas en personal de seguridad -dijo Maren, continuando el informe-. El resto, heridas leves, ya atendidas. Dos corredores del ala este fuera de uso hasta evaluación estructural. El acceso norte necesita revisión completa.
 
-—La integridad estructural del ala norte está garantizada —dijo Voss—. No por el estado original de los materiales. Por el estado actual.
+-La integridad estructural del ala norte está garantizada -dijo Voss-. No por el estado original de los materiales. Por el estado actual.
 
 Una pausa. Nadie preguntó qué significaba eso.
 
-—La colonia está contenida. El edificio está sellado en todos los vectores de entrada y salida que identifiqué esta noche. Nada entra. Nada sale. —Miró al grupo—. Por ahora es suficiente. Mañana hablaremos de qué se hace con lo que hay dentro.
+-La colonia está contenida. El edificio está sellado en todos los vectores de entrada y salida que identifiqué esta noche. Nada entra. Nada sale. -Miró al grupo-. Por ahora es suficiente. Mañana hablaremos de qué se hace con lo que hay dentro.
 
 ---
 
-— Necesito reportar lo que encontré en el ala norte.
+-Necesito reportar lo que encontré en el ala norte.
 
 Era Park. De pie, con la misma postura de campo con la que había entrado al Centro meses atrás. Espalda recta, voz calibrada al tono de quien da información sin dramatizarla.
 
-—Durante la confrontación en el acceso norte, el individuo que lideró la irrupción hizo contacto visual directo conmigo. —Una pausa—. No venía a contenernos. Venía a cruzar. La colonia no atacó: despejó. Cada movimiento estaba calculado con semanas de anticipación, los accesos, el monitoreo, los corredores. No fue una irrupción. Fue una extracción planificada. —Park miró a Voss brevemente—. El perfil de comportamiento coincide con el patrón de inteligencia que hemos estado rastreando los últimos meses. No puedo confirmar identidad. Pero creo que los dos sabemos de qué caso hablamos.
+-Durante la confrontación en el acceso norte, el individuo que lideró la irrupción hizo contacto visual directo conmigo. -Una pausa-. No venía a contenernos. Venía a cruzar. La colonia no atacó, despejó. Cada movimiento estaba calculado con semanas de anticipación, los accesos, el monitoreo, los corredores. No fue una irrupción. Fue una extracción planificada. -Park miró a Voss brevemente-. El perfil de comportamiento coincide con el patrón de inteligencia que hemos estado rastreando los últimos meses. No puedo confirmar identidad. Pero creo que los dos sabemos de qué caso hablamos.
 
 Park lo dejó ahí y miró al grupo.
 
@@ -106,31 +106,31 @@ Pensó en el banco de la plaza del pueblo. En el hombre con cabello castaño que
 
 No lo encontraba. Eso era lo peor.
 
-—Sisi decidió irse —dijo Oliver—. El le hizo algo, estoy seguro.
+-Sisi decidió irse -dijo Oliver-. El le hizo algo, estoy seguro.
 
 No era mentira. Era la parte verdadera de algo más grande que no dijo. Era la única forma de que no la catalogaran como un peligro de inmediato, o peor.
 
 El grupo lo procesó en silencio. Pier abrió los ojos. Maren no bajó la vista del informe, pero algo en su postura cambió. Mínimo, visible solo para quien supiera mirar.
 
-Voss no dijo nada todavía. Por dentro, algo que llevaba treinta años quieto se movió lo justo para que él lo notara, la sensación concreta, incómoda, de reconocer un patrón antes de tener permiso para nombrarlo. No era la primera vez que alguien con ese perfil se acercaba a un caso de Registro. Voss lo sabía con una certeza que no venía de ningún expediente que tuviera delante. Iba a autorizar que se le siguiera el rastro, de hecho, en menos de un minuto, iba a escuchar a Park proponer exactamente eso. Lo que decidió no seguir, en ese mismo instante, fue el hilo interno que esa certeza abría dentro de él: de dónde salía, y por qué la reconocía tan bien.
+Voss no dijo nada todavía. Por dentro, algo que llevaba treinta años quieto se movió lo justo para que él lo notara, la sensación concreta, incómoda, de reconocer un patrón antes de tener permiso para nombrarlo. No era la primera vez que alguien con ese perfil se acercaba a un caso de Registro. Voss lo sabía con una certeza que no venía de ningún expediente que tuviera delante. Iba a autorizar que se le siguiera el rastro, de hecho, en menos de un minuto, iba a escuchar a Park proponer exactamente eso. Lo que decidió no seguir, en ese mismo instante, fue el hilo interno que esa certeza abría dentro de él, de dónde salía, y por qué la reconocía tan bien.
 
 ---
 
-—Yusuf tiene el rastro —dijo Park.
+-Yusuf tiene el rastro -dijo Park.
 
 No como transición abrupta, como el paso natural de alguien que ya había procesado lo que no podía recuperarse y estaba concentrado en lo que sí podía hacerse.
 
-—Empezó el seguimiento en el minuto catorce desde el perímetro norte. La cubierta de bosque al norte deja rastro cuando el Domain de Tránsito se activa cerca de materia orgánica. La firma es distinta, más corta, pero localizable. Tiene una dirección general. —Una pausa—. No es suficiente para intercepción inmediata. Es suficiente para saber hacia dónde se mueven.
+-Empezó el seguimiento en el minuto catorce desde el perímetro norte. La cubierta de bosque al norte deja rastro cuando el Domain de Tránsito se activa cerca de materia orgánica. La firma es distinta, más corta, pero localizable. Tiene una dirección general. -Una pausa-. No es suficiente para intercepción inmediata. Es suficiente para saber hacia dónde se mueven.
 
-—¿Y para recuperación? —dijo alguien.
+-¿Y para recuperación? -dijo alguien.
 
-—Depende de qué entendemos por recuperación. —Park no lo dijo con frialdad, sino con exactitud—. Sisi es un sujeto adulto que tomó una decisión informada. El marco legal de AMAT para recuperación involuntaria requiere evidencia de coerción o daño activo. No tenemos esa evidencia. Lo que tenemos es un rastro y a Yusuf siguiéndolo.
+-Depende de qué entendemos por recuperación. -Park no lo dijo con frialdad, sino con exactitud-. Sisi es un sujeto adulto que tomó una decisión informada. El marco legal de AMAT para recuperación involuntaria requiere evidencia de coerción o daño activo. No tenemos esa evidencia. Lo que tenemos es un rastro y a Yusuf siguiéndolo.
 
 Silencio.
 
-—El plan que propongo —continuó— es seguimiento de largo plazo. Sin intercepción. Sin operativo de recuperación. Documentamos la dirección de movimiento, los vectores de contacto, los puntos de apoyo del grupo. Con eso construimos un mapa. Y si en algún momento hay base para actuar, o si alguien decide volver, sabemos dónde buscar.
+-El plan que propongo -continuó- es seguimiento de largo plazo. Sin intercepción. Sin operativo de recuperación. Documentamos la dirección de movimiento, los vectores de contacto, los puntos de apoyo del grupo. Con eso construimos un mapa. Y si en algún momento hay base para actuar, o si alguien decide volver, sabemos dónde buscar.
 
-Era un buen plan. Oliver lo sabía. La parte que no se decía en voz alta también era visible: seguimiento de largo plazo significaba que Yusuf iba a pasar meses rastreando personas que habían elegido irse. La línea entre eso y persecución dependía de para qué usaban el mapa al final.
+Era un buen plan. Oliver lo sabía. La parte que no se decía en voz alta también era visible, seguimiento de largo plazo significaba que Yusuf iba a pasar meses rastreando personas que habían elegido irse. La línea entre eso y persecución dependía de para qué usaban el mapa al final.
 
 Park lo sabía. Lo había dicho de todas formas.
 
@@ -148,21 +148,21 @@ El margen entre lo que había hecho y lo que habría necesitado hacer tenía exa
 
 Bajó su mano.
 
-— Lo que ocurrió esta noche no fue una falla de seguridad.
+-Lo que ocurrió esta noche no fue una falla de seguridad.
 
 Una pausa. El grupo esperó.
 
-—Fue una falla de velocidad. —Miró al grupo, no a uno en particular, sino al conjunto—. El sistema tiene las herramientas para lo que ya sabe leer. No tiene las herramientas para lo que todavía no ha aprendido a leer. Y hay personas aquí —miró brevemente hacia donde estaban Pier y Asha— que llevan meses, algunos años, dentro de un marco que no se mueve al ritmo al que ellas se mueven. Eso no es un problema de protocolo. Es un problema mío.
+-Fue una falla de velocidad. -Miró al grupo, no a uno en particular, sino al conjunto-. El sistema tiene las herramientas para lo que ya sabe leer. No tiene las herramientas para lo que todavía no ha aprendido a leer. Y hay personas aquí -miró brevemente hacia donde estaban Pier y Asha- que llevan meses, algunos años, dentro de un marco que no se mueve al ritmo al que ellas se mueven. Eso no es un problema de protocolo. Es un problema mío.
 
 Nadie habló.
 
-—He estado empujando las piezas correctas desde dentro a una velocidad que no era suficiente. Esta noche lo veo con claridad. —Una pausa—. El grupo de Ginebra va a tener metodología aprobada antes del fin de mes. No porque lo pida desde aquí. Porque voy en persona y les digo lo que vi esta noche. —Miró al grupo una última vez—. Lo que cada uno de vosotros hizo aquí, esta noche, merece un sistema que os lea antes de que tengáis que buscar otra salida. Eso es lo que voy a intentar construir. Con más prisa de la que he usado hasta ahora.
+-He estado empujando las piezas correctas desde dentro a una velocidad que no era suficiente. Esta noche lo veo con claridad. -Una pausa-. El grupo de Ginebra va a tener metodología aprobada antes del fin de mes. No porque lo pida desde aquí. Porque voy en persona y les digo lo que vi esta noche. -Miró al grupo una última vez-. Lo que cada uno de vosotros hizo aquí, esta noche, merece un sistema que os lea antes de que tengáis que buscar otra salida. Eso es lo que voy a intentar construir. Con más prisa de la que he usado hasta ahora.
 
 No pidió respuestas. Bajó del bloque de piedra con el mismo movimiento calculado con el que había subido.
 
 Pier lo miraba.
 
-—Once años —dijo Pier, sin ironía y sin calidez forzada— era hora.
+-Once años -dijo Pier, sin ironía y sin calidez forzada- era hora.
 
 Voss asintió. Solo eso.
 
@@ -178,7 +178,7 @@ No luz solar todavía, la claridad que precede al sol en la montaña, cuando el 
 
 Nadie iba a volver a entrar.
 
-Maren lo había dicho sin dramatismo, con la misma cadencia del informe: el Centro quedaba bajo protocolo de cierre temporal, el ala este sellada con la colonia dentro hasta evaluación completa, el personal redistribuido a una instalación de respaldo que Maren nombró solo por su designación interna, sin más detalle. Nadie preguntó, todavía no era el momento. Había dado la orden antes de que nadie se lo pidiera. Hana estaba coordinando desde el acceso sur, coches, furgonetas, dos todoterrenos del equipo operativo, un vehículo de transporte sanitario para las bajas leves. El personal no combativo ya estaba cargando.
+Maren lo había dicho sin dramatismo, con la misma cadencia del informe, el Centro quedaba bajo protocolo de cierre temporal, el ala este sellada con la colonia dentro hasta evaluación completa, el personal redistribuido a una instalación de respaldo que Maren nombró solo por su designación interna, sin más detalle. Nadie preguntó, todavía no era el momento. Había dado la orden antes de que nadie se lo pidiera. Hana estaba coordinando desde el acceso sur, coches, furgonetas, dos todoterrenos del equipo operativo, un vehículo de transporte sanitario para las bajas leves. El personal no combativo ya estaba cargando.
 
 Pier y Petra se habían quedado en el perímetro interior del ala este. No dentro, sino en el umbral, usando sus Dominios para mantener estable la contención mientras el resto del grupo recogía lo que podía. Pier con el campo de gravedad reducido pero activo, aplastando cualquier movimiento que intentara acercarse a las grietas entre bloques. Petra reposicionando dos veces a un fragmento que encontró una abertura en el lateral norte, Canje limpio, sin discusión.
 
@@ -186,13 +186,13 @@ Oliver recogió lo suyo en cuatro minutos.
 
 No había mucho en los cajones. En el escritorio había una hoja doblada, blanca, sin sobre. No estaba antes de que empezara la noche.
 
-La abrió. Estaba escrita en inglés, con letra clara y sin floritura:
+La abrió. Estaba escrita en inglés, con letra clara y sin floritura.
 
 *There was one before you. Her name was Anke. She made the same choice you made tonight, for reasons that were also good. I watched what happened to her over eleven years.*
 
 *When you need to know what comes next, you know how to find me.*
 
-*— K*
+*K*
 
 Oliver la leyó dos veces. La dobló y la metió en el bolsillo exterior de la chaqueta.
 
@@ -200,33 +200,33 @@ Lo que era diferente después de seis meses no estaba en los cajones. Estaba en 
 
 Voss estaba junto al bloque de piedra cuando Oliver salió por última vez, el mismo punto donde había estado toda la mañana, como si el bloque fuera el centro de operaciones y él no hubiera necesitado moverse de ahí para operar el edificio entero. Oliver se acercó sin que nadie lo dijera.
 
-—¿Qué te dijo esta noche? —preguntó Voss. Sin preámbulo, sin nombrarlo. *Esta noche* hacía el trabajo de todas las preguntas anteriores.
+-¿Qué te dijo esta noche? -preguntó Voss. Sin preámbulo, sin nombrarlo. *Esta noche* hacía el trabajo de todas las preguntas anteriores.
 
 Oliver pensó en el banco. En el hombre con cabello castaño. Pensó en dejarlo ahí, en dejar que Voss asumiera que el contacto había sido durante la irrupción, en el ala norte, cuando la firma fue inconfundible y Kaspar dijo *todavía a tiempo*. No era la verdad. Tampoco era mentira completa. Era el espacio entre las dos cosas donde Oliver había estado viviendo nueve días.
 
 No dijo cuándo. Dijo qué.
 
-—Que había una persona antes que yo —dijo—. Que tomó la misma decisión que tomé esta noche. Que la observó durante once años.
+-Que había una persona antes que yo -dijo-. Que tomó la misma decisión que tomé esta noche. Que la observó durante once años.
 
 Voss lo miró.
 
-— ¿Y qué pasó con ella?
+-¿Y qué pasó con ella?
 
-— No me lo dijo.
+-No me lo dijo.
 
 Silencio. El cielo al este seguía aclarando.
 
-—Eso —dijo Voss, después de un momento— es una clase de argumento.
+-Eso -dijo Voss, después de un momento- es una clase de argumento.
 
 Oliver no respondió.
 
 Voss esperó un segundo más, el tipo de pausa que en él normalmente precedía a una petición concreta, *cuando lleguemos, necesito que me cuentes todo lo que hablasteis, con Maren presente*, pero no llegó a decirlo. Algo en la cara de Oliver debió cerrarle esa puerta antes de que la abriera del todo, porque lo que dijo en su lugar fue distinto.
 
-—Cuando esté listo para contarlo, lo va a contar —dijo Voss—. No antes.
+-Cuando esté listo para contarlo, lo va a contar -dijo Voss-. No antes.
 
 No era una pregunta, ni tampoco del todo un permiso. Era, más bien, el reconocimiento de algo que Voss ya sabía y prefería no forzar todavía.
 
-Oliver no lo corrigió. En su cabeza, la decisión ya estaba tomada, y no era la que Voss acababa de nombrar en voz alta: no iba a contarle nada de esto a Voss, ni ahora ni cuando llegaran a donde fuera que llegaran. Lo que sabía, el nombre, los once años, la nota todavía doblada en el bolsillo, se lo iba a guardar para la próxima vez que encontrara a Kaspar. Esa conversación, cuando llegara, iba a ser con la única persona que de verdad tenía las respuestas.
+Oliver no lo corrigió. En su cabeza, la decisión ya estaba tomada, y no era la que Voss acababa de nombrar en voz alta, no iba a contarle nada de esto a Voss, ni ahora ni cuando llegaran a donde fuera que llegaran. Lo que sabía, el nombre, los once años, la nota todavía doblada en el bolsillo, se lo iba a guardar para la próxima vez que encontrara a Kaspar. Esa conversación, cuando llegara, iba a ser con la única persona que de verdad tenía las respuestas.
 
 ---
 
@@ -236,25 +236,25 @@ Oliver llegó y se sentó junto a Dara sin decir nada.
 
 Los tres en silencio durante un momento.
 
-—Sabine —dijo Riku.
+-Sabine -dijo Riku.
 
 Oliver no respondió de inmediato.
 
-—Ya —dijo al final.
+-Ya -dijo al final.
 
 Lleva el Domain de Sabine en el cuerpo. Riku lo sabía, lo habían hablado en sesión, lo que significa copiar algo de alguien. No lo dijo. No hacía falta.
 
-—¿Lev? —dijo Riku.
+-¿Lev? -dijo Riku.
 
-— Antes de que empezara. Vi la puerta al pasar.
+-Antes de que empezara. Vi la puerta al pasar.
 
 Riku cerró los ojos un segundo. Luego los abrió.
 
 Dara no dijo nada. Miraba las crestas con la expresión cerrada de alguien que cataloga algo que todavía no sabe cómo resolver.
 
-—¿A cuánto estamos? —dijo al final.
+-¿A cuánto estamos? -dijo al final.
 
-—Casi tres horas —dijo Oliver.
+-Casi tres horas -dijo Oliver.
 
 Dara asintió. Como si ese número fuera suficiente para que algo se asentara o no lo fuera, pero en cualquiera de los dos casos el número era el número.
 

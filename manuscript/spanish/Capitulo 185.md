@@ -1,6 +1,6 @@
 Capítulo 185 — Entonces ya
 
-*18 de julio, 08:07 — borde de la grieta*
+*18 de julio, 08:07, borde de la grieta*
 
 Daniel bajó la palma y miró el sitio donde había estado Conti. Ji-ho no lo miró. Lo había mirado otras veces, y el sitio nunca cambiaba.
 
@@ -8,11 +8,11 @@ Se puso en pie. No fue limpio. Las costillas rotas le cortaron el aire por la mi
 
 A tres pasos, Daniel se arregló un puño con calma, como quien va a salir a la calle. A espaldas de Ji-ho, Calloway respiraba como algo que está a punto de romperse. Delante, sobre la raja, quedaban unas pocas moscas inmóviles que la piedra iba tragando.
 
-—Comandante —dijo Daniel.
+-Comandante -dijo Daniel.
 
-—Daniel.
+-Daniel.
 
-—Ya no hace falta que me llame así.
+-Ya no hace falta que me llame así.
 
 Ji-ho pesó el aire por costumbre y no le salió ningún número.
 
@@ -30,9 +30,9 @@ La tercera vino del lado de la manga vacía, donde se pone el que quiere llegar 
 
 Daniel se quedó con la mano abierta delante de sí, como quien ha ido a coger una cosa y la encuentra movida de sitio.
 
-—Usted recuerda —dijo.
+-Usted recuerda -dijo.
 
-—Siempre.
+-Siempre.
 
 Daniel cerró los ojos.
 
@@ -44,7 +44,7 @@ A la tercera vuelta Daniel empezó por el esternón, y Ji-ho supo que no habría
 
 Daniel cerró los ojos para buscar el tirón. No vino. El manto no tembló. Se quedó tenso como una tela que ya no se puede destejer.
 
-—Dos veces en una mañana —dijo Daniel, con curiosidad y no con rencor—. Nunca me había pasado. Ni una.
+-Dos veces en una mañana -dijo Daniel, con curiosidad y no con rencor-. Nunca me había pasado. Ni una.
 
 Ji-ho respiró de lado y no contestó.
 
@@ -66,13 +66,13 @@ El puño llegó antes.
 
 Por un dedo. Subió desde abajo, desde el suelo, con la cadera, todo lo que traían las piernas, y toda la masa que su Odem le permitió concentrar en un solo sitio. Era un puño. Ji-ho había dado cuarenta años de puños, y ninguno le había parecido tan pequeño. Entró en el mentón de Daniel, lo levantó un palmo, y cuando cayó, flácido y sin vida, su cuello se había quedado sin cabeza que sostener.
 
-—Ya está —dijo Ji-ho.
+-Ya está -dijo Ji-ho.
 
 Y cayó de rodillas junto a él. El brazo nuevo le temblaba como un animal recién nacido. Detrás, las lanzas de luz se fueron apagando una a una, como lámparas al final de una fiesta.
 
 ---
 
-*18 de julio, 08:08 — borde de la grieta*
+*18 de julio, 08:08, borde de la grieta*
 
 Daniel Ashworth tuvo tiempo de ver tres cosas.
 
@@ -92,7 +92,7 @@ No era un viaje. Era una puerta que se abre en el sitio más cercano donde algui
 
 ---
 
-*18 de julio, 08:10 — borde de la grieta*
+*18 de julio, 08:10, borde de la grieta*
 
 Park llegó andando.
 
@@ -106,33 +106,33 @@ Park se arrodilló. Notó lo que faltaba antes de notar lo que había. Durante v
 
 Ji-ho movió la mano izquierda, la de los nudillos abiertos, como buscando algo en la piedra, y Park se la cogió. Estaba caliente y no apretaba.
 
-—Eso se pasa —dijo Ji-ho, mirándole el brazo muerto—. A la semana. Es lo que cuesta.
+-Eso se pasa -dijo Ji-ho, mirándole el brazo muerto-. A la semana. Es lo que cuesta.
 
 Park no contestó. Había aprendido de él a no llenar los silencios.
 
 A la altura de la oreja de Ji-ho, sobre la piedra, había un auricular, y de él salía una voz muy pequeña.
 
-—*Hyeong.*
+-*Hyeong.*
 
 Ji-ho abrió el ojo bueno. Tardó en encontrar de dónde venía.
 
-—Dime la hora.
+-Dime la hora.
 
 Hubo un silencio largo, con estática.
 
-—Las ocho y doce.
+-Las ocho y doce.
 
-—Gracias.
+-Gracias.
 
 Nadie dijo nada más. Park oyó respirar a Taeho al otro lado del mundo, por la nariz, como quien aprende a no gritar, y oyó que dejaba de hacerlo para no estorbar. A diez pasos, Kiki no se movía. Park no habría sabido decir si respiraba.
 
 Entonces Ji-ho lo miró a él.
 
-—¿Guardas?
+-¿Guardas?
 
-—Guardo.
+-Guardo.
 
-—Entonces ya.
+-Entonces ya.
 
 La mano nueva se movió sobre el pecho, buscó el bolsillo donde estaba el libro, y se quedó encima sin sacarlo. Ji-ho cerró el ojo. Tenía la cara de alguien que ha terminado de llevar una cosa de un sitio a otro y la ha dejado donde tocaba.
 
@@ -144,13 +144,13 @@ No supo qué esperaba. Esperó. No soltó la mano. Nadie le dijo que podía.
 
 ---
 
-*18 de julio, 08:12 — selva, al oeste de la cuenca*
+*18 de julio, 08:12, selva, al oeste de la cuenca*
 
 Conti llevaba un rato golpeando el suelo.
 
 No era un rato. Era el tiempo de cinco veces, y no sabía medirlo. Golpeaba con el canto de la mano la raíz de un árbol que no cedía, y la piel se le había abierto y seguía golpeando, con el pelo revuelto sobre la frente y la sotana rota hasta la cintura. Lloraba sin ruido y sin taparse la cara, como llora quien no lo ha hecho desde niño y no recuerda cómo se hace.
 
-—¿Por qué a este? —dijo a la selva, a la niebla, al hueco del dosel por donde no se veía ningún cielo—. Dime por qué a este.
+-¿Por qué a este? -dijo a la selva, a la niebla, al hueco del dosel por donde no se veía ningún cielo-. Dime por qué a este.
 
 Nadie contestó. Nadie había contestado nunca, y él había pasado cuarenta años diciéndoselo a otros como si fuera una forma de respuesta.
 
@@ -176,4 +176,4 @@ Cinco veces le había dado Dios las manos, y ninguna el tiempo.
 
 Conti se limpió la cara con la manga rota. Se miró la mano abierta. Le temblaba.
 
-—Aquí —dijo.
+-Aquí -dijo.

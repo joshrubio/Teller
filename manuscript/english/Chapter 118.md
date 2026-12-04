@@ -1,4 +1,4 @@
-# Chapter 118 — Midnight
+# Chapter 118 — It's a Contract with an Expiration Date
 
 ---
 
@@ -14,7 +14,7 @@ He didn't remember falling.
 
 The last thing he had, clear, was the step forward, the distance between him and Dax closing in an instant, everything he had left riding on that exchange, and then nothing. A clean cut, like someone switching off the light mid-sentence. Between that and the sky above him now, there was a gap his head couldn't fill.
 
-Someone filled it in for him, later, once he could sit up: Conti had appeared out of nowhere, between the two of them, in the exact instant the exam's clock hit 00:00, not a second before, not one after, as if he'd been waiting for that exact number to move. He hadn't said anything anyone remembered clearly. He was just there, and then Oliver wasn't standing anymore.
+Someone filled it in for him, later, once he could sit up. Conti had appeared out of nowhere, between the two of them, in the exact instant the exam's clock hit 00:00, not a second before, not one after, as if he'd been waiting for that exact number to move. He hadn't said anything anyone remembered clearly. He was just there, and then Oliver wasn't standing anymore.
 
 How much time had passed since then, he didn't know. Enough for the raw chaos of the fight to have settled into something else, slower, more ordered, the kind of calm that only arrives once something has truly ended.
 
@@ -48,7 +48,7 @@ Anka lowered her gaze, almost ashamed. A silence passed.
 
 Oliver squinted, a lash of pain shooting from behind his eyes all the way down to his neck.
 
-It was when he opened them again that he saw him, on the far side of the field, almost outside the reach of the floodlights: Father Conti, still, hands folded in front of him, watching all of it with the same calm he'd watched Oliver's free fall days earlier.
+It was when he opened them again that he saw him, on the far side of the field, almost outside the reach of the floodlights, Father Conti, still, hands folded in front of him, watching all of it with the same calm he'd watched Oliver's free fall days earlier.
 
 Oliver remembered, without meaning to, the last thing Conti had told him before letting him go in the air over Milan. Now, watching Conti's motionless figure across the crater, the question came back with the same force it had the first time, without his ever deciding to think it.
 
@@ -72,7 +72,7 @@ She walked off through the debris, and Oliver was left with her answer still han
 
 The Board updated for the last time a little after two in the morning, projected onto the devices each of them still carried. No one shouted. No one celebrated, by that point, all anyone wanted was to see the final number and sit down.
 
-Dax closed out the top: first, with the same lead he'd carried all week, intact despite everything taken from him that night. Oliver, second, exactly where he'd been since before the final round even started. Johanna came in third despite the loss.
+Dax closed out the top, first, with the same lead he'd carried all week, intact despite everything taken from him that night. Oliver, second, exactly where he'd been since before the final round even started. Johanna came in third despite the loss.
 
 What actually made Oliver stare at the screen longer than he needed to came after that. Asha, eighteen. Pier, twenty. Riku, twenty-three. Nadia, twenty-four. Dara, still at twenty-two, unmoved from the spot she'd already held before the night began.
 
@@ -132,7 +132,7 @@ It wasn't anymore.
 
 "That's true. But AMAT still is." Hale's expression split into something closer to accusation than complicity. "And you're the only one with the power to point them toward the one way out they've got, or to leave them adrift in a system that doesn't see them for what they are. People." And for a second, Voss believed him.
 
-Hale was already turning to leave when he added, almost in passing, in the same tone people use to offer something that costs them nothing to give:
+Hale was already turning to leave when he added, almost in passing, in the same tone people use to offer something that costs them nothing to give.
 
 "There's an open post in the unit that oversees the program. Coordination, not fieldwork. If you want to keep eyes on them, it's yours with one phone call." A thin smile. "I'm not offering it out of generosity, Viktor. A supervisor who already knows the subjects saves me weeks of transition. But it's still a real offer."
 

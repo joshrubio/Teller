@@ -1,4 +1,4 @@
-# Chapter 122 — What Buys Silence
+# Chapter 122 — Things Sometimes Resolve Themselves
 
 ---
 
@@ -22,7 +22,7 @@ The village appeared after forty minutes on a road with no pavement, the same mi
 
 Kaspar was waiting on his feet by the clinic with no sign, alone, with the kind of stillness that isn't learned, it's inherited from something, or paid for with something, and Daniel had spent four visits without deciding which of the two it was.
 
-Nothing in Kaspar's face changed at the sight of him. That, more than anything else, was what Daniel found genuinely interesting about him: the total absence of surprise, in a man who'd spent forty years as the one person with real reasons to suspect everything that came near him. A man in his sixties with the face of thirty-five, with no surgery in the world capable of leaving that particular kind of trace, without a single drop of sweat despite the same heat that had already soaked through Daniel's shirt twice since he stepped off the helicopter. AMAT had gone four decades without finding him. Daniel understood exactly why, not because Kaspar hid well, but because no one, looking at him standing there, so calm, would think to look for what was actually there.
+Nothing in Kaspar's face changed at the sight of him. That, more than anything else, was what Daniel found genuinely interesting about him, the total absence of surprise, in a man who'd spent forty years as the one person with real reasons to suspect everything that came near him. A man in his sixties with the face of thirty-five, with no surgery in the world capable of leaving that particular kind of trace, without a single drop of sweat despite the same heat that had already soaked through Daniel's shirt twice since he stepped off the helicopter. AMAT had gone four decades without finding him. Daniel understood exactly why, not because Kaspar hid well, but because no one, looking at him standing there, so calm, would think to look for what was actually there.
 
 "Daniel," Kaspar said, the same tone as always, neither warm nor cold.
 

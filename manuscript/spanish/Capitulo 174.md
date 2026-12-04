@@ -1,46 +1,46 @@
-Capítulo 174 — Contacto
+Capítulo 174 — Lo que se queda callado es lo que mata
 
-*18 de julio, 05:58 — playa sur*
+*18 de julio, 05:58, playa sur*
 
 Voss tardó en hablar.
 
 Miró a Oliver, miró hacia el interior de la isla, donde no se veía nada salvo una pared de dosel y niebla, y volvió a mirar a Oliver. No preguntó cuánto. No preguntó qué. Tenía la cara de un hombre que ha pasado treinta años aprendiendo a leer frases y ha decidido que algunas no se leen dos veces.
 
-—Gracias —dijo—. Valais, conmigo. En seis minutos se marcha.
+-Gracias -dijo-. Valais, conmigo. En seis minutos se marcha.
 
 Era la primera vez en toda la noche que alguien le daba algo que hacer, y Oliver se agarró a eso como a una barandilla.
 
 Seguía sintiendo en las muelas lo que había leído. Se había hecho a la idea de que el Registro se cerraba solo, cuando uno dejaba de mirar, y no se cerraba. Quedaba un resto, una presión tibia a dos kilómetros, que se movía. Intentó no atenderla. Miró la lona que cubría a Solheim sobre las piedras, y a Calloway, que se había quedado de pie contra el casco de una lancha, con los ojos abiertos y las manos vacías, sin una palabra desde que le puso la chaqueta.
 
-—Oliver.
+-Oliver.
 
 Riku, a su lado, tenía la cabeza ladeada. Oía por los huesos. Una llamada por satélite a cuarenta metros tenía para él la forma de una vecina hablando tras una pared.
 
-—Es Washington —dijo, sin mover los labios—. Habla un hombre con calma. Le pregunta a Harlan por señales.
+-Es Washington -dijo, sin mover los labios-. Habla un hombre con calma. Le pregunta a Harlan por señales.
 
-—¿Qué señales?
+-¿Qué señales?
 
-—De reclamo. "Cualquier señal de reclamo." Lo ha dicho dos veces.
+-De reclamo. "Cualquier señal de reclamo." Lo ha dicho dos veces.
 
 Harlan estaba a tres pasos del agua, con el teléfono pegado a la oreja y el chicle quieto. Llevaba allí desde las cinco, desde que Conti lo dejó solo en las piedras con el aviso de que venían dos equipos, y desde entonces había recibido a cada lancha y mandado a cada uno a su fila. Colgó. Cuando se dio la vuelta, Voss ya lo esperaba con las manos a la espalda, sin prisa. Oliver no oyó lo que le dijo. Vio que Harlan escupía el chicle y sacaba otro.
 
-—Me pidió que le avisara si algún Wardog notaba algo raro cuando se acercara el sujeto —dijo Harlan, lo bastante alto para que lo oyeran los de Valais, y lo hizo a propósito—. Nada más.
+-Me pidió que le avisara si algún Wardog notaba algo raro cuando se acercara el sujeto -dijo Harlan, lo bastante alto para que lo oyeran los de Valais, y lo hizo a propósito-. Nada más.
 
-—¿Y lo hará?
+-¿Y lo hará?
 
-—Le diré a Washington lo que vea. —Mascó—. Y a usted le diré lo mismo. Lo que vea es lo que hay.
+-Le diré a Washington lo que vea. -Mascó-. Y a usted le diré lo mismo. Lo que vea es lo que hay.
 
 Voss lo miró un momento más.
 
-—Con ER-5 —dijo—. De enlace. Delante de mí.
+-Con ER-5 -dijo-. De enlace. Delante de mí.
 
-—Donde usted me ponga, evaluador.
+-Donde usted me ponga, evaluador.
 
 Eso fue todo. A Oliver le pareció que no era poco.
 
 ---
 
-*18 de julio, 06:14 — hondonada del pasto*
+*18 de julio, 06:14, hondonada del pasto*
 
 Fue una marcha de gente que no habla.
 
@@ -50,33 +50,33 @@ Tampoco había nada que los esperase en el dosel. El camino lo habían limpiado 
 
 La hondonada apareció de golpe, ochenta metros de pared a pared, tapizada de frondas blancas y verdes que se mecían sin viento. En el borde, a veinte metros del camino, había alguien arrodillado entre ellas, con el torso inclinado y una mano cerrada sobre algo que ya no estaba.
 
-—Ibarra —dijo Voss.
+-Ibarra -dijo Voss.
 
 Nadie le había dicho el nombre. Se detuvo, y la columna se detuvo detrás. Se acercó con paso corto, sin pisar fuera de lo que habían pisado otros, y se agachó junto al cuerpo. Las frondas se curvaban hacia quien pisaba, y él no pisó fuera de lo que habían pisado otros. Con la mano izquierda, muy despacio, desplegó un poncho y lo dejó caer sobre la espalda del soldado.
 
-—Soldado primero Ibarra. Veintitrés años. —Lo dijo bajo, sin mirar a nadie—. Lo recogerán a la vuelta.
+-Soldado primero Ibarra. Veintitrés años. -Lo dijo bajo, sin mirar a nadie-. Lo recogerán a la vuelta.
 
 Volvió a la fila. Nadie dijo nada. Nadie había esperado que lo dijera.
 
 Lev iba a la izquierda de Oliver, con el uniforme gris sin insignias, y llevaba un rato caminando más despacio que los demás. Oliver sabía por qué. Desde que habían desembarcado el aire a su alrededor se había ido enfriando un grado, luego dos, y los helechos más cercanos tenían una escarcha mínima en las puntas.
 
-—¿Estás bien? —dijo.
+-¿Estás bien? -dijo.
 
-—Sí. —Lev miró la escarcha, y la deshizo con la mirada, sin querer—. Ese es el problema.
+-Sí. -Lev miró la escarcha, y la deshizo con la mirada, sin querer-. Ese es el problema.
 
 Caminaron un rato más.
 
-—Cuando empiece —dijo Lev, sin volver la cabeza—, apartaos. Todos. Lo que llevo no sabe distinguir.
+-Cuando empiece -dijo Lev, sin volver la cabeza-, apartaos. Todos. Lo que llevo no sabe distinguir.
 
-—¿Cuánto llevas?
+-¿Cuánto llevas?
 
-—No lo sé. Nunca me he vaciado.
+-No lo sé. Nunca me he vaciado.
 
 No dijo más. Oliver tampoco. Detrás, Pier iba contando algo con los labios, medidas o pasos, y Sabine caminaba pegada a la roca con la vista en el suelo, como quien ha prometido no caerse. Asha y Dara iban de la mano, y de pronto se acordaron, y se soltaron. Nadia miraba el cielo. Riku, delante, balanceaba los brazos como antes de un asalto.
 
 ---
 
-*18 de julio, 06:32 — roca de la hondonada*
+*18 de julio, 06:32, roca de la hondonada*
 
 El puente de Kino crujía como un barco.
 
@@ -86,23 +86,23 @@ Al otro lado, junto a una roca, había una mujer sentada con la espalda contra l
 
 La coronel Voronin no se levantó. Los miró pasar uno a uno, con los ojos de alguien que lleva años contando gente que no vuelve, y cuando pasó Oliver lo detuvo con una sola palabra.
 
-—Usted.
+-Usted.
 
 Oliver se paró.
 
-—El que lee.
+-El que lee.
 
-—Sí, coronel.
+-Sí, coronel.
 
-—Lo que lea, dígalo en voz alta. A quien tenga más cerca, o a su evaluador. —Voronin no apartó los ojos de él—. Yo lo llevo. Lo que se queda callado es lo que mata.
+-Lo que lea, dígalo en voz alta. A quien tenga más cerca, o a su evaluador. -Voronin no apartó los ojos de él-. Yo lo llevo. Lo que se queda callado es lo que mata.
 
-—Sí.
+-Sí.
 
 A su lado, un hombre mayor con un termo en la mano se había puesto la chaqueta y le sonreía con media cara. Era Whitfield. Dijo algo, en voz baja, que Oliver no entendió, y echó a andar detrás de la última fila de ER-5, solo, con la espalda recta de quien ha decidido llegar andando.
 
 ---
 
-*18 de julio, 06:50 — muelle norte*
+*18 de julio, 06:50, muelle norte*
 
 El *Meridiana* seguía atracado con la pasarela echada y nadie en cubierta.
 
@@ -110,13 +110,13 @@ Las lanchas de ER-7 llegaron por el mar en calma, de a cuatro, con los motores a
 
 En el camino de la costa, a unos centenares de metros, apareció un hombre mayor con un uniforme de guardaparques descolorido y siete personas detrás. Se detuvo en el último peñasco. Llevaba veintiséis años cuidando una isla que casi nadie visitaba, y la isla acababa de tener visitas.
 
-—Aquí Valverde, de Wafer —gritó, con la voz de quien no sabe si hace bien—. Nos dijeron que llamáramos. Hay gente allá arriba.
+-Aquí Valverde, de Wafer -gritó, con la voz de quien no sabe si hace bien-. Nos dijeron que llamáramos. Hay gente allá arriba.
 
 Nadie le contestó de inmediato. En la cubierta del *Meridiana* un soldado de ER-7 levantó una mano, lenta, abierta, y le hizo una seña para que se acercara.
 
 ---
 
-*18 de julio, 06:56 — ladera sur de la cuenca*
+*18 de julio, 06:56, ladera sur de la cuenca*
 
 Oliver bajó el último trecho del paso con las palabras de Park todavía en la cabeza.
 
@@ -128,17 +128,17 @@ Ahora bajaban en fila, entre helechos enteros y raíces húmedas, por la senda d
 
 A las siete y dos la radio de Voss dijo algo.
 
-—ER-4 a Panamá. Acantilado este. Sale alguien de la grieta.
+-ER-4 a Panamá. Acantilado este. Sale alguien de la grieta.
 
 Voss no se detuvo.
 
-—¿Lo sientes? —dijo, sin mirarlo.
+-¿Lo sientes? -dijo, sin mirarlo.
 
-—Ya lo sentía —dijo Oliver.
+-Ya lo sentía -dijo Oliver.
 
 Lo había sentido hacía unos minutos, como una presión que se mueve despacio dentro de un cuarto grande. Voss asintió y dijo, para toda la fila, con la voz de siempre.
 
-—No cambia nada. Seguimos.
+-No cambia nada. Seguimos.
 
 Oliver cerró los ojos mientras caminaba. El Registro estaba ahí, sin que lo llamara, y esta vez lo dirigió hacia abajo, hacia las casas, y no hacia lo otro.
 
@@ -146,11 +146,11 @@ Con los ojos cerrados todo llegaba sin forma ni color, y a esa distancia, a unos
 
 No eran fuertes. Eso fue lo primero. Domains menores, de los que resuelven una puerta o una mano. Estaban quietas, cada una a la distancia justa de la siguiente, como las piezas de un reloj.
 
-—Cuarenta, cuarenta y tres —dijo Oliver, en voz alta, como le había pedido Voronin—. En las pasarelas del sur, una cada diez metros. Pequeñas. No se mueven. Más no puedo decir sin verlas.
+-Cuarenta, cuarenta y tres -dijo Oliver, en voz alta, como le había pedido Voronin-. En las pasarelas del sur, una cada diez metros. Pequeñas. No se mueven. Más no puedo decir sin verlas.
 
-—¿Armas?
+-¿Armas?
 
-—Eso no lo lee el Registro. —Tragó—. Hasta que las vea, no sé qué llevan.
+-Eso no lo lee el Registro. -Tragó-. Hasta que las vea, no sé qué llevan.
 
 Voss no contestó. Habló en voz baja por la radio, y Oliver supo que, un kilómetro y medio más allá, Voronin lo repetía por el Coro, palabra por palabra.
 
@@ -158,7 +158,7 @@ Oliver abrió los ojos. Delante, entre los troncos, ya se veía el primer cesto 
 
 ---
 
-*18 de julio, 07:10 — pasarelas del sur*
+*18 de julio, 07:10, pasarelas del sur*
 
 Las casas empezaban donde terminaban los helechos.
 
@@ -168,7 +168,7 @@ No había nadie. Eso fue lo que hizo que Oliver apretara los puños. Un pueblo e
 
 Voss se detuvo al pie de la primera escalera de raíces y alzó la mano. ER-5 se detuvo con él, sin un ruido, con las mochilas altas.
 
-—Nadie dispara primero —dijo, con una voz que apenas movía el aire—. Esa es la orden de Okonjo y es la mía. Sin ruido hasta arriba. Si hay que apartar a alguien, se aparta. Si hay que hablar, hablo yo.
+-Nadie dispara primero -dijo, con una voz que apenas movía el aire-. Esa es la orden de Okonjo y es la mía. Sin ruido hasta arriba. Si hay que apartar a alguien, se aparta. Si hay que hablar, hablo yo.
 
 Subieron de uno en uno, pisando donde pisaba el de delante, con el dosel tapando la luz. En lo alto, la rejilla se ensanchaba en una plataforma de doce metros por diez, encajada entre dos casas que colgaban del dosel, con diez metros de vacío debajo hasta la hierba aplastada. Delante, la plataforma se estrechaba en una pasarela de tres pasos de ancho que se metía hacia el centro de la isla, y a lo largo de ese cuello, desde doce metros de la escalera hasta treinta, estaba la línea.
 
@@ -188,29 +188,29 @@ Entonces pasó. El silencio de abajo se quedó más quieto todavía, y a doscien
 
 Lo siguió sin quererlo. Iba despacio y no se desviaba. Dejó atrás la cuenca y tomó la ladera hacia el sur, hacia el paso, y Oliver supo lo que significaba antes de decidir si quería saberlo. Allá arriba estaban Pier, Sabine y Lev. Estaba Park, que le había dicho que ya lo sabía.
 
-—Voss —dijo, sin voz.
+-Voss -dijo, sin voz.
 
-—Lo sé. Voronin acaba de decírmelo por la radio. —Voss tenía los ojos en la línea.
+-Lo sé. Voronin acaba de decírmelo por la radio. -Voss tenía los ojos en la línea.
 
 El peso pasó, y la pasarela volvió a ser una pasarela. Oliver soltó la barandilla. Tenía las muelas llenas de hierro y los dedos agarrotados de apretar, y los fue abriendo uno a uno.
 
-—Oliver —dijo Voss, sin volverse—. Dígame lo que ve.
+-Oliver -dijo Voss, sin volverse-. Dígame lo que ve.
 
 Repasó lo que llevaba dentro, porque era lo primero que hacía cada mañana desde Milán. Impulso. Ancla. Inercia. Canje. Las cuatro afiladas, sin una mella. Si hoy hacía falta cortar, cortaban. Y fuera de la cabeza, lo que le habían dado en la playa de Hachinohe junto al chaleco táctico. Una radio, un botiquín de campaña y un cuchillo de combate en la funda del pecho, con la empuñadura a la altura de la clavícula, que no había sacado en toda la noche.
 
 No cerró los ojos. A esa distancia y con los ojos abiertos, el Registro le daba formas y no nombres, y era mejor así, porque cuando intentaba ponerles nombre se equivocaba.
 
-—Nueve son la misma firma, estampada nueve veces. Limpia, quieta. Cuatro no. —Tragó—. La de la trenza sale de la raíz del pelo en hilos más finos que un cabello. Los tiene tendidos hacia las barandillas y atados allí, en puntos fríos. Entre punto y punto no hay nada. Parece un telar a medio montar.
+-Nueve son la misma firma, estampada nueve veces. Limpia, quieta. Cuatro no. -Tragó-. La de la trenza sale de la raíz del pelo en hilos más finos que un cabello. Los tiene tendidos hacia las barandillas y atados allí, en puntos fríos. Entre punto y punto no hay nada. Parece un telar a medio montar.
 
-—¿Qué corta?
+-¿Qué corta?
 
-—No lo sé. Sé que está montando algo. —Se frotó la mandíbula—. El de los cubos, al fondo, sigue siendo un pasillo con puertas. Del calvo casi no llega nada. Las demás firmas tienen borde y la suya parece envuelta en tela. Y a la del pañuelo cuesta mirarla. La vista resbala.
+-No lo sé. Sé que está montando algo. -Se frotó la mandíbula-. El de los cubos, al fondo, sigue siendo un pasillo con puertas. Del calvo casi no llega nada. Las demás firmas tienen borde y la suya parece envuelta en tela. Y a la del pañuelo cuesta mirarla. La vista resbala.
 
-—No sabe lo que hacen.
+-No sabe lo que hacen.
 
-—No. Sé dónde mirar.
+-No. Sé dónde mirar.
 
-—Con eso me basta. ER-5 necesita dos minutos para asegurar las cuerdas en las casas laterales, y hasta entonces no se mueve nadie. Después hablo yo.
+-Con eso me basta. ER-5 necesita dos minutos para asegurar las cuerdas en las casas laterales, y hasta entonces no se mueve nadie. Después hablo yo.
 
 Oliver giró la cabeza. A ambos lados de la plataforma, sobre los techos de las casas, ocho soldados trabajaban agachados tras las cumbreras, sin palabras, pasando mosquetones por las vigas. Desde la línea de chalecos los aleros los tapaban. Eran gente que había ensayado lo mismo diez veces en la playa de Hachinohe y a nadie le había parecido nunca una pérdida de tiempo. Iban a medias. A la izquierda tenían las cuerdas clavadas. A la derecha apenas habían empezado.
 

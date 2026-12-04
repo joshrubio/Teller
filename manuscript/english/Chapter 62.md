@@ -1,4 +1,4 @@
-# Chapter 62 — Warmth
+# Chapter 62 — Everyone Has a Birthday
 
 ---
 
@@ -94,7 +94,7 @@ He went straight to the wall where Yusuf still stood, arms crossed, cup in one h
 
 What followed lasted fifteen minutes, and nobody caught it from a distance.
 
-But the group saw it. It was impossible not to: at some point in those fifteen minutes, Voss said something, short, no gesturing, and Yusuf answered with something just as short, and then both men laughed. It wasn't a big laugh. It was the kind that belongs to something specific and old, to a story that needs no context because the context lives in both of them at once.
+But the group saw it. It was impossible not to, at some point in those fifteen minutes, Voss said something, short, no gesturing, and Yusuf answered with something just as short, and then both men laughed. It wasn't a big laugh. It was the kind that belongs to something specific and old, to a story that needs no context because the context lives in both of them at once.
 
 Pier, from the fire, watched them a second. He said nothing.
 
@@ -126,11 +126,11 @@ The tables filled, emptied, filled again. Pier's fire went from a grill to a poi
 
 That was when the game started.
 
-Sabine and Nadia did it standing, facing each other, palms held out toward one another. Everyone else noticed it differently: Riku looked up, Dara narrowed her eyes, Pier kept drinking without turning around, though his posture went slightly more alert.
+Sabine and Nadia did it standing, facing each other, palms held out toward one another. Everyone else noticed it differently, Riku looked up, Dara narrowed her eyes, Pier kept drinking without turning around, though his posture went slightly more alert.
 
 From the low stone, Sisi saw it too. She was half-listening to a conversation between Asha and Dara when Sabine's Anchor opened up in the space, not visible, but present, like the moment before pressure changes. Sisi turned her head. Looked at Sabine. Looked at Nadia. Then looked at Oliver, sitting on the stone bench across the courtyard.
 
-What Sabine and Nadia were doing was this: bringing their hands closer. Slowly. And somewhere along the path between distance and contact, the Domains woke up, Sabine's first, the Anchor spreading outward in a radius Oliver, in another context, would have described as a mesh of stable fixed points; Nadia's answering with concentrated Impulse, contactless force looking to push before the Anchor could set. It wasn't combat. It was closer to a conversation in a language with no words.
+What Sabine and Nadia were doing was this, bringing their hands closer. Slowly. And somewhere along the path between distance and contact, the Domains woke up, Sabine's first, the Anchor spreading outward in a radius Oliver, in another context, would have described as a mesh of stable fixed points; Nadia's answering with concentrated Impulse, contactless force looking to push before the Anchor could set. It wasn't combat. It was closer to a conversation in a language with no words.
 
 Sabine won. Nadia laughed, shook out her hand as if something had stuck to it, and sat back down.
 
@@ -164,7 +164,7 @@ On the low stone, Sisi didn't laugh. Her head was tilted slightly, eyes on Olive
 
 Pier set his cup on the table and came over. He had the manner of someone who'd waited to be asked before explaining.
 
-"You weren't about to do anything with your hands. You were going with your hands." Pier held out his own, palms up. "The Domain isn't in the fingers. It's in the Odem, and Odem doesn't start at the skin—it starts further in. Once you know where yours is, you can feel someone else's reach you. Before you notice it in the body."
+"You weren't about to do anything with your hands. You were going with your hands." Pier held out his own, palms up. "The Domain isn't in the fingers. It's in the Odem, and Odem doesn't start at the skin, it starts further in. Once you know where yours is, you can feel someone else's reach you. Before you notice it in the body."
 
 Oliver listened to that. Filed it. He remembered the training courtyard, a fight he'd watched Park observe in silence a few weeks back, Yusuf and another subject, bodies working from the inside out, as if movement were consequence, not cause. The question Pier had just asked without knowing he'd asked it.
 
@@ -178,7 +178,7 @@ Sisi kept watching. She hadn't changed position since the first round, back stra
 
 "Again," Oliver said.
 
-Sabine raised an eyebrow. Not a no — an evaluation.
+Sabine raised an eyebrow. Not a no, an evaluation.
 
 "With Sabine this time," he said.
 

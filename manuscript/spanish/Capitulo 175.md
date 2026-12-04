@@ -1,28 +1,28 @@
-Capítulo 175 — Bajo la tierra
+Capítulo 175 — Lo que se ha cortado se ha cortado
 
-*18 de julio, 05:15 — costa este*
+*18 de julio, 05:15, costa este*
 
 Ji-ho bajó del helicóptero con una sola mano y sin decir nada.
 
 La playa era estrecha, de arena oscura, y el mar estaba plano y gris hasta donde alcanzaba la vista. No había una gaviota. Cuatro lanchas de ER-4 varadas en fila, dieciséis personas que se habían puesto en pie al verlo, y un sargento que se llevó la mano a la sien con la cara de quien saluda a una estatua.
 
-—Comandante.
+-Comandante.
 
-—Sargento.
+-Sargento.
 
 Pesó el aire, por costumbre. Era su manera de medir el Odem suelto, como otros miden la presión, y la escala no la había puesto nadie más que él. Dieciocho era el aire de un mar sin nada, y por encima de veinte olía a campo donde ha habido guerra. A las cuatro menos ocho, en el barco, le había salido dieciocho, limpio. A las cinco ya fue otro número, y no lo dijo. Ahora le salía veinticuatro, espeso, con un regusto de hierro que no era del mar. Había algo más adelante, tierra adentro, que pesaba. No sabía qué. Lo sabía con la misma seguridad con que sabía el camino a casa de su madre en Incheon, con los ojos cerrados.
 
-—Necesito cuatro hombres que sepan estarse quietos —dijo—. A las seis y cuarto, arriba, en el acantilado. Que no toquen nada y que no hagan preguntas.
+-Necesito cuatro hombres que sepan estarse quietos -dijo-. A las seis y cuarto, arriba, en el acantilado. Que no toquen nada y que no hagan preguntas.
 
-—Sí, comandante.
+-Sí, comandante.
 
-—Gracias.
+-Gracias.
 
 No dijo más. Se quitó la chaqueta, la dobló con la única mano contra el pecho y la dejó sobre la proa de una lancha. Debajo llevaba una camiseta negra, húmeda de la travesía y pegada al cuerpo como una segunda piel, y la tela marcaba todo lo que había debajo. El pecho ancho, el abdomen duro y cuadriculado, el hombro y el brazo izquierdo cordados de músculo hasta la muñeca, con las venas a flor de piel y las cicatrices viejas asomando por el antebrazo. Al otro lado la manga corta colgaba vacía contra el costado. Echó a andar por la arena hacia el interior, y a la luz que empezaba a crecer la línea negra del cuello le llegaba a la mandíbula.
 
 ---
 
-*18 de julio, 05:31 — acantilado este*
+*18 de julio, 05:31, acantilado este*
 
 Subió sin prisa.
 
@@ -76,7 +76,7 @@ Había hecho lo que tenía que hacer. Ahora tocaba esperar a ver si bastaba.
 
 ---
 
-*18 de julio, 05:46 — acantilado este*
+*18 de julio, 05:46, acantilado este*
 
 El sol salió sobre el mar sin que nadie lo viera, salvo él.
 
@@ -90,23 +90,23 @@ El sol terminó de salir. Ji-ho se levantó.
 
 ---
 
-*18 de julio, 06:20 — el tajo*
+*18 de julio, 06:20, el tajo*
 
 Los de ER-4 subieron a las seis y diecinueve, cuatro, con el sargento al frente.
 
 Se pararon a treinta metros del borde, donde el suelo ya no estaba removido, y se quedaron mirando el tajo con la expresión de quien ha visto bajar una montaña. Por el fondo, a ras de tierra, corría todavía una claridad débil, que se apagaba despacio, como el rescoldo de un fuego que alguien ha dejado de alimentar.
 
-—Comandante —dijo el sargento—. Los instrumentos de las lanchas se saturaron a las cinco cuarenta y cinco. Se han recuperado a las seis.
+-Comandante -dijo el sargento-. Los instrumentos de las lanchas se saturaron a las cinco cuarenta y cinco. Se han recuperado a las seis.
 
-—Sí.
+-Sí.
 
-—¿Hay algo que tengamos que vigilar?
+-¿Hay algo que tengamos que vigilar?
 
-—No hay nada que vigilar. —Ji-ho estaba sentado en una piedra, con la espalda recta y la mano sobre la rodilla—. Era Odem. No se guarda. Ni se reconecta, ni se cose. Lo que se ha cortado se ha cortado.
+-No hay nada que vigilar. -Ji-ho estaba sentado en una piedra, con la espalda recta y la mano sobre la rodilla-. Era Odem. No se guarda. Ni se reconecta, ni se cose. Lo que se ha cortado se ha cortado.
 
 El sargento asintió, sin entender.
 
-—Pueden quedarse. Sin tocar nada.
+-Pueden quedarse. Sin tocar nada.
 
 Se quedaron. Uno de ellos le dejó delante, sobre la piedra, un termo de té verde, y se apartó sin esperar gracias.
 
@@ -124,11 +124,11 @@ Nada de eso le servía para lo que venía.
 
 ---
 
-*18 de julio, 07:02 — el tajo*
+*18 de julio, 07:02, el tajo*
 
 El sargento habló por la radio, en voz baja, de espaldas.
 
-—ER-4 a Panamá. Acantilado este. Sale alguien de la grieta.
+-ER-4 a Panamá. Acantilado este. Sale alguien de la grieta.
 
 Ji-ho no se volvió.
 
@@ -144,107 +144,107 @@ Cuando acabó, el peso ya no estaba en la cuenca. Subía por la ladera sur.
 
 ---
 
-*18 de julio, 07:20 — acantilado este*
+*18 de julio, 07:20, acantilado este*
 
 La radio sonó a las siete y veinte, ni un minuto más tarde.
 
-—Ji-ho.
+-Ji-ho.
 
 La voz de Taeho llegó cortada por la estática, pero era la suya, la de siempre, la de un hombre que ha dejado de gritar a fuerza de no ser escuchado. Ji-ho se llevó el auricular al oído con la mano buena.
 
-—Hyeong.
+-Hyeong.
 
-—Son las siete y veinte.
+-Son las siete y veinte.
 
-—Gracias.
+-Gracias.
 
 Hubo un silencio en el que se oía el mar, aquí y allá, a doce millas de distancia y al mismo tiempo.
 
-—Tengo un ejercicio —dijo Ji-ho.
+-Tengo un ejercicio -dijo Ji-ho.
 
-—¿Un ejercicio?
+-¿Un ejercicio?
 
-—Una pregunta. La hacía un hombre que se llamaba Roth.
+-Una pregunta. La hacía un hombre que se llamaba Roth.
 
-—No lo conozco.
+-No lo conozco.
 
-—Yo tampoco. —Se acomodó contra la piedra—. Si todo lo que has vivido volviera a ocurrir otra vez, igual, con cada cosa en su sitio, ¿dirías que sí?
+-Yo tampoco. -Se acomodó contra la piedra-. Si todo lo que has vivido volviera a ocurrir otra vez, igual, con cada cosa en su sitio, ¿dirías que sí?
 
-—Sí.
+-Sí.
 
 Lo dijo antes de que él terminara de hacerla. Ji-ho sonrió, sin que se le viera.
 
-—No lo has pensado.
+-No lo has pensado.
 
-—No hace falta pensarlo.
+-No hace falta pensarlo.
 
-—¿Incluso Fukushima?
+-¿Incluso Fukushima?
 
-—Incluso Fukushima. —La voz de Taeho no tembló—. Incluso lo de tu mano. Dime que no vas a preguntarme por eso.
+-Incluso Fukushima. -La voz de Taeho no tembló-. Incluso lo de tu mano. Dime que no vas a preguntarme por eso.
 
-—No te lo pregunto.
+-No te lo pregunto.
 
-—Entonces ya está.
+-Entonces ya está.
 
 Fue un sí sin condiciones, de los que se dicen una vez en la vida, y Ji-ho lo recibió como se recibe una moneda que se sabía que iba a llegar. Hubo otro silencio. Esta vez más largo.
 
-—Tengo que decirte una cosa —dijo Taeho.
+-Tengo que decirte una cosa -dijo Taeho.
 
-—Lo sé.
+-Lo sé.
 
-—No, escúchame. No lo sabes. —Se aclaró la garganta, se oyó—. Fui yo. Fui yo el que pidió que te mandaran a Fukushima en 2011. Tú eras el mejor que teníamos, y yo dije que nadie más podía ir. No sabía lo que iba a pasar. Sabía lo suficiente. Lo he llevado quince años, y desde Kuji, desde que se supo, no he podido decírtelo mirándote.
+-No, escúchame. No lo sabes. -Se aclaró la garganta, se oyó-. Fui yo. Fui yo el que pidió que te mandaran a Fukushima en 2011. Tú eras el mejor que teníamos, y yo dije que nadie más podía ir. No sabía lo que iba a pasar. Sabía lo suficiente. Lo he llevado quince años, y desde Kuji, desde que se supo, no he podido decírtelo mirándote.
 
 Ji-ho cerró los ojos.
 
-—Lo sé, hyeong.
+-Lo sé, hyeong.
 
-—¿Cómo?
+-¿Cómo?
 
-—Siempre lo he sabido. —Sonrió de verdad esta vez—. Desde antes de que me lo dijeran.
+-Siempre lo he sabido. -Sonrió de verdad esta vez-. Desde antes de que me lo dijeran.
 
 Hubo un sonido largo, entrecortado, que era Taeho respirando por la nariz.
 
-—Abróchate el cuello —dijo Ji-ho.
+-Abróchate el cuello -dijo Ji-ho.
 
-—¿Qué?
+-¿Qué?
 
-—El cuello de la camisa. Lo llevas abierto. Siempre lo llevas abierto cuando mientes o cuando tienes miedo. En el barco hace frío por la mañana.
+-El cuello de la camisa. Lo llevas abierto. Siempre lo llevas abierto cuando mientes o cuando tienes miedo. En el barco hace frío por la mañana.
 
-—¿Cómo sabes que lo llevo abierto?
+-¿Cómo sabes que lo llevo abierto?
 
-—Hyeong.
+-Hyeong.
 
 Se oyó un roce de tela, un botón. Taeho soltó una risa pequeña, rota, que acabó en tos.
 
-—Ya.
+-Ya.
 
-—Gracias por la hora.
+-Gracias por la hora.
 
-—Ji-ho.
+-Ji-ho.
 
-—¿Sí?
+-¿Sí?
 
-—Vuelve.
+-Vuelve.
 
-—Voy a ir a un sitio —dijo Ji-ho—. Es distinto.
+-Voy a ir a un sitio -dijo Ji-ho-. Es distinto.
 
 Colgó antes de que Taeho pudiera contestar.
 
 ---
 
-*18 de julio, 07:24 — acantilado este*
+*18 de julio, 07:24, acantilado este*
 
 Se levantó despacio, como se levanta uno de una sala donde ha esperado en silencio.
 
 Se guardó el libro en el bolsillo del pecho, junto al corazón. Se pasó la mano por la mandíbula, donde la línea negra había ganado un dedo. Miró por última vez la raya del mar, ahora blanca, y a los cuatro de ER-4, que se habían puesto en pie sin que nadie se lo dijera.
 
-—Comandante —dijo el sargento—. ¿Adónde va?
+-Comandante -dijo el sargento-. ¿Adónde va?
 
-—Al centro.
+-Al centro.
 
-—Son cuatro kilómetros.
+-Son cuatro kilómetros.
 
-—Sí.
+-Sí.
 
 Pesó el aire una vez más. Veintiséis, dos más que en la playa, espeso, con un gusto a hierro y a algo dulce debajo, como una fruta que empieza a pudrirse. A lo lejos, hacia el oeste, la isla entera callaba, y era un silencio que pesaba. No dijo nada.
 

@@ -65,4 +65,7 @@ After delivering a complete chapter, end with:
 <!-- claude-reflect: learned rules (saved from the band; edit freely) -->
 ## Learned rules
 - Avoid colons and parentheses in this novel's prose; replace them with commas or periods instead.
+- Semicolons are allowed. Avoid the em dash (—) in this novel's prose (incisos, pauses, asides); use commas or periods. Dialogue is marked with the short hyphen (-) instead of the em dash, and thoughts with asterisks (*pensamiento*). These rules apply to both the Spanish and English versions.
+- Avoid identical or near-identical phrasing when describing actions across a chapter and between chapters; vary the verbs, the structure and the angle of each action beat.
+- Always respond in Spanish.
 <!-- end claude-reflect -->

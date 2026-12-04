@@ -1,4 +1,4 @@
-# Chapter 43 — Node
+# Chapter 43 — That's Not His Domain
 
 Katalin's car had been climbing northeast for twelve minutes, toward a road that didn't even have a name on the map she was trying to follow from memory, when the phone buzzed again. This time it wasn't Ilona with a routine update. It was a call, direct, and Katalin put it on speaker without asking permission.
 
@@ -36,7 +36,7 @@ Park's phone rang before he could ask anything else. Cartwright, not Ilona.
 
 "Because if this goes the way Ilona's afraid it will, someone with my signature needs to be close by when people start asking what AMAT was doing letting a Korean civilian face this alone in the middle of a bridge full of people," Cartwright said. "Do what you have to do. You're not alone on paper anymore, even if you are on the street."
 
-She hung up before Park could answer. Katalin said nothing, but something in the way her grip tightened on the wheel told Park she'd understood the whole sentence just as well as he had: nobody was arriving in time. Everyone was arriving in time for what came after.
+She hung up before Park could answer. Katalin said nothing, but something in the way her grip tightened on the wheel told Park she'd understood the whole sentence just as well as he had, nobody was arriving in time. Everyone was arriving in time for what came after.
 
 ---
 
@@ -58,11 +58,11 @@ A second agent went flying toward the bridge railing, he didn't go into the wate
 
 ---
 
-Park didn't have time to fully process what he was seeing before it happened again. The four agents still standing moved at once, coordinated, trained, one closing in from the north with something Park didn't recognize (an area-containment Domain, a mesh of Odem visible like heat over asphalt), the other two flanking.
+Park didn't have time to fully process what he was seeing before it happened again. The four agents still standing moved at once, coordinated, trained, one closing in from the north with something Park didn't recognize, an area-containment Domain, a mesh of Odem visible like heat over asphalt, the other two flanking.
 
 Zoltán didn't wait for them to finish getting into position.
 
-The one from the north extended his hands first, the mesh starting to weave between his fingers: the feint of a complete net, meant to make Zoltán hesitate between dodging it and breaking through it head-on. Zoltán did neither. He read the pattern an instant before it closed, the threads of heat still unconnected at the left edge, the exact point where the mesh was only intention and not yet a net, and went straight there, not to the center where the agent expected the impact.
+The one from the north extended his hands first, the mesh starting to weave between his fingers, the feint of a complete net, meant to make Zoltán hesitate between dodging it and breaking through it head-on. Zoltán did neither. He read the pattern an instant before it closed, the threads of heat still unconnected at the left edge, the exact point where the mesh was only intention and not yet a net, and went straight there, not to the center where the agent expected the impact.
 
 He touched the man's shoulder before the mesh finished deploying, half a second of contact, nothing more, and the agent folded inward, not backward, as if something had emptied his chest of air and will at the same time. The containment mesh dissolved half-formed, the threads of heat going out one by one on the asphalt like embers.
 

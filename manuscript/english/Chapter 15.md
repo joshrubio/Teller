@@ -1,10 +1,10 @@
-# Chapter 15 — Second Contact
+# Chapter 15 — It's Using the Ground
 
 The technical team spent the following afternoon recalibrating the locators.
 
-The logic: if Saturation created no differential against baseline, there was no way to detect it directly with the current architecture. But Odem dispersion wasn't uniform. An entity with active consciousness created local variations in the pattern even when its total signature matched the baseline. Not temperature: turbulence. Not looking for hot spots, but currents inside water that looked still.
+The logic, if Saturation created no differential against baseline, there was no way to detect it directly with the current architecture. But Odem dispersion wasn't uniform. An entity with active consciousness created local variations in the pattern even when its total signature matched the baseline. Not temperature, turbulence. Not looking for hot spots, but currents inside water that looked still.
 
-The adjustment measured internal variance within the saturated field instead of differential against baseline. It took six hours. The resulting map wasn't a position or a signature, it was a region: the northwest quadrant of the north sector, relative variance concentration above the statistical threshold. An approach zone. Probability, not certainty.
+The adjustment measured internal variance within the saturated field instead of differential against baseline. It took six hours. The resulting map wasn't a position or a signature, it was a region, the northwest quadrant of the north sector, relative variance concentration above the statistical threshold. An approach zone. Probability, not certainty.
 
 Hendricks read it in silence for twelve seconds.
 
@@ -12,7 +12,7 @@ Hendricks read it in silence for twelve seconds.
 
 He didn't mention the margin of error. That was his call to make, and Park learned to read that economy as precision, not omission.
 
-Park read the team as they fell into formation. Holt, from control: fourteen years of records, the instinct of someone who's watched the system work twenty-two times running and learned to trust the pattern, useful for ninety-four percent of Hartford's incidents, with a visible limit in how his access request for page seventy-four had sat unprocessed for twelve years. Hendricks: eleven years, the difference between treating protocol as a tool and treating it as a guarantee, and the exact sense of when that difference mattered. Reyes, with a substrate Domain, Odem through solids, an approximate density signal that in this zone was constant noise, but that two nights ago had taken forty seconds to produce the only diagnosis that had actually fit. Bauer, using Hartford's power grid as a second locator, distorted by decades of saturation to the point where field anomalies showed up in the current patterns. Osei, with containment membranes he couldn't deploy wide without the ambient saturation interfering with them. And Park: a Strength Domain, the contact line, the distinction of being the only operative who'd traded physical blows with the entity and was still functional, a distinction no one had said out loud, processed alongside another thing no one said out loud either: that Ji-ho, with the same Domain and twenty more years in the field, would have ended the first night's incident in two minutes. Park knew that. He'd known it since before it started to matter.
+Park read the team as they fell into formation. Holt, from control, fourteen years of records, the instinct of someone who's watched the system work twenty-two times running and learned to trust the pattern, useful for ninety-four percent of Hartford's incidents, with a visible limit in how his access request for page seventy-four had sat unprocessed for twelve years. Hendricks, eleven years, the difference between treating protocol as a tool and treating it as a guarantee, and the exact sense of when that difference mattered. Reyes, with a substrate Domain, Odem through solids, an approximate density signal that in this zone was constant noise, but that two nights ago had taken forty seconds to produce the only diagnosis that had actually fit. Bauer, using Hartford's power grid as a second locator, distorted by decades of saturation to the point where field anomalies showed up in the current patterns. Osei, with containment membranes he couldn't deploy wide without the ambient saturation interfering with them. And Park, a Strength Domain, the contact line, the distinction of being the only operative who'd traded physical blows with the entity and was still functional, a distinction no one had said out loud, processed alongside another thing no one said out loud either, that Ji-ho, with the same Domain and twenty more years in the field, would have ended the first night's incident in two minutes. Park knew that. He'd known it since before it started to matter.
 
 The operation fell into line in seventeen minutes. Hendricks in command. Reyes on the flank, Odem extended through the substrate. Morales and Brandt on the left flank. Bauer on the right. Osei at the rear. Park at the center of the contact line.
 
@@ -24,7 +24,7 @@ At 23:22, the channel came alive.
 
 "Contact. South sector. Interior quadrant."
 
-Park looked at the dispersion map. The northwest quadrant, six hours of recalibration, an approach zone, high probability of concentration, sat in the same old yellow. South interior sector: baseline. Park ran the calculation without taking his eyes off the screen, and the team crossed toward the south access point.
+Park looked at the dispersion map. The northwest quadrant, six hours of recalibration, an approach zone, high probability of concentration, sat in the same old yellow. South interior sector, baseline. Park ran the calculation without taking his eyes off the screen, and the team crossed toward the south access point.
 
 They found them two blocks inside the interior perimeter, at the south sector crossing.
 
@@ -58,7 +58,7 @@ Morales and Brandt had left Dávila at the edge. They came back to the crossing.
 
 Holt's answer took three seconds.
 
-"No signal. Last known position: south interior, quadrant two."
+"No signal. Last known position, south interior, quadrant two."
 
 Hendricks processed that with the economy of someone who already knew the answer and was just confirming the data.
 
@@ -78,7 +78,7 @@ It didn't finish the sweep.
 
 Hendricks activated the suppression field.
 
-Park felt the immediate consequence: the sector compressed by one degree. The figure didn't vanish, inside the fifteen-meter radius, Hendricks's field kept active Odem from dispersing freely. It pinned the figure into coherent form. That was the operating margin. Fifteen meters, for as long as Hendricks could hold it, was the only space where they could work with anything resembling known rules.
+Park felt the immediate consequence, the sector compressed by one degree. The figure didn't vanish, inside the fifteen-meter radius, Hendricks's field kept active Odem from dispersing freely. It pinned the figure into coherent form. That was the operating margin. Fifteen meters, for as long as Hendricks could hold it, was the only space where they could work with anything resembling known rules.
 
 "Morales," Hendricks said.
 

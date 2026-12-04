@@ -1,4 +1,4 @@
-# Chapter 89 — Practice
+# Chapter 89 — He's a Person, Not a Target
 
 ---
 
@@ -34,15 +34,15 @@ Kaspar let the argument burn itself out without stepping in, not because he had 
 
 ---
 
-The warning arrived the way things that actually mattered usually did: without urgency, in the middle of something else entirely.
+The warning arrived the way things that actually mattered usually did, without urgency, in the middle of something else entirely.
 
-A man Kaspar knew only by sight, a middleman who worked the station area for money and not for loyalty, passed by the terrace with a newspaper under his arm and dropped, in a voice low enough that only Kaspar caught it over the market noise, a sentence that meant nothing to anyone else: *"Someone asked about the man with the light eyes. At the luggage lockers. Yesterday."*
+A man Kaspar knew only by sight, a middleman who worked the station area for money and not for loyalty, passed by the terrace with a newspaper under his arm and dropped, in a voice low enough that only Kaspar caught it over the market noise, a sentence that meant nothing to anyone else, *"Someone asked about the man with the light eyes. At the luggage lockers. Yesterday."*
 
 Kaspar's expression didn't change. He stirred the cold coffee he had no intention of drinking, and let the information settle in alongside everything else he already knew.
 
 It wasn't a surprise. He'd left the gap in the footage himself, careful enough that it would look like a system oversight and not a deliberate move. The photograph on the employee's bed, the same employee Kaspar had paid well enough to disappear without a fight, and not quite well enough to make him feel he owed more than silence, had also been his, placed face-down with the exact precision of someone who knows an object found "by accident" convinces more than one handed over directly.
 
-He'd spent weeks scattering that kind of breadcrumb across half of Switzerland, each one calculated to look like an oversight and to double as a test of patience. Most of the people who found them, if anyone found them at all, stopped right there, satisfied with having come that far, never understanding that reaching the gap in the footage wasn't the end of anything, just the first of several doors. That someone had walked through that door and kept pushing, instead of reporting the find and waiting for instructions, told him something specific about who that person was: someone used to working alone, with the kind of patience an institution rarely managed to cultivate in its own people without it slipping entirely out of their hands.
+He'd spent weeks scattering that kind of breadcrumb across half of Switzerland, each one calculated to look like an oversight and to double as a test of patience. Most of the people who found them, if anyone found them at all, stopped right there, satisfied with having come that far, never understanding that reaching the gap in the footage wasn't the end of anything, just the first of several doors. That someone had walked through that door and kept pushing, instead of reporting the find and waiting for instructions, told him something specific about who that person was, someone used to working alone, with the kind of patience an institution rarely managed to cultivate in its own people without it slipping entirely out of their hands.
 
 Someone had taken the bait. Someone with patience, too, because finding that gap in the footage without anyone pointing it out required exactly the kind of attention Kaspar had spent weeks waiting to see show up.
 
@@ -62,7 +62,7 @@ Sisi hadn't looked away from the florist, even though the exercise was already o
 
 ---
 
-Sisi took longer to start this time, not from any lack of confidence, but the kind of deliberate pause Kaspar already recognized from these few days of watching her: the one that came before an effort she knew was going to cost her something real, weighing whether the cost was worth it before she paid it.
+Sisi took longer to start this time, not from any lack of confidence, but the kind of deliberate pause Kaspar already recognized from these few days of watching her, the one that came before an effort she knew was going to cost her something real, weighing whether the cost was worth it before she paid it.
 
 When she finally did, the florist, mid-conversation with a customer about a bunch of tulips, simply stopped being fully present in his own conversation for five full minutes, answering, smiling, making correct change, the whole time with part of his attention completely absent in a way even he wouldn't be able to name afterward. The customer didn't notice anything strange. Neither did the florist, when Sisi finally let the cut go with the same gradual smoothness she'd used to hold it, with no jolt at all that a trained observer could have pinned down as the exact moment it snapped back.
 
@@ -72,7 +72,7 @@ Kaspar had watched Sisi do remarkable things since she'd left with him, but this
 
 "At the Center I had no reason to try it for that long at a stretch," Sisi said. "Nobody let me."
 
-Tomás didn't say anything to that, but something in his expression, the same tension as before, still not fully resolved, loosened by a degree, as if Sisi's words had touched something he understood better than he wanted to admit: what it felt like to have someone else decide, for you, how far you were allowed to go.
+Tomás didn't say anything to that, but something in his expression, the same tension as before, still not fully resolved, loosened by a degree, as if Sisi's words had touched something he understood better than he wanted to admit, what it felt like to have someone else decide, for you, how far you were allowed to go.
 
 "The warm-up," Sisi said, repeating the word as if testing it. "What's the other thing, then?"
 

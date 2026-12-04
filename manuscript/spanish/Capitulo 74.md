@@ -1,4 +1,4 @@
-# Capítulo 74 — Decisión
+# Capítulo 74 — Depende de qué llames funcionar
 
 ---
 
@@ -12,45 +12,45 @@ Oliver cerró la puerta.
 
 ---
 
-—Hablé con Voss —dijo.
+-Hablé con Voss -dijo.
 
-— Lo sé.
+-Lo sé.
 
 No había estado presente en el corredor. Pero lo sabía.
 
-—El protocolo no va a cambiar. No ahora mismo. —Oliver esperó un segundo antes de continuar—. Hay un grupo de trabajo en Ginebra. Lo propuso él. Lleva nueve meses sin metodología aprobada.
+-El protocolo no va a cambiar. No ahora mismo. -Oliver esperó un segundo antes de continuar-. Hay un grupo de trabajo en Ginebra. Lo propuso él. Lleva nueve meses sin metodología aprobada.
 
 Sisi asintió. Un movimiento pequeño, sin ironía. Miró hacia la ventana y lo dejó aterrizar, el peso de eso, la distancia entre lo que existía y lo que necesitaría, todo sin separarlo.
 
-—Nueve meses —dijo, hacia el cristal.
+-Nueve meses -dijo, hacia el cristal.
 
 Oliver esperó.
 
-— Nueve meses esperando que un sistema aprenda a leer algo que ya existe. Catorce también desde que alguien propuso intentarlo. Un año, seis meses y once días.
+-Nueve meses esperando que un sistema aprenda a leer algo que ya existe. Catorce también desde que alguien propuso intentarlo. Un año, seis meses y once días.
 
 No lo decía como acusación. Lo decía como balance, exactamente lo que era. Luego volvió a mirarlo.
 
-— ¿Cuánto tiempo llevas sabiendo lo que iba a pasar esta noche?
+-¿Cuánto tiempo llevas sabiendo lo que iba a pasar esta noche?
 
-—Desde que llegó al perímetro. —La mirada de verificación, directa—. Lo leí desde lejos. No sus palabras, lo que hay debajo. 
+-Desde que llegó al perímetro. -La mirada de verificación, directa-. Lo leí desde lejos. No sus palabras, lo que hay debajo. 
 
-— ¿Y tú?
+-¿Y tú?
 
 Sisi no respondió de inmediato.
 
-—Yo tenía dudas —dijo al fin—. Por eso quería preguntarte a ti.
+-Yo tenía dudas -dijo al fin-. Por eso quería preguntarte a ti.
 
 Oliver no dijo nada.
 
-—Si tú te ibas —dijo—, significaba algo distinto. Llevas más tiempo mirando esto que yo. ¿Y tú?
+-Si tú te ibas -dijo-, significaba algo distinto. Llevas más tiempo mirando esto que yo. ¿Y tú?
 
 Él sabía que ella ya lo sabía. No el resultado, sabía qué parte de él iba a ceder y hacia dónde. Lo había leído igual que leyó a Kaspar, igual que lo había leído la primera vez. Aun así preguntaba. Necesitaba oírlo.
 
-—Me quedo —dijo.
+-Me quedo -dijo.
 
 Sisi asintió. El mismo movimiento pequeño.
 
-— Entonces ya sé lo que necesitaba saber.
+-Entonces ya sé lo que necesitaba saber.
 
 Se bajó del escritorio. Tomó la mochila del suelo. No se despidió.
 
@@ -64,53 +64,53 @@ Sisi se detuvo frente a Kaspar.
 
 Era la primera vez que lo veía sin el filtro de lo que leía. Lo había tenido en su radio durante días, había sentido la arquitectura de lo que pensaba, la forma en que llevaba cuarenta años siendo la misma cosa sin contradicciones internas que sugirieran impostura. Ahora lo tenía delante. Era viejo. Más de lo que el cuerpo dejaba ver.
 
-—Tienes una pregunta —dijo Kaspar. No como pregunta.
+-Tienes una pregunta -dijo Kaspar. No como pregunta.
 
-—Una —dijo Sisi.
+-Una -dijo Sisi.
 
 Kaspar esperó.
 
-— ¿Qué me pasa a mí?
+-¿Qué me pasa a mí?
 
 No era una pregunta sobre el plan ni la ruta de salida. Era la pregunta que AMAT no había podido responderle en nueve meses, la única que importaba.
 
 Kaspar la miró durante un segundo.
 
-—No lo sé —dijo.
+-No lo sé -dijo.
 
 Sisi no respondió.
 
-—Sé lo que haces. Sé que llevas años haciéndolo y que el coste no está en el cuerpo sino en otra parte, en el peso de lo que tocas, en lo que ocurre después de cada vez que lo usas. Sé que el sistema donde estás no tiene nombre para lo tuyo porque no tiene nada exterior que medir. —No lo dijo como crítica ni como promesa—. Pero lo que eres exactamente, no. Nadie lo sabe todavía.
+-Sé lo que haces. Sé que llevas años haciéndolo y que el coste no está en el cuerpo sino en otra parte, en el peso de lo que tocas, en lo que ocurre después de cada vez que lo usas. Sé que el sistema donde estás no tiene nombre para lo tuyo porque no tiene nada exterior que medir. -No lo dijo como crítica ni como promesa-. Pero lo que eres exactamente, no. Nadie lo sabe todavía.
 
-— Entonces no puedes ayudarme.
+-Entonces no puedes ayudarme.
 
-— Puedo ayudarte a averiguarlo sin que un protocolo decida primero si tienes derecho a intentarlo.
+-Puedo ayudarte a averiguarlo sin que un protocolo decida primero si tienes derecho a intentarlo.
 
 Sisi miró hacia el suelo. No con duda, con el gesto de alguien que deja que algo aterrice antes de seguir.
 
-—Llevas cuarenta años fuera —dijo.
+-Llevas cuarenta años fuera -dijo.
 
-— Cuarenta y dos.
+-Cuarenta y dos.
 
-— ¿Y funciona?
+-¿Y funciona?
 
-—Depende de qué llames funcionar. —Kaspar sacó una mano del bolsillo, sin hacer nada con ella—. Sigo aquí. He visto cómo era el sistema hace cuarenta años y cómo es ahora. He visto lo que les pasa a las personas que se quedan, no a todas, no siempre, y he visto lo que es vivir sin que nadie te diga qué umbral tienes que superar para merecer una revisión.
+-Depende de qué llames funcionar. -Kaspar sacó una mano del bolsillo, sin hacer nada con ella-. Sigo aquí. He visto cómo era el sistema hace cuarenta años y cómo es ahora. He visto lo que les pasa a las personas que se quedan, no a todas, no siempre, y he visto lo que es vivir sin que nadie te diga qué umbral tienes que superar para merecer una revisión.
 
-— ¿Y los que se han ido contigo?
+-¿Y los que se han ido contigo?
 
 Kaspar no desvió la mirada.
 
-— Algunos viven mejor fuera que dentro. Algunos no. Eso también es verdad.
+-Algunos viven mejor fuera que dentro. Algunos no. Eso también es verdad.
 
 Era la respuesta honesta. Sisi lo sabía antes de que la pronunciara, lo había leído antes de que existiera en palabras, pero escucharla cambiaba algo de peso. Un hombre que hubiera venido a convencerla habría encontrado la forma de suavizarlo.
 
-—¿Y yo? —dijo.
+-¿Y yo? -dijo.
 
-—Creo que eres alguien que lleva años esperando que un sistema aprenda a leer algo que ya existe. —La misma cadencia plana de siempre—. Puedo equivocarme.
+-Creo que eres alguien que lleva años esperando que un sistema aprenda a leer algo que ya existe. -La misma cadencia plana de siempre-. Puedo equivocarme.
 
 Sisi levantó la vista.
 
-— No te equivocas.
+-No te equivocas.
 
 ---
 
@@ -143,13 +143,13 @@ Apoyó la mano contra la piedra.
 
 El Domain abrió.
 
-No era percepción en el sentido habitual. Era conocimiento, el edificio entero accesible como un sistema de componentes catalogados: cada bloque en su posición, cada viga en su ángulo, cada muro con el peso exacto que llevaba cuatro siglos sosteniendo. Lo había aprendido en sus primeras semanas, recorriendo los corredores con la mano en la piedra antigua, pieza por pieza, como quien aprende el plano de algo que tiene intención de operar.
+No era percepción en el sentido habitual. Era conocimiento, el edificio entero accesible como un sistema de componentes catalogados, cada bloque en su posición, cada viga en su ángulo, cada muro con el peso exacto que llevaba cuatro siglos sosteniendo. Lo había aprendido en sus primeras semanas, recorriendo los corredores con la mano en la piedra antigua, pieza por pieza, como quien aprende el plano de algo que tiene intención de operar.
 
 Vio tres firmas moviéndose hacia el acceso norte.
 
 Empezó a trabajar.
 
-Desplazó el muro lateral del corredor norte, no lo dobló, no lo deformó: lo movió. Cuatro bloques corriendo hacia el centro, suaves, sin ruido, cerrando el acceso directo.
+Desplazó el muro lateral del corredor norte, no lo dobló, no lo deformó, lo movió. Cuatro bloques corriendo hacia el centro, suaves, sin ruido, cerrando el acceso directo.
 
 Tomás llegó al muro. Lo atravesó sin detenerse, la materia inorgánica no existía para él, nunca había existido. Del otro lado se volvió, se inclinó hacia atrás atravesando la piedra como si fuese mantequilla, emergiendo en el pasillo donde esperaban Kaspar y Sisi.
 
@@ -163,7 +163,7 @@ Tomás cogió a los otros dos del brazo, saltó. Los tres atravesaron.
 
 Kaspar miró a Tomás, la respiración alta, el cuerpo sosteniendo algo que no era solo su propio peso. El Domain extendido sobre tres cuerpos en lugar de uno costaba cada vez.
 
-—Necesitas descansar —dijo Kaspar, sin alzar la voz.
+-Necesitas descansar -dijo Kaspar, sin alzar la voz.
 
 Tomás no respondió. Siguieron adelante.
 
@@ -175,11 +175,11 @@ Pier los vio llegar desde el pasillo de cruce, era la colonia, avanzando en áng
 
 No iban a contención. Iban a dispersión.
 
-—Nordeste —dijo Pier—. Nadia, sur. Asha, el suelo del cruce.
+-Nordeste -dijo Pier-. Nadia, sur. Asha, el suelo del cruce.
 
 Nadia ya miraba el pasillo sur. El Impulso salió recto, un frente de fuerza que alcanzó el clúster a media distancia y lo desplazó contra la pared con impacto seco. Tres unidades cayeron. Las demás se dividieron en cuatro fragmentos más pequeños, desorientadas durante tres segundos, y empezaron a reagruparse.
 
-—Siguen —dijo Nadia.
+-Siguen -dijo Nadia.
 
 Pier no respondió. Abrió el Domain sobre el corredor nordeste y multiplicó el peso local. Cinco veces la gravedad normal. Las criaturas del clúster se aplastaron contra el suelo, el movimiento reducido a arrastre.
 
@@ -189,7 +189,7 @@ No como una grieta, no como una falla, el movimiento demasiado controlado para c
 
 Pier reconoció el movimiento. Alguien estaba operando el edificio desde dentro.
 
-—Voss —dijo. Solo lo había visto hacer eso un puñado de veces, y unca en aquella escala.
+-Voss -dijo. Solo lo había visto hacer eso un puñado de veces, y unca en aquella escala.
 
 Nadie respondió. 
 
@@ -199,11 +199,11 @@ Entonces sintió que la piedra se movía debajo de su mano.
 
 No era su Domain. Era el edificio. Otro bloque desplazándose a dos corredores de distancia, la tensión que ella había aplicado al suelo perdiendo coherencia porque el suelo ya no era la misma pieza que había sido hace diez segundos.
 
-—El corredor sur va a cambiar —dijo Asha.
+-El corredor sur va a cambiar -dijo Asha.
 
 Cambió antes de que terminara la frase. Un bloque angular giró en el acceso este y abrió un hueco donde no había habido ninguno. Los fragmentos del sur encontraron el acceso nuevo antes de que nadie pudiera reposicionarse.
 
-—Dara —dijo Pier.
+-Dara -dijo Pier.
 
 El Doble apareció en el hueco, moviéndose hacia los fragmentos con la solidez suficiente para ser identificado como objetivo prioritario. La colonia giró hacia él. Dara real retrocedió cuatro metros.
 
@@ -213,7 +213,7 @@ Se disolvió.
 
 En ese momento la colonia perdió orientación. No por el Doble, por algo que ocurría en otro punto del edificio. Los ángulos desde los que llegaban los clústeres ya no correspondían a ningún corredor que hubieran registrado. Tres segundos de deriva.
 
-—Petra —dijo Dara.
+-Petra -dijo Dara.
 
 Petra tenía el objetivo en rango. El clúster del sur reconstruido, ocho unidades, masa comparable a la caja de equipamiento en el almacén del acceso este. Canje. El clúster apareció al otro lado de la puerta sellada. La caja apareció en el pasillo.
 
@@ -221,7 +221,7 @@ El pasillo sur quedó vacío.
 
 Pier recalibró el campo de gravedad al nuevo volumen del corredor nordeste. Las criaturas que habían escapado cuando el pasillo cambió venían de vuelta. No coordinadas, todavía desorientadas, pero volviendo.
 
-—El edificio va a seguir cambiando —dijo Pier—. Trabajamos con lo que hay.
+-El edificio va a seguir cambiando -dijo Pier-. Trabajamos con lo que hay.
 
 Asha apretó el suelo un grado más sin responder. Y se desquebrajó.
 
@@ -229,7 +229,7 @@ Asha apretó el suelo un grado más sin responder. Y se desquebrajó.
 
 En el ala este, la colonia perdió orientación durante varios segundos, los ángulos desde los que llegaba ya no correspondían a ningún corredor conocido. Park notó que el frente cambiaba sin entender por qué. Ajustó.
 
-Voss no veía a Park ni a Riku. Veía el espacio que ocupaban, la presión que la colonia ejercía contra la arquitectura, el volumen reclamado por cada unidad en sus distintos puntos. Veía también la firma de Kaspar en el ala norte: antigua, sin precedente en nada que el Domain de Arquitectura hubiera encontrado antes, ocupando el espacio de una forma que no correspondía a ningún cuerpo humano conocido.
+Voss no veía a Park ni a Riku. Veía el espacio que ocupaban, la presión que la colonia ejercía contra la arquitectura, el volumen reclamado por cada unidad en sus distintos puntos. Veía también la firma de Kaspar en el ala norte, antigua, sin precedente en nada que el Domain de Arquitectura hubiera encontrado antes, ocupando el espacio de una forma que no correspondía a ningún cuerpo humano conocido.
 
 Deslizó el bloque angular de la esquina norte, tres toneladas de piedra rotando sobre su eje hasta cerrar el corredor de acceso desde el interior. Una pieza que llevaba cuatrocientos años en ese ángulo exacto, y que ahora estaba en otro.
 
@@ -245,17 +245,17 @@ Solo podía agotarlo.
 
 Oliver llegó al ala norte dos minutos después.
 
-Los dedos sobresalían de la piedra sin grieta, sin apertura. Al otro lado: Kaspar, Sisi con la mochila, la respiración de Tomás audible a través de la materia.
+Los dedos sobresalían de la piedra sin grieta, sin apertura. Al otro lado, Kaspar, Sisi con la mochila, la respiración de Tomás audible a través de la materia.
 
 El corredor a su espalda ya no tenía la geometría que Oliver recordaba. Las proporciones eran distintas. Algo había estado trabajando el edificio desde dentro.
 
 Kaspar lo miró.
 
-—Todavía a tiempo —dijo.
+-Todavía a tiempo -dijo.
 
 Oliver miró a Sisi. Sisi le devolvió la mirada.
 
-—Vuelve —dijo Oliver.
+-Vuelve -dijo Oliver.
 
 Sisi no respondió. Lo sostuvo un instante.
 

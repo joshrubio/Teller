@@ -1,4 +1,4 @@
-# Chapter 19 — Architecture
+# Chapter 19 — Which Wing Do We Put Him In?
 
 The corridor was a hundred and four meters long. Voss had counted them on the way in, without meaning to, and again on the way back. It was a way of processing the world he'd had for as long as he could remember, one AMAT had turned into a tool, first through training, then through years of use, until the tool and the man became difficult to tell apart.
 
@@ -50,7 +50,7 @@ Another silence, longer this time.
 
 "No."
 
-"Then either Registry develops differently in each subject, or the previous cases were underdeveloped at the time of evaluation, or" — Maren paused the way a researcher pauses when framing something she doesn't want to say wrong — "we're looking at something that isn't quite the same thing as the previous cases."
+"Then either Registry develops differently in each subject, or the previous cases were underdeveloped at the time of evaluation, or," Maren paused the way a researcher pauses when framing something she doesn't want to say wrong, "we're looking at something that isn't quite the same thing as the previous cases."
 
 "All three hypotheses are compatible with each other," Voss said. "Which is why I need you to prepare his containment protocol at the center."
 
@@ -82,7 +82,7 @@ They worked out the logistics over the next twelve minutes, minimal staff, an ad
 
 "Then the minimum effective containment is visual," Maren said.
 
-"In transport, and during periods without technical supervision: a blindfold. Block observation before he can read structure. It's not a permanent solution, it's the transit protocol until we have a full evaluation of his thresholds."
+"In transport, and during periods without technical supervision, a blindfold. Block observation before he can read structure. It's not a permanent solution, it's the transit protocol until we have a full evaluation of his thresholds."
 
 "The rest of the time he needs real supervision," Maren said. "Not inhibitors. Someone who knows what he's looking at when he looks."
 
@@ -136,11 +136,11 @@ Voss left the meeting room with what he'd come for, and with the comfortable cer
 
 That night, in the room assigned to him, Voss drafted the initial evaluation.
 
-Not the full report, that would take weeks. Just field notes: what he'd observed, what he'd inferred, what remained uncategorized. It was a document no one else would read for months, possibly years, which gave him the freedom to be precise without the concessions institutional prose required.
+Not the full report, that would take weeks. Just field notes, what he'd observed, what he'd inferred, what remained uncategorized. It was a document no one else would read for months, possibly years, which gave him the freedom to be precise without the concessions institutional prose required.
 
 He wrote for twenty minutes. When he finished, he read the last line twice.
 
-*GRH-094-S: structural Odem perception confirmed. Instinctive unbinding capability on first exposure. Real-time behavior reading, undocumented in prior cases. Capability ceiling assessment: indeterminate. Note: subject actively protects sensitive information with no instruction to do so. Non-utilitarian motivation. Requires follow-up.*
+*GRH-094-S, structural Odem perception confirmed. Instinctive unbinding capability on first exposure. Real-time behavior reading, undocumented in prior cases. Capability ceiling assessment, indeterminate. Note, subject actively protects sensitive information with no instruction to do so. Non-utilitarian motivation. Requires follow-up.*
 
 Non-utilitarian motivation was his way of documenting what he didn't know how to classify. In thirty years working with agents and anomalous subjects, Voss had learned that almost all behavior under pressure was, ultimately, rational, oriented toward survival, toward benefit, toward preserving something the subject valued in measurable terms. Oliver's caution in protecting Park's vocabulary was rational. The subject had correctly assessed that giving up information could carry consequences for a third party.
 

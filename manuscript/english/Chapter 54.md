@@ -1,4 +1,4 @@
-# Chapter 54 — The One Born of Blood
+# Chapter 54 — She Was Born This Way
 
 Casimira never brought up the half-lit cigar again, or the answer she hadn't gotten. She simply told Park, that same afternoon, to be ready to leave before midnight, and from there everything left of the two days of houses, lines, and dominoes tables closed behind them like a door.
 

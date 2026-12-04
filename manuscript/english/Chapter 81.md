@@ -1,4 +1,4 @@
-# Chapter 81 — What's Asked of You
+# Chapter 81 — Specifically, We Cover You
 
 ---
 
@@ -76,7 +76,7 @@ The answer took several minutes, long enough that Oliver started to wonder if Pa
 
 *The gym sequence. The one you copied off me that afternoon. Thought you were still practicing it.*
 
-Oliver stared at the ceiling for a moment. Of course he remembered it. Not the empty movements he'd copied before, with no mechanism behind them, this was different, and he knew it because he'd lived it in his own body: fifteen minutes of real accumulation, the vibration in his hand that wasn't a tremor, the fear before it had a name, and Park's voice from the far end of the gym, *go back to the start, one step, slow*, the only instruction he'd needed for the weight to find a channel again.
+Oliver stared at the ceiling for a moment. Of course he remembered it. Not the empty movements he'd copied before, with no mechanism behind them, this was different, and he knew it because he'd lived it in his own body, fifteen minutes of real accumulation, the vibration in his hand that wasn't a tremor, the fear before it had a name, and Park's voice from the far end of the gym, *go back to the start, one step, slow*, the only instruction he'd needed for the weight to find a channel again.
 
 *Haven't tried it again,* he wrote. *Not without you there.*
 
@@ -110,7 +110,7 @@ The morning session started before the real sky, the one that existed outside th
 
 They were taken out through a side access Oliver hadn't seen the day before, to a cleared stretch of ground between two ridges, sheltered enough from the wind to make the cold bearable but not comfortable. Other groups were already there, spread out in blocks with the same tribal geometry Oliver had noticed in the mess hall.
 
-Dax's group occupied one end, already warming up with a discipline that didn't need anyone to order it. Among them, Oliver recognized a man with a Spanish accent he'd glimpsed in the mess hall the night before, quieter than the rest, but watching Dax with a fixed, unbroken attention, as if he were memorizing something beyond the exercises. Riku, following the same gaze, pointed it out without needing words: arms moving with an almost electric precision, an almost imperceptible sparking at the fingertips that vanished the moment Oliver tried to fix his eyes on it.
+Dax's group occupied one end, already warming up with a discipline that didn't need anyone to order it. Among them, Oliver recognized a man with a Spanish accent he'd glimpsed in the mess hall the night before, quieter than the rest, but watching Dax with a fixed, unbroken attention, as if he were memorizing something beyond the exercises. Riku, following the same gaze, pointed it out without needing words, arms moving with an almost electric precision, an almost imperceptible sparking at the fingertips that vanished the moment Oliver tried to fix his eyes on it.
 
 Johanna's group, closer to the center, had fewer people and less noise, her out front, setting the pace of stretches the rest followed without anyone asking why she led. A dark-skinned woman, calm even in the cold, quietly corrected another candidate's posture without the instructor having to step in, the same kind of silent authority as Johanna herself, though warmer, less cutting.
 

@@ -1,16 +1,16 @@
-# Chapter 12 — 1952
+# Chapter 12 — The Protocol Exists Because It Works
 
-Friday, September 5, 1952. The location was the Georgeville sector, 0.7 kilometers from downtown Hartford, Connecticut. Coordinates: 41°45'52"N, 72°40'58"W. A neighborhood of ground-floor storefronts and apartment blocks above them, an ice cream shop on the corner of Ann Street that had opened that same summer. The kind of urban fabric found in every mid-sized city in the Northeast, unremarkable precisely because it had no reason to be otherwise.
+Friday, September 5, 1952. The location was the Georgeville sector, 0.7 kilometers from downtown Hartford, Connecticut. Coordinates, 41°45'52"N, 72°40'58"W. A neighborhood of ground-floor storefronts and apartment blocks above them, an ice cream shop on the corner of Ann Street that had opened that same summer. The kind of urban fabric found in every mid-sized city in the Northeast, unremarkable precisely because it had no reason to be otherwise.
 
 The anomaly was logged by the AMAT-NA Northeast monitoring station at 14:54 Pacific time. By 14:56, the indices had crossed the Class S threshold. It was the first time that had happened in the history of the North American branch. AMAT-EU took forty-three minutes to confirm.
 
 In those forty-three minutes, the two hundred twelve people in the sector stopped being passersby.
 
-The incident report describes what followed in the language reports use when language runs out: *presence of non-standard classification entity, environmental effects within previously undocumented parameters, impact on affected subjects per Appendix D.* Appendix D wasn't attached. What was in the body of the report, because someone had judged it relevant and unclassifiable, was this: the buildings stayed standing. The streetlights stayed lit. The asphalt showed no visible structural damage. An aerial photograph taken two days later showed a radial pattern on the pavement in the north sector, not cracks, not burns, but a concentric discoloration the technical reports classified as saturation. The ground had absorbed something it didn't know how to give back.
+The incident report describes what followed in the language reports use when language runs out, *presence of non-standard classification entity, environmental effects within previously undocumented parameters, impact on affected subjects per Appendix D.* Appendix D wasn't attached. What was in the body of the report, because someone had judged it relevant and unclassifiable, was this, the buildings stayed standing. The streetlights stayed lit. The asphalt showed no visible structural damage. An aerial photograph taken two days later showed a radial pattern on the pavement in the north sector, not cracks, not burns, but a concentric discoloration the technical reports classified as saturation. The ground had absorbed something it didn't know how to give back.
 
 The Georgeville sector wasn't destroyed. It was occupied.
 
-For twelve hours, something the AMAT-NA archives had never seen before turned four blocks of downtown Hartford into a place no one could enter. Residents who tried to approach from outside described the same resistance: not a barrier, but a certainty. The certainty that the space no longer belonged to them.
+For twelve hours, something the AMAT-NA archives had never seen before turned four blocks of downtown Hartford into a place no one could enter. Residents who tried to approach from outside described the same resistance, not a barrier, but a certainty. The certainty that the space no longer belonged to them.
 
 The only testimony recovered from inside belongs to subject S-0. Male, twenty-three. Ground-floor employee at the corner of [REDACTED] and Ann Street. Four pages. Two accessible.
 
@@ -20,7 +20,7 @@ The only testimony recovered from inside belongs to subject S-0. Male, twenty-th
 
 *"I don't think it knew we were there. Not at first."*
 
-*"When it turned—"*
+*"When it turned..."*
 
 The third page didn't continue onto the fourth.
 
@@ -34,7 +34,7 @@ The report didn't say what AMAT-NA found in the buildings' basements when they e
 
 The entity withdrew on its own before the perimeter was even complete. No confrontation. No response to contact protocols. No documented cause. At 06:30 on September 6, something that had occupied four blocks of Hartford for twelve hours left the same way it arrived, without explanation, without a trace, except for what it left in the ground, in the window glass, and in twenty-three people who never came home.
 
-Destination: unknown.
+Destination, unknown.
 
 The perimeter went up under cover of an accident at an experimental AEC atomic facility. It was 1952. The Cold War made it easy not to ask questions. The cover story has changed twice since then. The fence line hasn't moved.
 
@@ -50,11 +50,11 @@ The device, standard AMAT-NA hardware, encrypted, no access to commercial networ
 
 He thought about the call with Cartwright.
 
-It hadn't been long. The AMAT-NA agent who'd handled his assignment right after, a name Park hadn't bothered to register, because it wasn't the name that mattered, gave him three facts, in this order: mission M4, Hartford zone, special-zone protocol, briefing in thirty-six hours. Efficient. Correct. None of the nuance the call left out but that Park heard anyway: that M4 was a team mission, not a lead assignment. That Hartford was routine management, not an escalation. That an agent with two field missions under his belt, one where he'd ignored seven warnings and let an unclassified civilian take down a Class III Authority, didn't get Hartford because it matched his trajectory. He got it because it was the kind of assignment the agency handed to someone it needed to keep busy while it decided what to do with him.
+It hadn't been long. The AMAT-NA agent who'd handled his assignment right after, a name Park hadn't bothered to register, because it wasn't the name that mattered, gave him three facts, in this order, mission M4, Hartford zone, special-zone protocol, briefing in thirty-six hours. Efficient. Correct. None of the nuance the call left out but that Park heard anyway, that M4 was a team mission, not a lead assignment. That Hartford was routine management, not an escalation. That an agent with two field missions under his belt, one where he'd ignored seven warnings and let an unclassified civilian take down a Class III Authority, didn't get Hartford because it matched his trajectory. He got it because it was the kind of assignment the agency handed to someone it needed to keep busy while it decided what to do with him.
 
 Park knew that.
 
-He also knew what wasn't in any agency evaluation: that he'd downloaded the Hartford file the moment he got the assignment, two days ago. That the three special-access requests he'd filed covered the 1952 follow-up report, Appendix C of S-0's testimony, and the complete AMAT-EU correspondence from the event's first forty-eight hours.
+He also knew what wasn't in any agency evaluation, that he'd downloaded the Hartford file the moment he got the assignment, two days ago. That the three special-access requests he'd filed covered the 1952 follow-up report, Appendix C of S-0's testimony, and the complete AMAT-EU correspondence from the event's first forty-eight hours.
 
 Hartford wasn't a cooldown posting. It was the only lead he had.
 
@@ -80,9 +80,9 @@ The device buzzed. 19:48.
 
 He moved off from the perimeter, toward the east corner.
 
-The Hartford base occupied the bottom two floors of a building on the perimeter's east corner, one of the originals from 1952, claimed by AMAT-NA when it put up the fence and never given back. From the outside it still looked like what it had been before that September: a brick commercial building, the name of some import company faded above the main entrance. The perimeter fence ran three meters from the north facade. Technically, the building sat inside the cordon.
+The Hartford base occupied the bottom two floors of a building on the perimeter's east corner, one of the originals from 1952, claimed by AMAT-NA when it put up the fence and never given back. From the outside it still looked like what it had been before that September, a brick commercial building, the name of some import company faded above the main entrance. The perimeter fence ran three meters from the north facade. Technically, the building sat inside the cordon.
 
-Park noticed it the moment he walked in: the air had a density that didn't match any enclosed building he'd ever been in. Softer than in the active sector, but present. Seventy-two years of saturation didn't care about the line between inside the fence and a building someone had decided was far enough outside to be livable.
+Park noticed it the moment he walked in, the air had a density that didn't match any enclosed building he'd ever been in. Softer than in the active sector, but present. Seventy-two years of saturation didn't care about the line between inside the fence and a building someone had decided was far enough outside to be livable.
 
 The man who opened the door was somewhere in his fifties, with the stance of someone who'd occupied the same space long enough to know exactly how much room he took up in it.
 
@@ -90,9 +90,9 @@ The man who opened the door was somewhere in his fifties, with the stance of som
 
 "Holt," Park answered.
 
-The ground floor was operational: two rows of monitoring stations, eight or nine headset-wearing technicians facing screens with real-time sector readings, a central board showing the four-block map with saturation points marked by density. The north sector showed red. The south, orange. Everything else, yellow. Park had never seen a zone map with no green on it anywhere.
+The ground floor was operational, two rows of monitoring stations, eight or nine headset-wearing technicians facing screens with real-time sector readings, a central board showing the four-block map with saturation points marked by density. The north sector showed red. The south, orange. Everything else, yellow. Park had never seen a zone map with no green on it anywhere.
 
-"Hendricks will be here in ten minutes," Holt said, not looking up from the equipment. "He'll run the operational briefing. What you need to know from me is this: Hartford's gone seventy-two years without a category escalation. The protocol exists because it works." Holt looked at him for the first time. "As long as it keeps working, there's no reason to change it."
+"Hendricks will be here in ten minutes," Holt said, not looking up from the equipment. "He'll run the operational briefing. What you need to know from me is this. Hartford's gone seventy-two years without a category escalation. The protocol exists because it works." Holt looked at him for the first time. "As long as it keeps working, there's no reason to change it."
 
 Park didn't answer.
 
@@ -102,11 +102,11 @@ Holt nodded, as if the silence were the right answer.
 
 The briefing was on the second floor. The room smelled like coffee and something harder to name, not quite stale, but the kind of air that had been breathing the same density long enough to stop telling it apart from itself.
 
-Sixteen people. Park counted while he looked for a seat, three rows of chairs, the central screen with the live sector map, two support techs at the back with tablets. He recognized several from the files he'd read before arriving, though the files hadn't prepared him well for the in-person versions. The ones who'd been at Hartford a while had the specific look of people who sit through the same briefing on a regular basis: no notepad, device on the table, watching the screen without the tension of someone who needs to memorize what they already know. The ones fresh off rotation looked different. Park picked them out without effort. They made up about half the room.
+Sixteen people. Park counted while he looked for a seat, three rows of chairs, the central screen with the live sector map, two support techs at the back with tablets. He recognized several from the files he'd read before arriving, though the files hadn't prepared him well for the in-person versions. The ones who'd been at Hartford a while had the specific look of people who sit through the same briefing on a regular basis, no notepad, device on the table, watching the screen without the tension of someone who needs to memorize what they already know. The ones fresh off rotation looked different. Park picked them out without effort. They made up about half the room.
 
 Holt spoke first, standing in front of the map, in the tone of someone who knows that everyone who needs to already knows what he's about to say.
 
-"For the ones new to this rotation: Hartford has run seventy-two years of active perimeter without a single category escalation. That's not luck. That's protocol." He pointed at the map without taking his eyes off the room. "The north sector's had three months of unstable readings. The reason's in the zone report you should've already read. The protocol doesn't change for unstable readings." A pause that wasn't waiting for a response.
+"For the ones new to this rotation. Hartford has run seventy-two years of active perimeter without a single category escalation. That's not luck. That's protocol." He pointed at the map without taking his eyes off the room. "The north sector's had three months of unstable readings. The reason's in the zone report you should've already read. The protocol doesn't change for unstable readings." A pause that wasn't waiting for a response.
 
 No one asked. The ones with time in already knew. The new arrivals learned fast that it wasn't the kind of pause looking for an answer.
 
@@ -152,9 +152,9 @@ Page seventy-four was the first of the forty-three he couldn't access.
 
 It didn't say ACCESS DENIED.
 
-It said:
+It said.
 
-*[CLASSIFICATION REF: 1952-HFD-S / RESTRICTED ACCESS — EU-GENEVA PROTOCOL]*
+*[CLASSIFICATION REF, 1952-HFD-S / RESTRICTED ACCESS, EU-GENEVA PROTOCOL]*
 
 Park read the reference. He'd seen it before. Not in the Hartford file, in Oliver Webb's file. In the open capacity-classification section AMAT-EU had opened after Grayhaven, back when Park was still standing at the street perimeter waiting for the agency vehicles to turn the corner.
 
@@ -184,7 +184,7 @@ When he looked back, the north sector was empty.
 
 Three seconds later, from inside the building behind him, the alarm sounded.
 
-It wasn't loud. It was the kind of signal that didn't need to be, because everyone in that building already knew what it meant. Park heard movement start immediately: footsteps on the ground floor, the sound of equipment being gathered, voices with the economy of people who don't need to say out loud what they already know.
+It wasn't loud. It was the kind of signal that didn't need to be, because everyone in that building already knew what it meant. Park heard movement start immediately, footsteps on the ground floor, the sound of equipment being gathered, voices with the economy of people who don't need to say out loud what they already know.
 
 Park started moving right away.
 
@@ -192,7 +192,7 @@ Park started moving right away.
 
 Monsters, natural phenomena, apparitions, catastrophes, even deities, in AMAT's eyes, they all traced back to the same thing. Odem. And, more certain than probable, to the same category of phenomenon. Authorities.
 
-For eighty years, recording, containing, and learning from these anomalies had been AMAT's mission. But even before that, for the famous and the ordinary alike, Domain users and everyday people, humanity's natural enemy already had a name. Ruler. That was the title given to the strange, incomprehensible scale of power wielded by phenomena that threatened the entire human race. Not just a couple of blocks in Connecticut or Grayhaven. Something capable of leveling not a city, not a country, but continents. Humanity's greatest enemy. One that could only be fought by grasping an idea that looked like fear but, in practice, came closer to revelation: all myths are true. That was AMAT's founding principle, the Agency for the Monitoring of Anomalous Threats.
+For eighty years, recording, containing, and learning from these anomalies had been AMAT's mission. But even before that, for the famous and the ordinary alike, Domain users and everyday people, humanity's natural enemy already had a name. Ruler. That was the title given to the strange, incomprehensible scale of power wielded by phenomena that threatened the entire human race. Not just a couple of blocks in Connecticut or Grayhaven. Something capable of leveling not a city, not a country, but continents. Humanity's greatest enemy. One that could only be fought by grasping an idea that looked like fear but, in practice, came closer to revelation, all myths are true. That was AMAT's founding principle, the Agency for the Monitoring of Anomalous Threats.
 
 Park knew that better than anyone. He knew it because he'd lived it since he was old enough to understand anything. That was why the idea of a Ruler, even glimpsed only through what it had left behind, alarmed him this much. That was why he'd read the reports fourteen times. Not obsession. Not compulsion. Fear, or more precisely, certainty. The certainty that even the faintest trace of something unseen for seventy-three years carried incalculable danger. In this specific context, protocol was only the surface layer of a much larger problem. A limited framework for a threat that Hartford, with seventy-three years of monitoring an abandoned block in the north zone, seemed to have lost sight of.
 
@@ -216,7 +216,7 @@ Hendricks looked at him.
 
 "Yes."
 
-A pause. Holt wasn't there, he probably would be in a few minutes. The decision was Hendricks's alone. Park could see it in his face: the ball was in his court.
+A pause. Holt wasn't there, he probably would be in a few minutes. The decision was Hendricks's alone. Park could see it in his face, the ball was in his court.
 
 "Can you identify the exact point?" he asked finally, eyes on the north sector on the device.
 
@@ -254,7 +254,7 @@ The point agent stopped. He held the zone locator over the spot. The reading cli
 
 Park didn't answer.
 
-The sector was quiet. Not the quiet of an empty space, the other kind: the one that had already been there when they arrived, unchanged since they'd crossed the perimeter, as if Hartford's noise had simply given up trying to get in.
+The sector was quiet. Not the quiet of an empty space, the other kind, the one that had already been there when they arrived, unchanged since they'd crossed the perimeter, as if Hartford's noise had simply given up trying to get in.
 
 The point agent moved ten more meters toward the north corner. Routine. Protocol said confirm the full radius before reporting clear.
 
@@ -268,7 +268,7 @@ Three seconds of stillness.
 
 Then movement from the west.
 
-Park turned toward it before the point agent could call it out. His body had processed it before his reasoning caught up: this wasn't the same movement. It was simultaneous. East and west at once, three seconds apart, from positions with no line of sight between them.
+Park turned toward it before the point agent could call it out. His body had processed it before his reasoning caught up, this wasn't the same movement. It was simultaneous. East and west at once, three seconds apart, from positions with no line of sight between them.
 
 Exploration protocol had no section for that.
 
@@ -282,7 +282,7 @@ It was impact first, a dry, massive blow against the building on the east corner
 
 The rear agent was against the wall.
 
-He hadn't fallen. He'd been slammed there, the position of the body said so before anything else did: the impossible angle of the shoulders against the stone, the head tilted in a way no living posture allowed. He'd hit high, above shoulder height, and dropped from there.
+He hadn't fallen. He'd been slammed there, the position of the body said so before anything else did, the impossible angle of the shoulders against the stone, the head tilted in a way no living posture allowed. He'd hit high, above shoulder height, and dropped from there.
 
 The point agent took a second.
 

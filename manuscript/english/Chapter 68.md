@@ -1,16 +1,16 @@
-# Chapter 68 — Pattern
+# Chapter 68 — Next Time, Warn Me First
 
-The date arrived on Monday, not as a confirmed mission but as a parameter: tentative evaluation date, Authority classification pending confirmation, team to be determined. Voss called the proto-team into the office in the north wing. Oliver, Riku, Dara, Pier, Asha. A date on the calendar and four walls.
+The date arrived on Monday, not as a confirmed mission but as a parameter, tentative evaluation date, Authority classification pending confirmation, team to be determined. Voss called the proto-team into the office in the north wing. Oliver, Riku, Dara, Pier, Asha. A date on the calendar and four walls.
 
 Nobody asked questions. Everyone left knowing the same thing and thinking different things.
 
-Oliver spent the next two weeks in a way the word training didn't quite cover. Mornings with Maren: pushing the selective-attention threshold past the point of controlled saturation, learning exactly where the edge sat so he could work close to it without crossing it. Afternoons in the gym: Tension, Anchor, Impulse, activating and holding until the cost stopped surprising him. Nights on the floor with his eyes closed, redistributing Odem from one point of the body to another, trying to hold two positions at once without the second consuming the first.
+Oliver spent the next two weeks in a way the word training didn't quite cover. Mornings with Maren, pushing the selective-attention threshold past the point of controlled saturation, learning exactly where the edge sat so he could work close to it without crossing it. Afternoons in the gym, Tension, Anchor, Impulse, activating and holding until the cost stopped surprising him. Nights on the floor with his eyes closed, redistributing Odem from one point of the body to another, trying to hold two positions at once without the second consuming the first.
 
 The day before tactical training he spent without opening the notebook once. There was nothing left to write down.
 
 ---
 
-The summons arrived Thursday morning: five names, a time, work clothes.
+The summons arrived Thursday morning, five names, a time, work clothes.
 
 Oliver reached the outdoor space in the south wing and found the other four already there. Dara stretching with the focus of someone who turns a warm-up into real preparation. Pier standing with his arms crossed, reading the space with eleven years of looking at training rooms. Riku adjusting his left wristband, tighter than the right, always. Asha leaning against the back wall, still.
 
@@ -24,9 +24,9 @@ Nobody asked about the "if."
 
 ---
 
-The first three minutes made something clear that none of them had said out loud: Park wasn't training. He was evaluating.
+The first three minutes made something clear that none of them had said out loud, Park wasn't training. He was evaluating.
 
-Dara got there first. She drove her elbow into Park's side before anyone else had closed the circle, a real hit, well placed. Park rotated with the impact instead of against it, absorbed Dara's momentum, and gave it back: a forearm shove to the shoulder that sent her two meters back and left her recalibrating. It wasn't a block. It was a response.
+Dara got there first. She drove her elbow into Park's side before anyone else had closed the circle, a real hit, well placed. Park rotated with the impact instead of against it, absorbed Dara's momentum, and gave it back, a forearm shove to the shoulder that sent her two meters back and left her recalibrating. It wasn't a block. It was a response.
 
 Pier came second. He came in low, trying to destabilize the center of gravity. Park dropped too, hooked Pier's leg with his knee, and used Pier's own weight to turn him, Pier ended up with his back to Park for the second it took him to reorient, and that second was enough for Park to close the radius against Asha, who was coming in from the flank.
 
@@ -40,11 +40,11 @@ Oliver didn't go in head-on. He read from the margin. Park's Domain accumulating
 
 Asha closed with open hands, looking for the neck or the shoulder, any sustained point of contact where she could apply resistance and slow Park's next move. Riku had shifted to the back in the meantime, calculating the flanking angle that would leave Park with the fewest exits, the position from which, when the moment came to release Static, the radius would land on Park without reaching any of his own.
 
-Park went for the space Asha had opened by closing in. He passed between them before either finished arriving: he went for Riku first, drove a forearm into his side while Riku was still measuring the angle, and turned him with his own momentum to put him outside the radius. Riku landed on the side mat shoulder-first, got up, returned to position.
+Park went for the space Asha had opened by closing in. He passed between them before either finished arriving, he went for Riku first, drove a forearm into his side while Riku was still measuring the angle, and turned him with his own momentum to put him outside the radius. Riku landed on the side mat shoulder-first, got up, returned to position.
 
 "Again," Asha said, and the group went again.
 
-This time Pier went first. Not head-on, he took the oblique angle where Park's weight would be least distributed, waited for the step, and at the exact moment Park shifted his center of gravity to his left foot, drove a palm into his right side. It wasn't brute force: it was geometry applied to another person's body, the kind of intervention someone with eleven years of reading mass and balance executes when he doesn't have his Domain available. Park felt it late, the point of application was right and the timing was right. He absorbed the push with a rotated hip, redistributed it, and gave it back in the same direction: Pier ended up two meters from where he'd started, carried there by his own momentum.
+This time Pier went first. Not head-on, he took the oblique angle where Park's weight would be least distributed, waited for the step, and at the exact moment Park shifted his center of gravity to his left foot, drove a palm into his right side. It wasn't brute force, it was geometry applied to another person's body, the kind of intervention someone with eleven years of reading mass and balance executes when he doesn't have his Domain available. Park felt it late, the point of application was right and the timing was right. He absorbed the push with a rotated hip, redistributed it, and gave it back in the same direction. Pier ended up two meters from where he'd started, carried there by his own momentum.
 
 Dara reached Park from behind with a forearm to the neck, a clean grip. Park lowered his center of gravity, bent his knees, and turned, Dara flew over his shoulder and hit the ground with a dull thud that echoed through the whole space. She got up immediately. Her teeth were clenched.
 
@@ -72,25 +72,25 @@ Park looked at him for a moment. He didn't say anything.
 
 Park's signature changed.
 
-Oliver saw the signature change before they felt it in their bodies, and said:
+Oliver saw the signature change before they felt it in their bodies, and said.
 
 "Now."
 
-Pier went first. Gravity on the right side of the space increased, a dead zone that tripled the effort of every step there. Park calculated the edge of the field and started working outside it, but Pier had been waiting for exactly that: the weight landed exactly where Park had calculated it wouldn't. Park stopped for half a second, real, visible, and in that half second Dara went for the left flank and Asha went for the center.
+Pier went first. Gravity on the right side of the space increased, a dead zone that tripled the effort of every step there. Park calculated the edge of the field and started working outside it, but Pier had been waiting for exactly that, the weight landed exactly where Park had calculated it wouldn't. Park stopped for half a second, real, visible, and in that half second Dara went for the left flank and Asha went for the center.
 
-Dara arrived. She drove a forearm into Park's side, a clean hit, and Park absorbed it with a rotated hip, the energy of the impact going sideways instead of into the center. Park counterattacked with an elbow to Dara's shoulder before she finished the movement: Dara went two meters backward and needed the wall to keep from falling.
+Dara arrived. She drove a forearm into Park's side, a clean hit, and Park absorbed it with a rotated hip, the energy of the impact going sideways instead of into the center. Park counterattacked with an elbow to Dara's shoulder before she finished the movement. Dara went two meters backward and needed the wall to keep from falling.
 
 "The Double," Oliver said. "Now, from the other side."
 
-Dara deployed the Double without fully recovering her position: the projection materialized three meters to Park's left, identical in weight and posture. Park looked at both figures for less than a second, left foot forward on the real one, as Oliver had seen, and instead of attacking Dara, went for the Double with enough force to make her choose: hold the projection or dodge. Dara dodged. The Double dissolved. Park used the moment Dara redirected her attention to close inside her radius and shove her with his shoulder, Dara hit the ground again, this time without the wall.
+Dara deployed the Double without fully recovering her position, the projection materialized three meters to Park's left, identical in weight and posture. Park looked at both figures for less than a second, left foot forward on the real one, as Oliver had seen, and instead of attacking Dara, went for the Double with enough force to make her choose, hold the projection or dodge. Dara dodged. The Double dissolved. Park used the moment Dara redirected her attention to close inside her radius and shove her with his shoulder, Dara hit the ground again, this time without the wall.
 
 "Don't put it away," Oliver said. "Hold two."
 
-Riku released Static. The lights along the side flickered and went out. The clock lost its digits. The room went into real dimness, enough light from the courtyard outside to make out silhouettes, not angles. Riku was the only one who operated well under those conditions: the left-side asymmetry gave him location without sight. Park didn't need Odem to move either.
+Riku released Static. The lights along the side flickered and went out. The clock lost its digits. The room went into real dimness, enough light from the courtyard outside to make out silhouettes, not angles. Riku was the only one who operated well under those conditions, the left-side asymmetry gave him location without sight. Park didn't need Odem to move either.
 
 Oliver tried something he hadn't planned.
 
-Asha's Tension, conditions 0–3, weeks of practice, activated at Park's ankle. Not immobilizing: the kind of friction that interrupts a sequence without stopping it outright. The cost hit immediately under multiple loads.
+Asha's Tension, conditions 0–3, weeks of practice, activated at Park's ankle. Not immobilizing, the kind of friction that interrupts a sequence without stopping it outright. The cost hit immediately under multiple loads.
 
 Park felt something. Half a step recalibrated, weight shifted to the opposite axis. And then Park went straight for Oliver.
 
@@ -98,11 +98,11 @@ Oliver didn't fully manage to dodge, Park caught his forearm, redirected the mom
 
 "Different signature," Asha said, without looking at Oliver.
 
-The group had Park boxed in for the first time: Pier's gravitational field on the left, Riku's Static covering the flank, Dara with two simultaneous Doubles from different angles, Oliver could see in her face how much it cost her to hold them, and Asha closing the center. Park's range of movement was cut in half. Oliver was coordinating from the side with his shoulder aching, losing the finer margins but still reading the middle layers.
+The group had Park boxed in for the first time. Pier's gravitational field on the left, Riku's Static covering the flank, Dara with two simultaneous Doubles from different angles, Oliver could see in her face how much it cost her to hold them, and Asha closing the center. Park's range of movement was cut in half. Oliver was coordinating from the side with his shoulder aching, losing the finer margins but still reading the middle layers.
 
 He read Park adjust his axis, he was about to exit through Riku's side. A second before he moved, Oliver activated Anchor.
 
-Not on Park directly: on the ground under his left foot, the point of contact, fixing it to the substrate for half a second. The cost landed on top of the Tension cost still lingering, double load, simultaneous reading of five active signatures, the selective-attention threshold grazing the edge. But Anchor answered.
+Not on Park directly, on the ground under his left foot, the point of contact, fixing it to the substrate for half a second. The cost landed on top of the Tension cost still lingering, double load, simultaneous reading of five active signatures, the selective-attention threshold grazing the edge. But Anchor answered.
 
 Park felt it. His left foot didn't lift when it should have. Half a second of stillness he wasn't expecting.
 
@@ -114,13 +114,13 @@ Park looked at Pier. Then he looked at Oliver. He didn't say anything.
 
 Then Park escalated.
 
-Oliver read the signature charging and shouted:
+Oliver read the signature charging and shouted.
 
 "Dara, out of the center."
 
-Dara didn't have time to process the instruction before Park moved, but Oliver had already activated Impulse, a straight line from the side, pushing Dara half a meter to the right. It wasn't enough to get her fully clear. Stage 2's impact caught her at an angle instead of head-on: Dara spun on her axis and went down with her arm cushioning the fall instead of taking the full weight in the chest.
+Dara didn't have time to process the instruction before Park moved, but Oliver had already activated Impulse, a straight line from the side, pushing Dara half a meter to the right. It wasn't enough to get her fully clear. Stage 2's impact caught her at an angle instead of head-on. Dara spun on her axis and went down with her arm cushioning the fall instead of taking the full weight in the chest.
 
-Asha didn't have that cover. She reached the point of contact and the released momentum hit her shoulder with a force that didn't match the visible movement: it threw her two meters back and left her bracing a hand against the mat. Pier caught the rebound in his own gravitational field and lost his footing.
+Asha didn't have that cover. She reached the point of contact and the released momentum hit her shoulder with a force that didn't match the visible movement, it threw her two meters back and left her bracing a hand against the mat. Pier caught the rebound in his own gravitational field and lost his footing.
 
 Stage 2. Accumulation released from rest. No run-up, no signal, no visible preparation.
 
@@ -136,7 +136,7 @@ Pier had already gone left. Park passed between Asha and the space where Dara's 
 
 Pier took control in two seconds.
 
-But the momentum was broken. The next ninety seconds were accumulated deterioration: Riku extended Static past the safe radius and accidentally cut Asha's line of sight. Dara and Pier covered the same zone. Oliver was still on his feet but seeing only outlines, mass, speed, no internal structure.
+But the momentum was broken. The next ninety seconds were accumulated deterioration. Riku extended Static past the safe radius and accidentally cut Asha's line of sight. Dara and Pier covered the same zone. Oliver was still on his feet but seeing only outlines, mass, speed, no internal structure.
 
 Park stopped.
 
@@ -210,7 +210,7 @@ Park waited again.
 
 ---
 
-Oliver found out about the conversation the only way he found out about almost anything at the Center: he crossed paths with Park in the north-wing corridor an hour later and read the signature without deciding to. Not altered. Quieter, the specific way things go quiet after receiving a confirmation they'd been waiting for without knowing they were waiting for it.
+Oliver found out about the conversation the only way he found out about almost anything at the Center, he crossed paths with Park in the north-wing corridor an hour later and read the signature without deciding to. Not altered. Quieter, the specific way things go quiet after receiving a confirmation they'd been waiting for without knowing they were waiting for it.
 
 He didn't ask.
 

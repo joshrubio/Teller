@@ -1,8 +1,8 @@
-# Chapter 78 — Two Fronts
+# Chapter 78 — Last Time I Didn't Have Two Folders
 
 ---
 
-The room had no official name that anyone used. Voss had been showing up there for two days, and in that time had already picked up the same habit as everyone else: the room, nothing more, said with the tone of something that no longer needs an introduction.
+The room had no official name that anyone used. Voss had been showing up there for two days, and in that time had already picked up the same habit as everyone else, the room, nothing more, said with the tone of something that no longer needs an introduction.
 
 Horseshoe table, sixteen chairs, one for each branch with its own vote, plus the ones added without a vote when the topic required it. Voss had come in with two folders, not one, she'd brought them together on purpose, knowing that separating them would only give the council two chances to say no instead of one.
 
@@ -12,7 +12,7 @@ Cartwright sat at the back, no vote on this item of the agenda, with the kind of
 
 Outside, Geneva was waking to the kind of uniform gray sky that couldn't quite decide whether it was going to rain. Voss had crossed the city on foot from the hotel, forty minutes she usually used to put her thoughts in order, though at this stage in the process there was nothing left to order. The two folders had been written months ago, reviewed, rewritten until every sentence said exactly what it needed to say and nothing more. What she needed to put in order this morning was patience.
 
-Voss felt the space before she sat down, the habit of years reading proportions without deciding to, the volume of the room, sixteen chairs and the walls that held them, denser today than usual. It wasn't an active reading, just the background perception that never fully switched off: more people in the non-voting seats, more screens connected from branches that didn't normally bother following sessions like this live. Someone had spread word that today she was presenting both documents together. That alone told her something about how many people considered today's outcome to matter.
+Voss felt the space before she sat down, the habit of years reading proportions without deciding to, the volume of the room, sixteen chairs and the walls that held them, denser today than usual. It wasn't an active reading, just the background perception that never fully switched off, more people in the non-voting seats, more screens connected from branches that didn't normally bother following sessions like this live. Someone had spread word that today she was presenting both documents together. That alone told her something about how many people considered today's outcome to matter.
 
 "Let's start with the group," the session chair said, not looking up from his own papers. "The status of the Valais group."
 
@@ -42,7 +42,7 @@ A brief silence. Park Taeho hadn't said anything yet, and Voss knew, from six ye
 
 A voice from one of the non-voting seats, further back in the horseshoe, cut in before Voss could open the second folder.
 
-"With respect, Evaluator Voss," the man said, Voss couldn't immediately place his name, a minor branch that rarely spoke up in sessions of this weight — "you've spent two days talking about risk and framework. You haven't said a word about what happens if the council approves the classification and one of these seven does something this body can't justify afterward. What guarantee do we have?"
+"With respect, Evaluator Voss," the man said, Voss couldn't immediately place his name, a minor branch that rarely spoke up in sessions of this weight, "you've spent two days talking about risk and framework. You haven't said a word about what happens if the council approves the classification and one of these seven does something this body can't justify afterward. What guarantee do we have?"
 
 "None," Voss said. "The same guarantee this council had before approving my classification, thirty years ago, or that of any other senior evaluator in this room. The risk doesn't disappear with the framework. The framework only decides who's responsible for managing it when it appears."
 
@@ -66,7 +66,7 @@ The session chair turned a page without saying anything. The director of AMAT-Sw
 
 Nobody answered that directly. The session chair looked around the table, counting something that wasn't formal votes yet, the temperature of the room before the temperature turned into a decision.
 
-"We're going to review both documents with more time than we have today," he said. "That's not a no. It's not a yes either. It's what it is: more time."
+"We're going to review both documents with more time than we have today," he said. "That's not a no. It's not a yes either. It's what it is, more time."
 
 "How much time, in concrete terms?" Voss said. "I ask because I've been getting the same answer for nine months, and 'more time' without a date behind it is, in practice, indistinguishable from a no. I'd rather have an honest no than a promise nobody plans to keep this quarter."
 

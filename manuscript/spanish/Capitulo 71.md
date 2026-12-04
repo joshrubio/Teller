@@ -1,10 +1,10 @@
-# Capítulo 71 — El Viejo
+# Capítulo 71 — Porque nadie más lo va a hacer
 
 ---
 
 La misión terminó cerca de las seis de la mañana, aunque Oliver había perdido la cuenta antes de que terminara.
 
-Lo que quedó después fue: Riku en el centro de la masa de gusanos, Park agachado junto a él con la linterna, Maren cruzando el bosque a paso rápido sin que nadie tuviera que pedírselo. Y luego los vehículos en la pista forestal, el motor de la segunda furgoneta arrancando antes de que cerraran la puerta trasera, y la carretera de regreso con sus curvas cerradas mientras el cielo empezaba a aclarar sobre las crestas. Esa luz de primera hora que no calienta nada todavía, solo revela. Yusuf conducía. Oliver iba en la primera furgoneta con Pier y Asha. Nadie hablaba.
+Lo que quedó después fue. Riku en el centro de la masa de gusanos, Park agachado junto a él con la linterna, Maren cruzando el bosque a paso rápido sin que nadie tuviera que pedírselo. Y luego los vehículos en la pista forestal, el motor de la segunda furgoneta arrancando antes de que cerraran la puerta trasera, y la carretera de regreso con sus curvas cerradas mientras el cielo empezaba a aclarar sobre las crestas. Esa luz de primera hora que no calienta nada todavía, solo revela. Yusuf conducía. Oliver iba en la primera furgoneta con Pier y Asha. Nadie hablaba.
 
 Nadie había dormido.
 
@@ -12,7 +12,7 @@ Nadie había dormido.
 
 El pueblo tenía ciento cuarenta residentes permanentes y un médico que ejercía como punto de emergencia regional. Hana había llamado desde el campo. La historia de cobertura era accidente de entrenamiento, lo suficientemente vaga para no necesitar verificación antes de las siete de la mañana.
 
-Oliver no vio la llegada de Riku a la consulta. Estaba en el otro lado de la calle cuando sacaron la camilla de la furgoneta, y para cuando cruzó ya habían cerrado la puerta interior. Lo que sí vio fue el brazo izquierdo de Riku cuando Park lo pasó por delante, el antebrazo descubierto, el guante retirado en algún punto del bosque, la piel sin daño visible pero con una cualidad que el Registro captó antes de que Oliver procesara qué estaba mirando. El área alrededor del codo hasta la muñeca tenía una textura diferente en la lectura: el Odem ahí era más silencioso de lo que debería ser, como un canal que había dado todo lo que tenía y no había vuelto a llenarse todavía. Oliver apartó la vista.
+Oliver no vio la llegada de Riku a la consulta. Estaba en el otro lado de la calle cuando sacaron la camilla de la furgoneta, y para cuando cruzó ya habían cerrado la puerta interior. Lo que sí vio fue el brazo izquierdo de Riku cuando Park lo pasó por delante, el antebrazo descubierto, el guante retirado en algún punto del bosque, la piel sin daño visible pero con una cualidad que el Registro captó antes de que Oliver procesara qué estaba mirando. El área alrededor del codo hasta la muñeca tenía una textura diferente en la lectura, el Odem ahí era más silencioso de lo que debería ser, como un canal que había dado todo lo que tenía y no había vuelto a llenarse todavía. Oliver apartó la vista.
 
 Maren entró con Riku. Hana la siguió con el teléfono todavía en la mano. El resto del equipo se distribuyó por la sala de espera o se quedó de pie junto a la puerta.
 
@@ -30,13 +30,13 @@ A mitad del camino se detuvo y miró a Oliver.
 
 No dijo nada. La mirada duró dos segundos, el tiempo suficiente para que Oliver entendiera que Voss había leído el informe preliminar de Maren y había catalogado el dato de los catorce minutos en el mismo archivo que el Stage 3 de Riku. Luego Voss siguió hacia la puerta.
 
-Oliver lo entendió: catorce minutos era un umbral documentable. El Stage 3 de Riku era también un umbral documentable. En este momento, el de Riku era el que importaba más.
+Oliver lo entendió, catorce minutos era un umbral documentable. El Stage 3 de Riku era también un umbral documentable. En este momento, el de Riku era el que importaba más.
 
 ---
 
 A las diez de la mañana llevaba tres horas en la sala de espera y el Registro no terminaba de aquietarse.
 
-No era lectura activa, lo llevaba en pasivo desde que cruzaron la pista forestal. Era que cada vez que el cansancio cedía un poco, el campo volvía a cargarse solo con la densidad de la sala: nueve personas con Dominio activo o en recuperación, sus firmas presentes aunque nadie hiciera nada con ellas. El Odem bajo estrés y agotamiento tenía una frecuencia diferente al Odem en reposo. Oliver lo había aprendido a identificar sin querer. Era como intentar ignorar el zumbido de algo que lleva encendido demasiado tiempo.
+No era lectura activa, lo llevaba en pasivo desde que cruzaron la pista forestal. Era que cada vez que el cansancio cedía un poco, el campo volvía a cargarse solo con la densidad de la sala, nueve personas con Dominio activo o en recuperación, sus firmas presentes aunque nadie hiciera nada con ellas. El Odem bajo estrés y agotamiento tenía una frecuencia diferente al Odem en reposo. Oliver lo había aprendido a identificar sin querer. Era como intentar ignorar el zumbido de algo que lleva encendido demasiado tiempo.
 
 Salió.
 
@@ -50,7 +50,7 @@ Cuando los abrió, había un hombre sentado a dos metros.
 
 La firma llegó antes que cualquier otra impresión.
 
-No fue lectura activa, fue que algo al margen del pasivo no encajó, y el Registro lo señaló antes de que Oliver decidiera prestarle atención. La firma era incorrecta. No de la manera en que lo es un nodo vacío, que Oliver conocía bien desde Grayhaven. No de la manera en que lo es un Dominio activo, que siempre tenía una frecuencia reconocible incluso en alguien nuevo. Esto era otra cosa: capas superpuestas que el Registro intentaba resolver simultáneamente y no podía, como si la misma cuenta estuviera escrita veinte veces en veinte libros distintos y nadie pudiera decidir cuál de todas era la entrada real. El resultado no era cacofonía. Era antiguo. Esa era la única palabra que volvía cada vez que Oliver intentaba clasificarlo. La firma era más vieja que el cuerpo que la contenía.
+No fue lectura activa, fue que algo al margen del pasivo no encajó, y el Registro lo señaló antes de que Oliver decidiera prestarle atención. La firma era incorrecta. No de la manera en que lo es un nodo vacío, que Oliver conocía bien desde Grayhaven. No de la manera en que lo es un Dominio activo, que siempre tenía una frecuencia reconocible incluso en alguien nuevo. Esto era otra cosa, capas superpuestas que el Registro intentaba resolver simultáneamente y no podía, como si la misma cuenta estuviera escrita veinte veces en veinte libros distintos y nadie pudiera decidir cuál de todas era la entrada real. El resultado no era cacofonía. Era antiguo. Esa era la única palabra que volvía cada vez que Oliver intentaba clasificarlo. La firma era más vieja que el cuerpo que la contenía.
 
 Oliver lo miró.
 
@@ -58,11 +58,11 @@ El hombre tendría unos treinta y cinco años, o eso parecía. Ropa funcional si
 
 Luego lo miró a él.
 
-—¿Problema con el agua? —dijo en francés, señalando la fuente con un gesto mínimo. El acento era centroeuropeo. No de aquí.
+-¿Problema con el agua? -dijo en francés, señalando la fuente con un gesto mínimo. El acento era centroeuropeo. No de aquí.
 
 Oliver tardó un segundo.
 
-— No sé.
+-No sé.
 
 El hombre asintió como si fuera una respuesta suficiente.
 
@@ -72,33 +72,33 @@ No dijo nada más durante un momento. Oliver dejó que el Registro siguiera inte
 
 El hombre pidió algo al camarero que había abierto una ventana del bar, café, aparentemente. Se volvió hacia Oliver.
 
-— Paso por aquí cada cierto tiempo. Hay algo en esta parte del Valais.
+-Paso por aquí cada cierto tiempo. Hay algo en esta parte del Valais.
 
-— ¿A qué se refiere?
+-¿A qué se refiere?
 
-—La gente viene de paso y acaba quedándose más de lo planeado. —Una pausa mínima, sin énfasis. —Martin.
+-La gente viene de paso y acaba quedándose más de lo planeado. -Una pausa mínima, sin énfasis. -Martin.
 
 Dio un apellido. Oliver lo registró y no pudo recuperarlo un segundo después, no como algo olvidado, sino como algo que no había aterrizando del todo. Dio el suyo.
 
-—¿Y usted qué hace por aquí? —Martin miró la furgoneta aparcada frente a la consulta médica, sin señalarla explícitamente—. Parece que ha sido una noche larga.
+-¿Y usted qué hace por aquí? -Martin miró la furgoneta aparcada frente a la consulta médica, sin señalarla explícitamente-. Parece que ha sido una noche larga.
 
-—Entrenamiento —dijo Oliver. La misma cobertura que Hana.
+-Entrenamiento -dijo Oliver. La misma cobertura que Hana.
 
-— Claro.
+-Claro.
 
 El tono no era irónico. Era el de alguien que acepta la respuesta sin creerla y decide que eso no cambia la conversación.
 
-—¿Tiene alguno usted? —dijo Oliver. Era directo y lo sabía. Pero la firma seguía sin resolverse y la pregunta directa era el único camino que le quedaba.
+-¿Tiene alguno usted? -dijo Oliver. Era directo y lo sabía. Pero la firma seguía sin resolverse y la pregunta directa era el único camino que le quedaba.
 
 Martin giró levemente la cabeza.
 
-— ¿Alguno de qué?
+-¿Alguno de qué?
 
-— Un Dominio.
+-Un Dominio.
 
 La palabra no debería usarse fuera del Centro. Martin no parpadeó, no se tensó, no mostró la pequeña dislocación que tenía la gente cuando escuchaba terminología que no reconocía.
 
-—Sí —dijo.
+-Sí -dijo.
 
 ---
 
@@ -106,55 +106,55 @@ Ninguno de los dos habló durante un momento.
 
 Oliver leyó la firma de nuevo. Las capas seguían superponiéndose. La capa exterior era consistente con la edad aparente del hombre, treinta y tantos, sin tensión activa visible. Pero por debajo había otra. Y por debajo, otra más. El número de capas que podía distinguir antes de que el Registro perdiera resolución era más alto que en cualquier persona que hubiera leído nunca. Como si alguien hubiera impreso el mismo documento treinta veces encima del anterior y la tinta de la primera copia siguiera visible a través de todo lo demás.
 
-—La fatiga después de una lectura sostenida —dijo Martin, sin cambio de tono, sin que hubiera transición visible que lo justificara—. No es como la fatiga física. No duele de esa manera. Es más parecido a silencio. Como si hubiera habido una señal presente durante tanto tiempo que habías dejado de registrarla como señal hasta que se detiene.
+-La fatiga después de una lectura sostenida -dijo Martin, sin cambio de tono, sin que hubiera transición visible que lo justificara-. No es como la fatiga física. No duele de esa manera. Es más parecido a silencio. Como si hubiera habido una señal presente durante tanto tiempo que habías dejado de registrarla como señal hasta que se detiene.
 
 Oliver no respondió.
 
-—Y cuando el silencio llega —continuó Martin— hay un momento en que la frontera entre lo que ves y lo que eres es menos clara de lo que era antes de que empezaras.
+-Y cuando el silencio llega -continuó Martin- hay un momento en que la frontera entre lo que ves y lo que eres es menos clara de lo que era antes de que empezaras.
 
 Nadie le había descrito eso. No Maren, no Pier, no el protocolo de Maren, no los seis meses de sesiones. Era demasiado específico para ser especulación.
 
-—¿Cómo sabe eso? —dijo Oliver.
+-¿Cómo sabe eso? -dijo Oliver.
 
-—He tenido tiempo para observarlo. —Lo dijo como un dato menor—. En mí y en otros.
+-He tenido tiempo para observarlo. -Lo dijo como un dato menor-. En mí y en otros.
 
-— ¿Cuánto tiempo?
+-¿Cuánto tiempo?
 
 Martin miró sus propias manos. Un gesto breve, no el de Riku buscando el origen de algo, sino el de alguien comprobando algo que ya sabe que está ahí.
 
-— Suficiente para que lo que acabo de describir me resulte completamente abstracto. Como intentar recordar qué se sentía no saber leer.
+-Suficiente para que lo que acabo de describir me resulte completamente abstracto. Como intentar recordar qué se sentía no saber leer.
 
 Oliver dejó que eso se asentara.
 
-— ¿Por qué me dice esto?
+-¿Por qué me dice esto?
 
-—Porque nadie más lo va a hacer. —Sin dramatismo. Sin peso añadido. —Las personas con ese tipo de información o no la tienen en términos articulables, o la tienen y prefieren no dártela porque cambia cómo usas lo que tienes. Y hay ventaja en que alguien que ya lo ha vivido te nombre las cosas antes de que llegues a ellas por tu cuenta.
+-Porque nadie más lo va a hacer. -Sin dramatismo. Sin peso añadido. -Las personas con ese tipo de información o no la tienen en términos articulables, o la tienen y prefieren no dártela porque cambia cómo usas lo que tienes. Y hay ventaja en que alguien que ya lo ha vivido te nombre las cosas antes de que llegues a ellas por tu cuenta.
 
 Oliver pensó en Voss mirándolo dos segundos en la sala de espera. En Maren documentando el umbral de catorce minutos como un punto de datos más en un informe que iría a Evaluación Central.
 
-—No le estoy diciendo que el sistema te esté mintiendo —añadió Martin—. Te digo que algunas cosas no se aprenden en protocolo. Se aprenden viviendo con ellas el tiempo suficiente.
+-No le estoy diciendo que el sistema te esté mintiendo -añadió Martin-. Te digo que algunas cosas no se aprenden en protocolo. Se aprenden viviendo con ellas el tiempo suficiente.
 
 ---
 
 La luz había bajado un grado desde que Oliver había salido del edificio. Desde dentro llegaba el sonido atenuado de alguien hablando por teléfono, probablemente Hana.
 
-—Hay alguien en su grupo —dijo Martin entonces— cuyo régimen de evaluación no es evaluación. Es gestión de algo que el sistema no sabe cómo leer desde fuera.
+-Hay alguien en su grupo -dijo Martin entonces- cuyo régimen de evaluación no es evaluación. Es gestión de algo que el sistema no sabe cómo leer desde fuera.
 
 No dijo el nombre.
 
 Oliver se quedó quieto.
 
-—He visto versiones anteriores de ese protocolo. Diferente institución, misma lógica: cuando no puedes evaluar algo, lo contentas. —Una pausa de tres segundos, exacta—. Y la persona dentro de eso lleva más tiempo en ese tipo de sistema del que debería llevar cualquier persona.
+-He visto versiones anteriores de ese protocolo. Diferente institución, misma lógica, cuando no puedes evaluar algo, lo contentas. -Una pausa de tres segundos, exacta-. Y la persona dentro de eso lleva más tiempo en ese tipo de sistema del que debería llevar cualquier persona.
 
-—¿La conoce? —La pregunta salió más brusca de lo que pretendía.
+-¿La conoce? -La pregunta salió más brusca de lo que pretendía.
 
-—No personalmente. —La precisión era deliberada. —Conozco su situación. Conozco cómo funciona el sistema con perfiles como el suyo.
+-No personalmente. -La precisión era deliberada. -Conozco su situación. Conozco cómo funciona el sistema con perfiles como el suyo.
 
 Oliver no dijo nada.
 
 Llevaba semanas sin nombrar lo que Martin acababa de nombrar. El protocolo de Sisi era más restrictivo que el de cualquier otra persona en el Centro, sin salidas no supervisadas, sin sesiones sin personal presente, sin comunicación no monitoreada. Las razones que le habían dado eran coherentes. Seguían siendo coherentes ahora mismo. Y seguían sintiéndose insuficientes de la misma manera que habían sido insuficientes el primer día y todos los días desde entonces, solo que Oliver no había encontrado la frase exacta para describirlo hasta que un desconocido con una firma imposible la dijo en voz alta en una plaza de un pueblo que Oliver no sabía cómo se llamaba.
 
-—No te estoy pidiendo que hagas nada —dijo Martin—. Solo nombro lo que ya sabes.
+-No te estoy pidiendo que hagas nada -dijo Martin-. Solo nombro lo que ya sabes.
 
 ---
 
@@ -178,7 +178,7 @@ Volvió a entrar.
 
 Park estaba de nuevo en la sala de espera. Levantó la vista cuando Oliver abrió la puerta, no una pregunta, pero tampoco neutral.
 
-—Aire —dijo Oliver.
+-Aire -dijo Oliver.
 
 Park asintió.
 
@@ -188,7 +188,7 @@ A las doce y media, Maren abrió la puerta interior.
 
 Miró al grupo. Luego miró específicamente a Oliver, con la atención de alguien que está verificando un dato más que buscando contacto.
 
-—Está despierto —dijo—. La firma está estabilizando.
+-Está despierto -dijo-. La firma está estabilizando.
 
 Y volvió adentro.
 

@@ -1,4 +1,4 @@
-﻿# Chapter 107 — Arrival / Rules of the Game
+﻿# Chapter 107 — This Is a Real City
 
 ---
 
@@ -26,13 +26,13 @@ A murmur ran through the warehouse, muted almost instantly by the same disciplin
 
 "It's not just about surviving each other, or us," Reber went on. "It's about surviving the city itself without the city finding out you're here. No one draws attention. No one leaves a trace a civilian remembers twice. One roof, two people, maximum. The whole group under the same roof gets noticed, gets remembered, becomes the weird neighbor on the fifth floor before the week is out. Split up tonight, not tomorrow. Whoever gets discovered, gets discovered alone, there's no containment team behind you cleaning up what you leave loose."
 
-An instructor started handing out small boxes, one per candidate. Oliver opened his over his palm: the badge with his name engraved, yes, but underneath, in ordered layers, much more. A flat device, card-sized, with a screen that lit on its own at his touch, the Board, in miniature, portable, already updating with his own name in some slot he hadn't looked at yet. A tiny earpiece, short-range communication. A wad of bills in a currency that wasn't his own. And, at the bottom, an ID card with his face and a name that wasn't Oliver Webb.
+An instructor started handing out small boxes, one per candidate. Oliver opened his over his palm, the badge with his name engraved, yes, but underneath, in ordered layers, much more. A flat device, card-sized, with a screen that lit on its own at his touch, the Board, in miniature, portable, already updating with his own name in some slot he hadn't looked at yet. A tiny earpiece, short-range communication. A wad of bills in a currency that wasn't his own. And, at the bottom, an ID card with his face and a name that wasn't Oliver Webb.
 
 "This is a real deployment," Nadia said, her voice dropping without her meaning it to. "Not an exercise with a safety net. They've given us money. A fake identity. Like we actually have to pass as someone else the whole week."
 
 "Because that's exactly what it is," Asha said, already inspecting her own card with the same attention she gave any structure. "Half the test is the hunt. The other half is that no one outside this room notices the hunt is happening."
 
-"And this," Riku said, turning the badge between his fingers, the underside showing the same institutional summary as Oliver's: Domain, estimated rank, a line of assessment that sounded like a closed file, not a game, "is what's actually on the line. Literally."
+"And this," Riku said, turning the badge between his fingers, the underside showing the same institutional summary as Oliver's, Domain, estimated rank, a line of assessment that sounded like a closed file, not a game, "is what's actually on the line. Literally."
 
 "Keeping it until the end," Oliver said, "means you get to keep it."
 
@@ -88,7 +88,7 @@ They split up without much discussion, but not at random, Asha had marked a radi
 
 With each of them alert in their own room, the communicator open, the designated hour arrived. And nothing. Everyone could hear, from their own spot, a sigh from Pier that sounded more like relief than disappointment.
 
-"This is good, it means tomorrow really starts—"
+"This is good, it means tomorrow really starts..."
 
 Somewhere several blocks away, Dara laughed for real, and for a second it was almost audible how her body doubled over on the bed, until Riku, awake enough for it to sound more true than interruption, cut in.
 
@@ -124,7 +124,7 @@ No one answered that either, but from the way the silence changed, Oliver knew D
 
 "You didn't need to say it." Riku was already pulling his boots on. "If I leave you asleep, you go anyway. I'd rather come with you than have you go alone. And besides, if the thing about the number one on the Board is true, I'm not letting you find him by yourself."
 
-Oliver felt something like guilt move behind his ribs, fast and without warning, and for a second thought about saying no, that Riku was wrong, that he'd never do something like that behind everyone's back. What he said, instead, was:
+Oliver felt something like guilt move behind his ribs, fast and without warning, and for a second thought about saying no, that Riku was wrong, that he'd never do something like that behind everyone's back. What he said, instead, was.
 
 "I wasn't going to go alone."
 

@@ -1,4 +1,4 @@
-# Chapter 94 — What Nobody Says
+# Chapter 94 — It Was Never About Riku
 
 ---
 
@@ -16,7 +16,7 @@ Riku didn't answer. Reber didn't wait for him to, he nodded once, like someone c
 
 ---
 
-Asha treated it like a problem to solve, not gossip to chase. She didn't force anything, she simply used the one thing she already had: a board position high enough that candidates with more time at the center treated her as an equal, not a rookie asking strange questions.
+Asha treated it like a problem to solve, not gossip to chase. She didn't force anything, she simply used the one thing she already had, a board position high enough that candidates with more time at the center treated her as an equal, not a rookie asking strange questions.
 
 She spent the following days dropping by, no visible pattern, near whoever might know something, a knowledge candidate during an archive session, someone from the peer-evaluation group in the mess line, two sentences with an instructor who remembered her from Val Bedretto. Nothing that looked like an investigation. All it looked like was a curious candidate, with time to spare and a good memory for what people told her.
 
@@ -48,7 +48,7 @@ That night, after dinner, she gathered the whole group in Oliver's room.
 
 "There's more," Pier said, from the corner where he'd been quiet for a while. "I've been asking around on my own, my way. One of the more senior instructors confirmed the place has existed for years, long before anyone from Dax's group ever arrived. They never close it entirely because, according to him, 'a place like that always finds another door if you take this one away.' They'd rather know where it is than pretend it doesn't exist."
 
-"And Yegor isn't the only one who uses it that way," Petra said. "I talked to a couple of candidates from other groups, people who've never set foot in the storeroom and don't plan to. They all agree on the same thing: the club exists for people who lost something, a rank, recognition, the certainty of being the best in the room, and have no other way to get it back than taking it from someone else. This isn't about Riku. It was never about Riku."
+"And Yegor isn't the only one who uses it that way," Petra said. "I talked to a couple of candidates from other groups, people who've never set foot in the storeroom and don't plan to. They all agree on the same thing, the club exists for people who lost something, a rank, recognition, the certainty of being the best in the room, and have no other way to get it back than taking it from someone else. This isn't about Riku. It was never about Riku."
 
 Nobody said anything for a moment. It was Nadia who broke the silence, her voice quieter than usual.
 
@@ -76,7 +76,7 @@ Dara was alone in the locker room, her hair still wet, when the door opened with
 
 "Your Domain," she said, without preamble. "The one that creates a physical copy of yourself. I want you to activate it here, now, just for me."
 
-Dara hesitated, not from unwillingness but from the obvious question the request left hanging: why would someone who couldn't see want to see it? She didn't ask it.
+Dara hesitated, not from unwillingness but from the obvious question the request left hanging, why would someone who couldn't see want to see it? She didn't ask it.
 
 "Right here?" she said, instead. "No exercise, nothing to justify the cost?"
 

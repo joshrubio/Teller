@@ -1,10 +1,10 @@
-# Capítulo 16 — Forma
+# Capítulo 16 — Dame los dos segundos
 
 Lo que le quedaba de reserva a las 23:51 era suficiente para lo que hacía en condiciones normales.
 
 Llegó entre la figura y Bauer en cuatro zancadas. El primero que interceptó lo recibió en el antebrazo cruzado, la enorme masa de Odem de la Potestad contra la inercia acumulada del Domain de Fuerza. El equilibrio duró menos de un segundo. Park sintió el impacto en el hombro.
 
-No retrocedió. Dio tres pasos hacia atrás para convertir la presión en distancia y luego en impulso, y usó esa inercia para cargar el siguiente: rotó las caderas primero, el impulso subiendo por la espalda hasta el hombro y luego la mano, todo el peso acumulado en cuatro intercambios más el de este momento concentrado en el puño derecho.
+No retrocedió. Dio tres pasos hacia atrás para convertir la presión en distancia y luego en impulso, y usó esa inercia para cargar el siguiente, rotó las caderas primero, el impulso subiendo por la espalda hasta el hombro y luego la mano, todo el peso acumulado en cuatro intercambios más el de este momento concentrado en el puño derecho.
 
 El golpe alcanzó a la figura en el torso.
 
@@ -24,7 +24,7 @@ El espacio donde Park tenía sujeta a la figura se vació en menos de un segundo
 
 La figura estaba a veinte metros, en el eje norte.
 
-Bauer descargó. No al máximo, la red de Hartford no podía soportar un pulso completo sin agitar el campo saturado de forma no controlada, pero suficiente. El arco eléctrico alcanzó el eje norte completo. El estruendo de la electricidad arqueándose hizo chirriar el aire. La figura lo absorbió, pero la red respondió con retroceso: el suelo se iluminó a lo largo de las conducciones enterradas, el asfalto brilló por las juntas durante dos segundos, y la figura perdió coherencia parcial durante ese intervalo.
+Bauer descargó. No al máximo, la red de Hartford no podía soportar un pulso completo sin agitar el campo saturado de forma no controlada, pero suficiente. El arco eléctrico alcanzó el eje norte completo. El estruendo de la electricidad arqueándose hizo chirriar el aire. La figura lo absorbió, pero la red respondió con retroceso, el suelo se iluminó a lo largo de las conducciones enterradas, el asfalto brilló por las juntas durante dos segundos, y la figura perdió coherencia parcial durante ese intervalo.
 
 Park no llegó a cruzar los veinte metros.
 
@@ -32,31 +32,31 @@ La figura recuperó coherencia antes de que llegara. Y desapareció.
 
 Reyes lo detectó treinta segundos después.
 
-—Sector norte. Cuarenta metros. No se mueve.
+-Sector norte. Cuarenta metros. No se mueve.
 
 Park miró a Hendricks. Hendricks miró hacia el norte. La figura no avanzaba. No los perseguía, nunca los perseguía. Ese dato había estado ahí desde el primer incidente. Ahora tenía más sentido.
 
 Contó lo que quedaba. Brandt de pie. Bauer de pie. Reyes con la mano en el suelo, leyendo. Morales contra la fachada oeste, Hendricks había comprobado que respiraba, eso era todo lo que sabían. Osei fuera del perímetro interior. Kim sin respuesta en canal desde el comienzo del contacto.
 
-—Control —dijo Hendricks—. Situación: bajas en canal, cuatro operativos activos. Necesito extracción para el sector este. Y evaluación de dos operativos en los márgenes del cruce.
+-Control -dijo Hendricks-. Situación, bajas en canal, cuatro operativos activos. Necesito extracción para el sector este. Y evaluación de dos operativos en los márgenes del cruce.
 
-—Señal de calor en el sector este —dijo Reyes sin apartar la palma del suelo—. El sustrato lo registra. Está vivo.
+-Señal de calor en el sector este -dijo Reyes sin apartar la palma del suelo-. El sustrato lo registra. Está vivo.
 
 La respuesta de Holt tardó cuatro segundos.
 
-—Equipo de extracción en diecinueve minutos. Entrada por el eje sur.
+-Equipo de extracción en diecinueve minutos. Entrada por el eje sur.
 
 Diecinueve minutos.
 
 Bauer lo dijo sin dramatismo.
 
-—No podemos marcharnos de aquí sin sufrir más bajas.
+-No podemos marcharnos de aquí sin sufrir más bajas.
 
 Nadie lo negó.
 
 Hendricks se apartó de Morales y cruzó hasta Park. Le habló en voz baja, de cara al norte.
 
-—Escucha antes de responder —dijo—. Cuando Reyes mueve el sustrato y Brandt lanza en el mismo intervalo, pierde coherencia durante dos segundos. En esos dos segundos, si alguien entra en contacto directo podría interrumpir lo que la mantiene integrada. —Hizo una pausa, le miró directo a los ojos—. ¿Puedes hacerlo?
+-Escucha antes de responder -dijo-. Cuando Reyes mueve el sustrato y Brandt lanza en el mismo intervalo, pierde coherencia durante dos segundos. En esos dos segundos, si alguien entra en contacto directo podría interrumpir lo que la mantiene integrada. -Hizo una pausa, le miró directo a los ojos-. ¿Puedes hacerlo?
 
 Park se detuvo.
 
@@ -64,9 +64,9 @@ Lo que Hendricks describía necesitaba algo más que inercia. La parte de su dom
 
 Una precisión que no había necesitado usar hasta ahora. Que no estaba seguro de tener.
 
-—No te aseguro que funcione —dijo.
+-No te aseguro que funcione -dijo.
 
-—Probablemente no —dijo Hendricks—. Pero es nuestra única oportunidad.
+-Probablemente no -dijo Hendricks-. Pero es nuestra única oportunidad.
 
 Park miró hacia el norte. La figura los miraba de vuelta. Cuarenta metros. Diecinueve minutos hasta extracción.
 
@@ -74,17 +74,17 @@ Calculó lo que le quedaba. Casi dos semanas de acumulación pasiva llegando a H
 
 Lo encontraría una vez.
 
-—Dame los dos segundos —dijo Park.
+-Dame los dos segundos -dijo Park.
 
-Hendricks miró al equipo. Morales: sin movimiento autónomo, respiraba. Kim: señal de calor en el sustrato, posición recuperable. Osei fuera del perímetro. Brandt y Bauer funcionales.
+Hendricks miró al equipo. Morales, sin movimiento autónomo, respiraba. Kim, señal de calor en el sustrato, posición recuperable. Osei fuera del perímetro. Brandt y Bauer funcionales.
 
-—Doce minutos —dijo Holt desde control.
+-Doce minutos -dijo Holt desde control.
 
-—La Potestad sigue activa —dijo Bauer, con los ojos en el localizador secundario—. No se ha dispersado. Está en el norte.
+-La Potestad sigue activa -dijo Bauer, con los ojos en el localizador secundario-. No se ha dispersado. Está en el norte.
 
 Hendricks miró hacia el norte. La figura seguía a cuarenta metros, sin avanzar.
 
-—Vamos —dijo.
+-Vamos -dijo.
 
 ---
 
@@ -98,7 +98,7 @@ Las Potestades no protegían cosas. No tenían nada que proteger. Operaban por t
 
 Esta sí.
 
-—Reyes —dijo Hendricks.
+-Reyes -dijo Hendricks.
 
 La señal de sustrato en el sector norte era diferente. Más resistente, más densa, setenta y dos años de Odem impregnándose en el asfalto y el hormigón bajo sus pies. Reyes lo leyó en silencio, la palma plana contra el suelo. Luego actuó.
 
@@ -110,19 +110,19 @@ No metafóricamente, empujó contra el Odem del sustrato al mismo tiempo que Rey
 
 Fue suficiente.
 
-Brandt lanzó la implosión desde el flanco izquierdo. La figura no la absorbió pasivamente, redirigió el colapso hacia afuera, expulsó la energía por el lado opuesto, y la fachada del edificio detrás de Brandt recibió la descarga: el hormigón del segundo piso se fragmentó hacia adentro, el polvo llegó hasta el límite del cruce. Brandt no se movió.
+Brandt lanzó la implosión desde el flanco izquierdo. La figura no la absorbió pasivamente, redirigió el colapso hacia afuera, expulsó la energía por el lado opuesto, y la fachada del edificio detrás de Brandt recibió la descarga, el hormigón del segundo piso se fragmentó hacia adentro, el polvo llegó hasta el límite del cruce. Brandt no se movió.
 
 Pero los bordes del torso de la figura perdieron definición durante dos segundos.
 
-—Brandt —dijo Park.
+-Brandt -dijo Park.
 
 No necesitó más.
 
-Entraron juntos. Brandt desde el ángulo derecho, Implosión a quemarropa, una distancia a la que el radio de colapso podía alcanzarla a ella también, y lo sabía. La figura dividió atención: parte del Odem exterior hacia Brandt, parte hacia Park. No podía cubrirse en ambas direcciones con la misma densidad. La coherencia del flanco derecho se fracturó parcialmente bajo la presión de Brandt.
+Entraron juntos. Brandt desde el ángulo derecho, Implosión a quemarropa, una distancia a la que el radio de colapso podía alcanzarla a ella también, y lo sabía. La figura dividió atención, parte del Odem exterior hacia Brandt, parte hacia Park. No podía cubrirse en ambas direcciones con la misma densidad. La coherencia del flanco derecho se fracturó parcialmente bajo la presión de Brandt.
 
 Park encontró el eje y entró por el lado izquierdo. Rapido, más de lo que el ojo humano podía seguir.
 
-En lugar de distribuir su Odem a través del cuerpo colapsó todo hacia el punto de contacto, su propio Odem como masa, comprimido en el radio de su puño. Y en el mismo instante, la inercia acumulada: casi dos semanas en zona activa más todo el combate de esta noche.
+En lugar de distribuir su Odem a través del cuerpo colapsó todo hacia el punto de contacto, su propio Odem como masa, comprimido en el radio de su puño. Y en el mismo instante, la inercia acumulada, casi dos semanas en zona activa más todo el combate de esta noche.
 
 Alcanzó a la figura en el centro del torso. El aire se distorsionó al otro lado, el impacto atravesando el delgado cuerpo de la potestad para emerger al otro lado.
 
@@ -134,23 +134,23 @@ Pero la figura no cedió. Un hilo de sangre corrió por su nariz, tosió, y la s
 
 Y por un momento, hubo calma.
 
-En ese momento, Park sintió la consecuencia en su brazo izquierdo: la imprecisión en la sincronización de masa e inercia había devuelto parte de la carga al punto de contacto. El brazo respondía, pero con el tipo de resistencia que precede a algo peor.
+En ese momento, Park sintió la consecuencia en su brazo izquierdo, la imprecisión en la sincronización de masa e inercia había devuelto parte de la carga al punto de contacto. El brazo respondía, pero con el tipo de resistencia que precede a algo peor.
 
 Funcional. Por ahora.
 
 La figura hizo algo que no había hecho en ningún intercambio anterior. En vez de dispararse, concentró el Odem del area a su alrededor. El area de Hartford que había estado contaminada durante mas de setenta años, de pronto, se vio limpia. Desde el centro de control, Holt fue el primero en notarlo. 
 
-—Está haciendo algo —abrió el canal—. La Saturación está concentrando el Odem del area en un solo punto —
+-Está haciendo algo -abrió el canal-. La Saturación está concentrando el Odem del area en un solo punto...
 
-—Brandt, Park ! —Hendricks fue el primero en interpretar lo que significaba, su voz transmitía alerta—. Corran ! —
+-Brandt, Park ! -Hendricks fue el primero en interpretar lo que significaba, su voz transmitía alerta-. Corran !
 
 Allí, en lugar de dispersarse hacia arriba, la salida que Park había aprendido a anticipar, el Odem dibujó un circulo alrededor de la Potestad. Dos metros, tal vez tres de Odem concentrado. Una frontera, un dominio. Y Park se encontraba dentro de su rango.
 
 Brandt reaccionó antes de que Hendricks dijera nada. Implosión directa contra el campo exterior que envolvía a Park, un colapso concentrado desde afuera intentando comprimir la envoltura. La figura respondió empujando en dirección opuesta, extendiendo el campo hacia Brandt. Tres metros, cuatro, luego cinco. Brandt dio dos pasos atrás antes de plantar los pies y sostener. Dentro del campo de la Potestad, su implosión turbaba el Odem desestabilizándolo.
 
-—Hendricks —dijo Bauer.
+-Hendricks -dijo Bauer.
 
-Hendricks ya lo estaba haciendo. El campo de supresión más allá del radio estándar, Park lo sintió desde adentro como una presión que fijaba el Odem a su alrededor. El coste en Hendricks era visible desde cualquier ángulo: la postura del agente que ha ido más allá del rango donde el Domain responde sin coste físico. La frontera dibujada por la Potestad empezó a reducir su tamaño.
+Hendricks ya lo estaba haciendo. El campo de supresión más allá del radio estándar, Park lo sintió desde adentro como una presión que fijaba el Odem a su alrededor. El coste en Hendricks era visible desde cualquier ángulo, la postura del agente que ha ido más allá del rango donde el Domain responde sin coste físico. La frontera dibujada por la Potestad empezó a reducir su tamaño.
 
 Bauer descargó. Por encima del umbral. La red de Hartford respondió con todo lo que llevaba setenta y dos años acumulando, el arco eléctrico alcanzó el sector norte completo y el suelo se iluminó por cada juntura del asfalto, las conducciones enterradas trazando el mapa completo del barrio en luz blanca. La figura absorbió parte de la descarga. Redirigió parte. No podía gestionar todo simultáneamente.
 
@@ -168,7 +168,7 @@ La había visto calcular durante todo el combate. Vio que iba a intentar el segu
 
 Debía tomar una decisión.
 
-El campo de Odem empezó a cerrarse desde todos los ángulos, no para envolver, para comprimir. Park lo sintió antes de verlo: la presión aumentando en el perímetro del campo.
+El campo de Odem empezó a cerrarse desde todos los ángulos, no para envolver, para comprimir. Park lo sintió antes de verlo, la presión aumentando en el perímetro del campo.
 
 Brandt apareció por el flanco derecho.
 
@@ -200,12 +200,12 @@ En el comunicador de Bauer, la lectura de la red cayó. No al nivel estándar, m
 
 Holt tardó cuarenta segundos en hablar.
 
-—La firma en el sector norte, reducción crítica. No es cero —
+-La firma en el sector norte, reducción crítica. No es cero...
 
 Una pausa más larga de lo habitual.
 
-—Necesito confirmación de equipo de deposición para el sector norte. Lo que queda no está activo. Pero está ahí.
+-Necesito confirmación de equipo de deposición para el sector norte. Lo que queda no está activo. Pero está ahí.
 
 Hendricks miró al punto donde la figura había estado. Luego a Park en el suelo. Luego a Brandt.
 
-—Confirmo —dijo al canal—. Equipo de deposición, sector norte. Y extracción para ocho.
+-Confirmo -dijo al canal-. Equipo de deposición, sector norte. Y extracción para ocho.

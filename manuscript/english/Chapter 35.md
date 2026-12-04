@@ -1,4 +1,4 @@
-# Chapter 35 — What the Machine Room Took
+# Chapter 35 — He's Going Home
 
 Rafa didn't go toward Mariana.
 
@@ -10,11 +10,11 @@ He crossed the room in two strides, straight at Báthory, and before anyone coul
 
 It wasn't a small warning tremor. It was the Vigília's whole one, compressed into a three-meter radius instead of half a city, the floor jumping under the feet of all four of them, a loose stretch of piping falling from the ceiling with a metallic clang that echoed through the whole room, and above their heads something in the elevator's old structure groaned, a sound that shouldn't come out of a building meant to hold for another hundred years.
 
-Two threats, not one. Park didn't have time to choose which first: Báthory was already loading her right hand again, and Rafa was shaking the ground under their feet at the same time, the exact combination designed, or stumbled into by accident, there was no way to know, so that neither thing could be handled separately.
+Two threats, not one. Park didn't have time to choose which first. Báthory was already loading her right hand again, and Rafa was shaking the ground under their feet at the same time, the exact combination designed, or stumbled into by accident, there was no way to know, so that neither thing could be handled separately.
 
-Park did the only thing that made sense: he stopped trying to dodge the tremor and used it.
+Park did the only thing that made sense, he stopped trying to dodge the tremor and used it.
 
-It wasn't so different, at bottom, from taking a hit. The floor pushed against the soles of his feet with the same logic a fist pushes against a forearm, only distributed, only sustained over time instead of packed into an instant. Park did what he'd spent two years doing with any impact: he stopped resisting it and absorbed it, the tremor's momentum adding to what he'd already accumulated since walking through that room's door, instead of throwing him down.
+It wasn't so different, at bottom, from taking a hit. The floor pushed against the soles of his feet with the same logic a fist pushes against a forearm, only distributed, only sustained over time instead of packed into an instant. Park did what he'd spent two years doing with any impact, he stopped resisting it and absorbed it, the tremor's momentum adding to what he'd already accumulated since walking through that room's door, instead of throwing him down.
 
 Báthory released the detonation believing Park was still committed to his balance.
 
@@ -28,11 +28,11 @@ Half a step away, Park forced himself to do something more, something Mariana ha
 
 The strike connected with Báthory's forearm mid-charge, her concentration broken early for the second time that night, but this time Báthory was already expecting it, and turned her wrist at the last instant so the detonation, without releasing fully, spilled onto Park himself instead of dissipating against the motor. It was small. It was enough. Park felt the air compress against his chest, the dull impact pushing him two steps back, against the edge of the sparking electrical panel.
 
-Mariana moved again, still without choosing sides, her hand stretched into the air between the three of them, but this time the drain arrived late. She couldn't sustain the Vigília's duel, contain Báthory, and protect Rafa all at once, and for the first time all night her body told her before her head did: a stab behind the eyes, her legs giving a degree under her own weight. Something had to give, and what gave was the fine control.
+Mariana moved again, still without choosing sides, her hand stretched into the air between the three of them, but this time the drain arrived late. She couldn't sustain the Vigília's duel, contain Báthory, and protect Rafa all at once, and for the first time all night her body told her before her head did, a stab behind the eyes, her legs giving a degree under her own weight. Something had to give, and what gave was the fine control.
 
 Rafa gritted his teeth and dropped his hands again. His arms were already shaking, the effort of holding something his body still didn't know how to fully close, but the ground obeyed anyway, longer this time, almost five seconds, a new crack running from the motor's mounting point to the oil drum already split by the earlier detonation.
 
-Park saw it before anyone else: the oil starting to drip onto the panel's exposed wiring, a sputter that no longer went out on its own.
+Park saw it before anyone else, the oil starting to drip onto the panel's exposed wiring, a sputter that no longer went out on its own.
 
 There was no time to get anyone out. There was time for one thing.
 
@@ -48,7 +48,7 @@ The drum struck the stairwell frame and didn't break clean, it bounced, and the 
 
 The electrical panel gave out entirely a second later, a white discharge, a roar that wasn't an Odem detonation but something far simpler and far older, short circuit and oil and a room that hadn't been inspected in a century, and this time it wasn't a contained tongue of flame. It was a whole ball of heat that swallowed the corner where Rafa stood and kept growing, fed by everything that room had been dripping the whole fight.
 
-Báthory threw herself at him instead of toward the exit, the only move all night she didn't calculate first, and the edge of the fireball caught them both before either could clear the radius: Báthory glancingly, throwing her against the motor with her clothes already catching on one side; Rafa full on, his body vanishing for one whole instant inside the white glare.
+Báthory threw herself at him instead of toward the exit, the only move all night she didn't calculate first, and the edge of the fireball caught them both before either could clear the radius, Báthory glancingly, throwing her against the motor with her clothes already catching on one side; Rafa full on, his body vanishing for one whole instant inside the white glare.
 
 Park didn't have time to think. He grabbed Mariana around the waist and pulled her toward the service gap with all the momentum he had left, the heat passing so close that Park felt the skin of his neck burn before he crossed the threshold, the shockwave closing behind them like a door slamming an instant too late.
 
@@ -110,6 +110,6 @@ Ferreira stared at the screen for a long moment, the same silence with which he'
 
 "He's going home," he said. "Injured, with none of what he came for, and he's still going home."
 
-Park thought of Cartwright, of the question nobody had asked out loud that night yet: how much of what had just happened counted, for protocol, as a victory. He looked at Mariana, who still hadn't raised her eyes, and understood that question would have to wait for a day when asking it hurt less.
+Park thought of Cartwright, of the question nobody had asked out loud that night yet, how much of what had just happened counted, for protocol, as a victory. He looked at Mariana, who still hadn't raised her eyes, and understood that question would have to wait for a day when asking it hurt less.
 
 Four hours. That was all the lead Báthory had on them toward a city none of them knew yet.

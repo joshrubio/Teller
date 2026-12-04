@@ -1,32 +1,32 @@
-# Capítulo 113 — Patrón revelado
+# Capítulo 113 — Hay un patrón que no me gusta
 
 ---
 
 Reber lo dijo sin levantar la voz, como decía todo, y por eso mismo tardaron un momento en entender que acababa de nombrar algo grave.
 
-—Hay un patrón que no me gusta —dijo, señalando el mapa que Anka mantenía siempre extendido sobre la mesa del almacén—. Llevo días viéndolo y esperando que se corrigiera solo. No lo ha hecho.
+-Hay un patrón que no me gusta -dijo, señalando el mapa que Anka mantenía siempre extendido sobre la mesa del almacén-. Llevo días viéndolo y esperando que se corrigiera solo. No lo ha hecho.
 
-—El club de pelea —dijo Anka, sin necesitar que él terminara.
+-El club de pelea -dijo Anka, sin necesitar que él terminara.
 
-—Sin Iker, desde la primera noche. Pero los que quedan no han dejado de moverse en grupo, y no cazan a quien más placas tiene. Cazan a quien menos puede defenderse. He contado seis encuentros distintos en tres días, todos contra candidatos muy por debajo de ellos en la tabla.
+-Sin Iker, desde la primera noche. Pero los que quedan no han dejado de moverse en grupo, y no cazan a quien más placas tiene. Cazan a quien menos puede defenderse. He contado seis encuentros distintos en tres días, todos contra candidatos muy por debajo de ellos en la tabla.
 
-—Eso no suma puntos —dijo Anka.
+-Eso no suma puntos -dijo Anka.
 
-—No para ellos. Para todos los demás, sí. —Reber cruzó los brazos, la voz todavía plana—. Si reducen el número de gente compitiendo por los puestos bajos, sube el margen de todo el que queda por encima. Incluidos ellos.
+-No para ellos. Para todos los demás, sí. -Reber cruzó los brazos, la voz todavía plana-. Si reducen el número de gente compitiendo por los puestos bajos, sube el margen de todo el que queda por encima. Incluidos ellos.
 
 El padre Conti, que hasta ese momento había escuchado sin decir nada, apoyado contra el borde de la mesa como si llevara ahí toda la conversación, habló por fin.
 
-—Sabotaje colectivo, entonces. No caza.
+-Sabotaje colectivo, entonces. No caza.
 
-—Es exactamente eso —dijo Reber—. Y no pienso intervenir todavía. Las reglas no lo prohíben, por muy sucio que se sienta.
+-Es exactamente eso -dijo Reber-. Y no pienso intervenir todavía. Las reglas no lo prohíben, por muy sucio que se sienta.
 
 Conti asintió, despacio, la mirada ya puesta de nuevo en el mapa. No en la zona donde Reber señalaba, sino un poco más al norte, donde un punto llevaba toda la semana moviéndose distinto al resto.
 
-—¿Y ese? —preguntó, sin apartar la vista de ahí—. Desde anoche, separado de su grupo.
+-¿Y ese? -preguntó, sin apartar la vista de ahí-. Desde anoche, separado de su grupo.
 
-—El chico Webb —dijo Anka—. El resto de Valais sigue moviéndose junto, sin él.
+-El chico Webb -dijo Anka-. El resto de Valais sigue moviéndose junto, sin él.
 
-—Cuando esté listo, me gustaría ser yo quien lo encuentre.
+-Cuando esté listo, me gustaría ser yo quien lo encuentre.
 
 Nadie preguntó por qué. Reber volvió al mapa sin más comentario, y Anka anotó algo, sin decirlo en voz alta, que no tenía nada que ver con lo que acababan de discutir.
 
@@ -34,9 +34,9 @@ Nadie preguntó por qué. Reber volvió al mapa sin más comentario, y Anka anot
 
 A varios kilómetros de ahí, el grupo de Johanna se movía en silencio por una calle comercial ya cerrada, cinco personas repartidas en un patrón que nadie les había enseñado y que, de todos modos, ejecutaban sin fallos. Dos delante, dos flancos, Johanna al centro, coordinando con gestos que no necesitaban palabras.
 
-Llevaban cuatro días cazando así, con la misma disciplina que Johanna aplicaba a cualquier otra cosa, y el resultado se notaba: treinta y cuatro placas entre los cinco, ninguna baja propia, el mismo ritmo metódico que los tenía, junto al club de pelea, entre los grupos más temidos de todo el examen.
+Llevaban cuatro días cazando así, con la misma disciplina que Johanna aplicaba a cualquier otra cosa, y el resultado se notaba, treinta y cuatro placas entre los cinco, ninguna baja propia, el mismo ritmo metódico que los tenía, junto al club de pelea, entre los grupos más temidos de todo el examen.
 
-Noa llevaba su propio grupo por otro lado de la ciudad, más pequeño, más agresivo. Tres personas, incluida ella, moviéndose rápido y sin tanta paciencia como el de Johanna. Su ventaja no era la coordinación. Era ella misma: cada enfrentamiento directo terminaba igual, sin necesidad de Domain, solo la misma técnica heredada que la había hecho campeona de su propio grupo semanas atrás en San Gotardo. Veintidós placas en cuatro días, menos que Johanna, pero muchas más de las diecisiete que Valais, entera, sin contar a Oliver, había reunido entre sus cinco en el mismo tiempo. Ciento veintiocho candidatos quedaban esa tarde, y la distancia entre unos grupos y otros empezaba a notarse tanto como la distancia entre ellos y los que ya habían caído del todo.
+Noa llevaba su propio grupo por otro lado de la ciudad, más pequeño, más agresivo. Tres personas, incluida ella, moviéndose rápido y sin tanta paciencia como el de Johanna. Su ventaja no era la coordinación. Era ella misma, cada enfrentamiento directo terminaba igual, sin necesidad de Domain, solo la misma técnica heredada que la había hecho campeona de su propio grupo semanas atrás en San Gotardo. Veintidós placas en cuatro días, menos que Johanna, pero muchas más de las diecisiete que Valais, entera, sin contar a Oliver, había reunido entre sus cinco en el mismo tiempo. Ciento veintiocho candidatos quedaban esa tarde, y la distancia entre unos grupos y otros empezaba a notarse tanto como la distancia entre ellos y los que ya habían caído del todo.
 
 Las dos rutas, sin que ninguna lo supiera todavía, estaban a punto de cruzarse esa misma noche con algo que ninguna había planeado encontrarse.
 
@@ -48,7 +48,7 @@ Llevaba cinco placas propias, las conseguidas la noche anterior, la primera desd
 
 Consiguió una tercera placa esa misma tarde, emboscando a otro que corría en la misma dirección que los dos anteriores, con las mismas marcas de haber escapado de algo por poco. Tres, sin haberse cruzado todavía con el club de pelea directamente.
 
-Dejó pasar un día entero después de eso, sin acercarse al club de pelea del todo. Moviéndose solo por el resto de la ciudad, aprendiendo el ritmo de otros candidatos antes de decidir que ya sabía suficiente sobre estos. Ese día nuevo, el quinto desde el inicio del examen, le dejó nueve placas más, ninguna de la misma manera: dos de un candidato que dormía a la intemperie sin turno de guardia, tres de un grupo pequeño que se dispersó en cuanto lo vio acercarse y no llegó a reagruparse a tiempo, una de alguien que se la ofreció casi por voluntad propia al verse acorralado sin salida, y otras tres de una pareja que discutía en voz demasiado alta en un callejón y no lo sintió llegar hasta que ya era tarde. Diecisiete, contando todo lo de antes.
+Dejó pasar un día entero después de eso, sin acercarse al club de pelea del todo. Moviéndose solo por el resto de la ciudad, aprendiendo el ritmo de otros candidatos antes de decidir que ya sabía suficiente sobre estos. Ese día nuevo, el quinto desde el inicio del examen, le dejó nueve placas más, ninguna de la misma manera, dos de un candidato que dormía a la intemperie sin turno de guardia, tres de un grupo pequeño que se dispersó en cuanto lo vio acercarse y no llegó a reagruparse a tiempo, una de alguien que se la ofreció casi por voluntad propia al verse acorralado sin salida, y otras tres de una pareja que discutía en voz demasiado alta en un callejón y no lo sintió llegar hasta que ya era tarde. Diecisiete, contando todo lo de antes.
 
 Los siguió el resto del día, dejando que ellos hicieran el trabajo de encontrar objetivos y limitándose a recoger lo que dejaban caer, hasta que, al anochecer, el rastro los llevó hacia Scalo Farini, el antiguo patio ferroviario que Milán llevaba años prometiendo reconvertir sin terminar de hacerlo. De día, obra a medias. De noche, un vacío real dentro de la propia ciudad, naves de carga abandonadas, vías muertas oxidadas, ni un solo civil a la vista una vez cruzada la valla perimetral, medio caída en varios tramos.
 
@@ -64,7 +64,7 @@ Y entonces, sin que nada lo anunciara, el padre Conti apareció entre los dos.
 
 Nadie completó nada. El golpe a medio camino. El paso que no cerró el cerco. Ocho cuerpos quietos de golpe, el aire espesándose un grado entero alrededor de un hombre de sotana que no debería estar ahí, la misma presión que Oliver ya conocía de la noche del almacén, ahora sentida por ocho personas sin Registro que no tenían con qué nombrarla.
 
-—No se detengan por mí —dijo Conti, manos cruzadas a la espalda, algo divertido en la voz—. Esto empezaba a ponerse interesante.
+-No se detengan por mí -dijo Conti, manos cruzadas a la espalda, algo divertido en la voz-. Esto empezaba a ponerse interesante.
 
 Nadie lo pensó dos veces.
 
@@ -82,7 +82,7 @@ Un golpe hacia ella. El chico de rizos lo interceptó primero, y no cayó, algo 
 
 El primer cambio de bando no avisó.
 
-El fornido vio a Noa ocupada con el vagón y cruzó la cara de la mujer de la trenza, un golpe que no tenía nada que ver con Conti. Ella cayó de lado. El chico de rizos, todavía cerca, no dudó: se apartó del propio Conti a medio paso y cayó sobre el fornido con todo el peso concentrado en un codazo, aprovechando que el fornido, ya sin guardia tras el golpe, no tenía nada con qué responder. No por lealtad a nadie de su propio bando. Porque el hueco estaba ahí y nadie más lo había visto a tiempo.
+El fornido vio a Noa ocupada con el vagón y cruzó la cara de la mujer de la trenza, un golpe que no tenía nada que ver con Conti. Ella cayó de lado. El chico de rizos, todavía cerca, no dudó, se apartó del propio Conti a medio paso y cayó sobre el fornido con todo el peso concentrado en un codazo, aprovechando que el fornido, ya sin guardia tras el golpe, no tenía nada con qué responder. No por lealtad a nadie de su propio bando. Porque el hueco estaba ahí y nadie más lo había visto a tiempo.
 
 El fornido cayó, y el chico de rizos no llegó a disfrutarlo, el delgado, viendo caer a los suyos, se lanzó contra él antes de que pudiera reponerse. Cobrado, aunque no por quien había recibido el primer golpe.
 
@@ -128,11 +128,11 @@ La chapa oxidada le había abierto la espalda de la camiseta entera al atravesar
 
 Noa no retrocedió. Arrancó un trozo de viga suelta del suelo y lo usó para partir en dos el primer fragmento grande, el segundo lo esquivó girando el cuerpo entero, y llegó hasta Oliver con la viga todavía en las manos.
 
-Primer intercambio: Foco concentrado en la punta de la viga, un golpe que Oliver bloqueó cruzando los brazos, el impacto subiéndole entero por el hueso. Segundo intercambio: amague al costado, real esta vez, y Oliver apenas alcanzó a desviarlo lo suficiente para que no le rompiera nada.
+Primer intercambio. Foco concentrado en la punta de la viga, un golpe que Oliver bloqueó cruzando los brazos, el impacto subiéndole entero por el hueso. Segundo intercambio, amague al costado, real esta vez, y Oliver apenas alcanzó a desviarlo lo suficiente para que no le rompiera nada.
 
 No iba a ganar ese cruce limpio, y lo supo antes de que Noa terminara el tercer movimiento. Canje lo sacó de ahí antes de que llegara.
 
-Reapareció en medio de otro cruce por completo, el de los tatuajes, todavía enzarzado con la de la trenza, girando hacia la nueva amenaza en cuanto sintió a Oliver aparecer a su lado, sin tiempo de terminar lo que tenía entre manos. Bloqueó el primer golpe. El de los tatuajes no se quedó ahí: encadenó un segundo antes de que Oliver terminara de recuperar la guardia, y ese le llegó de lleno al hombro, un chasquido sordo, no de hueso roto pero cerca, y un moretón que iba a tardar días en bajar empezando a marcarse ahí mismo. El tercero venía ya cargado con más fuerza que los dos anteriores, leyendo que Oliver todavía no se había repuesto del todo, y fue en ese preciso intento, brazo extendido al máximo, cuando Oliver lo fijó con Ancla.
+Reapareció en medio de otro cruce por completo, el de los tatuajes, todavía enzarzado con la de la trenza, girando hacia la nueva amenaza en cuanto sintió a Oliver aparecer a su lado, sin tiempo de terminar lo que tenía entre manos. Bloqueó el primer golpe. El de los tatuajes no se quedó ahí, encadenó un segundo antes de que Oliver terminara de recuperar la guardia, y ese le llegó de lleno al hombro, un chasquido sordo, no de hueso roto pero cerca, y un moretón que iba a tardar días en bajar empezando a marcarse ahí mismo. El tercero venía ya cargado con más fuerza que los dos anteriores, leyendo que Oliver todavía no se había repuesto del todo, y fue en ese preciso intento, brazo extendido al máximo, cuando Oliver lo fijó con Ancla.
 
 Eso le dio el espacio que necesitaba. Tres golpes, cuatro, todos con Inercia cargada y liberada en ráfaga, más rápidos de lo que el propio de los tatuajes podía procesar con un solo brazo libre para cubrirse, aunque encajó los dos primeros sin caer, algo en él tan terco como el propio Milan a la hora de rendirse.
 
@@ -142,7 +142,7 @@ Se movió antes de que el polvo se asentara, cruzando el patio en dirección a d
 
 Tercera.
 
-La de la trenza fue la última, encontrada a medio camino entre dos vagones, todavía recuperándose del golpe del alto, pero lejos de estar acabada: le lanzó los restos de un fragmento de raíl con Foco concentrado en cuanto lo vio venir, y Oliver tuvo que romperlo a medio vuelo con un golpe de Inercia bien dirigido antes de que le llegara al pecho, una esquirla suelta, de todos modos, le abrió una línea corta en el antebrazo al pasar. Ella aprovechó ese segundo de distracción para intentar un golpe propio, rápido, casi limpio, Oliver leyó el amague un instante antes de que se completara del todo, y cerró la distancia justo cuando ella terminaba de comprometerse con el movimiento equivocado.
+La de la trenza fue la última, encontrada a medio camino entre dos vagones, todavía recuperándose del golpe del alto, pero lejos de estar acabada, le lanzó los restos de un fragmento de raíl con Foco concentrado en cuanto lo vio venir, y Oliver tuvo que romperlo a medio vuelo con un golpe de Inercia bien dirigido antes de que le llegara al pecho, una esquirla suelta, de todos modos, le abrió una línea corta en el antebrazo al pasar. Ella aprovechó ese segundo de distracción para intentar un golpe propio, rápido, casi limpio, Oliver leyó el amague un instante antes de que se completara del todo, y cerró la distancia justo cuando ella terminaba de comprometerse con el movimiento equivocado.
 
 Cuarta.
 
@@ -150,7 +150,7 @@ Fue entonces cuando Conti reapareció, en el extremo opuesto del patio, y Milan 
 
 Quedó de pie, a tres metros de Milan, los dos solos por primera vez esa noche.
 
-—Tú también —dijo Milan, sin sorpresa real, solo cansancio—. Claro.
+-Tú también -dijo Milan, sin sorpresa real, solo cansancio-. Claro.
 
 No hubo amague esta vez, ni de un lado ni del otro. Milan tiró de un hilo ya tendido hacia un fragmento de raíl a los pies de Oliver, intentando arrancárselo desde abajo, y Oliver saltó a tiempo, usando la propia tensión del hilo cuando se rompió contra su bota como impulso extra en el aire. Cayó ya encima de Milan, un golpe corto a las costillas que conectó limpio.
 
@@ -160,5 +160,5 @@ Oliver ya tenía el puño cargado, el golpe que habría cerrado el cruce entero,
 
 Conti. De pie junto a él, como si llevara ahí todo ese tiempo.
 
-—Suficiente —dijo, y los dos desaparecieron sin que el puño de Oliver llegara nunca a caer.
+-Suficiente -dijo, y los dos desaparecieron sin que el puño de Oliver llegara nunca a caer.
 

@@ -1,4 +1,4 @@
-# Chapter 40 — Miskolc
+# Chapter 40 — It Gets Inherited
 
 Two hours' head start was too much to catch up to a train. Forty minutes, still, was next to nothing.
 
@@ -8,17 +8,17 @@ Park chose the freshest lead. The ticket to Miskolc would still be a ticket to M
 
 The factory had made textiles, decades back, and had stood empty long enough for trees to start growing through the broken windows. The collapsed section was the main hall, a third of the roof caved inward, rusted steel beams bent at angles no ordinary structural calculation explained. Hungarian emergency services had already cordoned off the perimeter; an ambulance was pulling away with the last of the twelve injured when Park arrived, flashing a credential nobody looked at too closely in the middle of the chaos.
 
-Park felt it before he reached the police line, the same ambient weight he'd been learning to recognize since Lisbon, diffuse, with no clear direction, like a headache coming from every part of the building at once instead of one point. It wasn't the sharp pressure of an active Domain. It was closer to what he'd felt near the Saturation in Hartford: something residual, accumulated, that had been there long enough to stop feeling like a specific threat and start feeling like weather.
+Park felt it before he reached the police line, the same ambient weight he'd been learning to recognize since Lisbon, diffuse, with no clear direction, like a headache coming from every part of the building at once instead of one point. It wasn't the sharp pressure of an active Domain. It was closer to what he'd felt near the Saturation in Hartford, something residual, accumulated, that had been there long enough to stop feeling like a specific threat and start feeling like weather.
 
 He found the first witness sitting on the curb, wrapped in a thermal blanket, his hands shaking from something that wasn't the cold.
 
 "I saw the walls breathe," the man said, in halting English, before anyone had even asked him. "Before they fell. They breathed inward, like something needed them to inhale."
 
-A younger woman, sitting two meters further along, wrapped in the same kind of blanket, added something the man hadn't said, her voice flat, still in shock: that a second before the collapse she'd felt the air go out of her, not from smoke, not from dust, but as if someone had stolen a whole breath out of her chest without touching her. The two of them were strangers. Neither had any way to have agreed on that description beforehand.
+A younger woman, sitting two meters further along, wrapped in the same kind of blanket, added something the man hadn't said, her voice flat, still in shock, that a second before the collapse she'd felt the air go out of her, not from smoke, not from dust, but as if someone had stolen a whole breath out of her chest without touching her. The two of them were strangers. Neither had any way to have agreed on that description beforehand.
 
-Park didn't need to translate that into any technical vocabulary. He knew exactly what it was: a violent, uncontrolled Odem drain, not a detonation like Báthory's, something closer to what Mariana did with A Saudade, but without generations of discipline behind it. Environmental, diffuse, with no point signature Park could trace back to a source, the exact same problem Ilona had described to him in the office that same morning. The crisis wasn't waiting for Báthory to arrive anywhere to manifest. It was already loose, feeding on whatever the whole city had been generating without knowing it.
+Park didn't need to translate that into any technical vocabulary. He knew exactly what it was, a violent, uncontrolled Odem drain, not a detonation like Báthory's, something closer to what Mariana did with A Saudade, but without generations of discipline behind it. Environmental, diffuse, with no point signature Park could trace back to a source, the exact same problem Ilona had described to him in the office that same morning. The crisis wasn't waiting for Báthory to arrive anywhere to manifest. It was already loose, feeding on whatever the whole city had been generating without knowing it.
 
-He walked over to the nearest beam and ran a hand along the bent metal, looking for something he couldn't name until he had it under his fingers: the steel hadn't failed from fatigue or overload. It had folded inward, uniform, as if the whole hall had been sucked toward a central point that wasn't there anymore for anyone to find. No crater. No epicenter. Only the shape something leaves behind when it withdraws all at once, the same logic Salgado had explained to him months earlier about A Saudade, a sudden vacuum, not an explosion, applied here without the generations of discipline that kept the drain inside recognizable limits back in Lisbon.
+He walked over to the nearest beam and ran a hand along the bent metal, looking for something he couldn't name until he had it under his fingers, the steel hadn't failed from fatigue or overload. It had folded inward, uniform, as if the whole hall had been sucked toward a central point that wasn't there anymore for anyone to find. No crater. No epicenter. Only the shape something leaves behind when it withdraws all at once, the same logic Salgado had explained to him months earlier about A Saudade, a sudden vacuum, not an explosion, applied here without the generations of discipline that kept the drain inside recognizable limits back in Lisbon.
 
 "Agent Park."
 
@@ -32,7 +32,7 @@ Park looked at the credential with more attention than he'd have given an ordina
 
 "That's not standard clearance," he said.
 
-"It's not." Katalin didn't deny it, and didn't seem surprised he'd noticed. "I'll save you the call to Ilona to confirm it: yes, I exist, yes, I'm cleared to be in this perimeter, though not exactly for the reason my credential says. I'll explain the rest right here, if you insist, but you'll like it better walking than standing still."
+"It's not." Katalin didn't deny it, and didn't seem surprised he'd noticed. "I'll save you the call to Ilona to confirm it, yes, I exist, yes, I'm cleared to be in this perimeter, though not exactly for the reason my credential says. I'll explain the rest right here, if you insist, but you'll like it better walking than standing still."
 
 ---
 

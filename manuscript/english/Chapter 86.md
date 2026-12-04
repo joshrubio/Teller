@@ -1,4 +1,4 @@
-# Chapter 86 — What a Domain Doesn't Fix
+# Chapter 86 — Your Problem Isn't the Domain
 
 ---
 
@@ -18,9 +18,9 @@ Riku went pale in a way that had nothing to do with the day before's exhaustion.
 
 Oliver didn't have a turn yet, so he stayed at the edge with the rest, watching.
 
-Riku and Iker took opposite ends of the pit, and for the first few seconds nothing visible happened at all, both had the same electromagnetic Domain, both stood with their hands quiet at their sides. Oliver, who'd been able to see Riku's field in real time for months now, saw what the rest couldn't: Riku's familiar contour extending first, the radio interference he already knew by heart, field nodes opening around him like concentric ripples on still water. Riku was in EM Reading, stage three, the one he could only sustain under supervision, trying to sense Iker's bioelectric pulse before anything else happened.
+Riku and Iker took opposite ends of the pit, and for the first few seconds nothing visible happened at all, both had the same electromagnetic Domain, both stood with their hands quiet at their sides. Oliver, who'd been able to see Riku's field in real time for months now, saw what the rest couldn't. Riku's familiar contour extending first, the radio interference he already knew by heart, field nodes opening around him like concentric ripples on still water. Riku was in EM Reading, stage three, the one he could only sustain under supervision, trying to sense Iker's bioelectric pulse before anything else happened.
 
-Iker let him. He waited, activating nothing of his own, letting Riku extend the whole field, and only then, when Riku's reading was at its most open, most vulnerable, most *connected* to whatever he was trying to sense, did something Oliver had no vocabulary of his own for: he didn't generate a new field. He took the one already in the air, Riku's, still extended, and folded it back on itself, the way you'd grab the end of a rope someone else is holding and yank it the other way.
+Iker let him. He waited, activating nothing of his own, letting Riku extend the whole field, and only then, when Riku's reading was at its most open, most vulnerable, most *connected* to whatever he was trying to sense, did something Oliver had no vocabulary of his own for, he didn't generate a new field. He took the one already in the air, Riku's, still extended, and folded it back on itself, the way you'd grab the end of a rope someone else is holding and yank it the other way.
 
 Riku's field came back at Riku.
 
@@ -60,7 +60,7 @@ Dara didn't press her, and Nadia didn't offer anything more either. It was a sin
 
 ---
 
-Pier lost his match, against a military candidate considerably younger than him, and he did it without any of the signs Oliver would have expected from someone losing, no frustration, no rush to claw back ground, just the same steady patience absorbing blow after blow until the result was decided. When it ended, he didn't go sit down or drink water. He walked over to Dara, who'd just lost her own bout against another of Johanna's candidates, her face still red more with embarrassment than exertion, and said something Oliver didn't catch in full, only the end: *"...you don't train fear to go away. You train it to fit inside a body that keeps moving anyway."*
+Pier lost his match, against a military candidate considerably younger than him, and he did it without any of the signs Oliver would have expected from someone losing, no frustration, no rush to claw back ground, just the same steady patience absorbing blow after blow until the result was decided. When it ended, he didn't go sit down or drink water. He walked over to Dara, who'd just lost her own bout against another of Johanna's candidates, her face still red more with embarrassment than exertion, and said something Oliver didn't catch in full, only the end, *"...you don't train fear to go away. You train it to fit inside a body that keeps moving anyway."*
 
 Dara didn't answer, but something in her shoulders dropped a couple centimeters, as if the sentence had weighed less than she'd expected.
 
@@ -70,7 +70,7 @@ Asha, further off, won her own match with the same calculated economy as always,
 
 "Oliver Webb," Reber said, "against Dax Achterberg."
 
-The surname, said out loud like that, formal, sounded strange even inside Oliver's own head, nobody at St. Gotthard ever used it, and no one needed to when everybody already knew exactly who they meant. Dax's name, by contrast, sounded exactly the way it had sounded since day one: a single word, needing nothing else.
+The surname, said out loud like that, formal, sounded strange even inside Oliver's own head, nobody at St. Gotthard ever used it, and no one needed to when everybody already knew exactly who they meant. Dax's name, by contrast, sounded exactly the way it had sounded since day one, a single word, needing nothing else.
 
 They took opposite ends of the pit. Dax said nothing at first, no gesture of greeting or contempt, only that same near-animal stillness Oliver knew from a distance, now close enough to cross in three steps.
 
@@ -78,9 +78,9 @@ Around them, the rest of the group had gathered at the edge of the pit without a
 
 "Begin," Reber said.
 
-Oliver didn't open with anything yet. He circled the edge of the pit, keeping his distance, letting Dax take the first step, not out of fear, but because he needed a data point before he spent anything: how Dax's body reacted before his head finished deciding.
+Oliver didn't open with anything yet. He circled the edge of the pit, keeping his distance, letting Dax take the first step, not out of fear, but because he needed a data point before he spent anything, how Dax's body reacted before his head finished deciding.
 
-Dax closed the gap with a short feint, barely anything, just a shift of weight. It was enough. Oliver saw the tell, Instinct, the mode that reacted before the mind finished processing a threat, the same near-animal stillness he'd seen from a distance in the pit that first night, legible up close now, and confirmed what he'd already suspected: Dax didn't anticipate specific blows. He reacted to intent, to the charge of Odem that preceded an attack, not to the attack itself.
+Dax closed the gap with a short feint, barely anything, just a shift of weight. It was enough. Oliver saw the tell, Instinct, the mode that reacted before the mind finished processing a threat, the same near-animal stillness he'd seen from a distance in the pit that first night, legible up close now, and confirmed what he'd already suspected. Dax didn't anticipate specific blows. He reacted to intent, to the charge of Odem that preceded an attack, not to the attack itself.
 
 So Oliver fed him two false charges before releasing anything real.
 
@@ -90,17 +90,17 @@ It nearly connected. Dax got clear anyway, later than he had the first time, the
 
 "Well thought out," Dax said, without breath to spare for more, and closed the distance completely.
 
-Oliver had no time for a third feint. What he did was trust the second data point he already had: Anchor, not thrown at random but calculated to the millimeter on the planted foot Dax had just set for his next blow, the one instant in the entire fight his weight was going to hold still long enough. He felt it activate under his skin, that heavy, absolute stillness Sabine carried in her body like a second nature, and this time it wasn't luck. It was real aim.
+Oliver had no time for a third feint. What he did was trust the second data point he already had, Anchor, not thrown at random but calculated to the millimeter on the planted foot Dax had just set for his next blow, the one instant in the entire fight his weight was going to hold still long enough. He felt it activate under his skin, that heavy, absolute stillness Sabine carried in her body like a second nature, and this time it wasn't luck. It was real aim.
 
 It worked better than the first time he'd ever used it. Dax froze in place, the blow he'd been loading interrupted halfway through, and for that instant something crossed his face that wasn't quite panic, closer to genuine surprise, the first real crack Oliver had seen in him since they'd arrived at St. Gotthard. The whole pit seemed to go as still as he was.
 
 It didn't last. Something changed in the air around Dax, the tell of a mode switch, a brief heat Oliver already recognized from the fight against Johanna, and brute Force, costly, unsustainable past a few seconds, tore the entire anchor loose in one wrench that shook the concrete under both of them. Dax gasped once, the true cost of that mode billing him immediately, but he was free.
 
-Oliver had no third Domain to throw with the same confidence. Strength/Momentum was off the table, too dangerous without Park there to guide it; Tension needed prep time a live fight wasn't going to give him. So he stopped hunting for a third shortcut and held on with the only thing he had left: Mantle, clenched tight around the ribs where he knew the next hit was coming, and something close to Focus, concentrated in the forearm he raised to block instead of dodge.
+Oliver had no third Domain to throw with the same confidence. Strength/Momentum was off the table, too dangerous without Park there to guide it; Tension needed prep time a live fight wasn't going to give him. So he stopped hunting for a third shortcut and held on with the only thing he had left, Mantle, clenched tight around the ribs where he knew the next hit was coming, and something close to Focus, concentrated in the forearm he raised to block instead of dodge.
 
 He held out longer than he should have. Blocked two clean hits, returned one of his own that actually connected, enough to send Dax back half a step, enough for the instructor nearest the edge of the pit to look up from his tablet, and for a few seconds, Oliver almost let himself believe a draw was possible.
 
-It was a miscalculation, not a lack of effort, that lost it for him: he misjudged the distance on the next exchange, a centimeter too far on the block, and Dax took it without hesitating a single instant, Speed, the short burst he hadn't shown once in the whole fight, closing the gap Oliver had just left before his body could finish correcting the mistake.
+It was a miscalculation, not a lack of effort, that lost it for him, he misjudged the distance on the next exchange, a centimeter too far on the block, and Dax took it without hesitating a single instant, Speed, the short burst he hadn't shown once in the whole fight, closing the gap Oliver had just left before his body could finish correcting the mistake.
 
 "I've spent weeks watching you read everyone except me," Dax said, very close now, his voice low, almost kind. "This wasn't what I expected."
 
@@ -124,7 +124,7 @@ The hangar screens, that afternoon, still showed Dax at number one, right where 
 
 It hadn't ended fast. Nobody who'd been at the pit, who'd watched Dax gasp after an anchor that shouldn't have cost him that much to break, would have called it an easy result, even if the result, in the end, had been exactly what the Board predicted.
 
-His own number, though, hadn't stayed exactly where it was. #112 to #110, two spots, nothing that was going to change anybody's life, but there, visible: the first time the Board had climbed after a loss instead of dropping. Losing well, Oliver understood, looking at the figure, counted for something different than winning, even if nobody had ever explained it to him in those terms.
+His own number, though, hadn't stayed exactly where it was. #112 to #110, two spots, nothing that was going to change anybody's life, but there, visible, the first time the Board had climbed after a loss instead of dropping. Losing well, Oliver understood, looking at the figure, counted for something different than winning, even if nobody had ever explained it to him in those terms.
 
 Oliver stood looking at the screen a moment longer than necessary, his jaw still swollen under his fingers every time he touched it without meaning to, thinking that a number accumulated over weeks was never going to predict what happened in the exact second two people actually collided, not even when, in the end, it still got right who stayed standing. The Board measured history. It didn't measure the present moment, and it measured the one that hadn't come yet even less.
 

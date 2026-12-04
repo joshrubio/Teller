@@ -1,8 +1,8 @@
-# Chapter 38 — Frequency
+# Chapter 38 — I Didn't Know I Could Do That
 
 Hana Ibáñez found him in the corridor at eight forty-five with the precision of someone who'd calculated exactly how much time she needed to say what she had to say before the session started.
 
-She was young, not much older than Oliver, probably, and she carried a tablet under her arm with the same naturalness Maren carried hers, though the use was different: where Maren wrote things down, Hana indexed them. Oliver noticed it in the way she held it: screen facing in, the content already organized. What mattered was having it on hand.
+She was young, not much older than Oliver, probably, and she carried a tablet under her arm with the same naturalness Maren carried hers, though the use was different, where Maren wrote things down, Hana indexed them. Oliver noticed it in the way she held it, screen facing in, the content already organized. What mattered was having it on hand.
 
 "Joint session with Riku at nine," she said, without preamble. "Different protocol from the observation session with Asha, so I need three minutes."
 
@@ -10,7 +10,7 @@ She was young, not much older than Oliver, probably, and she carried a tablet un
 
 Hana didn't thank him for the space. She used it.
 
-"Asha's session was in an interior space, with a separation panel and active monitoring equipment. Riku's can't be that way." She turned the tablet and Oliver saw a diagram of the east courtyard with annotations in red. "Interference radius under controlled activation: between two and three meters. Any electronic equipment in that radius fails, monitoring, communication, recording. Maren will observe from the south corridor, which has a direct sightline to the courtyard but is outside the estimated radius. No tablets, no phones, no digital watch."
+"Asha's session was in an interior space, with a separation panel and active monitoring equipment. Riku's can't be that way." She turned the tablet and Oliver saw a diagram of the east courtyard with annotations in red. "Interference radius under controlled activation, between two and three meters. Any electronic equipment in that radius fails, monitoring, communication, recording. Maren will observe from the south corridor, which has a direct sightline to the courtyard but is outside the estimated radius. No tablets, no phones, no digital watch."
 
 Oliver looked at the diagram.
 
@@ -38,7 +38,7 @@ Oliver looked at the empty space she'd left for a moment. *You don't have to pro
 
 ---
 
-Pier was already in the courtyard when Oliver arrived, not on the center bench but the one at the north end, leaning against the stone wall with his arms crossed. Oliver registered the position for what it was: the difference between an observer and a supervisor. Pier wasn't going to intervene in anything. He was there so that if something required intervention, it would be three meters away.
+Pier was already in the courtyard when Oliver arrived, not on the center bench but the one at the north end, leaning against the stone wall with his arms crossed. Oliver registered the position for what it was, the difference between an observer and a supervisor. Pier wasn't going to intervene in anything. He was there so that if something required intervention, it would be three meters away.
 
 Riku stood in the center of the courtyard. Not sitting like the day before, standing, feet spaced exactly shoulder-width, arms held slightly away from his body. The posture of someone who's learned that accidental contact amplifies things he'd rather not amplify.
 
@@ -70,11 +70,11 @@ At first there was nothing visible, Riku still, his expression turned inward, fo
 
 The oscillation changed.
 
-It intensified in layers, like a signal someone turns up carefully so it doesn't clip: the radius expanded from one meter to a meter and a half, and the Odem's movement grew more pronounced, easier to follow with the eyes. Oliver tracked it without trying to fix it in place, using the same attention technique Yusuf had asked of him the day before. Then the frequency changed, the regular cadence of the passive state grew irregular before reorganizing into something new, faster, with more energy in each cycle.
+It intensified in layers, like a signal someone turns up carefully so it doesn't clip, the radius expanded from one meter to a meter and a half, and the Odem's movement grew more pronounced, easier to follow with the eyes. Oliver tracked it without trying to fix it in place, using the same attention technique Yusuf had asked of him the day before. Then the frequency changed, the regular cadence of the passive state grew irregular before reorganizing into something new, faster, with more energy in each cycle.
 
 And in that new rhythm, Oliver could see the structure.
 
-Not Asha's dense layers. Something different: a network. Spokes from the center, from Riku, outward, with nodes at the points where the oscillation changed direction. The signature of a system that didn't generate but propagated. That took something already there and amplified it.
+Not Asha's dense layers. Something different, a network. Spokes from the center, from Riku, outward, with nodes at the points where the oscillation changed direction. The signature of a system that didn't generate but propagated. That took something already there and amplified it.
 
 "Something in the north bench," Oliver said, without looking away.
 
@@ -226,7 +226,7 @@ The silence that followed had a specific quality, that of someone who's just rec
 
 Riku nodded slowly.
 
-"Mine — I'm letting you see it," he said. "I don't normally do that."
+"Mine, I'm letting you see it," he said. "I don't normally do that."
 
 "I know."
 
@@ -272,7 +272,7 @@ Oliver looked down at the stone floor between them for a moment. Three years her
 
 "You can bring the field down," he said.
 
-Riku did. The oscillation shrank in the same sequence it had grown, the active rhythm yielding to the base rhythm, the radius contracting toward the passive meter, the node network retreating. When it finished, what was left was the same constant signature as always: asymmetric, legible, one meter at the smaller radius.
+Riku did. The oscillation shrank in the same sequence it had grown, the active rhythm yielding to the base rhythm, the radius contracting toward the passive meter, the node network retreating. When it finished, what was left was the same constant signature as always, asymmetric, legible, one meter at the smaller radius.
 
 Riku exhaled.
 

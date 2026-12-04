@@ -1,78 +1,78 @@
-# Capítulo 121 — Lo que no se dijo
+# Capítulo 121 — No vuelven todos
 
 ---
 
-—...y por eso se lo pido como concesión, no como orden —decía Voss, la voz más baja de lo que Oliver se la había escuchado nunca delante de un grupo entero.
+-...y por eso se lo pido como concesión, no como orden -decía Voss, la voz más baja de lo que Oliver se la había escuchado nunca delante de un grupo entero.
 
 Estaban en la sala común del edificio principal, las lámparas encendidas contra un anochecer que todavía no terminaba de cerrar del todo sobre el lago. Nadie se había sentado del todo, Riku apoyado contra el marco de la puerta, Dara de pie con los brazos cruzados cerca de la ventana, Pier en el único sillón, Asha y Nadia una junto a otra en el sofá. Maren, de pie detrás de Voss, no había dicho una palabra desde que empezaron.
 
-—No tengo autoridad para dárselo yo mismo —siguió Voss—. El consejo me la quitó esta misma tarde, en Ginebra. Lo que les traigo no es mío para ofrecer. Es de otra rama, y viene con un precio que no voy a suavizar delante de ustedes.
+-No tengo autoridad para dárselo yo mismo -siguió Voss-. El consejo me la quitó esta misma tarde, en Ginebra. Lo que les traigo no es mío para ofrecer. Es de otra rama, y viene con un precio que no voy a suavizar delante de ustedes.
 
-—¿Qué clase de precio? —preguntó Asha, sin cruzar los brazos todavía más, la voz exacta de alguien que ya está calculando variables antes de tener todos los datos.
+-¿Qué clase de precio? -preguntó Asha, sin cruzar los brazos todavía más, la voz exacta de alguien que ya está calculando variables antes de tener todos los datos.
 
-—Estatus legal de agente. Libertad completa, sin evaluación pendiente, sin expediente abierto de forma indefinida —dijo Voss—. A cambio de un periodo de servicio. Misiones de un tipo específico. La rama que las supervisa no publica estadísticas de retención.
+-Estatus legal de agente. Libertad completa, sin evaluación pendiente, sin expediente abierto de forma indefinida -dijo Voss-. A cambio de un periodo de servicio. Misiones de un tipo específico. La rama que las supervisa no publica estadísticas de retención.
 
 Nadie dijo nada durante un momento entero. Riku fue el primero en romperlo, sin moverse del marco de la puerta.
 
-—O sea que no vuelven todos.
+-O sea que no vuelven todos.
 
-—No —dijo Voss—. No vuelven todos.
+-No -dijo Voss-. No vuelven todos.
 
-—¿Cuánto dura el periodo? —preguntó Dara, sin cambiar el tono, como si preguntara por la resistencia de un material antes de aplicarle carga.
+-¿Cuánto dura el periodo? -preguntó Dara, sin cambiar el tono, como si preguntara por la resistencia de un material antes de aplicarle carga.
 
-—No hay una cifra fija. Depende de la clasificación de riesgo de cada misión, y esa clasificación tampoco es pública.
+-No hay una cifra fija. Depende de la clasificación de riesgo de cada misión, y esa clasificación tampoco es pública.
 
-—Entonces no hay forma de calcular nada.
+-Entonces no hay forma de calcular nada.
 
-—No —dijo Voss—. Esa es, exactamente, la parte que no le voy a vender como si lo fuera.
+-No -dijo Voss-. Esa es, exactamente, la parte que no le voy a vender como si lo fuera.
 
-Dara no dijo nada más, pero Oliver la vio archivar la respuesta de la misma forma en que archivaba todo lo que no tenía número: en algún sitio que no volvía a mencionar en voz alta, pero que tampoco se borraba.
+Dara no dijo nada más, pero Oliver la vio archivar la respuesta de la misma forma en que archivaba todo lo que no tenía número, en algún sitio que no volvía a mencionar en voz alta, pero que tampoco se borraba.
 
-—¿Tiene nombre? —preguntó, unos segundos después, la pregunta exacta y sin rodeos que Oliver esperaba de ella.
+-¿Tiene nombre? -preguntó, unos segundos después, la pregunta exacta y sin rodeos que Oliver esperaba de ella.
 
 Voss dudó un segundo, el tipo de pausa que en él nunca era nerviosismo, siempre cálculo.
 
-—Internamente lo llaman Wardogs. No sé quién le puso ese nombre, ni si es más honesto o más cruel que no ponerle ninguno. —Miró a cada uno de ellos por turno, algo que rara vez hacía—. Podría no habérselos dicho. Nadie me lo habría preguntado si no lo mencionaba. Se los digo de todos modos.
+-Internamente lo llaman Wardogs. No sé quién le puso ese nombre, ni si es más honesto o más cruel que no ponerle ninguno. -Miró a cada uno de ellos por turno, algo que rara vez hacía-. Podría no habérselos dicho. Nadie me lo habría preguntado si no lo mencionaba. Se los digo de todos modos.
 
 Oliver sintió, más que vio, el peso exacto en el Odem de Voss. No una lectura activa, solo la misma sensación de fondo que llevaba meses aprendiendo a distinguir sin necesidad de Registro completo. Algo contenido, apretado hacia dentro, del tamaño de una disculpa que no terminaba de decirse entera.
 
-—Se los pido como concesión —repitió Voss— porque perdí el argumento que quería ganar por ustedes, y esto es lo único que queda sobre la mesa. Pueden rechazarlo. Nadie los va a obligar a firmar nada esta noche, ni esta semana. Pero les voy a pedir que no lo descarten solo porque venga de donde viene.
+-Se los pido como concesión -repitió Voss- porque perdí el argumento que quería ganar por ustedes, y esto es lo único que queda sobre la mesa. Pueden rechazarlo. Nadie los va a obligar a firmar nada esta noche, ni esta semana. Pero les voy a pedir que no lo descarten solo porque venga de donde viene.
 
-—¿Y si todavía no puedo? —dijo Nadia, la voz más baja que las demás, mirándose las manos: la izquierda todavía inmóvil en la férula, la derecha vendada, tres dedos libres. Nadie respondió enseguida.
+-¿Y si todavía no puedo? -dijo Nadia, la voz más baja que las demás, mirándose las manos, la izquierda todavía inmóvil en la férula, la derecha vendada, tres dedos libres. Nadie respondió enseguida.
 
-—El periodo de servicio no espera a que estés lista —dijo Maren, al fin, la primera vez que hablaba, y algo en su tono dejaba claro que odiaba decirlo tanto como Nadia odiaba oírlo—. Eso es parte de lo que no le van a suavizar tampoco.
+-El periodo de servicio no espera a que estés lista -dijo Maren, al fin, la primera vez que hablaba, y algo en su tono dejaba claro que odiaba decirlo tanto como Nadia odiaba oírlo-. Eso es parte de lo que no le van a suavizar tampoco.
 
 Pier no había dicho nada hasta entonces. Cuando habló, lo hizo sin levantarse del sillón, la voz plana de alguien que ya ha leído el documento completo antes de que se lo entreguen.
 
-—Es una forma elegante de decir que si alguno de nosotros muere ahí, nadie tiene que explicarle a nadie por qué.
+-Es una forma elegante de decir que si alguno de nosotros muere ahí, nadie tiene que explicarle a nadie por qué.
 
 Voss no lo contradijo.
 
-—¿Y si decimos que no? —preguntó Asha—. Los seis. ¿Qué pasa entonces?
+-¿Y si decimos que no? -preguntó Asha-. Los seis. ¿Qué pasa entonces?
 
-—Siguen exactamente donde están ahora —dijo Voss—. Sin estatus, sin plazo, sin nadie más ofreciéndoles nada distinto en un futuro cercano. Yo tampoco tengo ya una alternativa mejor guardada para dársela después.
+-Siguen exactamente donde están ahora -dijo Voss-. Sin estatus, sin plazo, sin nadie más ofreciéndoles nada distinto en un futuro cercano. Yo tampoco tengo ya una alternativa mejor guardada para dársela después.
 
-—Eso no es una elección —dijo Riku, desde el suelo, sin levantar la cabeza del todo—. Es elegir entre dos formas de que decidan por nosotros.
+-Eso no es una elección -dijo Riku, desde el suelo, sin levantar la cabeza del todo-. Es elegir entre dos formas de que decidan por nosotros.
 
-—Es lo más parecido a una elección que les puedo entregar esta noche —dijo Voss—. No voy a fingir que es más que eso.
+-Es lo más parecido a una elección que les puedo entregar esta noche -dijo Voss-. No voy a fingir que es más que eso.
 
 Oliver no dijo nada todavía, pero sintió el peso de la pregunta aterrizar sobre él de una forma distinta a como aterrizaba sobre los demás. No porque fuera a decidir por nadie, sino porque llevaba meses siendo, sin que se lo pidieran, el que el resto miraba de reojo antes de decidir algo grande. No le gustó descubrirlo otra vez esa noche en concreto.
 
 ---
 
-—¿Y Park? —preguntó Oliver, porque llevaba toda la conversación con la pregunta atravesada y nadie más la había hecho todavía. Riku levantó la cabeza al oír el nombre.
+-¿Y Park? -preguntó Oliver, porque llevaba toda la conversación con la pregunta atravesada y nadie más la había hecho todavía. Riku levantó la cabeza al oír el nombre.
 
 Maren y Voss cruzaron una mirada que duró menos de un segundo y que Oliver, aun así, alcanzó a leer completa.
 
-—Localizó a Lev y a Sabine —dijo Voss—. Las condiciones de ambos son precarias. Todavía no tenemos el informe completo.
+-Localizó a Lev y a Sabine -dijo Voss-. Las condiciones de ambos son precarias. Todavía no tenemos el informe completo.
 
-—¿Precarias cómo? —insistió Riku.
+-¿Precarias cómo? -insistió Riku.
 
-—No tengo más que darles esta noche —dijo Voss, y por primera vez en toda la conversación su tono no invitaba a seguir preguntando. No era evasión pura. Era, Oliver pensó, algo más parecido a no tener él mismo la respuesta completa.
+-No tengo más que darles esta noche -dijo Voss, y por primera vez en toda la conversación su tono no invitaba a seguir preguntando. No era evasión pura. Era, Oliver pensó, algo más parecido a no tener él mismo la respuesta completa.
 
-—Yo lo integré ahí dentro —dijo Pier, todavía en el sillón, sin que nadie le preguntara directamente a él—. Le enseñé dónde estaba el café malo y cuál instructor no perdonaba llegar tarde. Y ahora me entero de que está "precario" por la misma frase con la que se entera todo el mundo.
+-Yo lo integré ahí dentro -dijo Pier, todavía en el sillón, sin que nadie le preguntara directamente a él-. Le enseñé dónde estaba el café malo y cuál instructor no perdonaba llegar tarde. Y ahora me entero de que está "precario" por la misma frase con la que se entera todo el mundo.
 
-—Lo sé —dijo Voss—. No tengo un canal mejor que ofrecerle a usted que al resto.
+-Lo sé -dijo Voss-. No tengo un canal mejor que ofrecerle a usted que al resto.
 
 Pier no insistió, pero algo en su postura, la espalda un poco más recta de lo necesario, las manos quietas sobre las rodillas, dejó claro que la respuesta se quedaba con él, no que la aceptara.
 
@@ -86,19 +86,19 @@ El teléfono de Maren vibró en ese momento exacto, y la risa no llegó a comple
 
 Oliver la vio leerlo dos veces antes de decir nada, la cara vaciándose de la manera concreta en que se vacía una cara que está decidiendo cómo decir algo, no si decirlo.
 
-—Hay algo más —dijo Maren, y Voss se giró hacia ella lo bastante rápido como para que quedara claro que él tampoco lo sabía todavía.
+-Hay algo más -dijo Maren, y Voss se giró hacia ella lo bastante rápido como para que quedara claro que él tampoco lo sabía todavía.
 
 Leyó del teléfono, no de memoria, con la voz plana que la gente usa cuando prefiere que las palabras sean del protocolo y no suyas.
 
-—Yusuf no ha respondido en cuatro días. Su último mensaje registrado indicaba que iba a entrar en territorio no supervisado, en Venezuela, con una ventana de contacto declarada de setenta y dos horas. —Se detuvo un segundo, y esta vez sí fue ella, no el protocolo, la que decidió cuánto decir—. La ventana se cumplió ayer. El procedimiento, a partir de ahora, es declarar pérdida de contacto. Eso no significa confirmación de nada. Significa que, a partir de este momento, se puede empezar a asumir lo peor sin que nadie tenga que decirlo así.
+-Yusuf no ha respondido en cuatro días. Su último mensaje registrado indicaba que iba a entrar en territorio no supervisado, en Venezuela, con una ventana de contacto declarada de setenta y dos horas. -Se detuvo un segundo, y esta vez sí fue ella, no el protocolo, la que decidió cuánto decir-. La ventana se cumplió ayer. El procedimiento, a partir de ahora, es declarar pérdida de contacto. Eso no significa confirmación de nada. Significa que, a partir de este momento, se puede empezar a asumir lo peor sin que nadie tenga que decirlo así.
 
 Nadie dijo nada durante lo que pareció mucho más de lo que fue.
 
-Voss fue el único que no se movió en absoluto, y fue justo esa quietud, más que cualquier gesto, la que Oliver leyó con claridad: había sido Voss quien le pidió a Yusuf que volviera al campo para esto, meses atrás, un favor puntual entre dos hombres que se conocían de mucho antes que este grupo existiera. Nadie en la sala lo dijo en voz alta. Nadie necesitaba hacerlo.
+Voss fue el único que no se movió en absoluto, y fue justo esa quietud, más que cualquier gesto, la que Oliver leyó con claridad, había sido Voss quien le pidió a Yusuf que volviera al campo para esto, meses atrás, un favor puntual entre dos hombres que se conocían de mucho antes que este grupo existiera. Nadie en la sala lo dijo en voz alta. Nadie necesitaba hacerlo.
 
 Pier fue el primero en moverse, no en hablar, se levantó del sillón despacio, con el cuidado exacto de alguien que no confía en sus propias piernas para hacerlo rápido, y caminó hasta la ventana sin mirar a nadie. Se quedó ahí, de espaldas al resto, los hombros sin caerse del todo, como si sostenerlos rectos fuera lo único que todavía podía controlar.
 
-—Le debo una botella —dijo, sin girarse, la voz tan baja que casi no llegó a sonar como frase.
+-Le debo una botella -dijo, sin girarse, la voz tan baja que casi no llegó a sonar como frase.
 
 Riku se dejó caer del marco de la puerta al suelo, las rodillas contra el pecho, la misma postura exacta que Oliver le había visto en el corredor norte meses atrás, la noche que se cerró por completo al oír otras partidas. No dijo nada esta vez tampoco.
 
@@ -112,9 +112,9 @@ Oliver se descubrió mirando la puerta, calculando sin quererlo cuánto tardarí
 
 Voss no dijo nada durante un rato largo. Cuando habló, no fue para consolar a nadie, no era su función, y todos en la sala lo sabían.
 
-—No hay funeral que ofrecerles todavía —dijo—. Ni lo va a haber pronto. Lo siento.
+-No hay funeral que ofrecerles todavía -dijo-. Ni lo va a haber pronto. Lo siento.
 
-Dijo esa última frase igual que había dicho todo lo demás esa noche: sin buscar que sonara a menos de lo que era.
+Dijo esa última frase igual que había dicho todo lo demás esa noche, sin buscar que sonara a menos de lo que era.
 
 ---
 
@@ -122,11 +122,11 @@ Se dispersaron sin que nadie lo organizara. Maren se quedó con Nadia, sin decir
 
 Riku se levantó del suelo cuando Oliver pasó cerca de la puerta, y por un momento pareció que iba a decir algo sobre Wardogs, sobre Yusuf, sobre cualquiera de las dos cosas que acababan de caerles encima a la vez. Lo que dijo, en cambio, fue distinto.
 
-—No vayas a hacer algo solo esta noche —dijo, sin mirarlo del todo—. Lo que sea que estés pensando.
+-No vayas a hacer algo solo esta noche -dijo, sin mirarlo del todo-. Lo que sea que estés pensando.
 
-—No estoy pensando nada todavía —dijo Oliver.
+-No estoy pensando nada todavía -dijo Oliver.
 
-—Sí que estás —dijo Riku, y volvió a bajar la vista antes de que Oliver pudiera responder a eso, y desapareció hacia el ala donde entrenaba, aunque ya era de noche y no había luz suficiente para nada útil.
+-Sí que estás -dijo Riku, y volvió a bajar la vista antes de que Oliver pudiera responder a eso, y desapareció hacia el ala donde entrenaba, aunque ya era de noche y no había luz suficiente para nada útil.
 
 Oliver salió al jardín sin decidirlo del todo, las piernas llevándolo hacia el muelle antes de que el resto de él terminara de decidir a dónde ir.
 

@@ -1,4 +1,4 @@
-# Chapter 30 — Alfama
+# Chapter 30 — It Finds You
 
 The streets narrowed as they climbed, until the car couldn't follow anymore and the three of them ended up walking, Ferreira in front, no need to check any map, Salgado behind him with the case knocking against his hip at every step, Park closing the group, reading the terrain on operational instinct even though nobody had asked him to.
 
@@ -26,7 +26,7 @@ Salgado knelt by the slab without touching it, the device in his hand shaking a 
 
 Park stepped up to the edge of the slab, not crouching the way Salgado had, his own reading had never worked that way. He didn't see Odem, didn't smell it, had no sense that showed it to him directly. The first thing he noticed was his breath, it caught a degree, as if the air in that square meter of courtyard cost more effort to draw than the rest of the night. Nothing dramatic. Just a small, constant weight on every inhale while he stayed close.
 
-Underneath that, something more specific: his own passive accumulation, the one he'd spent weeks building without thinking about it, a process so constant he'd stopped noticing it, stopped entirely. Not reversed, not painful, not a drain, simply nothing, a silence in a process that had been running since before Hartford.
+Underneath that, something more specific, his own passive accumulation, the one he'd spent weeks building without thinking about it, a process so constant he'd stopped noticing it, stopped entirely. Not reversed, not painful, not a drain, simply nothing, a silence in a process that had been running since before Hartford.
 
 He stepped back half a pace, almost on instinct. His breath let go, and the accumulation came back, as unobtrusive as ever.
 
@@ -54,7 +54,7 @@ Ferreira nodded, as if that confirmed something he already suspected about how C
 
 "A Saudade is what's been under this city since before the 1755 earthquake. It wasn't born from it, we believe it stirred that day, and what moved down there is what broke half of Lisbon apart in a couple of hours. Seventy thousand dead from a tremor that started, as best we've been able to reconstruct across generations, inside something that was already here long before there was a kingdom to govern.
 
-"And the family I introduced you to a few hours ago has spent generations doing what no AMAT instrument knows how to do well: keeping it calm. They don't feed it out of ambition. They feed it because every time it stirs, something is lost in the city that doesn't come back, and they're the only ones who've found a way to make that happen as rarely as possible." Ferreira looked at the slab, not at Park. "This isn't that. A Saudade doesn't leave marks. It doesn't need to. This is something else, and it comes from somewhere else, and I don't like either piece of news, together or apart."
+"And the family I introduced you to a few hours ago has spent generations doing what no AMAT instrument knows how to do well, keeping it calm. They don't feed it out of ambition. They feed it because every time it stirs, something is lost in the city that doesn't come back, and they're the only ones who've found a way to make that happen as rarely as possible." Ferreira looked at the slab, not at Park. "This isn't that. A Saudade doesn't leave marks. It doesn't need to. This is something else, and it comes from somewhere else, and I don't like either piece of news, together or apart."
 
 Salgado was still kneeling, passing a hand over the stone without quite touching it, as if he could feel the warmth of something no longer there.
 

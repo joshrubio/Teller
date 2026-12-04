@@ -1,6 +1,6 @@
-Capítulo 171 — Los cuatro
+Capítulo 171 — Es lo que cuesta
 
-*18 de julio, 04:58 — Hesperia, el fondo*
+*18 de julio, 04:58, Hesperia, el fondo*
 
 Kaspar dio un paso hacia la zarza, y otro, y puso la mano.
 
@@ -54,7 +54,7 @@ Descalzo, con la camisa clara y los pies mojados, mirando solo la llama. Venía 
 
 Hizo ademán de seguir hacia la luz. Un paso, otro, la cara ya dorada.
 
-—Un momento —dijo Daniel.
+-Un momento -dijo Daniel.
 
 Lo dijo con la misma voz con que había dicho todo lo demás, amable, tranquila, la de quien avisa a un niño que la comida no está lista. Fue lo único que se dijo en la cámara mientras duraron las visiones, y por eso Kaspar lo oyó con una nitidez que no le dejó lugar para nada más. Era la primera cosa de verdad que le llegaba. No una visión. Una palabra, dicha en una sala, por un hombre que sabía esperar.
 
@@ -154,7 +154,7 @@ Entonces la niña abrió los ojos.
 
 Estaba sentada en la paja. Tenía el cuerpo de una niña de diez años y, por un instante, bajo la piel, el de otra mayor que no terminaba de asomar. Tenía la cara redonda y la cicatriz de la barbilla, y la sombra de una mujer enorme. Miró alrededor sin sorpresa, a los dos que estaban de pie y al tercero, caído en el suelo, y su boca se movió con una voz que era de otra.
 
-—Tengo hambre.
+-Tengo hambre.
 
 Nadie contestó.
 
@@ -172,19 +172,19 @@ Quedó la llama, dorada y baja, sin gastarse.
 
 Kaspar casi no veía. El brazo le ardía hasta el hombro con un dolor que no tenía fondo, y se oyó gemir, un sonido que no recordaba haber hecho nunca, con la mejilla contra la losa tibia y el brazo derecho temblando contra el pecho. Las líneas de luz de la piel se apagaban despacio, una a una, y dejaban debajo una carne roja y brillante que no se parecía a la suya.
 
-—Daniel —dijo.
+-Daniel -dijo.
 
 No supo si lo había dicho en voz alta. Lo intentó otra vez.
 
-—Daniel. Ayúdeme.
+-Daniel. Ayúdeme.
 
 Los pasos no se apresuraron. Daniel cruzó la sala sin que Kaspar le viera moverse y se agachó a su lado, con una rodilla en el suelo. Miró el brazo. Lo miró con interés, sin tocarlo, como se mira una herida que se sabía que iba a salir. Tenía la cara amable, ancha y tranquila, la de quien se inclina a ver cómo duerme un niño.
 
-—Ya está —dijo—. Es lo que cuesta.
+-Ya está -dijo-. Es lo que cuesta.
 
-—Duele.
+-Duele.
 
-—Lo sé. —Le puso una mano en la frente, fresca y seca, la mano de un enfermero—. Respire. No tiene que hacer nada.
+-Lo sé. -Le puso una mano en la frente, fresca y seca, la mano de un enfermero-. Respire. No tiene que hacer nada.
 
 Kaspar quiso decir algo, un nombre, una pregunta. Detrás de la cara de Daniel, a un palmo, alguien se había asomado. Cientos de hojas escritas por muchas manos. Lo miraban a él, sin sorpresa, con la paciencia de quien ya conoce el final del libro.
 

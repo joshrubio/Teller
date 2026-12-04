@@ -1,10 +1,10 @@
-# Chapter 100 — Hot Trail
+# Chapter 100 — Are You Sure You Want This Copy?
 
 ---
 
 The name on the third-floor mailbox was Marcel Aubry, and over the three days following the discovery of the photograph on the unmade bed, Yusuf became, with the same methodical discipline he applied to everything, the person who knew more about Marcel Aubry than anyone else on the planet, including, he suspected, the man's own family.
 
-Forty-one years old. No registered partner, no children. Employed at the Lausanne station for six years, no disciplinary incidents, no promotions either, the kind of track record that drew nobody's attention, for better or worse. The two bank letters Yusuf had seen on the doormat turned out to be just the tip of something longer: Aubry had gone eight months without paying rent on the apartment, covering it with savings that, according to the statement Yusuf obtained without needing a formal order, had run out exactly five weeks earlier.
+Forty-one years old. No registered partner, no children. Employed at the Lausanne station for six years, no disciplinary incidents, no promotions either, the kind of track record that drew nobody's attention, for better or worse. The two bank letters Yusuf had seen on the doormat turned out to be just the tip of something longer. Aubry had gone eight months without paying rent on the apartment, covering it with savings that, according to the statement Yusuf obtained without needing a formal order, had run out exactly five weeks earlier.
 
 Five weeks. Long enough for someone with no resources to grow desperate. Long enough, too, for someone with Kaspar's patience to find exactly who to make an offer to.
 
@@ -12,11 +12,11 @@ Five weeks. Long enough for someone with no resources to grow desperate. Long en
 
 Aubry's bank account showed no irregular income, nothing as simple as a suspicious transfer the day before he vanished, nothing a less methodical investigator would have expected to find and given up on not finding. Yusuf hadn't expected it to be that easy. Kaspar didn't leave that kind of trail.
 
-What he did find, after two days combing through six months of transactions with the kind of attention only real desperation justifies, was a pattern far more boring and far more telling: small cash withdrawals, each one bigger than the last, from different ATMs, none near his home or his workplace. Someone preparing to disappear without leaving a single bank transaction that could be traced afterward.
+What he did find, after two days combing through six months of transactions with the kind of attention only real desperation justifies, was a pattern far more boring and far more telling, small cash withdrawals, each one bigger than the last, from different ATMs, none near his home or his workplace. Someone preparing to disappear without leaving a single bank transaction that could be traced afterward.
 
-And one purchase, the only one outside the pattern: a plane ticket, paid in cash at a physical travel agency, one of the few still left, the kind of business that survived precisely because it left no digital trail like an online purchase, bound for Bogotá, departure date six days before Kaspar spoke to Aubry's contact at the luggage lockers.
+And one purchase, the only one outside the pattern, a plane ticket, paid in cash at a physical travel agency, one of the few still left, the kind of business that survived precisely because it left no digital trail like an online purchase, bound for Bogotá, departure date six days before Kaspar spoke to Aubry's contact at the luggage lockers.
 
-Yusuf stood staring at the receipt, a copy on thermal paper already nearly illegible that the agency had taken half an hour to dig up from a filing cabinet nobody had opened in months, and felt the same uncomfortable sensation that had been keeping him company for a whole week: the feeling of reading exactly what someone wanted him to read, in the exact order they wanted him to read it.
+Yusuf stood staring at the receipt, a copy on thermal paper already nearly illegible that the agency had taken half an hour to dig up from a filing cabinet nobody had opened in months, and felt the same uncomfortable sensation that had been keeping him company for a whole week, the feeling of reading exactly what someone wanted him to read, in the exact order they wanted him to read it.
 
 "Are you sure you want this copy?" the agency clerk had asked, no real curiosity, just courtesy. "It's over a month old."
 
@@ -24,9 +24,9 @@ Yusuf stood staring at the receipt, a copy on thermal paper already nearly illeg
 
 ---
 
-He called a contact who still owed him a favor from years back, someone in customs with access to entry records no civilian should be able to consult, and confirmed what the receipt had already hinted at: Marcel Aubry had entered Colombia six days before the date at the luggage lockers, and hadn't left the country again since, not under his own name and not with his own passport.
+He called a contact who still owed him a favor from years back, someone in customs with access to entry records no civilian should be able to consult, and confirmed what the receipt had already hinted at. Marcel Aubry had entered Colombia six days before the date at the luggage lockers, and hadn't left the country again since, not under his own name and not with his own passport.
 
-The same contact, without Yusuf fully asking for it, added one more detail: the destination address Aubry had declared on the entry form matched a rural property registered, according to Colombian land records, to a foreign nonprofit entity, a fund headquartered in Luxembourg Yusuf had never heard of, the **Meridian Fund**, dedicated, according to its own public documentation, to "social reinsertion and rural development programs." The kind of name boring enough and generic enough to draw no attention from anyone who wasn't already looking for something.
+The same contact, without Yusuf fully asking for it, added one more detail, the destination address Aubry had declared on the entry form matched a rural property registered, according to Colombian land records, to a foreign nonprofit entity, a fund headquartered in Luxembourg Yusuf had never heard of, the **Meridian Fund**, dedicated, according to its own public documentation, to "social reinsertion and rural development programs." The kind of name boring enough and generic enough to draw no attention from anyone who wasn't already looking for something.
 
 Yusuf wrote it down without knowing yet what to do with it. It wasn't the first time a Kaspar trail had touched money with an apparently legitimate origin, but it was the first time he'd found a real name behind the money, instead of a simple chain of faceless transfers.
 
@@ -36,7 +36,7 @@ Yusuf began to understand, with the uncomfortable clarity of someone who's spent
 
 He didn't know yet what that offer was. But he was starting to suspect that "recruit" was a more precise word than "witness" for what Aubry had become.
 
-He spent the next afternoon checking something that had occurred to him later than he'd have liked: if Aubry wasn't an isolated case, there had to be others. He reviewed unexplained work absences within a two-hundred-kilometer radius of Lausanne over the past year, filtering by profile, accumulated debt, no close family, the kind of life a disappearance wouldn't leave anyone behind to ask too loudly about. He found three. An accountant from Geneva, two months before Aubry. A lab technician from Fribourg, four months before that. A security guard at a warehouse near the French border, nearly a year back.
+He spent the next afternoon checking something that had occurred to him later than he'd have liked, if Aubry wasn't an isolated case, there had to be others. He reviewed unexplained work absences within a two-hundred-kilometer radius of Lausanne over the past year, filtering by profile, accumulated debt, no close family, the kind of life a disappearance wouldn't leave anyone behind to ask too loudly about. He found three. An accountant from Geneva, two months before Aubry. A lab technician from Fribourg, four months before that. A security guard at a warehouse near the French border, nearly a year back.
 
 None of the three had turned up again in any record Yusuf could check without a formal order he didn't have. None had, on the surface, anything in common with the others besides the same kind of quiet desperation Aubry had carried through his last eight months of unpaid rent.
 
@@ -64,17 +64,17 @@ He didn't call.
 
 He told himself, putting the phone away, that it was because he still had nothing solid to offer, a suspicion, a pattern, no proof that would hold up in a formal report, and that calling for backup now would only let someone else make decisions about a trail he'd spent a solid week reading up close, without that other person having the full context. It was a reasonable reason. He'd given it to himself before, on other jobs, in other countries, and it had almost always been true.
 
-This time, somewhere beneath the reasonable reason, he knew there was something simpler and less defensible: he'd spent thirty years being the one who found things alone, and he still didn't know how to stop being that, not even when caution was asking him to with a clarity that left little room for other interpretations.
+This time, somewhere beneath the reasonable reason, he knew there was something simpler and less defensible, he'd spent thirty years being the one who found things alone, and he still didn't know how to stop being that, not even when caution was asking him to with a clarity that left little room for other interpretations.
 
 He thought, briefly, about Park, about the years they'd spent crossing paths on different operations without ever quite overlapping, about the kind of professional trust that didn't need much conversation to work. Park would have listened. Park, probably, would have understood better than anyone the temptation to keep following, alone, a trail that was finally, after days of dead ends, starting to really move.
 
-That was, maybe, the most dangerous part of all this: the decision not to call didn't feel like a mistake. It felt like the same professional instinct that hadn't failed him in thirty years.
+That was, maybe, the most dangerous part of all this, the decision not to call didn't feel like a mistake. It felt like the same professional instinct that hadn't failed him in thirty years.
 
 He put the phone away in the inside pocket of his jacket, next to the photograph of Kaspar's real face he'd been carrying for days without looking at it again, and turned off the light without having fully decided whether what he'd just done was prudence or the first real mistake of a career that, until now, hadn't made a single one too big to fix afterward.
 
 ---
 
-He bought the ticket to Bogotá that same night, paying with his own card this time, there was no point hiding from a man who already knew what hotel he slept in, and spent the rest of the night awake, going over what little he had on Colombia in general and on the address customs had confirmed as Marcel Aubry's last known point of entry: a rural area in the north of the country, far from any major city, the kind of place a man could disappear completely if someone with the right resources made it easy for him.
+He bought the ticket to Bogotá that same night, paying with his own card this time, there was no point hiding from a man who already knew what hotel he slept in, and spent the rest of the night awake, going over what little he had on Colombia in general and on the address customs had confirmed as Marcel Aubry's last known point of entry, a rural area in the north of the country, far from any major city, the kind of place a man could disappear completely if someone with the right resources made it easy for him.
 
 He didn't know what he'd find there. He didn't know, either, whether the note under the door meant a warning, an invitation, or simply the kind of gesture someone makes when they want their target to know that the game, if it was a game, still had rules only one side fully knew.
 

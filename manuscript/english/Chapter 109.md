@@ -1,10 +1,10 @@
-# Chapter 109 — Located
+# Chapter 109 — Come Without Making It Worse
 
 ---
 
 Elena Krauss had spent three days saying the trail felt different, and it had taken Park those same three days to understand she was right.
 
-Not weaker. Older, as if someone had stopped smoothing it out halfway through. Elena described it with her hands, fingers spreading over the map unfolded on the car's hood: a density disturbance that usually arrived smooth, almost polished, now edged, grainy, the kind of ragged texture a Domain leaves behind when whoever's using it is too tired, or too rushed, to do it right.
+Not weaker. Older, as if someone had stopped smoothing it out halfway through. Elena described it with her hands, fingers spreading over the map unfolded on the car's hood, a density disturbance that usually arrived smooth, almost polished, now edged, grainy, the kind of ragged texture a Domain leaves behind when whoever's using it is too tired, or too rushed, to do it right.
 
 Fifteen days earlier, the trail had led them to an empty apartment hours before they arrived. Ten days earlier, to a freight platform and to Sofia with a shard of metal buried in her arm. This time the pattern was different, not a clean jump to another city, but three separate addresses inside the same eight-block radius, as if Lev and Sabine no longer had the energy to run far, only to keep moving inside a space that kept shrinking.
 
@@ -24,7 +24,7 @@ No one contradicted her. Sofia had been back on active duty for eight days since
 
 "That makes them more predictable," Marc said. "Or more dangerous. You never know which until you test it."
 
-Park stayed out of that discussion. He'd spent three days running a different tally, one he didn't say out loud in front of the team: more than a month on the run, two people who hadn't hurt anyone on purpose in all that time, a file that still called them a Level 2 risk as if none of that mattered.
+Park stayed out of that discussion. He'd spent three days running a different tally, one he didn't say out loud in front of the team, more than a month on the run, two people who hadn't hurt anyone on purpose in all that time, a file that still called them a Level 2 risk as if none of that mattered.
 
 Park didn't answer right away. He was looking at the point Elena had just marked on the map, a three-story building over a canal, windows dark except one, in a neighborhood that no longer bothered pretending to be a place anyone just passed through. The institution in him wanted to call it a confirmed target. The part of him that these last few months had learned to call Oliver something more than an assigned case kept calling this, too, by another name he hadn't found yet.
 
@@ -106,7 +106,7 @@ Sofia didn't push, but Park felt her gaze linger a second too long on him, not o
 
 "And now?"
 
-Park didn't answer right away. He stood looking at the smoking gap in the wall, the frost already melting at the edges, and thought, unable to help it, of Sisi crossing the north wing toward Kaspar, her hand closed around Tomás's wrist, and of the exact window he himself had had that night to intervene and hadn't used. The same question from back then, still unresolved, now with a new layer on top of it: he'd chosen protocol, not the easy way out, and the result had been exactly the same. He'd never know now what would have happened if he'd actually had to hold the other decision through to the end.
+Park didn't answer right away. He stood looking at the smoking gap in the wall, the frost already melting at the edges, and thought, unable to help it, of Sisi crossing the north wing toward Kaspar, her hand closed around Tomás's wrist, and of the exact window he himself had had that night to intervene and hadn't used. The same question from back then, still unresolved, now with a new layer on top of it, he'd chosen protocol, not the easy way out, and the result had been exactly the same. He'd never know now what would have happened if he'd actually had to hold the other decision through to the end.
 
 "Report the contact exactly as it happened, no embellishment," he said finally. "And let's go after them."
 

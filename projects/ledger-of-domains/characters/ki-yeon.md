@@ -20,7 +20,7 @@ updated: 2026-06-19
 | **Age** | 17 (BSA timeline) |
 | **Appearance** | Cabello negro, largo. Rostro que no da su edad — pasa por mayor sin intentarlo. Constitución delgada, aún en desarrollo. Ascendencia coreana. |
 | **Relation** | Media-hermana de Park Jun-ho — mismo padre, madre distinta |
-| **Status** | Agente de campo acreditada. **Rango 2**, confirmado en Cap26 "Cicatriz" (líneas 151/155/265/269 — Park Taeho se lo asigna en el momento, Park lo repite, ella lo confirma) y reconfirmado en Cap29 "Lisboa" (Cartwright la saluda así; Park lo recuerda). **Corregido 2026-10-06** — "sin clasificar" solo era cierto en su ventana de introducción (Cap20-25), antes de la isla; quedó desactualizado en esta ficha. |
+| **Status** | Agente de campo acreditada. **Rango 2**, confirmado en Cap26 "El sustrato no olvida" (líneas 151/155/265/269 — Park Taeho se lo asigna en el momento, Park lo repite, ella lo confirma) y reconfirmado en Cap29 "Lisboa" (Cartwright la saluda así; Park lo recuerda). **Corregido 2026-10-06** — "sin clasificar" solo era cierto en su ventana de introducción (Cap20-25), antes de la isla; quedó desactualizado en esta ficha. |
 | **Domain** | Strength — control de masa superior al de Jun-ho |
 
 ## Domain distinction

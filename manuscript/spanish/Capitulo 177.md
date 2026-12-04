@@ -1,6 +1,6 @@
-Capítulo 177 — Los pasos de otro
+Capítulo 177 — Alguien está llevando mis pasos
 
-*18 de julio, 07:20 — pasarelas del sur*
+*18 de julio, 07:20, pasarelas del sur*
 
 Oliver no se movió. Se movió el mundo.
 
@@ -10,17 +10,17 @@ Miró dónde estaba. Un hueco de dos metros de pasarela, tres pasos de ancho, co
 
 Ella había abierto un poco la mano.
 
-—No te muevas —dijo—. Cuanto más te muevas, más se ajusta.
+-No te muevas -dijo-. Cuanto más te muevas, más se ajusta.
 
 Oliver respiró por la boca. La sangre le bajaba por la bota y goteaba en la rejilla, una gota, otra, a un ritmo que se había puesto a contar sin querer. El Manto del antebrazo ya estaba fino. Lo veía como se ve una bombilla cuando va a fundirse.
 
-—Tengo un hijo de tu edad en la casa tercera —dijo ella—. No quiero cortarte. Dile a los tuyos que bajen la escalera y se vayan por donde han venido, y esto se abre.
+-Tengo un hijo de tu edad en la casa tercera -dijo ella-. No quiero cortarte. Dile a los tuyos que bajen la escalera y se vayan por donde han venido, y esto se abre.
 
-—Han matado a uno de los vuestros.
+-Han matado a uno de los vuestros.
 
-—Aurelio. —Lo dijo sin volverse a mirarlo—. Hace ocho años que ordeñaba cabras en mi casa. Ya no hay marcha atrás, y tú lo sabes. Por eso te pido que te estés quieto.
+-Aurelio. -Lo dijo sin volverse a mirarlo-. Hace ocho años que ordeñaba cabras en mi casa. Ya no hay marcha atrás, y tú lo sabes. Por eso te pido que te estés quieto.
 
-—No me muevo. Pero tampoco voy a decirles que se vayan.
+-No me muevo. Pero tampoco voy a decirles que se vayan.
 
 Detrás de él, la sargento daba voces. Lo que decía no importaba. Importaba que no se acercaba nadie. El Canje le servía con cualquiera que pudiera ver, y cualquier soldado puesto en su lugar sería un hombre entre hilos. Se lo guardó. El cuchillo de combate de la funda del chaleco no servía contra la luz, que no era materia. Contra el pelo del que salía, sí, si llegaba hasta él.
 
@@ -32,7 +32,7 @@ Lo hizo a su manera, sin mirar el suelo. Pie izquierdo, pausa. Un paso corto de 
 
 Oliver la miró de las rodillas a la cabeza. No sabía que lo estaba guardando. Era lo único que no le dolía.
 
-—Ya está —dijo ella, desde su cuadrado—. Puedes fijar otro punto si quieres. No te servirá de nada.
+-Ya está -dijo ella, desde su cuadrado-. Puedes fijar otro punto si quieres. No te servirá de nada.
 
 Oliver no lo intentó.
 
@@ -40,9 +40,9 @@ Al sur, ladera arriba, algo estalló.
 
 Fue un trueno seco, redondo, que sacudió la rejilla y le llegó por los empastes. A trescientos metros se levantó una columna de polvo y roca, y de la radio de la sargento salió una voz con estática.
 
-—Contacto. Contacto con el objetivo en el campo roto. Repito, contacto.
+-Contacto. Contacto con el objetivo en el campo roto. Repito, contacto.
 
-—Ya han empezado —dijo Voss, con voz tranquila. Tenía la palma en el travesaño de acero del rellano y los ojos en las puertas.
+-Ya han empezado -dijo Voss, con voz tranquila. Tenía la palma en el travesaño de acero del rellano y los ojos en las puertas.
 
 Por el rabillo del ojo, a su derecha y más atrás, vio que un chaleco pisaba otra vez con Odem. La sacudida no llegó a ninguna parte. Asha, de rodillas junto a la barandilla con la mano plana contra el metal, había tensado la plataforma desde dentro y la rejilla se quedó firme como un suelo de piedra. Dara aprovechó el hueco. Cuatro Daras rodeaban a la del pañuelo, que había perdido el hilo de a quién mirar, y una entró por el lado que Asha acababa de dejar quieto y le segó las piernas desde atrás. La mujer cayó de rodillas con las manos en los ojos. Los soldados dejaron de tambalearse.
 
@@ -56,7 +56,7 @@ Canje.
 
 El mundo se intercambió sin ruido. Oliver apareció de pie en el cuadrado, con las suelas sobre rejilla limpia, y el del cuello ancho apareció en el hueco, con la boca abierta, a un palmo de seis líneas que se cerraban justo en ese instante.
 
-—¡No! —gritó la mujer, y abrió la mano.
+-¡No! -gritó la mujer, y abrió la mano.
 
 Los hilos se soltaron del hombre un segundo antes de tocarle la piel. Cayó de rodillas, vivo, con el gancho resbalándole de los dedos. Ella había tenido que elegir entre apretar y salvar a uno de los suyos, y había elegido a uno de los suyos.
 
@@ -68,7 +68,7 @@ Ella le entró con un puño al plexo, corto, seco, de abajo arriba. Oliver ya te
 
 Ella no retrocedió. Escupió sangre a un lado.
 
-—Eres de esos —dijo.
+-Eres de esos -dijo.
 
 Le metió la cabeza en la nariz.
 
@@ -84,9 +84,9 @@ Los hilos del hueco seguían flojos, y Oliver no se movió de allí.
 
 Los dos se miraron, a dos metros de red. Ella respiraba con la boca abierta, con la trenza colgándole de un hombro.
 
-—Basta —dijo.
+-Basta -dijo.
 
-—Dilo con las manos abiertas.
+-Dilo con las manos abiertas.
 
 No las abrió. Se apartó, y las manos le tiraron de la trenza, y un hilo de luz fría le cruzó la cara a Oliver de la sien a la comisura. Un hilo solo, fino como un pelo. No le dolió al principio. Después sí.
 
@@ -102,11 +102,11 @@ Las paredes cortaron seis hilos. Oliver los vio caer, uno tras otro, como las br
 
 La mujer de la trenza se giró hacia ellos, y por primera vez dijo una palabra que no era amable.
 
-—No.
+-No.
 
 Tiró del cabo de su cabello, y la red entera tembló. Los hilos del lado derecho, donde las casas se habían clavado en la barandilla, empezaron a tensarse otra vez desde donde ella estaba, uno a uno, despacio. Rehacía la red de espaldas a él, con las manos en alto y la vista en las paredes.
 
-—No te muevas —dijo, sin volver la cabeza—. No me obligues a ir.
+-No te muevas -dijo, sin volver la cabeza-. No me obligues a ir.
 
 Oliver tenía la sangre cayéndole por la barbilla. Una gota. Otra. Otra más.
 
@@ -128,7 +128,7 @@ Detrás de él, alguien contuvo el aliento. Voss, quizá. O la sargento.
 
 La red le temblaba a ella bajo los pies. No era suya.
 
-—Alguien —dijo, bajito— está llevando mis pasos.
+-Alguien -dijo, bajito- está llevando mis pasos.
 
 Se giró. Sus manos ya se movían antes que ella. Tiró de un hilo, y el hilo cruzó el aire hacia la garganta de Oliver, rápido, recto, con un silbido fino.
 
@@ -144,9 +144,9 @@ El cabo de cabello castaño se quedó clavado en el aire, quieto, tenso como una
 
 La mujer no gritó. Se quedó mirándolo, con la trenza cortada a los pies y la nuca al aire.
 
-—Eso lo ensayé tres años —dijo.
+-Eso lo ensayé tres años -dijo.
 
-—Lo he visto una vez.
+-Lo he visto una vez.
 
 Ella soltó una risa corta, sin aire. Después le tiró un puño a la cara.
 
@@ -168,13 +168,13 @@ A lo largo de la pasarela y de las escaleras había chalecos azules tendidos sob
 
 El chico de los cubos seguía en pie, al fondo, con el segundo cubo a los pies y las manos vacías. Voss le había borrado todas las puertas. Miraba a Oliver, y esta vez Oliver le sostuvo la mirada.
 
-—Había una chica de pelo rojo —dijo el chico. Era la primera vez que Oliver le oía la voz, baja, sin acento—. Pasó por mi puente con veinticuatro y no los paré. ¿Está con vosotros?
+-Había una chica de pelo rojo -dijo el chico. Era la primera vez que Oliver le oía la voz, baja, sin acento-. Pasó por mi puente con veinticuatro y no los paré. ¿Está con vosotros?
 
 Pelo rojo. Oliver pensó en una sola persona y la descartó en el mismo aliento, porque esa persona no podía estar en aquella isla.
 
-—No sé de quién hablas.
+-No sé de quién hablas.
 
-—Me dijo que podía abrirme la puerta a mí. —El chico encogió un hombro—. A mí. Nadie me lo había dicho nunca.
+-Me dijo que podía abrirme la puerta a mí. -El chico encogió un hombro-. A mí. Nadie me lo había dicho nunca.
 
 Oliver abrió la boca y no encontró qué decir.
 
@@ -182,11 +182,11 @@ El chico se sentó en la rejilla, con los dos cubos entre los pies. Nadie le dij
 
 Voss se acercó. Se detuvo a dos pasos y le miró la oreja, la cara, la pierna. Se colocó los puños de la camisa.
 
-—Oliver.
+-Oliver.
 
-—Sí.
+-Sí.
 
-—Cuando quiera.
+-Cuando quiera.
 
 Oliver no contestó. Estaba mirando el centro de la cuenca.
 
@@ -196,4 +196,4 @@ Más allá de las casas, entre el dosel y el humo de las lámparas, los caparazo
 
 Oliver apretó los puños. Le dolió el brazo.
 
-—Voss —dijo—. Viene algo.
+-Voss -dijo-. Viene algo.

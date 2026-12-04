@@ -1,4 +1,4 @@
-# Chapter 61 — Open Field
+# Chapter 61 — The Only Direction That Works Is Inward
 
 Park reached the outdoor rally point at a quarter to eight.
 
@@ -26,7 +26,7 @@ They didn't say anything else. The group would start arriving in fifteen minutes
 
 Yusuf spent the session's first twenty minutes completing the mental perimeter sweep he'd been building since the night before.
 
-Hana had confirmed the north access at eight-oh-four: nothing visible, ambient temperature within normal range. Maintenance had reported the east crossing at eight-eleven: footprints in the snow, probably deer, an organic movement pattern.
+Hana had confirmed the north access at eight-oh-four, nothing visible, ambient temperature within normal range. Maintenance had reported the east crossing at eight-eleven, footprints in the snow, probably deer, an organic movement pattern.
 
 What maintenance hadn't seen, because Yusuf hadn't told them what to look for with that level of specificity, was the previous day's thermal reading. Brief, right at the edge of the east wing sensor's range. A patch running slightly cooler than the surroundings for four minutes at sixteen minutes past five in the afternoon, then back to normal. It could have been equipment. Could have been an animal on a cold rock. Could have been something drawing heat from the environment without leaving any other kind of trace.
 
@@ -38,7 +38,7 @@ The valley opened west from the rally point, a kilometer and a half of gently sl
 
 It wasn't just the space. It was the signal.
 
-In the inner courtyard, the group's Domains were manageable, separable signatures, low noise, clear thresholds. Out here the air was more. Riku's signature vibrated differently in open space, more scattered, as if the EM field needed more work to stay coherent without walls to contain it. Asha's density, compact and precise in the courtyard, had more slack out here and looked less defined at the edges. And Lev —
+In the inner courtyard, the group's Domains were manageable, separable signatures, low noise, clear thresholds. Out here the air was more. Riku's signature vibrated differently in open space, more scattered, as if the EM field needed more work to stay coherent without walls to contain it. Asha's density, compact and precise in the courtyard, had more slack out here and looked less defined at the edges. And Lev...
 
 Lev was the most interesting part.
 
@@ -110,7 +110,7 @@ The Double held through three impacts, and on the fourth lost cohesion in the ri
 
 Park stopped. He said nothing about the three impacts it had held. Said nothing about the fourth.
 
-Oliver watched Dara's jaw tighten. It wasn't frustration, it was something colder. Classification, he'd thought before. But watching Dara's expression now, Oliver thought it was more specific than that: she was logging Park's method. Not the result. The method. The way Park had pushed exactly to the point of failure without overshooting it, the precision of someone who isn't looking for something to work, but looking to find its real limit.
+Oliver watched Dara's jaw tighten. It wasn't frustration, it was something colder. Classification, he'd thought before. But watching Dara's expression now, Oliver thought it was more specific than that, she was logging Park's method. Not the result. The method. The way Park had pushed exactly to the point of failure without overshooting it, the precision of someone who isn't looking for something to work, but looking to find its real limit.
 
 Dara was dissecting it even as she processed it.
 
@@ -150,7 +150,7 @@ The silence that followed wasn't awkward, it was the kind of silence Park used t
 
 "He concentrates it. Directs it outward as EM."
 
-"And you, when you use the copy — what do you do?"
+"And you, when you use the copy, what do you do?"
 
 Oliver opened his mouth. He was about to say *I activate it* and stopped, because the question was exactly about that, about what activating meant, about where it happened from. He'd spent weeks assuming that copying meant applying a structure, like running a program. He hadn't thought about who was running it.
 
@@ -174,7 +174,7 @@ He found nothing for several seconds.
 
 "Keep looking."
 
-Oliver kept at it. The valley cold on his open palms, his breath visible, the gloves he should have left on. No signature. No pattern. No—
+Oliver kept at it. The valley cold on his open palms, his breath visible, the gloves he should have left on. No signature. No pattern. No...
 
 There was something. So faint it was barely there, not a frequency, not a density, but something closer to the pressure difference between the air inside a room and the air outside. Perceptible only if he didn't look for it too directly.
 
@@ -238,7 +238,7 @@ Oliver thought about Park's question, *and you, when you use the copy, where are
 
 Lev straightened all the way up.
 
-"About how long it took me" — he said, standing now — "I'm not going to answer that. But if you have other questions, I can listen to them."
+"About how long it took me," he said, standing now, "I'm not going to answer that. But if you have other questions, I can listen to them."
 
 He walked off toward the building. Nothing more. Without the warmth of an open invitation, with the precision of someone who's set a condition and left it there.
 

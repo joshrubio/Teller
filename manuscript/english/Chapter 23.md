@@ -2,9 +2,9 @@
 
 What was in the clearing wasn't one.
 
-Park saw it before he reached the edge: eight shapes spread across the twenty meters of open space, all with the sector's high legibility, they were gwisin, the report described them as Level 3 Authorities with various capabilities. Vengeful spirits. Around them the Odem created a field that, on contact, caused disorientation and paralysis. Park had heard stories about them since he was a boy. He advanced two steps and scanned the zone with his eyes. Two agents on the ground, one moving, the other still. The remaining three of the advance team held the center with what they had.
+Park saw it before he reached the edge, eight shapes spread across the twenty meters of open space, all with the sector's high legibility, they were gwisin, the report described them as Level 3 Authorities with various capabilities. Vengeful spirits. Around them the Odem created a field that, on contact, caused disorientation and paralysis. Park had heard stories about them since he was a boy. He advanced two steps and scanned the zone with his eyes. Two agents on the ground, one moving, the other still. The remaining three of the advance team held the center with what they had.
 
-The most urgent problem: the containment agent in the center-north, no cover, with two gwisin closing in from the northwest and the east at once. If they arrived at the same time, the agent couldn't handle both.
+The most urgent problem, the containment agent in the center-north, no cover, with two gwisin closing in from the northwest and the east at once. If they arrived at the same time, the agent couldn't handle both.
 
 Park went in and headed northwest first.
 
@@ -12,11 +12,11 @@ The gwisin came straight on, the shape of an adult man, the Odem it gave off dis
 
 He turned his eyes back to the clearing; that had left the one to the east alone. The containment agent got the angle.
 
-The next problem: the cover agent at the east edge was giving ground. Three more meters and the line broke. Park went east, four steps, the inertia of the first exchange still in him, the steps faster than his legs alone could explain. He reached the gwisin's flank and instead of taking the impact head-on turned his body ninety degrees on the last step, letting the field pass grazing his side, and from there threw a rising elbow at the point where the figure was densest. The gwisin bent backward with the impact and Park finished the turn by pushing with an open palm, sent it into the center of the clearing where the containment agent was repositioning. Two resolved with the same unit.
+The next problem, the cover agent at the east edge was giving ground. Three more meters and the line broke. Park went east, four steps, the inertia of the first exchange still in him, the steps faster than his legs alone could explain. He reached the gwisin's flank and instead of taking the impact head-on turned his body ninety degrees on the last step, letting the field pass grazing his side, and from there threw a rising elbow at the point where the figure was densest. The gwisin bent backward with the impact and Park finished the turn by pushing with an open palm, sent it into the center of the clearing where the containment agent was repositioning. Two resolved with the same unit.
 
 Two resolved, six left from the initial count. The perimeter delivered three more in thirty seconds, nine active now.
 
-One of the new ones reached the agent carrying a modified weapon before Park could intercept it, the gwisin passed through the agent's field and the agent lost his footing, went down on his knees, weapon on the ground. The same gwisin oriented toward the containment agent, four meters off with no cover. One of the new arrivals pressed from the north on the third agent. Park had two options: the one from the north, or the one heading for the containment agent. The one from the north would arrive in three seconds. The one heading for the containment agent in two.
+One of the new ones reached the agent carrying a modified weapon before Park could intercept it, the gwisin passed through the agent's field and the agent lost his footing, went down on his knees, weapon on the ground. The same gwisin oriented toward the containment agent, four meters off with no cover. One of the new arrivals pressed from the north on the third agent. Park had two options, the one from the north, or the one heading for the containment agent. The one from the north would arrive in three seconds. The one heading for the containment agent in two.
 
 He went for the containment agent.
 
@@ -26,21 +26,21 @@ The gwisin from the north reached the third agent. The agent gave two meters bef
 
 The third of the new ones never got into range, it stayed orbiting the south edge, the same zone where something different was about to appear.
 
-Park counted: team at the limit. Five contacts in the last ninety seconds, one agent on his knees, another giving ground. The clearing was holding but wouldn't hold through another wave the same size.
+Park counted, team at the limit. Five contacts in the last ninety seconds, one agent on his knees, another giving ground. The clearing was holding but wouldn't hold through another wave the same size.
 
 Then a bigger wave arrived.
 
-Park had four exchanges stacked up when the two newcomers came straight at the center. Dodging one put the other on a line for the agent still on his knees. He didn't dodge, he let the inertia flow inward, into his own motion, and threw himself at the first one. His muscles tensed. The ground gave under his push-off foot. He covered ten meters in a time his legs alone didn't account for and went in low, with a body hook that absorbed the field on his knuckles instead of his forearm, the impact shook his arm up to the shoulder, but the gwisin folded over the point of contact. Park rotated his torso and released the energy to the right with a crossing elbow: the gwisin went into the tree to the north. The second one arrived half a second later from the left, Park met it with a front kick straight to the center of mass, the Class-R on his leg activating on impact, and sent it to the ground. The earth gave.
+Park had four exchanges stacked up when the two newcomers came straight at the center. Dodging one put the other on a line for the agent still on his knees. He didn't dodge, he let the inertia flow inward, into his own motion, and threw himself at the first one. His muscles tensed. The ground gave under his push-off foot. He covered ten meters in a time his legs alone didn't account for and went in low, with a body hook that absorbed the field on his knuckles instead of his forearm, the impact shook his arm up to the shoulder, but the gwisin folded over the point of contact. Park rotated his torso and released the energy to the right with a crossing elbow, the gwisin went into the tree to the north. The second one arrived half a second later from the left, Park met it with a front kick straight to the center of mass, the Class-R on his leg activating on impact, and sent it to the ground. The earth gave.
 
 The clearing held. Four minutes of manageable pressure, the team found its rhythm.
 
 Then the south edge of the clearing changed.
 
-The Odem in that direction condensed before there was a visible shape. When the shape arrived, it wasn't anything Park had seen all night. Not human silhouettes, not gwisin. What came out of the south edge had too much volume for the space it occupied: a long torso, shoulders too wide for the legs holding them up, arms ending at the wrong height. No clothes, no recognizable facial features, only the irregular outline of something the island had made with what it had. The edges weren't precise like a gwisin's. They were dense at the center and unraveled outward like smoke that never finished dispersing. Creatures that never quite resembled anything known, swaying in the wind like flames.
+The Odem in that direction condensed before there was a visible shape. When the shape arrived, it wasn't anything Park had seen all night. Not human silhouettes, not gwisin. What came out of the south edge had too much volume for the space it occupied, a long torso, shoulders too wide for the legs holding them up, arms ending at the wrong height. No clothes, no recognizable facial features, only the irregular outline of something the island had made with what it had. The edges weren't precise like a gwisin's. They were dense at the center and unraveled outward like smoke that never finished dispersing. Creatures that never quite resembled anything known, swaying in the wind like flames.
 
 Three. At the south edge.
 
-Park's reader buzzed. He pulled it out: Level 3, but the signature didn't match anything from the night. Same number, completely different pattern.
+Park's reader buzzed. He pulled it out, Level 3, but the signature didn't match anything from the night. Same number, completely different pattern.
 
 The containment agent went at the first one with the unit. The field activated, the unit read, the agent waited. The reading didn't change. The gwisin protocol was searching for a signature axis these entities didn't have, the unit couldn't find the entry point. The agent tried the alternate axis. Nothing either. Then the entity moved toward him and the agent put the unit between them as an instinctive shield, and when the entity's Odem touched the unit the agent dropped the gear with a short cry and put his hand to his chest. The palm reddened, not from heat, from something the body read as a burn without there being fire. The Class-R on his forearm was translucent to the max, the edge glowing with Odem that wasn't his.
 
@@ -86,7 +86,7 @@ Kiki had both hands at their limit. The concentration the blade technique needed
 
 Park arrived from the north.
 
-He'd read the problem in Kiki's movement, the delay between the strike and the concentration, the hands that wouldn't fully close. He didn't go straight for a hit: he went in low, swept the entity's supporting leg with his shin, and when the figure lost its vertical axis he caught its forearm with his left hand and twisted it downward, using the entity's own imbalance to pin it to the ground, not an impact, a lever. The entity ended up pressed under its own weight, no angle to recover its stance while Park held the lock.
+He'd read the problem in Kiki's movement, the delay between the strike and the concentration, the hands that wouldn't fully close. He didn't go straight for a hit, he went in low, swept the entity's supporting leg with his shin, and when the figure lost its vertical axis he caught its forearm with his left hand and twisted it downward, using the entity's own imbalance to pin it to the ground, not an impact, a lever. The entity ended up pressed under its own weight, no angle to recover its stance while Park held the lock.
 
 Park's left forearm burned at the point of contact.
 
@@ -98,17 +98,17 @@ Kiki and Park separated without looking at each other. Park flexed his left fore
 
 The Class-R on both of Kiki's arms was translucent to the max, the muscle and tendon structure visible at the rim of the material.
 
-Park covered the flank while Kiki worked the south, he intercepted two gwisin trying to take the space the team had abandoned when it moved. One gwisin between the two of them, heading for the containment agent: Park read the trajectory, moved to the crossing point, dodged the first advance with a hip turn and answered with an uppercut that closed off the figure's path, deflected it toward where Kiki was finishing her turn. Kiki was already oriented. The fist came out. The gwisin went down.
+Park covered the flank while Kiki worked the south, he intercepted two gwisin trying to take the space the team had abandoned when it moved. One gwisin between the two of them, heading for the containment agent. Park read the trajectory, moved to the crossing point, dodged the first advance with a hip turn and answered with an uppercut that closed off the figure's path, deflected it toward where Kiki was finishing her turn. Kiki was already oriented. The fist came out. The gwisin went down.
 
 They hadn't spoken. They hadn't looked at each other.
 
 Ji-ho appeared at the north edge.
 
-Two seconds of assessment. He pointed at Kiki and the cover agent: open palm toward the east, twice. Consolidate. He pointed at the containment agent: same gesture. The team understood, the clearing was holding, the east flank was still taking pressure, the whole team needed to move there.
+Two seconds of assessment. He pointed at Kiki and the cover agent, open palm toward the east, twice. Consolidate. He pointed at the containment agent, same gesture. The team understood, the clearing was holding, the east flank was still taking pressure, the whole team needed to move there.
 
 Park looked south.
 
-The entities at the edge weren't dissolved or contained. They were retreating. Not like something giving ground, like something moving with direction. The irregular edges shifting toward the southern vegetation with a coherence that didn't fit retreating entities. Park pulled out the reader: the highest density wasn't in the clearing. It was further down, in the interior, in the same direction they were moving.
+The entities at the edge weren't dissolved or contained. They were retreating. Not like something giving ground, like something moving with direction. The irregular edges shifting toward the southern vegetation with a coherence that didn't fit retreating entities. Park pulled out the reader, the highest density wasn't in the clearing. It was further down, in the interior, in the same direction they were moving.
 
 Gwisin flee when they're contained. These weren't fleeing. They were going back.
 
@@ -132,7 +132,7 @@ When he looked back the clearing wasn't visible. The sounds of combat arrived mu
 
 The substrate hurt.
 
-Not in one place, in several at once, above, in the direction of the noise and the weight and the active Odem that had spent hours crushing what was there. Every time one of its own lost shape, the entity felt it the way cold is felt coming in through a crack: localized, small, real. It didn't think about it. It felt it. The way it had felt every previous closure, every containment, every time something came from above with its devices and its charged bodies and took part of what the place was.
+Not in one place, in several at once, above, in the direction of the noise and the weight and the active Odem that had spent hours crushing what was there. Every time one of its own lost shape, the entity felt it the way cold is felt coming in through a crack, localized, small, real. It didn't think about it. It felt it. The way it had felt every previous closure, every containment, every time something came from above with its devices and its charged bodies and took part of what the place was.
 
 The place was her. The trees and the substrate beneath the trees and the Odem in the roots and the coastline below and her own kind moving above, all of it was part of the same thing, and the same thing was her, and when part of it left, the entity was a little less, with nothing to be done about it.
 

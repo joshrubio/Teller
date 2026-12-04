@@ -1,4 +1,4 @@
-# Capítulo 117 — Ronda Final — Parte 3
+# Capítulo 117 — Entonces saldemos la cuenta
 
 ---
 
@@ -16,25 +16,25 @@ Dax se pasó el dorso de la mano por la boca, dejando un rastro rojo sobre la pi
 
 No lo tuvo.
 
-—Dax.
+-Dax.
 
 La voz llegó desde detrás, tranquila, sin necesidad de alzarse por encima del ruido para llegar de todos modos. No hacía falta gritar cuando lo que la sostenía no era el volumen.
 
 Se giró, y ahí estaba ella, cruzando lo que quedaba del campo con el mismo paso constante que Dax le había visto usar en el foso, semanas atrás, la primera vez que se midieron sin saber todavía en qué se iban a convertir el uno para el otro. Johanna Richter. El aire a su alrededor ya no era solo aire, algo en él se había espesado, una presión que Dax sintió en la piel antes de verla del todo, la clase de cosa que ningún Domain podía fingir ni imitar. Ella no necesitaba uno. Nunca lo había necesitado.
 
-—Johanna —dijo él, y algo parecido a una sonrisa, cansada pero real, le cruzó la cara partida—. Tardaste.
+-Johanna -dijo él, y algo parecido a una sonrisa, cansada pero real, le cruzó la cara partida-. Tardaste.
 
-—Estaba ocupada —respondió ella, sin apurar el paso, sin necesitar hacerlo—. Igual que tú, por lo que veo.
+-Estaba ocupada -respondió ella, sin apurar el paso, sin necesitar hacerlo-. Igual que tú, por lo que veo.
 
 Se detuvo a unos metros, la postura relajada de un modo que Dax reconocía y que sabía, por experiencia propia, que no significaba nada tranquilo. Detrás de ella, el resto del campo seguía ardiendo en pequeños fuegos de violencia dispersa, pero en el espacio que los separaba a los dos algo distinto ya se había cerrado, una burbuja que ninguno de los dos había tenido que pedir en voz alta.
 
-—Toda la semana evitando esto —dijo Dax, enderezando del todo la postura, el dolor del pecho relegado a un segundo plano donde no podía permitirse que estuviera—. ¿Por qué ahora?
+-Toda la semana evitando esto -dijo Dax, enderezando del todo la postura, el dolor del pecho relegado a un segundo plano donde no podía permitirse que estuviera-. ¿Por qué ahora?
 
-—Porque ya no queda nadie más entre los dos —dijo Johanna, y por primera vez algo en su voz se endureció, la calma de antes convirtiéndose en otra cosa, algo más viejo.
+-Porque ya no queda nadie más entre los dos -dijo Johanna, y por primera vez algo en su voz se endureció, la calma de antes convirtiéndose en otra cosa, algo más viejo.
 
-—Eso parece —admitió él.
+-Eso parece -admitió él.
 
-—Entonces saldemos la cuenta.
+-Entonces saldemos la cuenta.
 
 No hubo gesto previo, ni el amague habitual que Dax leía en casi todos los que se le acercaban. Johanna simplemente cerró la distancia, el primer golpe ya en el aire antes de que la frase terminara de asentarse, un puño cargado de Odem crudo que Dax bloqueó con el antebrazo por puro instinto, el impacto le subió entero por el hueso, una vibración sorda que sintió hasta en los dientes.
 
@@ -42,9 +42,9 @@ La devolvió sin pensarlo, un cruzado directo que ella esquivó girando el cuerp
 
 Johanna no usaba ningún Domain, no le hacía falta, cada golpe llevaba detrás una cantidad de Odem que Dax sentía chocar contra su propia reserva como una ola contra un muro, solo cantidad, sin técnica que la refinara. Dax encajó un gancho al costado que lo hizo retroceder medio paso.
 
-—Fuerte —dijo, casi con aprobación, la voz todavía firme pese al dolor.
+-Fuerte -dijo, casi con aprobación, la voz todavía firme pese al dolor.
 
-—Siempre lo he sido —respondió ella, sin sonreír.
+-Siempre lo he sido -respondió ella, sin sonreír.
 
 El tercer intercambio fue el más parejo. Los dos golpearon casi al mismo tiempo, los puños encontrándose a medio camino en un choque que levantó una onda visible de polvo alrededor de ambos, y ninguno cedió terreno real. Dax sintió el hueso de su propio antebrazo protestar bajo el impacto, y por el gesto fugaz que cruzó la cara de Johanna, supo que a ella no le había costado menos.
 
@@ -58,7 +58,7 @@ Caza.
 
 El golpe apenas la rozó, el dorso de la mano contra el antebrazo que ella alzó para bloquear, un contacto que no debería haber significado nada, y sin embargo Johanna vaciló, un instante, algo drenándose de ella de un modo que ningún golpe anterior había conseguido. No dolor. Otra cosa.
 
-—¿Qué...? —empezó a decir, y no terminó la pregunta.
+-¿Qué...? -empezó a decir, y no terminó la pregunta.
 
 Dax no respondió. No podía, no en ese modo, no con la mirada ya fija en el siguiente contacto. Insistió en el mismo punto, un segundo roce, un tercero, cada uno llevándose una fracción más de la reserva monstruosa que la había sostenido toda la noche sin agotarse nunca del todo, hasta esa noche.
 
@@ -66,9 +66,9 @@ Johanna dejó que el golpe la alcanzara una vez más, y en el mismo instante que
 
 Dax sintió la rodilla de Johanna hundirse en el costado y, en vez de responder con otro golpe, cerró los brazos alrededor de ella y hundió los dientes en el costado de su cuello. No lo decidió del todo, el modo ya llevaba las riendas de esa parte de él. Johanna se sacudió entera, un grito corto y ronco que no llegó a completarse, y el sabor de la sangre le llegó a Dax junto con lo otro, lo de siempre, ahora sin nada que lo separara.
 
-—Suéltame —logró decir, la voz rota, buscando aire—. ¡Dax!
+-Suéltame -logró decir, la voz rota, buscando aire-. ¡Dax!
 
-—Ya casi —respondió él contra su piel, y no sonó a amenaza, sonó a algo más cerca de una disculpa que no llegó a terminar de decir.
+-Ya casi -respondió él contra su piel, y no sonó a amenaza, sonó a algo más cerca de una disculpa que no llegó a terminar de decir.
 
 No fue un golpe lo que la venció. Fue el tiempo. Johanna se retorció contra el agarre, los músculos del cuello y los brazos marcándose bajo la piel con un esfuerzo que no debería haber hecho falta contra un simple abrazo, las venas del antebrazo saltando cuando intentó, y volvió a intentar, zafarse por pura fuerza. Le clavó las uñas en el brazo, buscando cualquier punto que aflojara el agarre, no lo consiguió. El color se le fue yendo de la cara con cada segundo que pasaba, del rojo del esfuerzo a algo más pálido, más gris, hasta que el último intento fue apenas un temblor de los dedos contra la espalda de Dax.
 
@@ -83,9 +83,9 @@ Oliver cruzó lo que quedaba del campo con pasos que ya no fingían tener prisa,
 
 Dax lo miró de arriba abajo, la mandíbula todavía apretada, algo detrás de los ojos que Oliver no supo nombrar del todo. No era el brillo de antes, ya se había apagado, pero tampoco había vuelto del todo a ser solo Dax.
 
-—Toda la semana dando vueltas alrededor de esto —dijo, la voz más ronca de lo normal—. Es hora de terminarlo.
+-Toda la semana dando vueltas alrededor de esto -dijo, la voz más ronca de lo normal-. Es hora de terminarlo.
 
-—No podría estar más de acuerdo —confirmó Oliver.
+-No podría estar más de acuerdo -confirmó Oliver.
 
 Dax se pasó la lengua por el labio partido, un gesto casi distraído, y algo en su postura empezó a cambiar despacio, los hombros bajando, el peso repartiéndose distinto entre ambas piernas, la misma quietud que Oliver le había visto por primera vez semanas atrás, en el foso, antes de saber lo que significaba.
 
@@ -93,7 +93,7 @@ Oliver sintió el Registro abrirse solo, sin pedírselo, leyendo cada micro ajus
 
 Algo parecido a una sonrisa le cruzó la cara a Dax.
 
-—Entonces no perdamos más tiempo con esto.
+-Entonces no perdamos más tiempo con esto.
 
 El viento cruzó el campo entero, levantando polvo fino desde los cráteres que el Arsenal de Yegor había dejado, y por un segundo lo único que se movió entre los dos fue eso. Tierra suspendida en el aire, cayendo despacio bajo la luz sucia de los focos.
 
@@ -115,11 +115,11 @@ Oliver se quedó ahí un instante de más del que hubiera querido, la espalda co
 
 Cuando Oliver levantó la mirada, Dax se encontraba allí, la respiración entrecortada, más tocado de lo que había esperado.
 
-—¡Vamos! Sé que aún te queda más, puedo saborearlo —dijo, la misma sonrisa de antes. 
+-¡Vamos! Sé que aún te queda más, puedo saborearlo -dijo, la misma sonrisa de antes. 
 
 Oliver buscó las palabras, cansado, demasiado para emitir cualquier palabras. Revisó dentro de sí, y solo pudo confirmar lo evidente. Estaba vacío, cualquier reserva de energía que le quedaba, ya la estaba usando para mantenerse de pie. En vez de eso, subió la guardia y aguzó el registro, algo detrás de los ojos perforando la parte de atrás de su cabeza. 
 
-—¡Así es, así! —gritó Dax, su calma natural enturbiada como la superficie del agua cuanto algo la atraviesa. 
+-¡Así es, así! -gritó Dax, su calma natural enturbiada como la superficie del agua cuanto algo la atraviesa. 
 
 Dax se movió primero, esta vez más lento. 
 
@@ -131,7 +131,7 @@ Oliver no lo pensó del todo, lanzó un gancho, cargado con todo el cuerpo, dire
 
 No acabó ahí, en cambio, impulsado por una fuerza que parecía más animal que humana, Oliver le encontró a mitad del aire. Los brazos de Oliver se cerraron sobre sus hombros, y Dax se protegió el abdomen, advirtiendo el rodillazo, que pasó rozando su defensa, directo al rostro. 
 
-—¿Qué...? —empezó a decir Dax, la voz distinta a la de hace un momento, y no terminó la pregunta.
+-¿Qué...? -empezó a decir Dax, la voz distinta a la de hace un momento, y no terminó la pregunta.
 
 La visión se le nubló de inmediato, y sintió como el mundo se puso negro durante un instante, que Oliver usó para rematar juntando ambas manos, enviándole de un golpe hasta el suelo.
 

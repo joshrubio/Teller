@@ -1,4 +1,4 @@
-\# Capítulo 25 — Filo
+\# Capítulo 25 — Está creciendo
 
 
 
@@ -6,7 +6,7 @@ Lo que venía del norte no venía hacia el equipo.
 
 
 
-Park lo vio en el momento en que el primer gwisin cruzó el claro visible entre los árboles — no en línea recta hacia el perímetro, sino en diagonal, hacia la quimera. Detrás, dos más. Luego cuatro. La misma coherencia de movimiento que había visto en el claro horas antes, cuando las entidades "no huían, volvían" — solo que ahora el punto de convergencia no era el interior de la isla. Era la quimera misma.
+Park lo vio en el momento en que el primer gwisin cruzó el claro visible entre los árboles, no en línea recta hacia el perímetro, sino en diagonal, hacia la quimera. Detrás, dos más. Luego cuatro. La misma coherencia de movimiento que había visto en el claro horas antes, cuando las entidades "no huían, volvían", solo que ahora el punto de convergencia no era el interior de la isla. Era la quimera misma.
 
 
 
@@ -18,7 +18,7 @@ No se movió a interceptarlos. Se quedó donde estaba, los rostros inestables en
 
 
 
-—Está creciendo —dijo Ji-ho, y no era una advertencia. Era un dato.
+-Está creciendo -dijo Ji-ho, y no era una advertencia. Era un dato.
 
 
 
@@ -30,7 +30,7 @@ Cuando el último gwisin desapareció dentro de ella, la quimera ya no parecía 
 
 
 
-Tenía forma humanoide, la piel blanca como papel. Más alta que Park, más ancha en los hombros, el Odem de la superficie estabilizado en un solo patrón en vez de la firma caótica de antes. El lector de Park, que llevaba toda la noche sin poder fijar un número en ella volvió a oscilar: Nivel 3, Nivel 2, luego 3 de nuevo.
+Tenía forma humanoide, la piel blanca como papel. Más alta que Park, más ancha en los hombros, el Odem de la superficie estabilizado en un solo patrón en vez de la firma caótica de antes. El lector de Park, que llevaba toda la noche sin poder fijar un número en ella volvió a oscilar, Nivel 3, Nivel 2, luego 3 de nuevo.
 
 
 
@@ -50,7 +50,7 @@ Ji-ho ya estaba hablando, la voz baja, dirigida a Kiki.
 
 
 
-—El anciano.
+-El anciano.
 
 
 
@@ -58,15 +58,15 @@ No explicó por qué. Kiki no preguntó. Miró a Park un segundo, el mismo segun
 
 
 
-Park entendió la lógica sin que nadie se la dijera: el anciano quemaba al contacto, y las manos de Kiki ya habían pagado ese precio dos veces esta noche. Lo que fuera que llevara en el maletín no requería que la piel tocara nada.
+Park entendió la lógica sin que nadie se la dijera, el anciano quemaba al contacto, y las manos de Kiki ya habían pagado ese precio dos veces esta noche. Lo que fuera que llevara en el maletín no requería que la piel tocara nada.
 
 
 
-El maletín estaba abierto en el suelo. Kiki sacó lo que había dentro con un solo movimiento, la vaina cayendo a un lado, una katana de hoja oscura, el filo con una textura que no era exactamente metal, más densa, como si el material hubiera sido comprimido en vez de forjado. Sus dedos, todavía rojos y con la piel tensa de las quemaduras de Odem del claro, se cerraron sobre la empuñadura con un gesto que fue casi una mueca, el material de la empuñadura contra la piel dañada, un dolor pequeño y familiar comparado con lo que venía. En el momento en que sus dedos rodearon la empuñadura, el arma tembló un grado, y Park entendió que era la misma clase de reacción que el Clase-R: Odem propio integrándose con Odem ajeno.
+El maletín estaba abierto en el suelo. Kiki sacó lo que había dentro con un solo movimiento, la vaina cayendo a un lado, una katana de hoja oscura, el filo con una textura que no era exactamente metal, más densa, como si el material hubiera sido comprimido en vez de forjado. Sus dedos, todavía rojos y con la piel tensa de las quemaduras de Odem del claro, se cerraron sobre la empuñadura con un gesto que fue casi una mueca, el material de la empuñadura contra la piel dañada, un dolor pequeño y familiar comparado con lo que venía. En el momento en que sus dedos rodearon la empuñadura, el arma tembló un grado, y Park entendió que era la misma clase de reacción que el Clase-R. Odem propio integrándose con Odem ajeno.
 
 
 
-—Zanma —dijo Kiki, sin dirigirse a nadie en particular, el nombre saliendo como algo que llevaba tiempo esperando decir en voz alta.
+-Zanma -dijo Kiki, sin dirigirse a nadie en particular, el nombre saliendo como algo que llevaba tiempo esperando decir en voz alta.
 
 
 
@@ -86,7 +86,7 @@ La quimera se detuvo a cuatro metros y ladeó la cabeza, el mismo movimiento pre
 
 
 
-La quimera lo dejó llegar y en el último instante giró el torso, dejando que el puño de Park pasara rozando el costado. La contra llegó inmediata: un brazo abriéndose hacia el cuello de Park, más rápido que cualquier gwisin de la noche.
+La quimera lo dejó llegar y en el último instante giró el torso, dejando que el puño de Park pasara rozando el costado. La contra llegó inmediata, un brazo abriéndose hacia el cuello de Park, más rápido que cualquier gwisin de la noche.
 
 
 
@@ -106,7 +106,7 @@ Al mismo tiempo, el dokkaebi anciano leyó la distancia y cerró primero, la mis
 
 
 
-Kiki no retrocedió. Dejó que el brazo llegara casi a rango y en el último instante cortó lateral, no al brazo, al hombro, la articulación donde el brazo se unía al tronco. Era una prueba, no el golpe real: quería ver si el anciano protegía la articulación o solo el punto de impacto que anticipaba.
+Kiki no retrocedió. Dejó que el brazo llegara casi a rango y en el último instante cortó lateral, no al brazo, al hombro, la articulación donde el brazo se unía al tronco. Era una prueba, no el golpe real, quería ver si el anciano protegía la articulación o solo el punto de impacto que anticipaba.
 
 
 
@@ -162,11 +162,11 @@ El anciano no le dio tiempo a recuperar el ritmo. Vino de nuevo, el brazo restan
 
 
 
-El anciano se apartó medio metro, no lo suficiente. El tajo diagonal alcanzó el borde del núcleo, dejando los bordes de la entidad parpadeando entre definición y colapso, pero no lo partió limpio. Kiki aterrizó mal, una rodilla tocando el suelo antes de que pudiera controlar la caída, la mano libre amortiguando el impacto contra tierra removida, la piel ya quemada raspándose contra la superficie, una línea nueva de sangre fina asomando entre el rojo antiguo. Se levantó leyendo el daño propio junto con el ajeno: el anciano herido, más lento, con un solo brazo y una herida que ahora sabía disparar presión sin previo aviso. No caído. Y ella tampoco estaba entera, el brazo del Clase-R dolía por dentro del material, el oído seguía zumbando, la mano de apoyo goteando despacio sobre la empuñadura de Zanma cada vez que la cerraba, la respiración más corta de lo que le hubiera gustado admitir.
+El anciano se apartó medio metro, no lo suficiente. El tajo diagonal alcanzó el borde del núcleo, dejando los bordes de la entidad parpadeando entre definición y colapso, pero no lo partió limpio. Kiki aterrizó mal, una rodilla tocando el suelo antes de que pudiera controlar la caída, la mano libre amortiguando el impacto contra tierra removida, la piel ya quemada raspándose contra la superficie, una línea nueva de sangre fina asomando entre el rojo antiguo. Se levantó leyendo el daño propio junto con el ajeno, el anciano herido, más lento, con un solo brazo y una herida que ahora sabía disparar presión sin previo aviso. No caído. Y ella tampoco estaba entera, el brazo del Clase-R dolía por dentro del material, el oído seguía zumbando, la mano de apoyo goteando despacio sobre la empuñadura de Zanma cada vez que la cerraba, la respiración más corta de lo que le hubiera gustado admitir.
 
 
 
-El anciano leyó algo en ese momento que ninguno de los dos esperaba: que perdía. Rompió el eje del combate, en vez de volver hacia Kiki, giró y cargó en diagonal, cruzando el espacio entre los dos combates, directo hacia Park.
+El anciano leyó algo en ese momento que ninguno de los dos esperaba, que perdía. Rompió el eje del combate, en vez de volver hacia Kiki, giró y cargó en diagonal, cruzando el espacio entre los dos combates, directo hacia Park.
 
 
 
@@ -218,7 +218,7 @@ Ella lee mis patrones, pensó Park.
 
 
 
-No tuvo tiempo de pensar nada más. La quimera evolucionada probó de nuevo, esta vez un gesto hacia la pierna de apoyo de Park, otra finta, otra lectura de reacción. Park no mordió el amague. Se quedó plantado, absorbiendo el golpe real cuando llegó al hombro un segundo después, y en ese momento entendió algo: la entidad estaba probándolo con la misma lógica que él usaba para probar a sus enemigos. Leer antes de comprometerse.
+No tuvo tiempo de pensar nada más. La quimera evolucionada probó de nuevo, esta vez un gesto hacia la pierna de apoyo de Park, otra finta, otra lectura de reacción. Park no mordió el amague. Se quedó plantado, absorbiendo el golpe real cuando llegó al hombro un segundo después, y en ese momento entendió algo, la entidad estaba probándolo con la misma lógica que él usaba para probar a sus enemigos. Leer antes de comprometerse.
 
 
 
@@ -230,7 +230,7 @@ Park amagó un golpe directo al centro de la figura, no real, un gesto para ver 
 
 
 
-Ahí estaba el patrón: todavía respondía al gesto visible, no al vector real, igual que los gwisin de la noche.
+Ahí estaba el patrón, todavía respondía al gesto visible, no al vector real, igual que los gwisin de la noche.
 
 
 
@@ -262,7 +262,7 @@ Ahí empezó el intercambio real.
 
 
 
-La quimera avanzó y Park retrocedió al mismo ritmo, los dos leyéndose en tiempo real, un amague al rostro que Park no mordió, una finta baja a las piernas que la quimera tampoco compró cuando Park la probó de vuelta. Ninguno de los dos conseguía terminar limpio un golpe: cada intento real llegaba fraccionado por la lectura del otro, desviado, absorbido a medias, esquivado por centímetros.
+La quimera avanzó y Park retrocedió al mismo ritmo, los dos leyéndose en tiempo real, un amague al rostro que Park no mordió, una finta baja a las piernas que la quimera tampoco compró cuando Park la probó de vuelta. Ninguno de los dos conseguía terminar limpio un golpe, cada intento real llegaba fraccionado por la lectura del otro, desviado, absorbido a medias, esquivado por centímetros.
 
 
 
@@ -298,7 +298,7 @@ Los dos se quedaron a tres metros de distancia un segundo, respirando, si es que
 
 
 
-Park retrocedió dos pasos, leyendo lo que tenía delante con una claridad que dolía: esto no era un dokkaebi grande y lento aprendiendo a golpear más fuerte. Tampoco era el anciano, con una velocidad de arranque que creaba un patrón claro. Era algo que empezaba a pensar como él pensaba, y cada intercambio le daba más datos sobre cómo hacerlo mejor.
+Park retrocedió dos pasos, leyendo lo que tenía delante con una claridad que dolía, esto no era un dokkaebi grande y lento aprendiendo a golpear más fuerte. Tampoco era el anciano, con una velocidad de arranque que creaba un patrón claro. Era algo que empezaba a pensar como él pensaba, y cada intercambio le daba más datos sobre cómo hacerlo mejor.
 
 
 
@@ -314,7 +314,7 @@ Park no tenía tiempo de preguntarse qué significaba esa quietud.
 
 
 
-La reserva que le quedaba no era mucha. El brazo izquierdo apenas respondía. El derecho cargaba el coste acumulado de toda la noche, más lo que acababa de gastar en ese intercambio. Pero tenía una cosa que la quimera todavía no había visto usar dos veces: el golpe completo, las dos fases del Domain a la vez, la reserva entera convertida en un solo instante.
+La reserva que le quedaba no era mucha. El brazo izquierdo apenas respondía. El derecho cargaba el coste acumulado de toda la noche, más lo que acababa de gastar en ese intercambio. Pero tenía una cosa que la quimera todavía no había visto usar dos veces, el golpe completo, las dos fases del Domain a la vez, la reserva entera convertida en un solo instante.
 
 
 
@@ -340,7 +340,7 @@ La quimera leyó el cambio antes de que Park lo completara, algo en la respiraci
 
 
 
-Park tuvo una fracción de segundo para decidir: terminar de cargar y arriesgarse a recibir el impacto de la quimera sin nada que oponer, o soltar lo que tenía ahora, incompleto, con la quimera ya casi encima.
+Park tuvo una fracción de segundo para decidir, terminar de cargar y arriesgarse a recibir el impacto de la quimera sin nada que oponer, o soltar lo que tenía ahora, incompleto, con la quimera ya casi encima.
 
 
 
@@ -368,7 +368,7 @@ Cayó a diez metros, y no se movió.
 
 
 
-Park tardó en levantarse. Cuando lo hizo fue despacio, un brazo primero para tomar impulso del suelo y el otro colgando sin ayudar en nada, los dos brazos a los lados una vez de pie, el derecho entumecido, el izquierdo apenas respondiendo desde el golpe del cuenco. Maltrecho, no fuera de combate: las piernas lo sostenían, tambaleándose, la cabeza todavía funcionaba. Pero ambos brazos eran, por ahora, más peso que arma. El puño derecho no había salido intacto del choque, los nudillos abiertos, la dermis expuesta, sangrada, algo dentro de la mano que no respondía del todo bien. Park no podía decir que era. Sin Clase-R que hubiera absorbido parte del impacto, el brazo entero se sentía mal por dentro, algo más que fatiga.
+Park tardó en levantarse. Cuando lo hizo fue despacio, un brazo primero para tomar impulso del suelo y el otro colgando sin ayudar en nada, los dos brazos a los lados una vez de pie, el derecho entumecido, el izquierdo apenas respondiendo desde el golpe del cuenco. Maltrecho, no fuera de combate, las piernas lo sostenían, tambaleándose, la cabeza todavía funcionaba. Pero ambos brazos eran, por ahora, más peso que arma. El puño derecho no había salido intacto del choque, los nudillos abiertos, la dermis expuesta, sangrada, algo dentro de la mano que no respondía del todo bien. Park no podía decir que era. Sin Clase-R que hubiera absorbido parte del impacto, el brazo entero se sentía mal por dentro, algo más que fatiga.
 
 
 

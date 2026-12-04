@@ -1,4 +1,4 @@
-# Chapter 31 — Escalation
+# Chapter 31 — Nobody Saw Him Come In
 
 Cartwright left that same afternoon, without saying where.
 
@@ -32,7 +32,7 @@ Ferreira kept staring at the folder a moment longer than necessary.
 
 They found the first one before noon.
 
-It wasn't hard, Ferreira knew the city's underworld well enough to know who to ask, and the answer came faster than Park expected: a man, around thirty, lived in an apartment over a record shop in Mouraria, and hadn't left it in three weeks.
+It wasn't hard, Ferreira knew the city's underworld well enough to know who to ask, and the answer came faster than Park expected, a man, around thirty, lived in an apartment over a record shop in Mouraria, and hadn't left it in three weeks.
 
 The door opened before Ferreira had finished knocking.
 
@@ -150,7 +150,7 @@ Ferreira knelt beside Bruno, who was breathing but not responding to his name, e
 
 Vitória was already calling for an ambulance on the office phone, her voice controlled but fast. Costa didn't let go of Bruno, holding his head so it wouldn't hit the floor every time his body tensed on its own.
 
-Park stood there, nothing useful to do with his hands, processing what he'd just seen the only way he knew how: in pieces. A man had walked in and out of a locked building without anyone seeing him. He'd woken a stranger on the street with a second's touch. He'd dropped a trained agent without even touching him, and he'd done it while looking Park in the eye, deciding whether it was worth the trouble.
+Park stood there, nothing useful to do with his hands, processing what he'd just seen the only way he knew how, in pieces. A man had walked in and out of a locked building without anyone seeing him. He'd woken a stranger on the street with a second's touch. He'd dropped a trained agent without even touching him, and he'd done it while looking Park in the eye, deciding whether it was worth the trouble.
 
 *I've decided,* he'd said.
 

@@ -1,6 +1,6 @@
-Capítulo 168 — Los que no hacen tic
+Capítulo 168 — El señor Daniel es un reloj parado
 
-*18 de julio, 04:17 — Hesperia, tercer nivel*
+*18 de julio, 04:17, Hesperia, tercer nivel*
 
 Kaspar vio las luces de la cresta antes de saber qué eran.
 
@@ -16,21 +16,21 @@ La quietud blanca se había movido.
 
 No fue un ruido ni un pulso. Fue lo que pasa cuando una mano que lleva mucho tiempo apoyada sobre una mesa se levanta. Una cosa joven, sin eco, que había estado allí desde la semana anterior sin dar una sola nota, había dado un paso. Su Sustento, que se encogía siempre ante aquello con la dignidad de un animal viejo, se encogió esta vez más deprisa.
 
-—¿Qué? —dijo Sisi.
+-¿Qué? -dijo Sisi.
 
-—El del acantilado.
+-El del acantilado.
 
-—Yo no lo oigo.
+-Yo no lo oigo.
 
-—No hay nada que oír.
+-No hay nada que oír.
 
-—Ha empezado —dijo Josué.
+-Ha empezado -dijo Josué.
 
 Lo dijo sin abrir los ojos y sin moverse. Los dos se volvieron hacia él.
 
-—¿Qué ha empezado, hijo?
+-¿Qué ha empezado, hijo?
 
-—No sé. —El niño se frotó una oreja con el dorso de la mano—. Hace un ruido que no es un ruido. Es como cuando se para un reloj, pero al revés. Se ha empezado a parar uno muy grande.
+-No sé. -El niño se frotó una oreja con el dorso de la mano-. Hace un ruido que no es un ruido. Es como cuando se para un reloj, pero al revés. Se ha empezado a parar uno muy grande.
 
 Kaspar miró a Sisi. Sisi miraba al niño con la atención exacta de quien ha perdido algo y de pronto lo ve.
 
@@ -38,7 +38,7 @@ Fuera, el zumbido de abajo no había cambiado. Eso era lo que no le gustaba a Ka
 
 ---
 
-*18 de julio, 04:21 — Hesperia, tercer nivel*
+*18 de julio, 04:21, Hesperia, tercer nivel*
 
 Sisi tenía una regla con las mentes de los demás, y la rompió porque no quedaba otra.
 
@@ -58,47 +58,47 @@ No sabían por qué. Sabían cuándo. Había una diferencia entre las dos cosas,
 
 Retiró la mano.
 
-—¿Qué has visto? —dijo Kaspar.
+-¿Qué has visto? -dijo Kaspar.
 
-—Que los que ayudan no ayudan a la gente. Ayudan a que pase una cosa. —Escogió la frase con cuidado—. Hace diez días que lo ensayan.
+-Que los que ayudan no ayudan a la gente. Ayudan a que pase una cosa. -Escogió la frase con cuidado-. Hace diez días que lo ensayan.
 
-—¿Qué cosa?
+-¿Qué cosa?
 
-—No lo sé. Ellos tampoco.
+-No lo sé. Ellos tampoco.
 
 Kaspar se quedó mirándola, y ella le sostuvo la mirada el tiempo que tarda un hombre en decidir si va a preguntar otra vez. No preguntó.
 
 Josué había abierto los ojos. Miraba a Sisi desde el suelo con la cabeza ladeada.
 
-—Todos hacen tic —dijo.
+-Todos hacen tic -dijo.
 
-—¿Cómo?
+-¿Cómo?
 
-—Tic. En el pecho. Hay mucha, muchísima gente que hace tic. Los de abajo hacen tic y hacen el zumbido. —Se rascó la oreja—. El señor Daniel no hace ninguna.
+-Tic. En el pecho. Hay mucha, muchísima gente que hace tic. Los de abajo hacen tic y hacen el zumbido. -Se rascó la oreja-. El señor Daniel no hace ninguna.
 
 Sisi no se movió.
 
-—¿Ninguna de qué?
+-¿Ninguna de qué?
 
-—Ni tic ni zumbido. —El niño buscó la comparación—. Es como un reloj parado en medio de mil relojes. Se nota porque falta.
+-Ni tic ni zumbido. -El niño buscó la comparación-. Es como un reloj parado en medio de mil relojes. Se nota porque falta.
 
-—¿Y yo?
+-¿Y yo?
 
-—Tú haces tic muy rápido. —Lo dijo sin malicia, como se dice el color de un abrigo—. Don Martín hace tic muy despacio. Y un zumbido de más.
+-Tú haces tic muy rápido. -Lo dijo sin malicia, como se dice el color de un abrigo-. Don Martín hace tic muy despacio. Y un zumbido de más.
 
 Kaspar no dijo nada. Las manos le habían quedado a los costados.
 
-—¿Y allá? —dijo Sisi. Señaló al este con la barbilla.
+-¿Y allá? -dijo Sisi. Señaló al este con la barbilla.
 
 Josué cerró los ojos otra vez. Tardó. Tenía la cara de quien trata de oír una conversación a través de una pared gruesa, con el esfuerzo escrito en los músculos del cuello, y a Sisi le llegó, de rebote, algo que no era una palabra ni una imagen. Un dolor limpio, como el de un diapasón demasiado cerca del oído.
 
-—Allá no hace nada —dijo el niño, al fin. Tenía la voz más pequeña—. Pero no es como el señor Daniel. El señor Daniel es un reloj parado. Eso es piedra.
+-Allá no hace nada -dijo el niño, al fin. Tenía la voz más pequeña-. Pero no es como el señor Daniel. El señor Daniel es un reloj parado. Eso es piedra.
 
 Se llevó las dos manos a las orejas y se quedó así.
 
 ---
 
-*18 de julio, 04:31 — Hesperia, escalera del tercer nivel*
+*18 de julio, 04:31, Hesperia, escalera del tercer nivel*
 
 Tomás las vio venir por las manos.
 
@@ -106,87 +106,87 @@ No las de Camilo, que se había quedado en el escalón de arriba como un poste, 
 
 Se levantaron los dos a la vez, él y Camilo.
 
-—Buenas noches —dijo la mujer. Era de cuarenta años, con el pelo recogido en una trenza, y hablaba con un acento del interior, de los que se aprenden. Su compañero, más joven, mantenía los ojos en la camilla—. Venimos por la niña.
+-Buenas noches -dijo la mujer. Era de cuarenta años, con el pelo recogido en una trenza, y hablaba con un acento del interior, de los que se aprenden. Su compañero, más joven, mantenía los ojos en la camilla-. Venimos por la niña.
 
-—¿Quién os manda? —dijo Tomás.
+-¿Quién os manda? -dijo Tomás.
 
-—Don Daniel nos pidió que la bajáramos a la grieta. Con la Madre estará mejor.
+-Don Daniel nos pidió que la bajáramos a la grieta. Con la Madre estará mejor.
 
 Camilo había cerrado los ojos. Tomás sabía lo que hacía. Revisaba de memoria el radio del pueblo, a la gente que cabía y a la que no, y la respuesta le salió de la boca en cuanto abrió los párpados.
 
-—No.
+-No.
 
-—Es una orden de Don Daniel.
+-Es una orden de Don Daniel.
 
-—Don Daniel no es Don Martín.
+-Don Daniel no es Don Martín.
 
 Tomás observó a la mujer. No se tensó. No hubo en sus manos ni el menor aviso, y eso fue lo que le dijo todo. No esperaban que Camilo cediera. Esperaban que dijera exactamente eso.
 
-—Camilo. —Una voz desde abajo, amable y tranquila—. No hace falta que lo discuta conmigo.
+-Camilo. -Una voz desde abajo, amable y tranquila-. No hace falta que lo discuta conmigo.
 
 Daniel había llegado sin ruido a la mitad de la escalera. Llevaba las manos vacías, de nuevo, y la camisa remangada hasta los codos. Subió los últimos escalones con la lentitud de quien no tiene prisa por ninguna hora, y se detuvo a medio metro de Tomás.
 
-—Pregúntele a Don Martín —dijo.
+-Pregúntele a Don Martín -dijo.
 
 Lo dijo a Camilo. Después se volvió hacia Tomás y lo miró a la cara.
 
-—Usted también, Tomás. Pregunte.
+-Usted también, Tomás. Pregunte.
 
 Tomás no apartó los ojos de las manos de Daniel. Estaban abiertas, sin nada. Había visto esas manos en las firmas de la empresa de su padre, en las mesas de abogados, en gente que nunca firmaba nada porque nunca hacía falta. El que decide es el último en poner su nombre, y a veces ni lo pone. Daniel no había dado una orden. Daniel había cambiado de sitio la pregunta, para que la hiciera otro.
 
-—Le dije a Camilo que Don Martín decide —dijo Daniel—. Y Don Martín decidirá. Yo solo traigo la camilla.
+-Le dije a Camilo que Don Martín decide -dijo Daniel-. Y Don Martín decidirá. Yo solo traigo la camilla.
 
-—Esto es una trampa de manual —dijo Tomás.
+-Esto es una trampa de manual -dijo Tomás.
 
-—Puede ser. —No dijo que no. Sonrió, con algo que a Tomás le pareció tristeza—. Lo curioso es que la mayoría de las trampas de manual funcionan con quien las ha leído.
+-Puede ser. -No dijo que no. Sonrió, con algo que a Tomás le pareció tristeza-. Lo curioso es que la mayoría de las trampas de manual funcionan con quien las ha leído.
 
 Se quedó un momento más. Después bajó por la escalera, con las manos vacías, y los dos de la camilla lo siguieron un paso detrás.
 
 Camilo abrió la boca para decir algo. Tomás, sin saber por qué, le puso una mano en el hombro.
 
-—Que baje él —dijo—. Si baja, que baje por su propia decisión. Y que alguien lo vea.
+-Que baje él -dijo-. Si baja, que baje por su propia decisión. Y que alguien lo vea.
 
 ---
 
-*18 de julio, 04:40 — Hesperia, tercer nivel*
+*18 de julio, 04:40, Hesperia, tercer nivel*
 
 Kaspar oyó a Daniel antes de verlo.
 
 Subía por la escalera con un paso que conocía, sin apuro, y se detuvo en la cortina de cuentas de la puerta sin entrar. Sisi no se había movido de la silla. Josué dormitaba contra la pared, con las dos manos todavía sobre las orejas.
 
-—Don Martín. —Daniel inclinó la cabeza—. Perdone la hora.
+-Don Martín. -Daniel inclinó la cabeza-. Perdone la hora.
 
-—Tus hombres venían por la niña.
+-Tus hombres venían por la niña.
 
-—Mis hombres vienen siempre que alguien lo necesita. —No se justificó—. He pensado que no es bueno que esté aquí esta noche. Con lo que viene.
+-Mis hombres vienen siempre que alguien lo necesita. -No se justificó-. He pensado que no es bueno que esté aquí esta noche. Con lo que viene.
 
-—¿Qué viene?
+-¿Qué viene?
 
-—Lo que usted ha sentido. —Lo dijo con la naturalidad de quien confirma una dirección—. Lo ha sentido a las cuatro y diecisiete. A mí también me ha llegado, aunque no por el mismo sitio.
+-Lo que usted ha sentido. -Lo dijo con la naturalidad de quien confirma una dirección-. Lo ha sentido a las cuatro y diecisiete. A mí también me ha llegado, aunque no por el mismo sitio.
 
-—No.
+-No.
 
 Era Sisi. Había hablado sin levantarse, con la voz plana.
 
-—Si se la lleva, no.
+-Si se la lleva, no.
 
-—No me la llevo yo, señorita. —Daniel la miró con amabilidad—. Se lo estoy pidiendo a él. Ella tiene que estar donde la Madre pueda oírla, y aquí arriba, con los fuegos que traen por la cresta, no hay un sitio más expuesto. Abajo no la toca nadie. —Se volvió hacia Kaspar—. Y usted no ha bajado nunca.
+-No me la llevo yo, señorita. -Daniel la miró con amabilidad-. Se lo estoy pidiendo a él. Ella tiene que estar donde la Madre pueda oírla, y aquí arriba, con los fuegos que traen por la cresta, no hay un sitio más expuesto. Abajo no la toca nadie. -Se volvió hacia Kaspar-. Y usted no ha bajado nunca.
 
 Kaspar abrió la boca.
 
-—Lo que hay abajo le dijo hola el primer día —siguió Daniel—. Recuerdo su cara. No ha vuelto a bajar en diez días, y yo no he vuelto a pedírselo, porque entendí que le costaba. Pero esta noche le pido que baje. —Hizo una pausa que no era una pausa—. No es de buena educación no devolver un saludo.
+-Lo que hay abajo le dijo hola el primer día -siguió Daniel-. Recuerdo su cara. No ha vuelto a bajar en diez días, y yo no he vuelto a pedírselo, porque entendí que le costaba. Pero esta noche le pido que baje. -Hizo una pausa que no era una pausa-. No es de buena educación no devolver un saludo.
 
 Kaspar lo miró durante lo que le pareció un rato largo. Detrás de la cara de Daniel, la de un hombre agradable que ha dormido bien, no había nada que leer. Eso lo había sabido siempre. Lo había aceptado como se acepta una puerta cerrada en una casa que no es la propia.
 
 *Basta, Don Martín. Siempre ha bastado.*
 
-—La bajo yo —dijo.
+-La bajo yo -dijo.
 
 Sisi se puso de pie.
 
-—Kaspar.
+-Kaspar.
 
-—La bajo yo. Y tú vienes conmigo.
+-La bajo yo. Y tú vienes conmigo.
 
 No lo dijo como una petición. Ella lo miró, y él supo que le había faltado algo. Una duda. Un segundo de dudar delante de ella. No lo había tenido.
 
@@ -196,7 +196,7 @@ Daniel se quedó en el rellano. No los siguió.
 
 ---
 
-*18 de julio, 04:47 — Hesperia, la grieta*
+*18 de julio, 04:47, Hesperia, la grieta*
 
 Los escalones estaban vacíos.
 
@@ -206,15 +206,15 @@ El zumbido iba creciendo con cada escalón, y con él un calor seco de brasa que
 
 Ya no era un sonido. Era un clima. Le entraba por los pies y por los huesos de la cara, y la niña, contra su pecho, la respiraba entera, y el aire que subía de abajo era tibio y olía a ceniza. Contó los escalones por costumbre. Veinte. Treinta. A los treinta y cinco, Sisi, que venía unos metros detrás con Tomás, se detuvo de golpe, con la mano apretada en la muñeca de él.
 
-—Aquí no sigo —dijo. Tenía la voz plana—. Cuanto más bajo, menos gente se oye. Arriba eran tres mil. Aquí abajo es una sola, y si bajo más me va a oír a mí también.
+-Aquí no sigo -dijo. Tenía la voz plana-. Cuanto más bajo, menos gente se oye. Arriba eran tres mil. Aquí abajo es una sola, y si bajo más me va a oír a mí también.
 
 Kaspar se detuvo un peldaño más abajo y no se volvió.
 
-—Quédate.
+-Quédate.
 
-—No quiero que bajes tú tampoco.
+-No quiero que bajes tú tampoco.
 
-—Lo sé —dijo él, y siguió.
+-Lo sé -dijo él, y siguió.
 
 Tomás no dijo nada. Se quedó con ella, un escalón por debajo, con las manos a los costados, mirando cómo se alejaba la espalda de Kaspar. Cuando Kaspar llegó a los cuarenta ya no los oía.
 
@@ -250,7 +250,7 @@ Tuvo ganas de subir. No subió. La luz del fondo seguía llamándolo, y la niña
 
 ---
 
-*18 de julio, 04:56 — Hesperia, el fondo*
+*18 de julio, 04:56, Hesperia, el fondo*
 
 La galería se abría en una sala redonda, de techo bajo y abovedado, y en el centro ardía una zarza.
 
@@ -280,11 +280,11 @@ La cabeza estaba ya a un metro de la de Kaspar.
 
 No la había oído acercarse. Los ojos dorados pasaron de la niña a él, y Kaspar, de rodillas, con las manos todavía sobre el borde de la artesa, no apartó la vista.
 
-—Es una niña —dijo. No supo por qué lo decía.
+-Es una niña -dijo. No supo por qué lo decía.
 
 La serpiente no contestó. Soltó un aliento largo por el hocico, tibio, que movió la manta y el pelo de la niña, y volvió a mirarlo con la cabeza un poco ladeada, como un perro grande que atiende al tono y no a las palabras.
 
-—Estaba sola.
+-Estaba sola.
 
 El aliento volvió, más lento. Fue todo.
 

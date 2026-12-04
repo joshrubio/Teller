@@ -1,8 +1,8 @@
-# Chapter 59 — Charge
+# Chapter 59 — Webb Is the Central Variable
 
 The meeting with Brenner lasted forty minutes.
 
-It wasn't a meeting Voss had called, Brenner had called it, which already said something about how he planned to handle what had gone wrong. Men who call meetings about their own mistakes have a particular relationship with control: they know that losing the narrative costs more than admitting the failure.
+It wasn't a meeting Voss had called, Brenner had called it, which already said something about how he planned to handle what had gone wrong. Men who call meetings about their own mistakes have a particular relationship with control, they know that losing the narrative costs more than admitting the failure.
 
 Brenner arrived with two documents. Voss arrived with nothing. At seven in the morning, the administrative corridor had the particular light of the Valais in January, angled, without sharp shadows, the kind of light that hides nothing but doesn't reveal more than it has to, either.
 
@@ -68,7 +68,7 @@ Park had been at the Center four days when Voss found him in the north corridor 
 
 Park followed. So did the coffee.
 
-Voss's office in the administrative wing was functional with the precision of someone who doesn't believe in decoration but does believe in accessible information. Two monitors, three folders on the right-hand shelf with labels Park read in the time it took to cross the doorway: GRH-094, CTR-011, CVA-LOG. Cases. He recognized the first one immediately. Not the other two.
+Voss's office in the administrative wing was functional with the precision of someone who doesn't believe in decoration but does believe in accessible information. Two monitors, three folders on the right-hand shelf with labels Park read in the time it took to cross the doorway, GRH-094, CTR-011, CVA-LOG. Cases. He recognized the first one immediately. Not the other two.
 
 Voss sat down. He didn't gesture at the chair across from him, but Park sat anyway.
 
@@ -108,7 +108,7 @@ Voss considered it a moment.
 
 "Motive?"
 
-"Unknown. Possibilities: rescue by another agency, extraction for its own use, interference with no clear objective." Voss looked at the window. "What I know for certain is that whoever did it knew the transport existed, knew the route, and had the technical capability to neutralize organic restraints designed specifically against Reyes's Domain."
+"Unknown. Possibilities, rescue by another agency, extraction for its own use, interference with no clear objective." Voss looked at the window. "What I know for certain is that whoever did it knew the transport existed, knew the route, and had the technical capability to neutralize organic restraints designed specifically against Reyes's Domain."
 
 Park let that hang in the air a second.
 
@@ -132,7 +132,7 @@ Park handed the sheet back.
 
 "You know."
 
-There was no explanation for why Park deserved more information than subjects who'd spent years at the Center. But Park understood the unspoken calculation: Voss wasn't giving him information because he trusted Park more than Pier. He was giving him information because Pier had years of deep loyalty to the Center, and Voss needed someone loyal to something bigger.
+There was no explanation for why Park deserved more information than subjects who'd spent years at the Center. But Park understood the unspoken calculation. Voss wasn't giving him information because he trusted Park more than Pier. He was giving him information because Pier had years of deep loyalty to the Center, and Voss needed someone loyal to something bigger.
 
 "Understood," Park said.
 
@@ -142,7 +142,7 @@ He stood. Picked up the coffee.
 
 Park stopped in the doorway.
 
-"What isn't expected" — he looked up now — "is that he did it without you activating the Domain explicitly."
+"What isn't expected," he looked up now, "is that he did it without you activating the Domain explicitly."
 
 Park processed that.
 
@@ -168,13 +168,13 @@ Park stood in the doorway a second longer.
 
 Voss stayed in the office after Park left.
 
-He opened the GRH-094-S folder. Not Oliver's page, the last sheet, added by hand, no case number, dated three weeks earlier, with a single line in his own handwriting:
+He opened the GRH-094-S folder. Not Oliver's page, the last sheet, added by hand, no case number, dated three weeks earlier, with a single line in his own handwriting.
 
 *Passive absorption. Eleven hours of contact. Ninety minutes of clean radius.*
 
-Below it, dated that morning:
+Below it, dated that morning.
 
-*Brenner: restraints structurally intact. Density loss at interface.*
+*Brenner, restraints structurally intact. Density loss at interface.*
 
 He set down the pen.
 
@@ -206,7 +206,7 @@ It wasn't a class, Hana never used that word, but a theoretical-framework update
 
 "Domains by expression axis," she said, without preamble. "It's not a classification of potential. It's a classification of channel. Where the Odem comes out when the Domain is active."
 
-The diagram had two axes. Vertical: internal/external. Horizontal: active/passive in expression. Most of the Domains Oliver knew clustered in the external-active quadrant: Tension, Static, Weight, Impulse, Anchor. Visible, measurable, with a clear external footprint.
+The diagram had two axes. Vertical, internal/external. Horizontal, active/passive in expression. Most of the Domains Oliver knew clustered in the external-active quadrant, Tension, Static, Weight, Impulse, Anchor. Visible, measurable, with a clear external footprint.
 
 "What about Swap?" Riku asked.
 
@@ -224,7 +224,7 @@ Riku asked two more things, whether joint users grouped together on the diagram,
 
 The session ended with no announcement. Hana put the diagram away.
 
-"We'll continue Thursday with classification by activation cost. Questions before then: system, or Maren collects them."
+"We'll continue Thursday with classification by activation cost. Questions before then, system, or Maren collects them."
 
 They filed out into the corridor.
 
@@ -238,7 +238,7 @@ Park was in the middle of the courtyard. Training clothes, no jacket, standing a
 
 It wasn't what he was doing. It was what Oliver was reading while he did it.
 
-Park's signature in Wednesday's session, the three steps, the momentum discharged into the stone floor, had been a release. Built-up pressure finding an exit through movement. What Oliver was watching now was the other half of that: accumulation with no exit. The signature growing, building with every shift, with no step releasing it yet. Like a system charging. Like a file that never finishes executing because nobody's given the instruction.
+Park's signature in Wednesday's session, the three steps, the momentum discharged into the stone floor, had been a release. Built-up pressure finding an exit through movement. What Oliver was watching now was the other half of that, accumulation with no exit. The signature growing, building with every shift, with no step releasing it yet. Like a system charging. Like a file that never finishes executing because nobody's given the instruction.
 
 Park wasn't practicing the movements.
 
@@ -276,9 +276,9 @@ He set his feet shoulder-width apart.
 
 He knew the sequence. He'd watched it for seventeen minutes from the north corridor. It wasn't complicated, weight shift, torso rotation, lateral position change. Movements that meant nothing on their own. He'd done variations of it with Yusuf. His body remembered the shape.
 
-What it didn't remember — what he couldn't reproduce — was the other part.
+What it didn't remember, what he couldn't reproduce, was the other part.
 
-In the courtyard, Park's signature had grown with every shift. Here, nothing grew. Oliver made the torso rotation and the room's Odem stayed exactly what it was: the contours of the bed, the desk, the closed notebook on the table. Nothing accumulating. Nothing building on anything.
+In the courtyard, Park's signature had grown with every shift. Here, nothing grew. Oliver made the torso rotation and the room's Odem stayed exactly what it was, the contours of the bed, the desk, the closed notebook on the table. Nothing accumulating. Nothing building on anything.
 
 He repeated the sequence.
 

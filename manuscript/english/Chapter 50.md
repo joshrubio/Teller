@@ -1,4 +1,4 @@
-# Chapter 50 — Interior
+# Chapter 50 — Find Out, Agent
 
 Cartwright found him still in Budapest, two days after the bridge, Katalin's shoulder barely out of the sling, the incident report still not fully closed in any system Park could see.
 
@@ -6,11 +6,11 @@ Cartwright found him still in Budapest, two days after the bridge, Katalin's sho
 
 "Why me?"
 
-"Because Claudia Arismendi, who runs that branch with whatever she has left of it, wants a reading with no prior assumptions about that country," Cartwright said. "And because you already proved in Budapest that you can operate without a net when you have to. Your objectives are three: confirm whether the readings and the disappearances are the same phenomenon, identify the source, and classify the threat with something more specific than 'we don't know.' In that order."
+"Because Claudia Arismendi, who runs that branch with whatever she has left of it, wants a reading with no prior assumptions about that country," Cartwright said. "And because you already proved in Budapest that you can operate without a net when you have to. Your objectives are three, confirm whether the readings and the disappearances are the same phenomenon, identify the source, and classify the threat with something more specific than 'we don't know.' In that order."
 
 "And if it's nothing?"
 
-"Then you'll have spent a few days confirming it's nothing, and Arismendi will have had the only outside asset she had this month," Cartwright said. "One last thing, and I'm telling you this because I owe it to you, not because protocol requires it: Washington has something big prepared for that region, weeks out, maybe days. I don't know the full detail and I wouldn't tell you over this channel if I did. Whatever you find needs to be contained and kept quiet before that happens. Absolute discretion, agent. More than anywhere I've sent you before."
+"Then you'll have spent a few days confirming it's nothing, and Arismendi will have had the only outside asset she had this month," Cartwright said. "One last thing, and I'm telling you this because I owe it to you, not because protocol requires it. Washington has something big prepared for that region, weeks out, maybe days. I don't know the full detail and I wouldn't tell you over this channel if I did. Whatever you find needs to be contained and kept quiet before that happens. Absolute discretion, agent. More than anywhere I've sent you before."
 
 "Do you know what's down there?"
 
@@ -50,7 +50,7 @@ Salcedo drove a pickup fifteen years old with an engine that sounded better care
 
 "Ten years in the branch," he said then. "Before that, civil engineering, if you care. You learn more from structures failing than from structures holding, and this country's spent a decade being the former."
 
-The change in landscape, as they moved away from the capital, wasn't gradual. It came in blocks: the last gas station with a three-hour line, the last checkpoint with more different uniform colors than a single checkpoint should have, and then kilometers of dense vegetation broken up by towns that seemed to stand out of habit more than for any other reason.
+The change in landscape, as they moved away from the capital, wasn't gradual. It came in blocks, the last gas station with a three-hour line, the last checkpoint with more different uniform colors than a single checkpoint should have, and then kilometers of dense vegetation broken up by towns that seemed to stand out of habit more than for any other reason.
 
 The town where Salcedo finally stopped the pickup had no name on any map Park had consulted before leaving Budapest, a main street of cracked asphalt, unpainted block houses left half-finished years ago and never picked back up, power lines hanging between poles at angles no engineer would have approved. A generator, somewhere out of sight in a yard, held up with its hum the few lights still on after seven. It smelled of woodsmoke, of burnt gasoline, and beneath both, closer to the river, of wet turned earth, the specific smell of a place where something was growing without anyone cultivating it on purpose. People on the street walked with the efficiency of those who have no time to stop and look twice at a foreigner, though almost all of them, out of the corner of their eye, did it once.
 
@@ -60,7 +60,7 @@ The town where Salcedo finally stopped the pickup had no name on any map Park ha
 
 The video call with Claudia Arismendi came that night, in a hotel room with more empty rooms than occupied ones. Arismendi spoke from Caracas with a calm that had cost her months of allowing herself nothing else.
 
-"Official cover: study of minor seismic anomalies, attributable to illegal mining," she said. "It's only half a lie. There is illegal mining in the area. It isn't the cause of what we're seeing."
+"Official cover, study of minor seismic anomalies, attributable to illegal mining," she said. "It's only half a lie. There is illegal mining in the area. It isn't the cause of what we're seeing."
 
 "Cartwright gave me the general objectives," Park said. "Give me yours."
 
@@ -90,7 +90,7 @@ Nélida's porch was little more than a concrete slab under a zinc roof, with two
 
 "Before you go in," she said, cutting off his path on the porch, "I want you to know Nélida has had journalists, activists, a couple of NGO people, and none of them came back a second time with anything useful. If you're the kind who comes to listen and then leaves, I'd rather you leave now."
 
-"I don't know yet what kind of help I can offer," Park said. "What I can tell you is what I came to confirm: whether what happened to the people in this area is one thing, not a hundred different things. If it's one thing, it makes more sense to fight it than if it's a hundred."
+"I don't know yet what kind of help I can offer," Park said. "What I can tell you is what I came to confirm, whether what happened to the people in this area is one thing, not a hundred different things. If it's one thing, it makes more sense to fight it than if it's a hundred."
 
 Yusmary measured him a moment longer than the answer deserved.
 
@@ -102,7 +102,7 @@ Yusmary measured him a moment longer than the answer deserved.
 
 ---
 
-Nélida Rondón's house had walls covered in photographs, not decorative, functional: names, dates, last known locations, written by hand under each face, some already faded by humidity and rewritten over with a different pen. She herself opened the door with the calibrated distrust of someone who'd opened it too many times for people who never turned out useful past the first visit, a small woman, her hair pulled back in a gray braid, her hands rough from still washing other people's clothes to keep the house running.
+Nélida Rondón's house had walls covered in photographs, not decorative, functional, names, dates, last known locations, written by hand under each face, some already faded by humidity and rewritten over with a different pen. She herself opened the door with the calibrated distrust of someone who'd opened it too many times for people who never turned out useful past the first visit, a small woman, her hair pulled back in a gray braid, her hands rough from still washing other people's clothes to keep the house running.
 
 "My son is up there," she said, pointing at one photo among fifteen others, with no need for Park to ask which. "Eleven months. The Guard said he'd gone off with a gang. The gang, when someone worked up the nerve to ask one of them directly, said they didn't know what she was talking about."
 
@@ -110,7 +110,7 @@ The living room was small, a two-seat sofa with the fabric worn through at the a
 
 Park didn't ask them to trust him. He asked for the dates, the places, the order in which people had disappeared, and listened, without interrupting, while Nélida and the others reconstructed, between them, a more complete timeline than the one he'd put together since the airport. Only when they finished did he start asking what he actually needed to know, and by then he'd already earned the answers.
 
-The pattern, once he'd finished assembling it, was exactly what Arismendi had pointed to: dates clustered, not distributed at random; every disappearance within a radius that kept closing, tighter each time, around the same mountain.
+The pattern, once he'd finished assembling it, was exactly what Arismendi had pointed to, dates clustered, not distributed at random; every disappearance within a radius that kept closing, tighter each time, around the same mountain.
 
 A young man in the doorway was talking fast to another about something Park couldn't quite follow, the thick interior accent, the S's disappearing halfway through words, the rhythm no language course prepares anyone to follow in real time. Yusmary, noticing Park's pause, translated without being asked.
 

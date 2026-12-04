@@ -1,4 +1,4 @@
-# Capítulo 62 — Calidez
+# Capítulo 62 — Todo el mundo tiene cumpleaños
 
 ---
 
@@ -36,9 +36,9 @@ No habían venido juntos, Oliver venía del ala este, Sisi del corredor residenc
 
 Sisi lo miró. Oliver la miró.
 
-—Hola —dijo Oliver.
+-Hola -dijo Oliver.
 
-—Hola —dijo Sisi.
+-Hola -dijo Sisi.
 
 Ninguno de los dos se movió durante un segundo que fue exactamente tan largo como necesitaba ser. Luego Sisi entró primero y Oliver la siguió, y el patio los absorbió con la indiferencia eficiente de un espacio que ya tenía suficientes personas dentro.
 
@@ -50,35 +50,35 @@ Asha encontró a Sisi antes de que Sisi hubiera terminado de orientarse, la llam
 
 Oliver las vio un momento desde el otro lado del patio. Luego Pier le colocó una copa en la mano sin preguntarle y él siguió la copa hasta la mesa donde estaban Sabine y Petra.
 
-—¿Qué es esto? —preguntó Oliver, mirando el contenido.
+-¿Qué es esto? -preguntó Oliver, mirando el contenido.
 
-—Vino —dijo Sabine.
+-Vino -dijo Sabine.
 
-—Del bueno —añadió Petra—. Del que Pier guarda para las ocasiones.
+-Del bueno -añadió Petra-. Del que Pier guarda para las ocasiones.
 
 Oliver miró a Pier, que seguía de espaldas al fuego, ajustando algo con unas tenazas.
 
-— ¿Qué ocasión es?
+-¿Qué ocasión es?
 
 Sabine y Petra se miraron. No con sorpresa, con la expresión de dos personas que comparten un código y están evaluando cuánto explicar.
 
-—Es el cumpleaños de Voss —dijo Sabine.
+-Es el cumpleaños de Voss -dijo Sabine.
 
 Oliver procesó eso.
 
-— ¿Voss tiene cumpleaños?
+-¿Voss tiene cumpleaños?
 
-—Todo el mundo tiene cumpleaños, Oliver —dijo Petra, con la cadencia de alguien que no añade más contexto porque el resto está implícito.
+-Todo el mundo tiene cumpleaños, Oliver -dijo Petra, con la cadencia de alguien que no añade más contexto porque el resto está implícito.
 
-—Lo celebramos desde el primer año —dijo Sabine. Miró el fuego—. Empezó porque Pier lo propuso y nadie dijo que no, y ahora ya es una cosa.
+-Lo celebramos desde el primer año -dijo Sabine. Miró el fuego-. Empezó porque Pier lo propuso y nadie dijo que no, y ahora ya es una cosa.
 
-— ¿Viene Voss?
+-¿Viene Voss?
 
-—Aparece —dijo Sabine—. Un rato. Lo suficiente para decirle que hemos venido y para que él pueda irse sin que parezca una huida.
+-Aparece -dijo Sabine-. Un rato. Lo suficiente para decirle que hemos venido y para que él pueda irse sin que parezca una huida.
 
 Oliver miró hacia el acceso lateral. Imaginó a Voss cruzando ese umbral con la precisión de quien ha calculado cuánto tiempo puede permanecer en una celebración sin que se convierta en otra cosa.
 
-—Bien —dijo, finalmente.
+-Bien -dijo, finalmente.
 
 Petra lo miró con algo parecido a una sonrisa.
 
@@ -94,7 +94,7 @@ Fue directo al muro donde Yusuf seguía apoyado, con los brazos cruzados y el va
 
 Lo que siguió duró quince minutos y nadie lo oyó desde lejos.
 
-Pero el grupo lo vio. Era imposible no verlo: en algún punto de esos quince minutos, Voss dijo algo, corto, sin gesticular, y Yusuf respondió con algo igual de corto, y entonces los dos hombres se rieron. No fue una risa grande. Fue la clase de risa que le pertenece a algo específico y antiguo, a una historia que no necesita contexto porque el contexto está en los dos al mismo tiempo.
+Pero el grupo lo vio. Era imposible no verlo, en algún punto de esos quince minutos, Voss dijo algo, corto, sin gesticular, y Yusuf respondió con algo igual de corto, y entonces los dos hombres se rieron. No fue una risa grande. Fue la clase de risa que le pertenece a algo específico y antiguo, a una historia que no necesita contexto porque el contexto está en los dos al mismo tiempo.
 
 Pier, desde el fuego, los miró un segundo. No dijo nada.
 
@@ -110,7 +110,7 @@ Terminó junto al fuego, de pie a un metro de Pier. Los dos miraban las brasas s
 
 Cerca de las siete, las conversaciones cruzándose, el vino distribuido, el fuego ya alto, Voss se apartó del fuego y se puso de pie en el centro aproximado del patio sin pedirlo. El silencio llegó antes de que nadie lo organizara.
 
-—Gracias por venir —dijo. Sin preámbulo. Miró el patio, la distribución de los cuerpos, el fuego—. Este año ha sido difícil en formas que no todas estaban en los protocolos. Seguiremos trabajando. Eso no cambia.
+-Gracias por venir -dijo. Sin preámbulo. Miró el patio, la distribución de los cuerpos, el fuego-. Este año ha sido difícil en formas que no todas estaban en los protocolos. Seguiremos trabajando. Eso no cambia.
 
 Nadie respondió. No hacía falta, era una de esas afirmaciones que no buscan acuerdo sino que lo asumen. Voss asintió una vez, de la misma forma que cerraba las sesiones.
 
@@ -126,25 +126,25 @@ Las mesas se llenaron, se vaciaron, se volvieron a llenar. El fuego de Pier pas�
 
 Fue entonces cuando empezó el juego.
 
-Sabine y Nadia lo hacían de pie, frente a frente, con las palmas extendidas hacia el otro. Los demás lo notaron de formas distintas: Riku levantó la cabeza, Dara entornó los ojos, Pier siguió bebiendo sin girarse pero con la postura levemente más atenta.
+Sabine y Nadia lo hacían de pie, frente a frente, con las palmas extendidas hacia el otro. Los demás lo notaron de formas distintas. Riku levantó la cabeza, Dara entornó los ojos, Pier siguió bebiendo sin girarse pero con la postura levemente más atenta.
 
 Desde la piedra baja, Sisi también lo vio. Estaba a medio escuchar una conversación entre Asha y Dara cuando el Ancla de Sabine abrió en el espacio. No visible, pero presente, como el momento antes de que cambie la presión. Sisi giró la cabeza. Miró a Sabine. Miró a Nadia. Luego miró a Oliver, que estaba sentado en el banco de piedra al otro lado del patio.
 
-Lo que hacían Sabine y Nadia era esto: acercaban las manos. Despacio. Y en algún punto del camino entre la distancia y el contacto, los Dominios despertaban, el de Sabine primero, el Ancla expandiéndose hacia afuera en un radio que Oliver, en otro contexto, habría descrito como una malla de puntos de fijación estables; el de Nadia respondiendo con el Impulso concentrado, la fuerza sin contacto que buscaba empujar antes de que el Ancla pudiera establecerse. No era combate. Era algo más parecido a una conversación en un idioma que no usaba palabras.
+Lo que hacían Sabine y Nadia era esto, acercaban las manos. Despacio. Y en algún punto del camino entre la distancia y el contacto, los Dominios despertaban, el de Sabine primero, el Ancla expandiéndose hacia afuera en un radio que Oliver, en otro contexto, habría descrito como una malla de puntos de fijación estables; el de Nadia respondiendo con el Impulso concentrado, la fuerza sin contacto que buscaba empujar antes de que el Ancla pudiera establecerse. No era combate. Era algo más parecido a una conversación en un idioma que no usaba palabras.
 
 Ganó Sabine. Nadia se rió, se sacudió la mano como si le quedara algo encima, y se sentó.
 
 Oliver había estado mirando desde el banco de piedra.
 
-—¿Qué es eso? —preguntó.
+-¿Qué es eso? -preguntó.
 
 Nadia lo miró.
 
-—Un juego —dijo—. ¿Quieres?
+-Un juego -dijo-. ¿Quieres?
 
 Oliver miró a Sabine. Sabine lo miró de vuelta. No lo invitó exactamente, pero tampoco cerró la pregunta.
 
-—Sí —dijo Oliver.
+-Sí -dijo Oliver.
 
 ---
 
@@ -154,21 +154,21 @@ Las manos de Sabine estaban a medio metro de las suyas cuando el Ancla llegó, s
 
 El grupo se rió. No con crueldad, con el reconocimiento de algo que habían visto antes.
 
-—No vale leer la firma —dijo Nadia, todavía riendo—. Ya lo intenté.
+-No vale leer la firma -dijo Nadia, todavía riendo-. Ya lo intenté.
 
 Sabine soltó el Ancla. Oliver movió los pies para verificar que podía.
 
 En la piedra baja, Sisi no se rió. Tenía la cabeza ligeramente inclinada, los ojos en Oliver, no en lo que acababa de pasar, sino en lo que venía a continuación.
 
-—¿Qué estaba haciendo mal? —preguntó Oliver.
+-¿Qué estaba haciendo mal? -preguntó Oliver.
 
 Pier dejó el vaso en la mesa y se acercó. Tenía el gesto de alguien que ha esperado a que le preguntaran antes de explicar.
 
-—No ibas a hacer nada con las manos. Ibas con las manos. —Pier extendió las suyas, palmas arriba—. El Dominio no está en los dedos. Está en el Odem, y el Odem no empieza en la piel, empieza más adentro. Cuando sabes dónde está el tuyo, puedes sentir cuándo el de otro te alcanza. Antes de que lo notes en el cuerpo.
+-No ibas a hacer nada con las manos. Ibas con las manos. -Pier extendió las suyas, palmas arriba-. El Dominio no está en los dedos. Está en el Odem, y el Odem no empieza en la piel, empieza más adentro. Cuando sabes dónde está el tuyo, puedes sentir cuándo el de otro te alcanza. Antes de que lo notes en el cuerpo.
 
 Oliver escuchó eso. Lo archivó. Recordó el patio de entrenamiento, la pelea que había visto a Park observar en silencio hacía unas semanas, Yusuf y otro sujeto, cuerpos trabajando desde dentro hacia afuera, como si el movimiento fuera consecuencia y no causa. La pregunta que Pier acababa de formular sin saberlo.
 
-—Otra vez —dijo.
+-Otra vez -dijo.
 
 Esta vez fue con Nadia.
 
@@ -176,11 +176,11 @@ El Impulso llegó del mismo modo que la primera, sin aviso y sin disculpa. Olive
 
 Sisi seguía mirando. No había cambiado de postura desde la primera ronda, la espalda recta, las manos en el regazo, la atención sostenida con la concentración de alguien que está guardando algo para después. No miraba el resultado. Miraba el instante anterior al resultado.
 
-—De nuevo —dijo Oliver.
+-De nuevo -dijo Oliver.
 
-Sabine enarcó una ceja. No negativa — evaluativa.
+Sabine enarcó una ceja. No negativa, evaluativa.
 
-—Con Sabine esta vez —dijo.
+-Con Sabine esta vez -dijo.
 
 Sabine soltó el vaso. Se puso de pie. Extendió las palmas.
 
@@ -198,7 +198,7 @@ El silencio duró dos segundos.
 
 Sabine miró sus propios pies. Los probó. No se movieron.
 
-—Ah —dijo.
+-Ah -dijo.
 
 Oliver soltó el Ancla de inmediato. Sabine sacudió una pierna, luego la otra, verificando.
 
@@ -208,11 +208,11 @@ Riku miró hacia el rincón donde Maren y Hana seguían hablando. Las dos mujere
 
 El grupo soltó el aire.
 
-—Bien —dijo Pier, con la cadencia de alguien que acaba de verificar una hipótesis que llevaba tiempo esperando confirmar—. Eso es distinto.
+-Bien -dijo Pier, con la cadencia de alguien que acaba de verificar una hipótesis que llevaba tiempo esperando confirmar-. Eso es distinto.
 
 Nadia miraba a Oliver con una expresión que era mitad irritación y mitad algo más difícil de nombrar.
 
-—La próxima vez —dijo— no te dejo intentarlo dos veces.
+-La próxima vez -dijo- no te dejo intentarlo dos veces.
 
 Oliver no respondió. Tenía la sensación específica de alguien que ha tocado algo sin saber todavía si ha roto o arreglado.
 
@@ -242,7 +242,7 @@ Riku los miró a los dos. Los miró de una forma que no necesitaba ser explícit
 
 Riku ya estaba girando a la izquierda.
 
-—Buenas noches —dijo, sin mirar atrás.
+-Buenas noches -dijo, sin mirar atrás.
 
 Oliver y Sisi siguieron por el ala derecha.
 
@@ -252,9 +252,9 @@ Sisi se detuvo frente a su puerta.
 
 Oliver también.
 
-—Ha sido un día raro —dijo Sisi.
+-Ha sido un día raro -dijo Sisi.
 
-—Sí —dijo Oliver.
+-Sí -dijo Oliver.
 
 Sisi asintió. Despacio, como alguien que acaba de confirmar algo que tenía a medias. Luego abrió la puerta y entró sin añadir nada, y la puerta se cerró con el sonido específico de las puertas del Centro, que eran antiguas y pesadas y nunca hacían ruido sin razón.
 

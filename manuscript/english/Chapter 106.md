@@ -1,4 +1,4 @@
-﻿# Chapter 106 — Free Day
+﻿# Chapter 106 — It's Called Arsenal
 
 ---
 
@@ -98,7 +98,7 @@ It connected. Yegor doubled over, the air cut out of him, but he didn't fall, an
 
 Oliver barely turned in time. The line opened on his cheek, thin and hot, a clean cut, not a blow.
 
-The Registry activated on its own, late. It wasn't the arm. It was the bandage itself, hardened until it behaved like a blade, and beneath that, something bigger: Yegor's entire signature reordering itself around any object it touched.
+The Registry activated on its own, late. It wasn't the arm. It was the bandage itself, hardened until it behaved like a blade, and beneath that, something bigger. Yegor's entire signature reordering itself around any object it touched.
 
 *No wonder rank seven*, Oliver thought, with no real time to think it through.
 
@@ -116,7 +116,7 @@ The third never touched him at all. It hung suspended, slowly correcting course,
 
 That was when Yegor closed the distance himself, the bandaged arm already extended toward Oliver's wrist, and the bandage coiled before he could pull away, going taut like a cable.
 
-Oliver understood, all at once: the three balls were still his, still charged, and in the same instant the bandage caught him, all three began converging, the first and second returning from where they'd fallen, bouncing with a momentum no tennis ball had naturally, the third closing the arc from behind. A single point of impact, calculated, and him at the center, one arm already pinned.
+Oliver understood, all at once, the three balls were still his, still charged, and in the same instant the bandage caught him, all three began converging, the first and second returning from where they'd fallen, bouncing with a momentum no tennis ball had naturally, the third closing the arc from behind. A single point of impact, calculated, and him at the center, one arm already pinned.
 
 "Stay still," Yegor said, pulling. "Just a second, stay still."
 
@@ -132,7 +132,7 @@ Oliver already had the next blow charged, fist closed, the rest of his reserve r
 
 Neither of them said anything. Oliver didn't let it fly.
 
-He didn't need to. Both of them already knew: the fight had ended before that fist, not after.
+He didn't need to. Both of them already knew, the fight had ended before that fist, not after.
 
 No one counted. No one needed to count.
 

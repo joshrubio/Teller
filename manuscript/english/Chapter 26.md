@@ -1,4 +1,4 @@
-# Chapter 26 — Scar
+# Chapter 26 — The Substrate Doesn't Forget
 
 Nobody spoke during the first minute of the tremor.
 
@@ -12,7 +12,7 @@ It wasn't an entrance, it was an accumulation. First a curve between the trees t
 
 It was the imugi.
 
-Korean myth describes it as an interrupted dragon, a serpent that has spent centuries trying to complete its transformation into a yong, the true dragon, and can't, because it lacks the yeouiju, the pearl that grants the final form. Without it, the creature is stranded between what it was and what it wants to become: serpentine, massive, patches of scale where the transformation took hold and bare skin where it never reached. AMAT has no category for that. The protocol files it as a "threshold accumulator" — an administrative euphemism for something no form ever anticipated having to name.
+Korean myth describes it as an interrupted dragon, a serpent that has spent centuries trying to complete its transformation into a yong, the true dragon, and can't, because it lacks the yeouiju, the pearl that grants the final form. Without it, the creature is stranded between what it was and what it wants to become, serpentine, massive, patches of scale where the transformation took hold and bare skin where it never reached. AMAT has no category for that. The protocol files it as a "threshold accumulator," an administrative euphemism for something no form ever anticipated having to name.
 
 Until the middle of the last century, before the island became an operation, it had been a temple. The remains were still there, somewhere in the interior no generation of agents had ever fully mapped, carved stone, an altar with no offerings since before the war. The coastal people had worshipped it the way you worship something that can drown you or hand you the year's best catch, with no real difference between the two. AMAT arrived later. The cult didn't leave.
 
@@ -36,7 +36,7 @@ The result wasn't an impact. It was a wave.
 
 It expanded out from the point of contact and swept the forest in a radius Park couldn't measure from where he stood, whole trees disappearing, not falling, the entire vegetation of that sector flattened in a fraction of a second by something that was neither wind nor fire nor anything a report could describe with precision.
 
-When the dust settled, minutes later, the mark left on the terrain had a shape no agent on the perimeter recognized that night but that the reconnaissance satellites would capture at dawn: a long arc, almost a crescent, running from the exact point where Ji-ho had struck and opening northward, as if something had traced the path of an explosion that only ever had one possible direction.
+When the dust settled, minutes later, the mark left on the terrain had a shape no agent on the perimeter recognized that night but that the reconnaissance satellites would capture at dawn, a long arc, almost a crescent, running from the exact point where Ji-ho had struck and opening northward, as if something had traced the path of an explosion that only ever had one possible direction.
 
 The imugi's body came apart.
 
@@ -76,9 +76,9 @@ Park should have felt something bigger than what he felt. He'd been promoted. Bu
 
 "Rank 2," Taeho said, turning to Kiki.
 
-Kiki said nothing. She looked at her father for a second, then at Park, and in that second Park understood what Taeho hadn't needed to explain: his seventeen-year-old sister had just surpassed his rank the same night he reached it.
+Kiki said nothing. She looked at her father for a second, then at Park, and in that second Park understood what Taeho hadn't needed to explain, his seventeen-year-old sister had just surpassed his rank the same night he reached it.
 
-"Dad," Kiki said, and for the first time all night her voice had none of its usual lightness. "He was—"
+"Dad," Kiki said, and for the first time all night her voice had none of its usual lightness. "He was..."
 
 "I know," Taeho cut her off, not harshly. With the certainty of someone who'd already seen the data and didn't need it repeated. "Ranks measure what each agent resolved, not what they resolved together. That's not a hierarchy between the two of you. It's a form."
 
@@ -112,7 +112,7 @@ Park signed the report anyway.
 
 Kiki found him at the helipad, hours later, both of them still in the night's filthy uniforms, waiting for the same transport back to Seoul.
 
-She sat beside him without asking if she could. The sun was high enough now that Park could see her clearly for the first time since the clearing, and what he saw hadn't fully registered in the middle of the fight. The Odem burn didn't stop at her fingers and right wrist: it climbed her forearm in an irregular band, darker where the contact had been direct, and a smaller mark crossed the back of her left hand that Park didn't remember from which exchange. Wounds a whole night of adrenaline hadn't let her fully feel, and that now, still, were starting to really hurt. Loose strands from the ponytail she'd tied hours earlier stuck to her temple with dried sweat.
+She sat beside him without asking if she could. The sun was high enough now that Park could see her clearly for the first time since the clearing, and what he saw hadn't fully registered in the middle of the fight. The Odem burn didn't stop at her fingers and right wrist, it climbed her forearm in an irregular band, darker where the contact had been direct, and a smaller mark crossed the back of her left hand that Park didn't remember from which exchange. Wounds a whole night of adrenaline hadn't let her fully feel, and that now, still, were starting to really hurt. Loose strands from the ponytail she'd tied hours earlier stuck to her temple with dried sweat.
 
 She said nothing about the rank. Nothing about the imugi, or their father, or what either of them had come close to losing that night.
 

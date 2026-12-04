@@ -1,4 +1,4 @@
-# Capítulo 83 — Términos
+# Capítulo 83 — Ahora tiene nombre
 
 ---
 
@@ -24,9 +24,9 @@ Se quedó sentado un momento más, respirando, notando el dolor sordo que se hab
 
 ---
 
-El aviso llegó pegado a la puerta del cuarto antes del desayuno, una hoja impresa sin membrete: siete nombres, una hora, una sala. Oliver reconoció el suyo, el de Riku, el de Dara. Ningún otro del grupo de Valais.
+El aviso llegó pegado a la puerta del cuarto antes del desayuno, una hoja impresa sin membrete, siete nombres, una hora, una sala. Oliver reconoció el suyo, el de Riku, el de Dara. Ningún otro del grupo de Valais.
 
-— Nivelación —dijo Riku, leyendo por encima del hombro de Oliver, sin mucho entusiasmo—. Genial. Justo lo que necesitaba para sentirme mejor esta mañana.
+-Nivelación -dijo Riku, leyendo por encima del hombro de Oliver, sin mucho entusiasmo-. Genial. Justo lo que necesitaba para sentirme mejor esta mañana.
 
 Nadie discutió la palabra, aunque nadie la repitió delante de Petra ni de Pier durante el desayuno.
 
@@ -36,17 +36,17 @@ La instructora llegó última.
 
 No llevaba uniforme gris como el hombre de la orientación, sino ropa de entrenamiento sin insignia, y caminó hasta el centro del círculo con una seguridad que no encajaba con lo que sus ojos, una vez la tuvieron cerca, revelaban, una opacidad pálida y uniforme, sin foco, que no siguió a nadie en particular mientras hablaba.
 
-— Anka —dijo, sin más preámbulo del que había usado el instructor de gris el primer día, y no añadió nada más al nombre, ni apellido ni cargo, como si la palabra sola ya bastara para todo lo que hacía falta saber de ella.
+-Anka -dijo, sin más preámbulo del que había usado el instructor de gris el primer día, y no añadió nada más al nombre, ni apellido ni cargo, como si la palabra sola ya bastara para todo lo que hacía falta saber de ella.
 
 Nadie preguntó de dónde venía el nombre. Alguien detrás de Oliver murmuró "AMAT, Anka" lo bastante bajo para no ser un comentario dirigido a nadie, buscando quizás la broma fácil de la coincidencia, y ella, de todos modos, pareció registrarlo, un giro mínimo de cabeza hacia esa dirección que nadie más notó.
 
-— Voy a pedirles algo simple —dijo, cuando el círculo estuvo completo—. Quédense de pie. Eso es todo. No hay premio por aguantar más que el de al lado, y no hay castigo por doblar las rodillas antes de lo que les gustaría. Solo quiero ver dónde está el límite de cada uno hoy, para saber por dónde hay que empezar.
+-Voy a pedirles algo simple -dijo, cuando el círculo estuvo completo-. Quédense de pie. Eso es todo. No hay premio por aguantar más que el de al lado, y no hay castigo por doblar las rodillas antes de lo que les gustaría. Solo quiero ver dónde está el límite de cada uno hoy, para saber por dónde hay que empezar.
 
 Nadie preguntó qué significaba exactamente eso. Nadie tuvo que preguntar mucho después.
 
-Empezó por el candidato más cercano a la puerta, un chico delgado que Oliver no conocía, y no hizo nada visible, no levantó las manos, no cambió el gesto, simplemente giró la cabeza en su dirección con la misma seguridad inquietante con la que se había movido hasta el centro del círculo. Oliver, todavía al otro extremo del semicírculo, sintió el eco de todos modos: un peso difuso en el pecho, sin dirección clara, como estar de pie demasiado cerca de un altavoz que nadie más parecía notar. El chico aguantó cuatro segundos antes de que las rodillas le fallaran. No un desmayo, algo más parecido a un peso repentino que el cuerpo no había tenido tiempo de aprender a sostener.
+Empezó por el candidato más cercano a la puerta, un chico delgado que Oliver no conocía, y no hizo nada visible, no levantó las manos, no cambió el gesto, simplemente giró la cabeza en su dirección con la misma seguridad inquietante con la que se había movido hasta el centro del círculo. Oliver, todavía al otro extremo del semicírculo, sintió el eco de todos modos, un peso difuso en el pecho, sin dirección clara, como estar de pie demasiado cerca de un altavoz que nadie más parecía notar. El chico aguantó cuatro segundos antes de que las rodillas le fallaran. No un desmayo, algo más parecido a un peso repentino que el cuerpo no había tenido tiempo de aprender a sostener.
 
-— Bien —dijo Anka, sin más comentario, y pasó al siguiente.
+-Bien -dijo Anka, sin más comentario, y pasó al siguiente.
 
 Riku aguantó más, quizás gracias a meses de exposición pasiva a su propio Domain, quizás solo terquedad, pero terminó con una rodilla en el suelo igual, la respiración cortada como si alguien le hubiera puesto una mano abierta sobre el pecho y hubiera empujado despacio, sin prisa, sabiendo que no hacía falta. Dara duró menos, pero se levantó rápido, la cara más furiosa que avergonzada. Con cada candidato el eco en el pecho de Oliver se hacía un poco menos difuso, la fuente acercándose por el círculo como algo que pudiera, casi, señalar con el dedo.
 
@@ -56,17 +56,17 @@ Anka no dijo "bien" esta vez. Se quedó un segundo más mirando, girada, otra ve
 
 Cuando el último candidato volvió a ponerse en pie, Anka no pidió que se sentaran todavía.
 
-— Lo que acaban de sentir no tiene nada de misterioso —dijo—. Cualquiera que sepa extender su propio Odem más allá del cuerpo puede intensificarlo sobre un área en vez de dejarlo quieto. Contra alguien débil, cansado, o simplemente más nuevo en esto, basta con eso para tirarlo al suelo sin tocarlo. No hace falta Domain. No hace falta nombre. Solo hace falta saber empujar hacia fuera en vez de hacia dentro.
+-Lo que acaban de sentir no tiene nada de misterioso -dijo-. Cualquiera que sepa extender su propio Odem más allá del cuerpo puede intensificarlo sobre un área en vez de dejarlo quieto. Contra alguien débil, cansado, o simplemente más nuevo en esto, basta con eso para tirarlo al suelo sin tocarlo. No hace falta Domain. No hace falta nombre. Solo hace falta saber empujar hacia fuera en vez de hacia dentro.
 
 Nadie preguntó qué pasaba si el otro no era débil. Nadie necesitó preguntarlo, la respuesta estaba ya en la sala, en siete cuerpos que acababan de aprenderla con las rodillas.
 
 Mientras se sacudían y recuperaban el aliento, Dara fue la primera en decir lo otro en voz baja, inclinada hacia Oliver y Riku como si las palabras pesaran menos si nadie más las oía.
 
-— ¿Os habéis fijado en que no nos mira a la cara? —dijo—. Mira hacia donde acaba de pasar algo. Cuando entré, no me miró a mí. Miró hacia donde encendí el Domain sin querer, medio segundo antes.
+-¿Os habéis fijado en que no nos mira a la cara? -dijo-. Mira hacia donde acaba de pasar algo. Cuando entré, no me miró a mí. Miró hacia donde encendí el Domain sin querer, medio segundo antes.
 
 Riku no respondió enseguida.
 
-— Yo pensé que era cosa mía —dijo al final—. Pero sí. Gira tarde. Como si oyera antes de ver.
+-Yo pensé que era cosa mía -dijo al final-. Pero sí. Gira tarde. Como si oyera antes de ver.
 
 Ninguno de los tres dijo la palabra que estaba flotando entre las tres cabezas, ciega, porque decirla en voz alta, delante de alguien que se movía por la sala como si no lo fuera, sonaba a una acusación que ninguno tenía derecho a hacer todavía.
 
@@ -74,51 +74,51 @@ Ninguno de los tres dijo la palabra que estaba flotando entre las tres cabezas, 
 
 Mientras Anka terminaba de tomarle la medida a los rezagados, al otro lado del complejo, Pier y Petra tenían su propio ejercicio esa misma mañana. Dirigido por el mismo hombre de uniforme gris que había dado la charla de orientación la primera noche. Alguien lo llamó por su nombre en voz alta esta vez, lo bastante alto para que medio patio lo oyera. Reber. Nada más, ningún cargo, como si el nombre solo ya bastara para todo lo que hacía falta saber de él.
 
-Reber explicó el ejercicio una sola vez, sin repetirlo: una sola cuerda tendida entre dos plataformas, un hueco de varios metros por debajo con una red de seguridad al fondo, no invisible, pero tampoco cómoda de mirar, y solo dos arneses disponibles para seis personas. Diez minutos para que el equipo entero cruzara. Una regla, más clara que cualquier otra que hubieran oído hasta entonces: cualquier uso de Domain durante el cruce, para lo que fuera, descalificaba al equipo entero, sin excepción y sin importar el motivo. "No es un ejercicio de Domain," dijo. "Es un ejercicio de cuerda."
+Reber explicó el ejercicio una sola vez, sin repetirlo, una sola cuerda tendida entre dos plataformas, un hueco de varios metros por debajo con una red de seguridad al fondo, no invisible, pero tampoco cómoda de mirar, y solo dos arneses disponibles para seis personas. Diez minutos para que el equipo entero cruzara. Una regla, más clara que cualquier otra que hubieran oído hasta entonces, cualquier uso de Domain durante el cruce, para lo que fuera, descalificaba al equipo entero, sin excepción y sin importar el motivo. "No es un ejercicio de Domain," dijo. "Es un ejercicio de cuerda."
 
 Pier y Petra terminaron en el mismo equipo que una candidata a la que ninguno de los dos había oído hablar hasta ese momento. Control absoluto en cada movimiento, la clase de calma que no se aprende, se hereda o se paga muy caro. Nadie se molestó en hacer presentaciones formales; el ejercicio no dejaba tiempo para eso.
 
 El desacuerdo empezó antes de que sonara la salida, a quién le tocaban los dos arneses, y escaló más rápido de lo que la situación merecía. Pier propuso dárselos a quien tuviera menos experiencia real en altura, empezar por ahí y dejar que los más seguros cruzaran al final, sin red que los sostuviera si algo salía mal. La candidata lo cortó a media frase.
 
-— Eso es al revés —dijo—. Los arneses a quien cruce más rápido primero, para que el resto vea cómo se hace bien antes de intentarlo sin red.
+-Eso es al revés -dijo-. Los arneses a quien cruce más rápido primero, para que el resto vea cómo se hace bien antes de intentarlo sin red.
 
-— Eso deja a los más inseguros cruzando al final, cansados y sin nadie que les enseñe nada ya —dijo Pier, sin alterar el tono—. Prefiero proteger primero a quien más lo necesita.
+-Eso deja a los más inseguros cruzando al final, cansados y sin nadie que les enseñe nada ya -dijo Pier, sin alterar el tono-. Prefiero proteger primero a quien más lo necesita.
 
-— Preferir no es lo mismo que ser más rápido —dijo ella—. Y el reloj no espera a que alguien se sienta seguro.
+-Preferir no es lo mismo que ser más rápido -dijo ella-. Y el reloj no espera a que alguien se sienta seguro.
 
 Petra, que hasta entonces se había mantenido al margen, dio un paso adelante. Todavía con las manos ligeramente rígidas desde el día anterior, sin paciencia de sobra para gastar en nadie esa mañana.
 
-— Lleva razón él —dijo, señalando a Pier sin mirar a la candidata directamente—. Llevamos aquí menos de una semana. Vosotros lleváis más tiempo. Eso no os convierte automáticamente en los que deciden quién arriesga qué.
+-Lleva razón él -dijo, señalando a Pier sin mirar a la candidata directamente-. Llevamos aquí menos de una semana. Vosotros lleváis más tiempo. Eso no os convierte automáticamente en los que deciden quién arriesga qué.
 
-— Nadie ha dicho que decidamos por rango —dijo la candidata, la voz todavía plana, sin subir de volumen ni una vez—. Lo digo porque funciona. Si prefieres perder el ejercicio protegiendo a todo el mundo por igual, es tu equipo también.
+-Nadie ha dicho que decidamos por rango -dijo la candidata, la voz todavía plana, sin subir de volumen ni una vez-. Lo digo porque funciona. Si prefieres perder el ejercicio protegiendo a todo el mundo por igual, es tu equipo también.
 
 Fue Johanna, ya con un arnés puesto de un ejercicio anterior, quien se metió entre las dos antes de que fuera a más. Petra la reconoció enseguida; ya habían cruzado algunas palabras el primer día, lo justo para saber su nombre y poco más.
 
-— Las dos tenéis razón a medias, y el reloj no os va a dejar terminar la frase —dijo Johanna, sin levantar la voz—. Dadle los arneses a los dos que estén en el medio, ni los más nerviosos ni los más seguros. Así nadie pierde nada importante si algo sale mal.
+-Las dos tenéis razón a medias, y el reloj no os va a dejar terminar la frase -dijo Johanna, sin levantar la voz-. Dadle los arneses a los dos que estén en el medio, ni los más nerviosos ni los más seguros. Así nadie pierde nada importante si algo sale mal.
 
 Nadie tuvo tiempo de decidir si aceptar la propuesta o discutirla.
 
-Reber no esperó a que terminaran de decidir. Un silbato sonó una vez, seco, y el reloj empezó a correr lo quisieran o no, y fue justamente eso, la falta de tiempo para seguir discutiendo, lo que hizo que el equipo terminara haciendo lo último que habían oído en voz alta: los arneses a los dos de nivel similar, ni los más nerviosos ni los más seguros, sin que nadie llegara a decirlo en firme. Los primeros tres cruzaron sin problema, uno con arnés marcando el ritmo. Petra cruzó cuarta, sin red, concentrada solo en no mirar hacia abajo más de lo necesario.
+Reber no esperó a que terminaran de decidir. Un silbato sonó una vez, seco, y el reloj empezó a correr lo quisieran o no, y fue justamente eso, la falta de tiempo para seguir discutiendo, lo que hizo que el equipo terminara haciendo lo último que habían oído en voz alta, los arneses a los dos de nivel similar, ni los más nerviosos ni los más seguros, sin que nadie llegara a decirlo en firme. Los primeros tres cruzaron sin problema, uno con arnés marcando el ritmo. Petra cruzó cuarta, sin red, concentrada solo en no mirar hacia abajo más de lo necesario.
 
 Fue el quinto, uno de los dos sin arnés que quedaban, quien perdió el pie a media cuerda, un resbalón limpio, sin drama, el tipo de cosa que le pasa a cualquiera cuando lleva ya varios minutos de tensión acumulada en los antebrazos. Cayó de espaldas, los brazos todavía buscando la cuerda que ya no tenía.
 
 Petra, ya al otro lado, sintió el Canje encenderse antes de decidirlo, el mismo reflejo que Oliver había sentido en el patio con Riku, semanas atrás, el cuerpo adelantándose a cualquier pensamiento. Llegó a levantar la mano.
 
-— ¡Domain y quedáis fuera! —gritó Reber, desde algún punto que Petra no localizó, la voz cortando el aire con la misma sequedad con la que había explicado la regla al principio.
+-¡Domain y quedáis fuera! -gritó Reber, desde algún punto que Petra no localizó, la voz cortando el aire con la misma sequedad con la que había explicado la regla al principio.
 
 Petra cerró el puño y no lo activó. El candidato cayó los metros que le quedaban y la red lo recibió con un rebote seco, nada elegante, un grito corto más de sorpresa que de dolor real.
 
 Nadie más se movió durante un segundo entero, todos mirando hacia la red, hacia Petra, hacia la mano que había estado a medio camino de levantarse y ahora colgaba, vacía, a su lado.
 
-— Estoy bien —dijo el candidato desde la red, la voz un poco rota pero consciente, moviendo los brazos para demostrarlo—. Estoy bien.
+-Estoy bien -dijo el candidato desde la red, la voz un poco rota pero consciente, moviendo los brazos para demostrarlo-. Estoy bien.
 
 Reber no dijo nada sobre lo que acababa de pasar cuando se acercó a comprobar el tiempo. El equipo no llegó a cruzar entero antes de que sonara la alarma, dos personas todavía en la cuerda cuando el reloj llegó a cero, pero anotó algo en la tableta sin expresión que leer, y pasó al equipo siguiente sin mencionar el Domain que no se había usado.
 
 Pier esperó a que se alejaran un poco del grupo para decírselo en voz baja, sin reproche.
 
-— No hacía falta que la defendieras —dijo—. Sé cuidarme solo desde antes de que tú nacieras.
+-No hacía falta que la defendieras -dijo-. Sé cuidarme solo desde antes de que tú nacieras.
 
-— Lo sé —dijo Petra—. No lo hice por ti.
+-Lo sé -dijo Petra-. No lo hice por ti.
 
 No dijo por quién lo había hecho, y Pier no preguntó. Los dos sabían, sin decirlo, que lo que acababa de pasar no era un incidente aislado. Era la primera vez que algo se rozaba. No sería la última.
 
@@ -126,37 +126,37 @@ No dijo por quién lo había hecho, y Pier no preguntó. Los dos sabían, sin de
 
 Anka no los dejó salir cuando terminó la prueba. Pidió que ellos mismos recogieran las colchonetas y sacaran las sillas plegables apiladas contra la pared del fondo, dispuestas en semicírculo, la primera vez, desde que habían llegado a San Gotardo, que alguien les explicaba algo sin urgencia de por medio.
 
-— Acabo de medir dónde está cada uno —dijo Anka, de pie frente al semicírculo, sin tarima, sin pantalla—. Antes de darles el vocabulario, quiero que lo sientan primero. Cierren los ojos.
+-Acabo de medir dónde está cada uno -dijo Anka, de pie frente al semicírculo, sin tarima, sin pantalla-. Antes de darles el vocabulario, quiero que lo sientan primero. Cierren los ojos.
 
-Cerró los suyos también, el gesto no cambiaba nada en ella, pero pareció ritual de todos modos, y algo en la sala se aflojó: un peso ambiental que Oliver no había registrado como peso hasta que dejó de estar ahí. Llevaba toda la sesión sintiendo, de fondo, una especie de zumbido bajo alrededor de ella, casi indistinguible del resto del ruido de la sala. Ahora no había nada. No estaba ausente, seguía de pie, a tres metros, pero el instrumento con el que todos, sin saberlo, la habían estado registrando se había quedado sin señal.
+Cerró los suyos también, el gesto no cambiaba nada en ella, pero pareció ritual de todos modos, y algo en la sala se aflojó, un peso ambiental que Oliver no había registrado como peso hasta que dejó de estar ahí. Llevaba toda la sesión sintiendo, de fondo, una especie de zumbido bajo alrededor de ella, casi indistinguible del resto del ruido de la sala. Ahora no había nada. No estaba ausente, seguía de pie, a tres metros, pero el instrumento con el que todos, sin saberlo, la habían estado registrando se había quedado sin señal.
 
-— Esto es Vacío —dijo, sin abrir los ojos—. Apagar la propia emisión hasta volverse ilegible. Lo más simple de explicar de las cuatro, lo más difícil de dominar bien. Con los ojos cerrados, señalen hacia donde creen que estoy.
+-Esto es Vacío -dijo, sin abrir los ojos-. Apagar la propia emisión hasta volverse ilegible. Lo más simple de explicar de las cuatro, lo más difícil de dominar bien. Con los ojos cerrados, señalen hacia donde creen que estoy.
 
 Se oyeron dedos moviéndose, dudando. Riku señaló hacia la izquierda, dos metros del sitio real. Dara no señaló a ningún lado. Oliver, que llevaba toda la mañana sintiendo su presencia como un punto fijo en el espacio, descubrió que no tenía nada hacia lo que apuntar. Ninguna dirección se sentía más correcta que otra.
 
-— Abran los ojos.
+-Abran los ojos.
 
 Estaba exactamente donde había estado antes.
 
-— Manto es lo contrario —siguió, sin pausa—: no apagar, contener. Mantener lo propio pegado al cuerpo en vez de dejar que se filtre sin querer. —Giró la cabeza hacia Riku sin mirarlo directamente—. Usted. Active su Domain un segundo y vuelva a apagarlo.
+-Manto es lo contrario -siguió, sin pausa-, no apagar, contener. Mantener lo propio pegado al cuerpo en vez de dejar que se filtre sin querer. -Giró la cabeza hacia Riku sin mirarlo directamente-. Usted. Active su Domain un segundo y vuelva a apagarlo.
 
 Riku obedeció, incómodo con la atención puesta encima. La estática le erizó el vello del antebrazo durante medio segundo antes de que él mismo cortara el contacto.
 
-— ¿Lo sintieron el resto? —preguntó Anka.
+-¿Lo sintieron el resto? -preguntó Anka.
 
 Varios asintieron, Oliver entre ellos.
 
-—Eso que sintieron durante ese medio segundo es lo que se filtra sin Manto. La mayoría ya practica una versión cruda sin saberlo, cada vez que intenta que su Domain no avise antes de tiempo. Ahora tiene nombre. —Hizo una pausa breve, como si decidiera si merecía la pena añadirlo—. Bien entrenado sirve para más que esconderse. Contener el propio Odem contra una herida o contra el cansancio acelera lo que el cuerpo ya hace solo, sin magia real detrás, nada que sane lo que no sanaría de por sí, solo más rápido. La mayoría tarda meses en notar la diferencia. No esperen milagros la primera semana. Contenido sobre el propio cuerpo en el momento justo, en vez de guardado, también endurece lo que golpea y lo que recibe golpes. Cuánto, depende enteramente de cuánto control tenga quien lo usa, no del Domain que lleve puesto. Eso es lo que separa a alguien que lleva un año con Manto de alguien que lleva diez.
+-Eso que sintieron durante ese medio segundo es lo que se filtra sin Manto. La mayoría ya practica una versión cruda sin saberlo, cada vez que intenta que su Domain no avise antes de tiempo. Ahora tiene nombre. -Hizo una pausa breve, como si decidiera si merecía la pena añadirlo-. Bien entrenado sirve para más que esconderse. Contener el propio Odem contra una herida o contra el cansancio acelera lo que el cuerpo ya hace solo, sin magia real detrás, nada que sane lo que no sanaría de por sí, solo más rápido. La mayoría tarda meses en notar la diferencia. No esperen milagros la primera semana. Contenido sobre el propio cuerpo en el momento justo, en vez de guardado, también endurece lo que golpea y lo que recibe golpes. Cuánto, depende enteramente de cuánto control tenga quien lo usa, no del Domain que lleve puesto. Eso es lo que separa a alguien que lleva un año con Manto de alguien que lleva diez.
 
 Presión no hizo falta demostrarla otra vez, todos la habían sentido en carne propia media hora antes, de rodillas en la misma colchoneta donde ahora estaban sentados. Anka lo dijo en una sola frase y siguió adelante, sin detenerse a repetir lo que sus propios cuerpos ya habían aprendido.
 
-— La última es Foco —dijo—. Concentrar todo en un punto en vez de dejarlo repartido. La mayoría de los Domains con nombre nacen de aquí. —Giró la cabeza hacia Oliver, no hacia su voz—. Usted. ¿Qué ve cuando alguien activa un Domain cerca suyo?
+-La última es Foco -dijo-. Concentrar todo en un punto en vez de dejarlo repartido. La mayoría de los Domains con nombre nacen de aquí. -Giró la cabeza hacia Oliver, no hacia su voz-. Usted. ¿Qué ve cuando alguien activa un Domain cerca suyo?
 
 Oliver dudó, no por no saber la respuesta sino por la costumbre de no decirla en voz alta delante de extraños.
 
-— Un patrón —dijo, al final—. Capas, dirección, un punto de ancla. Como una cuenta que todavía se está sumando.
+-Un patrón -dijo, al final-. Capas, dirección, un punto de ancla. Como una cuenta que todavía se está sumando.
 
-—Ese punto de ancla es Foco, cristalizado en algo con nombre propio —dijo Anka—. Los que no tienen Domain siguen usando el mismo principio sin bautizarlo, cada vez que concentran fuerza en un puño o resistencia en una costilla. Es el mismo endurecimiento del que hablábamos con Manto, solo que concentrado en un punto en vez de repartido por todo el cuerpo, más ataque o más defensa exactamente ahí donde se necesita, al precio de dejar todo lo demás sin cubrir. La diferencia entre tener Domain y no tenerlo es más pequeña de lo que el tablero de esta institución quiere hacerles creer.
+-Ese punto de ancla es Foco, cristalizado en algo con nombre propio -dijo Anka-. Los que no tienen Domain siguen usando el mismo principio sin bautizarlo, cada vez que concentran fuerza en un puño o resistencia en una costilla. Es el mismo endurecimiento del que hablábamos con Manto, solo que concentrado en un punto en vez de repartido por todo el cuerpo, más ataque o más defensa exactamente ahí donde se necesita, al precio de dejar todo lo demás sin cubrir. La diferencia entre tener Domain y no tenerlo es más pequeña de lo que el tablero de esta institución quiere hacerles creer.
 
 Nadie dijo nada durante un momento. Algo, en la cara de los otros siete, le dijo a Oliver que no era el único a quien acababa de encajarle una pieza más grande que sí mismo. No solo su Registro, no solo el hilo suelto de Riku o de Dara. Había un idioma común debajo de todo eso, y nadie se lo había enseñado hasta hoy.
 
@@ -164,6 +164,6 @@ Preguntó, antes de que Anka diera la sesión por terminada, si el Registro entr
 
 Anka giró la cabeza hacia él antes de responder, hacia el Odem, no hacia la voz, Oliver lo notó ahora con la misma claridad incómoda que Dara había nombrado esa mañana.
 
-— Todo entra en el sistema —dijo—. Algunos, simplemente, tardan más en encontrar dónde encajan. —Una pausa, casi imperceptible—. Sigan practicando. Eso es todo por hoy.
+-Todo entra en el sistema -dijo-. Algunos, simplemente, tardan más en encontrar dónde encajan. -Una pausa, casi imperceptible-. Sigan practicando. Eso es todo por hoy.
 
 No fue una respuesta completa, y Oliver lo supo mientras la veía salir de la sala con la misma seguridad imposible con la que había entrado.

@@ -1,4 +1,4 @@
-# Chapter 104 — Another Angle
+# Chapter 104 — Nothing Ever Is, at This Level
 
 ---
 
@@ -56,7 +56,7 @@ Voss went still a second longer, not because the council detail was impossible t
 
 "Why are you doing this?" Voss said. "The leave. The trip. You could have just given me the contact."
 
-"I wanted to see my mother anyway," Hana said, without slowing her pace. "I'd been putting it off for months." And then, without any shift in register, as if it were the least important part of the sentence: "And a friend needed backup. I couldn't think of a better reason to finally take the days."
+"I wanted to see my mother anyway," Hana said, without slowing her pace. "I'd been putting it off for months." And then, without any shift in register, as if it were the least important part of the sentence, "And a friend needed backup. I couldn't think of a better reason to finally take the days."
 
 Hana's mother's office was smaller than the title suggested, two chairs facing the desk and no decoration that revealed anything personal. The woman listened to Voss's summary, ten minutes, no embellishment, the operational facts ahead of any defense, with the same closed expression Voss recognized, without being able to name it, as something inherited by her daughter. At the end, she promised nothing firm. She said she'd keep it in mind when the matter reached the council, that she appreciated someone taking the trouble to tell it in person instead of sending it in writing, and that Hana, sitting by the door through the whole meeting, hadn't said a word until they were outside.
 
@@ -70,11 +70,11 @@ Two pieces. Neither one, alone, changed anything. Together, they still didn't qu
 
 ---
 
-The main hallway of the operations wing was, that afternoon, busier than Voss had seen it in weeks, not the usual administrative traffic, but something with real urgency behind it: two stretchers crossing toward the internal infirmary, someone shouting triage coordinates in German and French almost at once, a young agent leaning against the wall with a badly splinted arm, waiting his turn without complaint.
+The main hallway of the operations wing was, that afternoon, busier than Voss had seen it in weeks, not the usual administrative traffic, but something with real urgency behind it, two stretchers crossing toward the internal infirmary, someone shouting triage coordinates in German and French almost at once, a young agent leaning against the wall with a badly splinted arm, waiting his turn without complaint.
 
 "Reykjanes contingent," someone said, passing by, without Voss asking. "Containment operation, went bad before it went right. Six wounded, none serious, a lot of noise."
 
-Voss stepped back against the wall, gauging distances by instinct, the corridor ran eighteen meters, its effective width cut to barely two by the traffic, and that was when he felt it, before he saw it: his breath caught mid-inhale, one full second of air that never quite finished arriving, as if the hallway itself had thickened on the way to his lungs. On the admissions counter, a half-full glass of water trembled with no one touching it, a ring of concentric waves spreading out from the center for no visible physical reason.
+Voss stepped back against the wall, gauging distances by instinct, the corridor ran eighteen meters, its effective width cut to barely two by the traffic, and that was when he felt it, before he saw it, his breath caught mid-inhale, one full second of air that never quite finished arriving, as if the hallway itself had thickened on the way to his lungs. On the admissions counter, a half-full glass of water trembled with no one touching it, a ring of concentric waves spreading out from the center for no visible physical reason.
 
 "God," said the agent with the splinted arm, quietly, to no one in particular. "That's him, isn't it? That has to be him."
 
@@ -94,7 +94,7 @@ Voss stood there thinking, longer than the scene objectively warranted, about ho
 
 The voice came from behind him, in the same hallway, nearly empty again now, the contingent's urgency absorbed back into the building. Marcus Hale wore the same suit as always, the one that never seemed to wrinkle despite whatever transatlantic flights he must rack up, and the smile he used when he wanted something to look casual without quite managing it.
 
-Voss knew him more by reputation than up close, regional director of AMAT-NA for eight years now, the kind of position that almost never showed up in Geneva in person because it didn't need to: everything he wanted arrived on its own, through channels he'd built himself with decades of patience. Cartwright answered to him, if only on paper; in practice, Cartwright managed a small corner of a territory Hale controlled whole, almost never needing to touch it directly.
+Voss knew him more by reputation than up close, regional director of AMAT-NA for eight years now, the kind of position that almost never showed up in Geneva in person because it didn't need to, everything he wanted arrived on its own, through channels he'd built himself with decades of patience. Cartwright answered to him, if only on paper; in practice, Cartwright managed a small corner of a territory Hale controlled whole, almost never needing to touch it directly.
 
 "Marcus."
 
@@ -106,7 +106,7 @@ Voss knew him more by reputation than up close, regional director of AMAT-NA for
 
 "He didn't need to do that."
 
-"No, he didn't," Hale said. "But he did, and that told me something anyway: that somewhere, someone cares enough about what happens to you to spend a favor on it without being asked. That's worth more than people think."
+"No, he didn't," Hale said. "But he did, and that told me something anyway, that somewhere, someone cares enough about what happens to you to spend a favor on it without being asked. That's worth more than people think."
 
 "Everyone's heard about Furrer."
 
@@ -142,7 +142,7 @@ The question threw him more than anything Hale had said in the whole hallway.
 
 She hung up with no formal close, the same habit Voss recognized in himself whenever someone looked at him too closely.
 
-Voss laid out on the table, not on paper, only in his head, ordered the way he ordered any structure, the three pieces he had: Baumann, a verifiable fact, solid but insufficient. Hana, a channel to the council that might not arrive in time. Hale, the biggest of the three, and the only one with a price he still didn't fully know.
+Voss laid out on the table, not on paper, only in his head, ordered the way he ordered any structure, the three pieces he had, Baumann, a verifiable fact, solid but insufficient. Hana, a channel to the council that might not arrive in time. Hale, the biggest of the three, and the only one with a price he still didn't fully know.
 
 None of them, alone, gave him back the Valais case. Together, maybe. But for the first time in thirty years, Voss wasn't sure whether he was solving a problem or simply spreading it out among more people than he could control.
 

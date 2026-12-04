@@ -1,4 +1,4 @@
-# Chapter 114 — Free Fall
+# Chapter 114 — I'm Not Fighting You Like This
 
 ---
 
@@ -132,7 +132,7 @@ It was right.
 
 "Then we do what we've been avoiding all week," Asha said, once the silence had started weighing more than the number itself.
 
-No one asked what she meant. Everyone knew which group she was talking about, twelve people sleeping together, with nothing like a one-roof-per-pair rule dividing them, settled for two full days now in an underground parking garage near Sant'Ambrogio. Reber had said it the first day: no one would disqualify them for breaking that rule, but twelve bodies under the same roof left a trail no individual discipline could fully erase, they'd traded discretion for strength of numbers, and that trade was exactly what made them findable. It was also a building Valais happened to know better than they did: Pier had marked it in his notebook the first night, back when they were still looking for somewhere to sleep themselves, and had ruled it out as too big to stay unnoticed in.
+No one asked what she meant. Everyone knew which group she was talking about, twelve people sleeping together, with nothing like a one-roof-per-pair rule dividing them, settled for two full days now in an underground parking garage near Sant'Ambrogio. Reber had said it the first day, no one would disqualify them for breaking that rule, but twelve bodies under the same roof left a trail no individual discipline could fully erase, they'd traded discretion for strength of numbers, and that trade was exactly what made them findable. It was also a building Valais happened to know better than they did. Pier had marked it in his notebook the first night, back when they were still looking for somewhere to sleep themselves, and had ruled it out as too big to stay unnoticed in.
 
 "Twelve is a lot," Riku said.
 
@@ -154,7 +154,7 @@ The first to react was a heavyset man asleep against a pillar, awake all at once
 
 Riku didn't give the note time to finish building. He didn't release anything into the air, he hadn't fought like this in months, not since the one time it had actually done him any good. He loaded Static into the sole of his foot and took the first step, the push against the concrete itself timed to the exact instant of contact, the same trick with the floor's physics he'd once been forced to learn. He closed the distance faster than his body alone would have allowed, and when the fist connected, it wasn't only the fist, the loaded hit drove straight into the point of contact, the same principle, applied by him now instead of suffered.
 
-The man doubled over but didn't fully go down, he held the vibration with a stubbornness Riku hadn't expected, hands still open toward the floor, trying to rebuild the interrupted note. Riku didn't give him the second he needed. He let his own counterattack arrive, a thick forearm going for his throat, and instead of dodging it, he took it with an open palm, closing his fingers around the exact point of contact before the grip could finish forming. Active Reception: the charge traveled down the same channel the man had just opened himself, and this time there was no stubbornness left to hold anything up. He dropped entirely, the vibration dying at once, his own body's pulse cut off before it could finish organizing itself.
+The man doubled over but didn't fully go down, he held the vibration with a stubbornness Riku hadn't expected, hands still open toward the floor, trying to rebuild the interrupted note. Riku didn't give him the second he needed. He let his own counterattack arrive, a thick forearm going for his throat, and instead of dodging it, he took it with an open palm, closing his fingers around the exact point of contact before the grip could finish forming. Active Reception, the charge traveled down the same channel the man had just opened himself, and this time there was no stubbornness left to hold anything up. He dropped entirely, the vibration dying at once, his own body's pulse cut off before it could finish organizing itself.
 
 Two more came out from among the cars at the same time, a woman with her palms glowing a white light too intense to look at directly, and a third running at Asha with something loaded in his fists, Focus concentrated and direct. Asha didn't back off. She reached her hand toward the tension cables holding up one of the hanging light fixtures overhead, and squeezed them from within, without touching them, the whole cable snapped with a dry crack, the entire fixture dropping right into the third man's path, forcing him to break off the attack or be crushed.
 

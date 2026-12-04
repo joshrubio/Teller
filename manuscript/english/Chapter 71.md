@@ -1,10 +1,10 @@
-# Chapter 71 — The Old Man
+# Chapter 71 — Because Nobody Else Is Going To
 
 ---
 
 The mission ended close to six in the morning, though Oliver had lost count before it did.
 
-What remained after that: Riku at the center of the mass of worms, Park crouched beside him with the flashlight, Maren crossing the forest at a fast pace without anyone having to ask her to. And then the vehicles on the forest road, the second van's engine starting before they'd even shut the rear door, and the road home with its tight curves while the sky began to clear over the ridgelines, that early light that doesn't warm anything yet, only reveals. Yusuf drove. Oliver rode in the first van with Pier and Asha. Nobody talked.
+What remained after that. Riku at the center of the mass of worms, Park crouched beside him with the flashlight, Maren crossing the forest at a fast pace without anyone having to ask her to. And then the vehicles on the forest road, the second van's engine starting before they'd even shut the rear door, and the road home with its tight curves while the sky began to clear over the ridgelines, that early light that doesn't warm anything yet, only reveals. Yusuf drove. Oliver rode in the first van with Pier and Asha. Nobody talked.
 
 Nobody had slept.
 
@@ -12,7 +12,7 @@ Nobody had slept.
 
 The village had a hundred forty permanent residents and a doctor who served as the regional emergency contact. Hana had called ahead from the field. The cover story was a training accident, vague enough not to need verification before seven in the morning.
 
-Oliver didn't see Riku arrive at the clinic. He was on the other side of the street when they pulled the stretcher out of the van, and by the time he crossed, they'd already closed the inner door. What he did see was Riku's left arm as Park carried him past, the forearm bare, the glove lost somewhere in the forest, the skin showing no visible damage but with a quality the Registry caught before Oliver processed what he was looking at. The area from the elbow to the wrist had a different texture in the reading: the Odem there was quieter than it should be, like a channel that had given everything it had and hadn't refilled yet. Oliver looked away.
+Oliver didn't see Riku arrive at the clinic. He was on the other side of the street when they pulled the stretcher out of the van, and by the time he crossed, they'd already closed the inner door. What he did see was Riku's left arm as Park carried him past, the forearm bare, the glove lost somewhere in the forest, the skin showing no visible damage but with a quality the Registry caught before Oliver processed what he was looking at. The area from the elbow to the wrist had a different texture in the reading, the Odem there was quieter than it should be, like a channel that had given everything it had and hadn't refilled yet. Oliver looked away.
 
 Maren went in with Riku. Hana followed her, phone still in hand. The rest of the team spread through the waiting room or stood by the door.
 
@@ -30,13 +30,13 @@ Halfway there he stopped and looked at Oliver.
 
 He didn't say anything. The look lasted two seconds, long enough for Oliver to understand that Voss had read Maren's preliminary report and had filed the fourteen-minute figure in the same folder as Riku's Stage 3. Then Voss kept walking toward the door.
 
-Oliver understood: fourteen minutes was a documentable threshold. Riku's Stage 3 was also a documentable threshold. Right now, Riku's was the one that mattered more.
+Oliver understood, fourteen minutes was a documentable threshold. Riku's Stage 3 was also a documentable threshold. Right now, Riku's was the one that mattered more.
 
 ---
 
 By ten in the morning he'd been three hours in the waiting room and the Registry still wouldn't settle.
 
-It wasn't active reading, he'd had it in passive mode since they crossed the forest road. It was that every time the fatigue eased off a little, the field charged back up on its own with the density of the room: nine people with an active or recovering Domain, their signatures present even though nobody was doing anything with them. Odem under stress and exhaustion had a different frequency than Odem at rest. Oliver had learned to identify it without meaning to. It was like trying to ignore the hum of something that's been running too long.
+It wasn't active reading, he'd had it in passive mode since they crossed the forest road. It was that every time the fatigue eased off a little, the field charged back up on its own with the density of the room, nine people with an active or recovering Domain, their signatures present even though nobody was doing anything with them. Odem under stress and exhaustion had a different frequency than Odem at rest. Oliver had learned to identify it without meaning to. It was like trying to ignore the hum of something that's been running too long.
 
 He went outside.
 
@@ -50,7 +50,7 @@ When he opened them, there was a man sitting two meters away.
 
 The signature arrived before any other impression.
 
-It wasn't active reading, it was that something at the edge of the passive layer didn't fit, and the Registry flagged it before Oliver decided to pay attention. The signature was wrong. Not the way a gap was wrong, which Oliver knew well from Grayhaven. Not the way an active Domain was, which always had a recognizable frequency even in someone new. This was something else: overlapping layers the Registry tried to resolve simultaneously and couldn't, as if the same account were written twenty times across twenty different ledgers and no one could decide which entry was the real one. The result wasn't cacophony. It was old. That was the only word that kept coming back whenever Oliver tried to classify it. The signature was older than the body carrying it.
+It wasn't active reading, it was that something at the edge of the passive layer didn't fit, and the Registry flagged it before Oliver decided to pay attention. The signature was wrong. Not the way a gap was wrong, which Oliver knew well from Grayhaven. Not the way an active Domain was, which always had a recognizable frequency even in someone new. This was something else, overlapping layers the Registry tried to resolve simultaneously and couldn't, as if the same account were written twenty times across twenty different ledgers and no one could decide which entry was the real one. The result wasn't cacophony. It was old. That was the only word that kept coming back whenever Oliver tried to classify it. The signature was older than the body carrying it.
 
 Oliver looked at him.
 
@@ -144,7 +144,7 @@ He didn't say the name.
 
 Oliver went still.
 
-"I've seen earlier versions of that protocol. Different institution, same logic: when you can't evaluate something, you contain it." A pause, exactly three seconds. "And the person inside that has been in that kind of system longer than anyone should have to be."
+"I've seen earlier versions of that protocol. Different institution, same logic, when you can't evaluate something, you contain it." A pause, exactly three seconds. "And the person inside that has been in that kind of system longer than anyone should have to be."
 
 "Do you know her?" The question came out sharper than he meant it to.
 

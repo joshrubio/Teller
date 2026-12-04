@@ -1,24 +1,24 @@
-# Capítulo 108 — Cazador y Presa
+# Capítulo 108 — Esconderse es táctica del cuerpo
 
 ---
 
-—Esconderse es táctica del cuerpo —había dicho Anka, semanas atrás, en una sala sin ventanas del macizo—. Una pared, una distancia. Vacío es otra cosa: apagar la firma entera para quien los sienta por Odem. El precio es que apagados, no hay nada más que puedan encender, ni Registro, ni Domain, hasta que salgan de Vacío. Y salir tiene un instante de vulnerabilidad total, antes de recuperar cualquier otra ventaja.
+-Esconderse es táctica del cuerpo -había dicho Anka, semanas atrás, en una sala sin ventanas del macizo-. Una pared, una distancia. Vacío es otra cosa, apagar la firma entera para quien los sienta por Odem. El precio es que apagados, no hay nada más que puedan encender, ni Registro, ni Domain, hasta que salgan de Vacío. Y salir tiene un instante de vulnerabilidad total, antes de recuperar cualquier otra ventaja.
 
 En ese momento había sonado a ejercicio teórico, una técnica más de una lista de cuatro. Agazapado junto al muro de un parque en Milán, con el pulso todavía alto por la carrera hasta ahí, Oliver entendió por primera vez que Anka no estaba dando una clase. Estaba dando una instrucción de supervivencia con semanas de anticipación.
 
-—No somos los únicos espectadores —susurró Oliver.
+-No somos los únicos espectadores -susurró Oliver.
 
 Riku giró la cabeza tan rápido que por un instante fue solo su nuca lo que Oliver vio, tensa, buscando en la oscuridad algo que él mismo no había señalado todavía con precisión.
 
-—¿Dónde?
+-¿Dónde?
 
-Oliver entrecerró los ojos, dejando que el Registro se asentara sobre el claro entero en vez de sobre Dax. Y lo vio, más al fondo, entre dos árboles a unos quince metros al este del claro, algo que no encajaba: un contorno demasiado quieto para ser rama, demasiado tibio para ser piedra. Y otro, más al sur, agazapado detrás de un banco volcado.
+Oliver entrecerró los ojos, dejando que el Registro se asentara sobre el claro entero en vez de sobre Dax. Y lo vio, más al fondo, entre dos árboles a unos quince metros al este del claro, algo que no encajaba, un contorno demasiado quieto para ser rama, demasiado tibio para ser piedra. Y otro, más al sur, agazapado detrás de un banco volcado.
 
-—Ahí —dijo, señalando apenas con la barbilla—. Y ahí. No se mueven.
+-Ahí -dijo, señalando apenas con la barbilla-. Y ahí. No se mueven.
 
-—¿Más del club de Iker? —preguntó Riku, la voz reducida a un hilo.
+-¿Más del club de Iker? -preguntó Riku, la voz reducida a un hilo.
 
-—No lo sé. —Oliver contó una tercera silueta, luego una cuarta, dispersas sin ningún patrón que sugiriera equipo, cada una guardando su propia distancia de las otras—. Si son de Iker, no actúan como su gente.
+-No lo sé. -Oliver contó una tercera silueta, luego una cuarta, dispersas sin ningún patrón que sugiriera equipo, cada una guardando su propia distancia de las otras-. Si son de Iker, no actúan como su gente.
 
 El combate ya había empezado cuando la respuesta llegó sola.
 
@@ -26,13 +26,13 @@ Dax había cerrado la distancia con el primero de los dos sin nombre antes de qu
 
 Las siluetas del este y del sur no se movieron ni un centímetro.
 
-—Deberían estar entrando ya —dijo Riku, la certeza subiendo de tono aunque el volumen se mantuviera bajo—. Si son de Iker, esto era para rodearlo entre todos. Nadie se queda quieto viendo cómo pierde su propio golpe de gracia.
+-Deberían estar entrando ya -dijo Riku, la certeza subiendo de tono aunque el volumen se mantuviera bajo-. Si son de Iker, esto era para rodearlo entre todos. Nadie se queda quieto viendo cómo pierde su propio golpe de gracia.
 
-—A menos que no estén esperando ganar —dijo Oliver, la idea tomando forma mientras la decía—. Están esperando que alguien se canse.
+-A menos que no estén esperando ganar -dijo Oliver, la idea tomando forma mientras la decía-. Están esperando que alguien se canse.
 
 Riku no respondió enseguida. Cuando lo hizo, la voz le salió más baja todavía, como si decirlo en voz alta lo hiciera más cierto de lo que quería.
 
-—Como los que rondan una manada herida. No cazan. Esperan a que la caza ya esté hecha, y se llevan lo que sobra.
+-Como los que rondan una manada herida. No cazan. Esperan a que la caza ya esté hecha, y se llevan lo que sobra.
 
 El segundo del club de Iker fue por el flanco derecho de Dax, aprovechando el segundo exacto en que este todavía tenía el peso adelantado sobre el primero. Dax giró sobre el talón izquierdo, no hacia el golpe, contra él, cerrando el ángulo antes de que el puño llegara a extenderse del todo, y lo interceptó con el antebrazo. El impacto sonó mal, hueso contra hueso sin nada de carne de por medio para absorberlo, y el chico retrocedió tambaleándose, sosteniéndose la muñeca contra el pecho.
 
@@ -44,11 +44,11 @@ No hubo transformación, ningún destello, nada que un ojo sin entrenar hubiera 
 
 Dax se giró y conectó un codo en la línea del esternón antes de que el tercero completara el agarre que buscaba. El chico no gritó. Se quedó sin aire de golpe, cayó de rodillas con los ojos muy abiertos y sin nada saliendo de la boca, y un instante después Dax ya se había apartado, la mirada todavía puesta solo en él un segundo de más, como si necesitara confirmar algo antes de soltarlo del todo.
 
-—¿Viste eso? —susurró Riku.
+-¿Viste eso? -susurró Riku.
 
-—Vi que cambió algo —dijo Oliver—. No sé qué.
+-Vi que cambió algo -dijo Oliver-. No sé qué.
 
-El cuarto no llegó a intentarlo. Se quedó donde estaba, a ocho pasos de Iker, y esa quietud fue toda la información que Oliver necesitó: no faltaba voluntad. Faltaba ya alguien dispuesto a ser el siguiente en probar.
+El cuarto no llegó a intentarlo. Se quedó donde estaba, a ocho pasos de Iker, y esa quietud fue toda la información que Oliver necesitó, no faltaba voluntad. Faltaba ya alguien dispuesto a ser el siguiente en probar.
 
 ---
 
@@ -60,7 +60,7 @@ Eso podía esperar. Lo que tenía delante, no.
 
 Iker seguía en el borde norte del claro, sin haberse movido un centímetro desde el principio, y por primera vez esa noche Dax sintió el peso real de con quién estaba a punto de pelear. No uno de los dos sin nombre, ya en el suelo o cerca de estarlo, sino el único, de los cinco, que llevaba meses estudiándolo de cerca sin que él se hubiera dado cuenta de cuánto.
 
-—Por fin vas en serio —dijo Iker, abriendo el canal para Estática con los brazos. Los pies repartiendo el peso, la postura cerrándose de la misma forma en la que lo había hecho cuando, en aquella sala aislada de San Gotardo, se había enfrentado a Riku.
+-Por fin vas en serio -dijo Iker, abriendo el canal para Estática con los brazos. Los pies repartiendo el peso, la postura cerrándose de la misma forma en la que lo había hecho cuando, en aquella sala aislada de San Gotardo, se había enfrentado a Riku.
 
 ---
 
@@ -68,29 +68,29 @@ La idea le llegó a Oliver casi antes de que Iker terminara la frase.
 
 Se quitó el cinturón sin pensarlo del todo, lo enrolló una vuelta en cada mano y lo tensó entre ellas hasta que el cuero dejó de dar de sí.
 
-—¿Puedes inutilizar las comunicaciones? —susurró—. Todo el parque.
+-¿Puedes inutilizar las comunicaciones? -susurró-. Todo el parque.
 
 Riku lo miró como si la pregunta necesitara traducirse dos veces antes de tener sentido, y cuando la traducción llegó, Oliver vio el cambio completo cruzarle la cara. Primero algo parecido a la emoción, casi una sonrisa que no llegó a formarse del todo, y después, inmediatamente detrás, el miedo real.
 
-—Oliver.
+-Oliver.
 
-—Están los dos en el centro —dijo Oliver, ya sin necesitar bajar más la voz, cada palabra pesando lo que tenía que pesar—. Dax e Iker. Nadie de lo que queda ahí fuera es mejor que ellos dos. Si nos movemos ahora, cualquiera con quien nos crucemos va a ser más débil que nosotros.
+-Están los dos en el centro -dijo Oliver, ya sin necesitar bajar más la voz, cada palabra pesando lo que tenía que pesar-. Dax e Iker. Nadie de lo que queda ahí fuera es mejor que ellos dos. Si nos movemos ahora, cualquiera con quien nos crucemos va a ser más débil que nosotros.
 
-—Tú te enfrentaste a Dax una vez —dijo Riku, despacio, entendiendo antes de terminar de decirlo—. Y crees que eso te deja con margen contra cualquiera que no sea él.
+-Tú te enfrentaste a Dax una vez -dijo Riku, despacio, entendiendo antes de terminar de decirlo-. Y crees que eso te deja con margen contra cualquiera que no sea él.
 
 Oliver no lo negó.
 
-Riku no respondió enseguida. Sabía que podía hacerlo, no era teórico, ya lo había practicado, un campo lo bastante disperso para ahogar cualquier frecuencia de corto alcance en un radio de manzana entera, y sabía también, con la misma claridad, lo que significaba usarlo: sin comunicador, sin poder pedir ayuda, sin que Asha o Nadia supieran dónde estaban ni qué les había pasado hasta que ellos mismos volvieran a aparecer.
+Riku no respondió enseguida. Sabía que podía hacerlo, no era teórico, ya lo había practicado, un campo lo bastante disperso para ahogar cualquier frecuencia de corto alcance en un radio de manzana entera, y sabía también, con la misma claridad, lo que significaba usarlo, sin comunicador, sin poder pedir ayuda, sin que Asha o Nadia supieran dónde estaban ni qué les había pasado hasta que ellos mismos volvieran a aparecer.
 
-—Si lo hago, estamos solos de verdad —dijo—. No hay vuelta atrás a medio camino.
+-Si lo hago, estamos solos de verdad -dijo-. No hay vuelta atrás a medio camino.
 
-—Lo sé.
+-Lo sé.
 
 Riku cerró los ojos un segundo, y cuando los abrió ya tenía los dedos extendidos hacia el aire, la piel de los antebrazos erizándose antes de que nada visible ocurriera. El auricular de Oliver escupió un chasquido seco y murió del todo.
 
 Oliver ya se estaba moviendo antes de que Riku terminara.
 
-—¡Oliver!
+-¡Oliver!
 
 No hubo tiempo de agarrarlo. Riku maldijo entre dientes, algo corto e irritado, y lo siguió de todos modos, a regañadientes, sin dejar de sentir que acababa de aceptar algo que no debería.
 
@@ -98,11 +98,11 @@ No hubo tiempo de agarrarlo. Riku maldijo entre dientes, algo corto e irritado, 
 
 Dax no había tenido tiempo de procesar el chasquido de estática que le llegó de más allá del claro, algo en el aire cambió, una frecuencia menos, aunque no supo decir cuál, porque Iker ya estaba encima.
 
-El primer intercambio fue puro tanteo: Iker soltó un campo corto hacia el pecho, no para dañar, para leer cómo respondía Dax a la presión. Dax lo absorbió con el antebrazo cruzado, sin retroceder, y ahí estaba el dato que Iker necesitaba. Todavía leía el gesto, no el vector completo detrás. El segundo golpe de Iker fue al mismo punto, pero esta vez cargado de verdad, y esta vez sí lo sintió: un latigazo eléctrico que le subió por el hueso del brazo y le entumeció los dedos un instante entero.
+El primer intercambio fue puro tanteo. Iker soltó un campo corto hacia el pecho, no para dañar, para leer cómo respondía Dax a la presión. Dax lo absorbió con el antebrazo cruzado, sin retroceder, y ahí estaba el dato que Iker necesitaba. Todavía leía el gesto, no el vector completo detrás. El segundo golpe de Iker fue al mismo punto, pero esta vez cargado de verdad, y esta vez sí lo sintió, un latigazo eléctrico que le subió por el hueso del brazo y le entumeció los dedos un instante entero.
 
 Dax retrocedió dos pasos, sacudiendo la mano, y por primera vez esa noche Iker sonrió.
 
-—Ahí está —dijo—. Eso es real.
+-Ahí está -dijo-. Eso es real.
 
 Cambió de modo otra vez, Instinto, esta vez, la mirada abriéndose de nuevo a todo el claro en vez de cerrarse sobre un solo punto, y fue directo, sin el rodeo del tanteo anterior. Cargó el golpe entero de Estática en el puño y lo soltó contra el pecho de Dax en el instante exacto en que este completaba el giro del contraataque, sin darle tiempo a redirigir nada. Dax salió despedido contra el tronco de un árbol que crujió sin partirse del todo. Corteza arrancada, astillas cayendo. La rama más baja se desprendió y golpeó el suelo a un metro de donde Dax volvía a incorporarse, más lento que la vez anterior.
 
@@ -122,7 +122,7 @@ Fue entonces cuando Riku, llegando por fin al punto exacto donde los había vist
 
 Oliver reapareció contra el tronco del otro extremo del claro, veinte metros al oeste, con el chico todavía enredado en el cinturón y completamente desorientado, el Canje no le había dado tiempo de entender qué acababa de pasarle antes de que los dos cuerpos colisionaran contra un tercero que esperaba agazapado ahí mismo.
 
-Los tres rodaron entre las raíces, separándose por inercia propia, y cuando Oliver se incorporó de nuevo fue el segundo sujeto quien tenía delante, no un desconocido. Lo reconoció por la cara antes que por el nombre: alguien del grupo de Johanna, de San Gotardo, aunque no de los dos o tres que ella se había llevado esa misma mañana.
+Los tres rodaron entre las raíces, separándose por inercia propia, y cuando Oliver se incorporó de nuevo fue el segundo sujeto quien tenía delante, no un desconocido. Lo reconoció por la cara antes que por el nombre, alguien del grupo de Johanna, de San Gotardo, aunque no de los dos o tres que ella se había llevado esa misma mañana.
 
 Ninguno de los dos dijo nada. Cargaron el uno contra el otro casi al mismo tiempo, Foco concentrado en el puño, un primer choque que sonó a hueso contra hueso y no resolvió nada. El segundo intercambio fue más rápido, Oliver leyó el amago al hombro, no era el ataque real, y cambió el ángulo justo a tiempo de que el golpe verdadero le pasara rozando la mandíbula en vez de llenarla entera.
 
@@ -134,7 +134,7 @@ El suelo no tembló. Estalló.
 
 El golpe le llegó a Oliver por el costado, un impacto sordo y entero que no vio venir a tiempo de nada, y el aire lo sacó volando varios metros hacia el centro del claro, donde aterrizó rodando sobre tierra removida y raíces sueltas.
 
-—¡Devuélvelo! —gritó el primer sujeto, todavía de rodillas, la voz rota por el esfuerzo.
+-¡Devuélvelo! -gritó el primer sujeto, todavía de rodillas, la voz rota por el esfuerzo.
 
 Oliver no se levantó enseguida. Se quedó tendido un momento, la respiración raspando, y sonrió de todos modos. Tres placas colgando del cuello, la suya y dos más, brillando contra la tierra removida bajo la única luz que quedaba en pie.
 
@@ -152,7 +152,7 @@ No fue un ruido. Fue el campo mismo, una interferencia diminuta cruzando el aire
 
 Donde había estado un instante antes quedó clavada, vibrando todavía, una flecha hecha de algo translúcido que no era ni cristal ni metal, Odem condensado, entendió, sin necesitar Registro para saberlo.
 
-—Cerca —dijo una voz de mujer, entre dos árboles al frente, sin salir del todo a la luz—. Pero no lo suficiente.
+-Cerca -dijo una voz de mujer, entre dos árboles al frente, sin salir del todo a la luz-. Pero no lo suficiente.
 
 Riku subió la guardia, cargando Estática en manos y pies a la vez, la misma postura cerrada que había aprendido de Iker. No llegó a usarla.
 
@@ -176,17 +176,17 @@ Riku no decidió el golpe. La adrenalina lo soltó antes de que la decisión ter
 
 Riku se giró, todavía con el puño cerrado, y encontró a Oliver de pie sobre el cuerpo del hombre que segundos antes lo tenía agarrado, todavía fijo en el sitio, el dolor del hombro atravesado sin ninguna vía de escape.
 
-—Rápido —dijo Oliver—. En su cuello.
+-Rápido -dijo Oliver-. En su cuello.
 
 ---
 
 Salieron corriendo del parque mucho antes de que el cuerpo terminara de asimilar lo que acababa de hacer, la risa saliéndoles casi sin permiso, ese tipo de risa que no tiene que ver con que algo sea gracioso.
 
-—Cuatro placas —dijo Riku, sin aliento, sacudiendo la cabeza como si repetirlo lo hiciera más real—. Cuatro. No me lo puedo creer. No me lo puedo creer.
+-Cuatro placas -dijo Riku, sin aliento, sacudiendo la cabeza como si repetirlo lo hiciera más real-. Cuatro. No me lo puedo creer. No me lo puedo creer.
 
-—Tú tampoco lo has hecho mal —dijo Oliver, y el comentario le salió con una ligereza que no sentía desde hacía semanas.
+-Tú tampoco lo has hecho mal -dijo Oliver, y el comentario le salió con una ligereza que no sentía desde hacía semanas.
 
-—Un gancho. Le di un gancho a una chica que nos estaba disparando flechas de Odem sólido y ni siquiera lo decidí, mis manos decidieron por mí—
+-Un gancho. Le di un gancho a una chica que nos estaba disparando flechas de Odem sólido y ni siquiera lo decidí, mis manos decidieron por mí...
 
 Seguían riendo cuando salieron a la calle, y ahí se cortó de golpe.
 

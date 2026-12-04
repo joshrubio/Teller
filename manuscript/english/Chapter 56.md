@@ -1,4 +1,4 @@
-# Chapter 56 — What Stays Buried
+# Chapter 56 — It's a Not Yet
 
 The sun finished climbing over Sorte while Park was still counting what he'd gained against what he'd lost, the count refusing to come out clean in either column. Yorman didn't move from his brother's side until Salcedo, with the practical gentleness of someone who'd done this before in another country, put a hand on his shoulder and told him they had to move before full daylight found a yard full of bodies no one with authority was supposed to find there.
 
@@ -84,7 +84,7 @@ She shook his hand goodbye, a formal gesture that didn't quite fit everything th
 
 ---
 
-Park's phone buzzed that same night with a number he didn't recognize at first, until the text message opened on its own: *Heard from Salgado you're in Venezuela. Dad says watch out for dengue. I say watch out for everything else. K.*
+Park's phone buzzed that same night with a number he didn't recognize at first, until the text message opened on its own, *Heard from Salgado you're in Venezuela. Dad says watch out for dengue. I say watch out for everything else. K.*
 
 Park didn't know what to answer for a long while. In the end he wrote only three words, *I will, Kiki*, and put the phone away again, with the strange feeling that out of the whole week, that was the one conversation that hadn't cost him anything.
 
@@ -116,7 +116,7 @@ The weeks that followed looked little like Yaracuy and even less like Budapest, 
 
 Park thought, more than once during those weeks, about Ji-ho dispatching the imugi on that island without it seeming to cost him anything, the same kind of absolute control Park himself had felt, for the first time really, tearing through Roa's yard. But Ji-ho had never had to stand there afterward, hands shaking, in front of something that could kill him without moving and that he himself had chosen to let run into a forest instead of finishing the job. Park didn't know if Ji-ho had ever felt that. He suspected not. He suspected that was, maybe, the real difference between the two of them.
 
-Park never found out whether that girl was still on the mountain, whether she'd grow up, whether something worse had finished being born in whatever time it took someone to read what he'd left written. What he did know, with the same cold certainty he knew everything else, was that Casimira had been right: there was nothing good waiting underneath what he'd seen in that windowless room. It was real, it was dangerous, and he'd let it loose. He left Yaracuy carrying that certainty like a physical weight, not an abstract question, convinced that someday, in some report, someone was going to have to answer for what he hadn't been able to stop when he'd had the clearest chance he was ever going to get.
+Park never found out whether that girl was still on the mountain, whether she'd grow up, whether something worse had finished being born in whatever time it took someone to read what he'd left written. What he did know, with the same cold certainty he knew everything else, was that Casimira had been right, there was nothing good waiting underneath what he'd seen in that windowless room. It was real, it was dangerous, and he'd let it loose. He left Yaracuy carrying that certainty like a physical weight, not an abstract question, convinced that someday, in some report, someone was going to have to answer for what he hadn't been able to stop when he'd had the clearest chance he was ever going to get.
 
 ---
 
@@ -126,7 +126,7 @@ Voss's call came nine days after Cartwright's, while Park was still in Caracas d
 
 In Hartford he'd learned that strength was for knowing when protocol was wrong and acting anyway. In Seoul, that it was for winning even with someone better than him watching. In Lisbon, that it was for doing the right thing when no one else saw. In Budapest, that it was for staying on your feet after crossing a line there was no way back across. Four answers, each true in its own way, and none of the four had done him any good in front of a line of people waiting their turn to fill a bucket of water, or in front of a girl in a faded dress whose life no blow of his, however precise, was ever going to change.
 
-He wondered, without finding an answer he liked yet, whether that was the question that mattered, or whether it was, really, the same question as the other four, finally said out loud: what exactly did he have, if what he had wasn't enough for the thing he most needed it to be enough for. It didn't feel like strength. Not the way he understood the word.
+He wondered, without finding an answer he liked yet, whether that was the question that mattered, or whether it was, really, the same question as the other four, finally said out loud, what exactly did he have, if what he had wasn't enough for the thing he most needed it to be enough for. It didn't feel like strength. Not the way he understood the word.
 
 His flight was called. Park stood, shouldered his bag with more care than a weight like that called for, and walked toward the gate thinking that he was leaving Venezuela carrying more than a filed report and a name no one else yet knew to fear, he was carrying the first time, in five missions, that the question of his own family had stopped sounding like inheritance and started sounding like real doubt, his own, unresolved.
 
@@ -136,7 +136,7 @@ It wasn't Arismendi, or Cartwright, or any channel from the mission that had jus
 
 Except one.
 
-*Follow-up report 1952-HFD-002 — access granted. Reviewer: Office of Operations, Geneva.*
+*Follow-up report 1952-HFD-002, access granted. Reviewer, Office of Operations, Geneva.*
 
 Park stood there one second too long, the line behind him starting to grow restless, staring at the name of the office that had just opened, with no explanation, the file that had gone five missions untouched. Not someone's individual testimony, not a name or a disappearance date, the full follow-up report, the one that summarized what AMAT-EU had pieced together about 1952 in the decades since the event. The kind of document that, if it really said what Park suspected it said, was less about what had happened in Hartford and more about what a Ruler was, in general. The same office that, according to Voss, had begun his transfer to Valais before Cartwright even had a copy of the memo.
 

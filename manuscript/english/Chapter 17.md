@@ -1,4 +1,4 @@
-# Chapter 17 — Cleanup
+# Chapter 17 — Tell Me from the Beginning
 
 His right knee absorbed the weight when he tried to get up. His left arm didn't, it wasn't responding above the elbow, which turned standing into a problem of geometry Park solved by shifting his center of gravity right and using the ground for leverage.
 
@@ -22,7 +22,7 @@ Cartwright took a seat without anyone offering it and reviewed the previous day'
 
 "Tell me from the beginning," he said.
 
-What they reported was technically accurate: insufficient locator calibration for that kind of signature, entity behavior outside the documented range for Authorities of any level, difficulty assigning a retrospective classification to the incident. The system's provisional category still read "pending," because none of the three of them had found the right one. The meeting had the specific discomfort of a moment when protocol has no clean answer and everyone in the room knows it.
+What they reported was technically accurate, insufficient locator calibration for that kind of signature, entity behavior outside the documented range for Authorities of any level, difficulty assigning a retrospective classification to the incident. The system's provisional category still read "pending," because none of the three of them had found the right one. The meeting had the specific discomfort of a moment when protocol has no clean answer and everyone in the room knows it.
 
 "Level 3, confirmed?" Cartwright asked.
 
@@ -32,7 +32,7 @@ Hendricks took a second before answering.
 
 Holt looked at the screen. Reyes didn't look up from the floor.
 
-Cartwright didn't answer right away. He processed what Hendricks had just declined to say: that the entity had learned in real time, that it had redistributed mass between exchanges, that it had protected something in the north sector in a way generated Authorities don't, because they have nothing to protect. Seventy-two years of Odem soaking into the substrate, until it crossed a threshold the protocol didn't account for, because no one had expected the threshold to exist. What had been in the north sector this week wasn't an Authority behaving anomalously. It was something that had reached the edge of becoming something else.
+Cartwright didn't answer right away. He processed what Hendricks had just declined to say, that the entity had learned in real time, that it had redistributed mass between exchanges, that it had protected something in the north sector in a way generated Authorities don't, because they have nothing to protect. Seventy-two years of Odem soaking into the substrate, until it crossed a threshold the protocol didn't account for, because no one had expected the threshold to exist. What had been in the north sector this week wasn't an Authority behaving anomalously. It was something that had reached the edge of becoming something else.
 
 Hartford was still standing. Not because of the protocol.
 
@@ -58,7 +58,7 @@ Park knew him by name, not by direct dealings. AMAT-NA Northeast Regional Direct
 
 "Yes."
 
-Hendricks's report was precise. It described the incident in the right language for the system to process it: dispersion signature as a new detection category, documented behavioral anomaly, an operational outcome within the protocol's closing margins. It didn't describe what Park had done in the north sector. It described what had happened in the form the system could actually receive.
+Hendricks's report was precise. It described the incident in the right language for the system to process it, dispersion signature as a new detection category, documented behavioral anomaly, an operational outcome within the protocol's closing margins. It didn't describe what Park had done in the north sector. It described what had happened in the form the system could actually receive.
 
 "Good," Cartwright said. A pause of the kind that comes before something already decided. "EU-Geneva is still above your access level. That doesn't change."
 
@@ -74,7 +74,7 @@ He let a second pass.
 
 "Your father and I go back a long way."
 
-Park processed the two pieces separately: that his father had specifically requested this. And that Cartwright was presenting it as a favor, not a standard assignment, not a protocol transfer.
+Park processed the two pieces separately, that his father had specifically requested this. And that Cartwright was presenting it as a favor, not a standard assignment, not a protocol transfer.
 
 "When do I leave?"
 
@@ -100,17 +100,17 @@ The message was still there. Arrived the night of the first direct contact with 
 
 It's not just Hartford.
 
-In the car on the way back from Grayhaven, parked in front of the perimeter at 3:41 in the morning, Park had connected the two pieces: what Voss had said almost in passing, most of the protocol's cases don't involve a Domain, and what Ji-ho had sent with no signature, no context. The conclusion was the same from any angle: EU-Geneva wasn't a protocol for agents with anomalous capabilities. It was a protocol for whatever the system couldn't classify, Domain or no Domain.
+In the car on the way back from Grayhaven, parked in front of the perimeter at 3:41 in the morning, Park had connected the two pieces, what Voss had said almost in passing, most of the protocol's cases don't involve a Domain, and what Ji-ho had sent with no signature, no context. The conclusion was the same from any angle. EU-Geneva wasn't a protocol for agents with anomalous capabilities. It was a protocol for whatever the system couldn't classify, Domain or no Domain.
 
 Now he had more data to support that reading.
 
-The three access requests were still denied, the operation's outcome hadn't moved a single administrative parameter. The system had classified the incident, closed the file, updated a category. Seventy-two years of Odem organizing itself toward the shape of a Ruler, and the file closed as a resolved incident. Park had processed that as data when it came in. Now he processed it as a pattern: the system absorbed the outcome. Not what lay underneath the outcome.
+The three access requests were still denied, the operation's outcome hadn't moved a single administrative parameter. The system had classified the incident, closed the file, updated a category. Seventy-two years of Odem organizing itself toward the shape of a Ruler, and the file closed as a resolved incident. Park had processed that as data when it came in. Now he processed it as a pattern, the system absorbed the outcome. Not what lay underneath the outcome.
 
 Cartwright hadn't denied anything in the hallway. *If there are, you'll find out soon enough.* Twelve words that confirmed without confirming a thing, the kind of answer only someone gives when they know the answer and have calculated they can't give it directly. Someone with access to every file in the Northeast, who shows up in Hartford two days after an uncategorized incident and takes the report off their hands.
 
 Voss knew. Ji-ho knew. Cartwright knew.
 
-EU-Geneva had existed since 1952, the year Hartford became what it was, and Oliver Webb's file carried the same code. Not the same category: the same protocol. What that implied wasn't that Hartford was a case managed under a code of convenience. It was that the code existed because there were enough cases to need one.
+EU-Geneva had existed since 1952, the year Hartford became what it was, and Oliver Webb's file carried the same code. Not the same category, the same protocol. What that implied wasn't that Hartford was a case managed under a code of convenience. It was that the code existed because there were enough cases to need one.
 
 Park closed the message without replying.
 
@@ -124,7 +124,7 @@ An island with low-level Authorities for years. Unusual density. Persistence wit
 
 The Lisbon file was shorter. Incident with no confirmed resolution. Field signature with behavior outside the documented range. Local team lacking closure capability. Open for sixteen months.
 
-At the top of the document was a field Park had never seen in any other operational file: *Historical reference, EU-1755-PT*. It wasn't the opening date. Operational files didn't use that format for dates. Park read it twice and kept reading the rest of the document.
+At the top of the document was a field Park had never seen in any other operational file, *Historical reference, EU-1755-PT*. It wasn't the opening date. Operational files didn't use that format for dates. Park read it twice and kept reading the rest of the document.
 
 He read both all the way through. Then he left them open on parallel screens and looked at the space between them.
 

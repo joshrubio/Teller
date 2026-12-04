@@ -22,7 +22,7 @@ Hartford, Connecticut, USA. Four city blocks of historic district cordoned by AM
 
 Impregnated zone — entity neutralized (BSA Cap 16). Residual firma present: what remains is diffuse, incoherent, without active agency, but not zero. Equipo de deposición deployed to north sector. AMAT-NA perimeter under environmental remediation cover (ZONA DE RIESGO AMBIENTAL / ACCESO RESTRINGIDO). The Principado withdrew 1952 — destination unknown.
 
-## Physical description (from Cap 13, "Contacto")
+## Physical description (from Cap 13, "No hay firma que registrar")
 
 - Perimeter fencing is generic and regularly replaced; the *line* hasn't moved since 1952.
 - Buildings inside still standing but unoccupied since 1952. Ground-floor businesses shuttered.

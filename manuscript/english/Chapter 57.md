@@ -1,8 +1,8 @@
-# Chapter 57 — Assignment
+# Chapter 57 — He's the Most Advanced Case
 
 ---
 
-Voss's call came nine days after Cartwright's, while Park was still in Caracas. It was brief, economical, without the tone of someone who needs the other person comfortable before saying what needs saying. The mission was resolved, Voss said; formal follow-up would fall to the local branch. What he wanted was something else: an instructor position at Valais Center, combat tactics and Domain physical integration, a cross-branch assignment already approved, initiated by Geneva, not by AMAT-NA, which inverted the usual order of the protocol in a way Park noted without comment. Nine subjects in active evaluation. Ten, counting the case that had arrived in October.
+Voss's call came nine days after Cartwright's, while Park was still in Caracas. It was brief, economical, without the tone of someone who needs the other person comfortable before saying what needs saying. The mission was resolved, Voss said; formal follow-up would fall to the local branch. What he wanted was something else, an instructor position at Valais Center, combat tactics and Domain physical integration, a cross-branch assignment already approved, initiated by Geneva, not by AMAT-NA, which inverted the usual order of the protocol in a way Park noted without comment. Nine subjects in active evaluation. Ten, counting the case that had arrived in October.
 
 Park didn't ask the name. He didn't need to.
 
@@ -16,7 +16,7 @@ The flight from Caracas to Madrid took eight hours. Madrid to Geneva, two. The c
 
 Park slept through the first flight. On the layover in Madrid, with two hours ahead of him and the kind of artificial light that didn't distinguish between three in the afternoon and three in the morning, he took out his phone and finally opened the report that had been waiting in his inbox for days.
 
-*Follow-up report 1952-HFD-002 — access granted.*
+*Follow-up report 1952-HFD-002, access granted.*
 
 It wasn't any one person's testimony. It was the document Geneva had built over decades to understand what, in general, Hartford had left behind in the north sector, not an incident closed in 1952, but a pattern the office had spent seventy years tracking under different names, in different countries, each one filed separately until someone with enough access set them side by side. Hartford didn't appear as the origin. It appeared as one node among several, the first AMAT had had the luck, or the misfortune, to document with its own instruments.
 
@@ -42,7 +42,7 @@ So he hadn't asked.
 
 ---
 
-Valais in January was exactly what the name promised: snow on the peaks, stone in the valley, the kind of high-altitude silence that wasn't the absence of sound but the presence of something larger. The car wound up a road that narrowed by degrees, and when the Center appeared around the next bend Park recognized it from the file photos and also saw it differently from the photos, more solid, more settled, with the look of something that had been in the same place long enough to have decided that place belonged to it.
+Valais in January was exactly what the name promised, snow on the peaks, stone in the valley, the kind of high-altitude silence that wasn't the absence of sound but the presence of something larger. The car wound up a road that narrowed by degrees, and when the Center appeared around the next bend Park recognized it from the file photos and also saw it differently from the photos, more solid, more settled, with the look of something that had been in the same place long enough to have decided that place belonged to it.
 
 Hana Ibáñez was waiting at the entrance.
 
@@ -50,7 +50,7 @@ Hana Ibáñez was waiting at the entrance.
 
 Park followed.
 
-Hana talked as they walked, schedules, access zones, protocol for joint sessions, the signal system for Domain activations in indoor spaces. Park listened with the part of his attention that processed operational information and used the rest to read the building: the stone floors, the layout of the corridors, the kind of windows that looked onto the inner courtyard. The building carried its years in the way the corners of the doorframes had worn down, and in the more recent additions that didn't try to blend with the original stone.
+Hana talked as they walked, schedules, access zones, protocol for joint sessions, the signal system for Domain activations in indoor spaces. Park listened with the part of his attention that processed operational information and used the rest to read the building, the stone floors, the layout of the corridors, the kind of windows that looked onto the inner courtyard. The building carried its years in the way the corners of the doorframes had worn down, and in the more recent additions that didn't try to blend with the original stone.
 
 "Four subjects currently in active evaluation," Hana was saying. "Tomás Reyes was transferred two days ago, so the group's down to three, plus the ones in integration and formal collaboration. I'll send you the full roster this afternoon, but the names you'll see most often in conditioning sessions are the front-line cases."
 
@@ -70,7 +70,7 @@ The windows at the end looked onto the east courtyard, a rectangle of stone with
 
 "All right," Park said.
 
-Hana kept talking. Park listened, and let the other half of his attention do what it had spent twenty years doing on its own: reading the building, not what Hana was saying about it.
+Hana kept talking. Park listened, and let the other half of his attention do what it had spent twenty years doing on its own, reading the building, not what Hana was saying about it.
 
 It was that other half that stopped him, half a step, at the next crossing of corridors.
 

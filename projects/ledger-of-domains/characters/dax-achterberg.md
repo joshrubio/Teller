@@ -67,7 +67,7 @@ Resiste el asalto conjunto de Valais (Pier, Riku, Nadia, Asha, Dara, Oliver) sin
 
 ## Narrative function
 
-Contraste directo con la forma de pelear de Oliver: mientras Oliver intelectualiza (lee, analiza, archiva antes de actuar), Dax improvisa en tiempo real sin pensar de más. Fuerza a Oliver a usar sus copias bajo presión sostenida en vez de análisis de laboratorio — el beat ya planeado en Cap 86 ("Lo que un Domain no arregla") es su presentación natural. En ese combate Dax gana por la vía normal (Instinto/Fuerza/Velocidad, remate final preciso), sin recurrir nunca a Caza — modo que no usa a la ligera, ni en este cruce ni en ningún otro sin motivo real de peso.
+Contraste directo con la forma de pelear de Oliver: mientras Oliver intelectualiza (lee, analiza, archiva antes de actuar), Dax improvisa en tiempo real sin pensar de más. Fuerza a Oliver a usar sus copias bajo presión sostenida en vez de análisis de laboratorio — el beat ya planeado en Cap 86 ("Tu problema no es el Domain") es su presentación natural. En ese combate Dax gana por la vía normal (Instinto/Fuerza/Velocidad, remate final preciso), sin recurrir nunca a Caza — modo que no usa a la ligera, ni en este cruce ni en ningún otro sin motivo real de peso.
 
 ## Spin-off hook
 

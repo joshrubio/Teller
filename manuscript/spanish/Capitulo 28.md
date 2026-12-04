@@ -1,28 +1,28 @@
-# Capítulo 28 — Altitud
+# Capítulo 28 — Solo estar
 
 Voss tardó en responder.
 
 No era la clase de silencio que Park reconocía de los interrogatorios, el silencio de alguien esperando que el otro hable primero, o calculando cuánto revelar antes de que la conversación se agotara. Era el silencio de alguien que ha encontrado la respuesta correcta y está verificando si es también la respuesta honesta.
 
-—Los tres casos previos —dijo finalmente— activaron bajo amenaza. Presión directa, instinto de supervivencia, el organismo haciendo lo que hace cuando no tiene otra opción. —Se movió hacia el umbral sin prisa—. El señor Webb abrió una libreta ajena por curiosidad.
+-Los tres casos previos -dijo finalmente- activaron bajo amenaza. Presión directa, instinto de supervivencia, el organismo haciendo lo que hace cuando no tiene otra opción. -Se movió hacia el umbral sin prisa-. El señor Webb abrió una libreta ajena por curiosidad.
 
 Park no respondió. Dejó que la información se asentara en el espacio oscuro entre los dos.
 
-—Los tres casos copiaron lo que los amenazaba. —Voss se detuvo en el marco de la puerta trasera—. El señor Webb copió lo que encontró interesante. —Voss miró el mostrador—. Con tiempo suficiente, agente Park, copiará todo lo que encuentre interesante. Todo.
+-Los tres casos copiaron lo que los amenazaba. -Voss se detuvo en el marco de la puerta trasera-. El señor Webb copió lo que encontró interesante. -Voss miró el mostrador-. Con tiempo suficiente, agente Park, copiará todo lo que encuentre interesante. Todo.
 
 Park miró el mostrador frente a él, hacia la puerta de la trastienda donde debía de estar la caja fuerte.
 
-— ¿Cómo sabe eso? —preguntó—. Lo de la curiosidad.
+-¿Cómo sabe eso? -preguntó-. Lo de la curiosidad.
 
-— Porque se lo pregunté. —Voss no elaboró de inmediato—. El señor Webb recuerda dos palabras escritas por una mano que no era la suya, en una libreta que ya no está en ningún inventario de la agencia. *Registro saldado.* Las repitió, en evaluación, en ese orden exacto, sin que nadie se lo pidiera.
+-Porque se lo pregunté. -Voss no elaboró de inmediato-. El señor Webb recuerda dos palabras escritas por una mano que no era la suya, en una libreta que ya no está en ningún inventario de la agencia. *Registro saldado.* Las repitió, en evaluación, en ese orden exacto, sin que nadie se lo pidiera.
 
 Park no había estado ahí para oírlo. No estaba en ningún informe al que tuviera acceso.
 
-—¿Por qué me dice esto a mí? —preguntó.
+-¿Por qué me dice esto a mí? -preguntó.
 
 Voss lo miró con la atención específica de alguien verificando que la pregunta era sincera antes de responder.
 
-—Porque usted fue a Hartford en lugar de al aeropuerto. —Voss lo miró directamente—. Y yo necesito saber si hay alguien prestando atención.
+-Porque usted fue a Hartford en lugar de al aeropuerto. -Voss lo miró directamente-. Y yo necesito saber si hay alguien prestando atención.
 
 La puerta trasera se cerró despacio detrás de él.
 
@@ -42,17 +42,17 @@ No fue al aeropuerto. Fue al coche. Condujo.
 
 La sesión de las nueve empezaba con la misma pregunta de siempre.
 
-— ¿Cómo ha dormido?
+-¿Cómo ha dormido?
 
-—Bien —dijo Oliver.
+-Bien -dijo Oliver.
 
-Maren Steiger anotó algo en la tableta sin levantar la vista, con el tipo de concentración que Oliver había aprendido a leer en las seis semanas que llevaba en el centro: no indiferencia, sino atención distribuida. Maren prestaba atención a varias cosas a la vez y lo hacía sin que pareciera que descuidaba ninguna. Era un rasgo que Oliver había documentado mentalmente como útil, porque significaba que podía decir cosas verdaderas mientras Maren estaba anotando y no tenía que gestionarlas inmediatamente.
+Maren Steiger anotó algo en la tableta sin levantar la vista, con el tipo de concentración que Oliver había aprendido a leer en las seis semanas que llevaba en el centro, no indiferencia, sino atención distribuida. Maren prestaba atención a varias cosas a la vez y lo hacía sin que pareciera que descuidaba ninguna. Era un rasgo que Oliver había documentado mentalmente como útil, porque significaba que podía decir cosas verdaderas mientras Maren estaba anotando y no tenía que gestionarlas inmediatamente.
 
-— ¿Bien como en sin interrupciones, o bien como en descansado?
+-¿Bien como en sin interrupciones, o bien como en descansado?
 
 Oliver consideró la distinción.
 
-—Sin interrupciones —dijo.
+-Sin interrupciones -dijo.
 
 Maren asintió. Lo anotó.
 
@@ -60,31 +60,31 @@ La sala de sesiones tenía una ventana que daba a las montañas. Oliver había a
 
 Era un lugar que no intentaba parecer nada que no era. Oliver lo había decidido en la primera semana y no había tenido razón para cambiarlo.
 
-— ¿Ha notado algo diferente en su percepción esta semana?
+-¿Ha notado algo diferente en su percepción esta semana?
 
 La pregunta de siempre. Oliver la respondía con precisión calibrada, suficiente para que Maren tuviera datos, no suficiente para que los datos corrieran más rápido que su propio proceso de entenderlos.
 
-— Los contornos son más claros por las mañanas.
+-Los contornos son más claros por las mañanas.
 
 Maren levantó la vista.
 
-— ¿Los contornos de qué?
+-¿Los contornos de qué?
 
-—De todo. —Oliver eligió las palabras con cuidado—. Como cuando calibras un monitor y ajustas el contraste. La diferencia entre lo que tiene Odem y lo que no lo tiene. Por las mañanas es más marcada.
+-De todo. -Oliver eligió las palabras con cuidado-. Como cuando calibras un monitor y ajustas el contraste. La diferencia entre lo que tiene Odem y lo que no lo tiene. Por las mañanas es más marcada.
 
-— ¿Desde cuándo?
+-¿Desde cuándo?
 
-— Desde la tercera semana, más o menos. Fue gradual.
+-Desde la tercera semana, más o menos. Fue gradual.
 
 Maren anotó durante más tiempo del habitual. Oliver esperó sin llenar el silencio, eso también lo había aprendido aquí.
 
-— ¿Y le genera alguna dificultad práctica?
+-¿Y le genera alguna dificultad práctica?
 
-— No todavía.
+-No todavía.
 
 Maren lo miró un momento. No era la mirada de alguien calculando cómo responder a una amenaza implícita. Era la mirada de alguien que ha escuchado una cosa y está decidiendo si la cosa siguiente que dice la acerca o la aleja del interlocutor.
 
-— Bien. Sigamos.
+-Bien. Sigamos.
 
 ---
 
@@ -100,7 +100,7 @@ No por protocolo. Por la razón específica de que mirarlos demasiado hacía que
 
 Llevaba tres semanas sin decirle esto a Maren.
 
-No por ocultarlo. Por el mismo motivo que aplicaba a los otros datos nuevos: necesitaba entenderlos antes de convertirlos en información, porque en el centro la información nueva tenía coste antes de que él pudiera asignarle valor. Eso también lo había aprendido aquí.
+No por ocultarlo. Por el mismo motivo que aplicaba a los otros datos nuevos, necesitaba entenderlos antes de convertirlos en información, porque en el centro la información nueva tenía coste antes de que él pudiera asignarle valor. Eso también lo había aprendido aquí.
 
 Asha era la que tenía la firma más clara.
 
@@ -108,27 +108,27 @@ Veintiocho años, pelo corto, de integración funcional según el código de piz
 
 Tres semanas atrás, frente a la cafetera italiana que el centro había instalado el año anterior, Asha había señalado la máquina con el gesto de alguien que ha tenido esta conversación antes pero no ha encontrado todavía al interlocutor correcto.
 
-— Es que la presión no es regulable.
+-Es que la presión no es regulable.
 
-—¿Y eso importa para el café? —había preguntado Oliver.
+-¿Y eso importa para el café? -había preguntado Oliver.
 
-—Importa para todo. —Asha no dejó de mirar la máquina—. Si no puedes controlar la variable de entrada, no puedes predecir la salida. El resultado depende del proceso, no del producto.
+-Importa para todo. -Asha no dejó de mirar la máquina-. Si no puedes controlar la variable de entrada, no puedes predecir la salida. El resultado depende del proceso, no del producto.
 
 Oliver había considerado si eso era una metáfora. Había decidido que probablemente no lo era, o que si lo era, Asha no lo sabía.
 
-—Básico —había añadido ella, con el tono de alguien cerrando un argumento que el interlocutor no había llegado a rebatir.
+-Básico -había añadido ella, con el tono de alguien cerrando un argumento que el interlocutor no había llegado a rebatir.
 
-—Básico —había repetido Oliver.
+-Básico -había repetido Oliver.
 
 Asha lo había mirado entonces, por primera vez desde que habían empezado a hablar, con esa atención rápida de quien calibra si el acuerdo es real o protocolo social. Había decidido algo en ese segundo, aunque Oliver no supiera exactamente qué.
 
-—¿Cuánto llevas? —había preguntado.
+-¿Cuánto llevas? -había preguntado.
 
-— Dos semanas.
+-Dos semanas.
 
-—Se pasa. —Había tomado su taza y se había ido.
+-Se pasa. -Había tomado su taza y se había ido.
 
-Oliver no había respondido que regulación de presión era exactamente lo que hacía su Dominio. Había tomado su café y se había quedado con la imagen: Asha mirando la cafetera con esa concentración específica de alguien que ve variables donde otros ven electrodomésticos.
+Oliver no había respondido que regulación de presión era exactamente lo que hacía su Dominio. Había tomado su café y se había quedado con la imagen. Asha mirando la cafetera con esa concentración específica de alguien que ve variables donde otros ven electrodomésticos.
 
 Oliver la reconocía.
 
@@ -138,7 +138,7 @@ La firma de Asha era más densa que la de los demás. No más intensa, densa. Co
 
 Entre la sesión de la mañana y la de la tarde, Oliver tenía dos horas sin protocolo.
 
-El centro llamaba a eso tiempo libre. Oliver lo usaba de la misma forma que había aprendido a usar el silencio en las sesiones con Maren: sin intentar producir nada con él. Caminaba el perímetro del edificio cuando el frío lo permitía, que en los Alpes en octubre era raramente. Leía los libros técnicos de la biblioteca del centro, teoría de sistemas, contabilidad forense, nada que no hubiera leído antes, pero aquí la lectura tenía una calidad diferente. Como releer un manual después de haber usado la herramienta.
+El centro llamaba a eso tiempo libre. Oliver lo usaba de la misma forma que había aprendido a usar el silencio en las sesiones con Maren, sin intentar producir nada con él. Caminaba el perímetro del edificio cuando el frío lo permitía, que en los Alpes en octubre era raramente. Leía los libros técnicos de la biblioteca del centro, teoría de sistemas, contabilidad forense, nada que no hubiera leído antes, pero aquí la lectura tenía una calidad diferente. Como releer un manual después de haber usado la herramienta.
 
 A veces se quedaba en el corredor principal, sentado en el banco de piedra frente a la ventana que daba al valle, sin hacer nada en particular.
 
@@ -150,21 +150,21 @@ Asha era constante. Presente sin importar dónde estuviera en el edificio.
 
 La sesión de esa tarde fue más larga de lo habitual.
 
-Maren había añadido una prueba nueva al protocolo, Oliver con los ojos cerrados, describiendo lo que percibía en la sala sin apoyo visual. No era la primera vez que lo hacían, pero el enfoque era diferente: Maren quería saber si la firma que Oliver percibía de las personas variaba con la distancia.
+Maren había añadido una prueba nueva al protocolo, Oliver con los ojos cerrados, describiendo lo que percibía en la sala sin apoyo visual. No era la primera vez que lo hacían, pero el enfoque era diferente. Maren quería saber si la firma que Oliver percibía de las personas variaba con la distancia.
 
-Variaba. Oliver lo describió con la terminología que había construido en las semanas anteriores: contornos, densidad, frecuencia. Maren anotó todo sin interrumpir.
+Variaba. Oliver lo describió con la terminología que había construido en las semanas anteriores, contornos, densidad, frecuencia. Maren anotó todo sin interrumpir.
 
 Al final de la sesión, cuando Oliver abrió los ojos, Maren cerró la tableta con un gesto deliberado. Lo que significaba que lo siguiente no era parte del protocolo estándar.
 
-—Mañana hay una sesión de observación programada —dijo—. Protocolo de evaluación cruzada: tú observas desde el espacio secundario mientras otro sujeto realiza un ejercicio con su Dominio activo.
+-Mañana hay una sesión de observación programada -dijo-. Protocolo de evaluación cruzada, tú observas desde el espacio secundario mientras otro sujeto realiza un ejercicio con su Dominio activo.
 
 Oliver esperó.
 
-—Es Asha. Ejercicio de tensión controlada, nivel cuatro. Duración aproximada veinte minutos. —Maren dejó que eso aterrizara—. El objetivo es registrar tu respuesta a la presencia de un Dominio ajeno en activación directa. No tienes que hacer nada. Solo estar.
+-Es Asha. Ejercicio de tensión controlada, nivel cuatro. Duración aproximada veinte minutos. -Maren dejó que eso aterrizara-. El objetivo es registrar tu respuesta a la presencia de un Dominio ajeno en activación directa. No tienes que hacer nada. Solo estar.
 
-—¿Solo estar? —repitió Oliver.
+-¿Solo estar? -repitió Oliver.
 
-— Solo estar.
+-Solo estar.
 
 Oliver asintió.
 
@@ -172,13 +172,13 @@ Lo que no dijo fue que ya podía sentir el Dominio de Asha desde el corredor, y 
 
 Pero eso era información nueva. Todavía no entendía su valor.
 
-—Entendido —dijo.
+-Entendido -dijo.
 
 ---
 
 La habitación de Oliver tenía una ventana que daba al norte, hacia el perfil irregular de los Alpes en la distancia. Por las noches, con las luces del valle apagadas, el contorno de las montañas era visible contra el cielo, más oscuro que la oscuridad, presente como un volumen antes que como una imagen.
 
-Oliver llevaba un hábito nuevo desde la segunda semana: sentarse en el borde de la cama con la ventana abierta dos centímetros, el frío suficiente para que el cuerpo no se durmiera del todo, y pensar sin intentar producir nada con esos pensamientos. En Grayhaven nunca había tenido ese hábito. En Grayhaven siempre había algo que hacer o algo que ignorar.
+Oliver llevaba un hábito nuevo desde la segunda semana, sentarse en el borde de la cama con la ventana abierta dos centímetros, el frío suficiente para que el cuerpo no se durmiera del todo, y pensar sin intentar producir nada con esos pensamientos. En Grayhaven nunca había tenido ese hábito. En Grayhaven siempre había algo que hacer o algo que ignorar.
 
 Aquí no había forma de ignorar mucho.
 
@@ -188,7 +188,7 @@ Había colgado y se había quedado mirando el teléfono durante un momento antes
 
 No le había preguntado por Park.
 
-No por no querer saber. Por el mismo cálculo que aplicaba a todo lo demás: la pregunta tenía un coste que Oliver todavía estaba calculando. Si Park estaba en otra misión, la respuesta sería esa y Oliver no tendría más información. Si Park había intentado preguntar por él, saberlo tampoco cambiaba nada desde aquí. Y si Park no había preguntado, esa posibilidad, Oliver la dejaba donde estaba, sin abrirla todavía.
+No por no querer saber. Por el mismo cálculo que aplicaba a todo lo demás, la pregunta tenía un coste que Oliver todavía estaba calculando. Si Park estaba en otra misión, la respuesta sería esa y Oliver no tendría más información. Si Park había intentado preguntar por él, saberlo tampoco cambiaba nada desde aquí. Y si Park no había preguntado, esa posibilidad, Oliver la dejaba donde estaba, sin abrirla todavía.
 
 Había tiempo.
 

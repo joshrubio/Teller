@@ -94,7 +94,7 @@ Confirmado por el usuario: origen (visionario que interpreta, no presencia), Mar
 
 ## Retcon EJECUTADO 2026-09-22 — subtrama Kaspar/Yusuf de Libro 2 (ver `characters/kaspar.md` § Cap103 para el resultado final)
 
-**Cambio de setup:** reubicar la subtrama de Kaspar/Yusuf de Colombia a **Venezuela** — reemplazar el encuentro del Catatumbo (Cap 103, "Don Martín", ya escrito y corregido) por uno en **Sorte** entre Kaspar y María Lionza, **sin que ninguno de los dos sepa que están actuando bajo la influencia de Ibrahim**. Afecta directamente `characters/kaspar.md` § "Libro 2, Cap 103" y probablemente el hilo de Sisi/Yesenia/Camilo ahí narrado — hay que decidir si se conservan esos personajes reubicados o se sueltan del todo.
+**Cambio de setup:** reubicar la subtrama de Kaspar/Yusuf de Colombia a **Venezuela** — reemplazar el encuentro del Catatumbo (Cap 103, "Eso hace que sea fácil ser útil", ya escrito y corregido) por uno en **Sorte** entre Kaspar y María Lionza, **sin que ninguno de los dos sepa que están actuando bajo la influencia de Ibrahim**. Afecta directamente `characters/kaspar.md` § "Libro 2, Cap 103" y probablemente el hilo de Sisi/Yesenia/Camilo ahí narrado — hay que decidir si se conservan esos personajes reubicados o se sueltan del todo.
 
 **Propuesta adicional:** plantar a Ibrahim como benefactor de Kaspar en lo que queda de Libro 2 (Cap120-123, todavía sin escribir) — Fondo Meridiano podría tener un patrocinador oculto, coherente con el encargo que Ibrahim ya le hizo en 2008-2009 (ver `world/entities/principado-del-tiempo.md`).
 

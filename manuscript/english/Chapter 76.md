@@ -1,4 +1,4 @@
-# Chapter 76 — Departure
+# Chapter 76 — Someone Was Keeping Score
 
 
 The impact arrived before the image did, a dull thud Oliver felt in his chest through the gallery's thick glass before he understood what had caused it.
@@ -7,7 +7,7 @@ Below, in a training pit the size of a court, a man in the military candidates' 
 
 Oliver hadn't seen the blow land. Nobody in the gallery had, seven people freshly arrived, still against the railing without having decided to stop and watch, all watching the same way.
 
-The pit itself had nothing special about it: bare concrete, lines painted long ago and nearly worn away, an overhead light too white to leave any shadow to hide in. What filled the space wasn't the architecture. It was the silence of the few instructors ringing the perimeter, none of them talking to each other, all with the same attention fixed on the same point, not the man on his knees, but the one still standing.
+The pit itself had nothing special about it, bare concrete, lines painted long ago and nearly worn away, an overhead light too white to leave any shadow to hide in. What filled the space wasn't the architecture. It was the silence of the few instructors ringing the perimeter, none of them talking to each other, all with the same attention fixed on the same point, not the man on his knees, but the one still standing.
 
 The winner hadn't moved yet. His arms hung loose at his sides, his head tilted slightly, and for however many seconds it took the fallen candidate to decide whether he'd try to get up, he did nothing, no shift of weight, no visible breath, none of the things a tired body usually does between one effort and the next. It was the kind of stillness Oliver had seen before in hunting animals, in the handful of nature documentaries he'd watched as a kid, the exact instant before something decides it's waited long enough. He couldn't remember ever seeing that same stillness in a human being.
 
@@ -27,13 +27,13 @@ Oliver carried Kaspar's note in his jacket's outer pocket. He could feel it ther
 
 *She made the same choice you did, for reasons that were good too.*
 
-It wasn't the question of who Anke had been. That one he could put off, he'd been putting it off for nine days, and he could put it off longer. The one that wouldn't leave him alone was smaller, and had nothing to do with her: whether choosing to stay, that night, had really been a choice at all, or just the story he'd decided afterward to tell himself about something that was going to happen anyway. He had no answer. He closed his eyes against the cold glass of the window and let the engine noise fill his head for a moment.
+It wasn't the question of who Anke had been. That one he could put off, he'd been putting it off for nine days, and he could put it off longer. The one that wouldn't leave him alone was smaller, and had nothing to do with her, whether choosing to stay, that night, had really been a choice at all, or just the story he'd decided afterward to tell himself about something that was going to happen anyway. He had no answer. He closed his eyes against the cold glass of the window and let the engine noise fill his head for a moment.
 
 Seven of them rode in two vehicles, Asha and Nadia in the second. Pier had insisted on riding with Oliver, Riku, Dara, and Petra in the first, without giving a reason worth arguing over. Nobody had mentioned Sabine or Lev all morning. An empty seat for either one of them would have been easier to name than the silence that sat in its place.
 
 Valais fell behind at some point Oliver never noticed crossing. The valleys narrowed, the towns grew smaller and further apart, until the last sign with a name he recognized vanished behind a curve and none came after it. Pier recognized the Furka Pass before any sign confirmed it, he'd been in the system long enough for that, and with the real snow, packed hard over treeless slopes, came thinner air too, air Oliver felt in his lungs before he felt it on his skin. A glacier appeared to the left for a moment and vanished when the road turned. Nobody said anything else after that. They'd stopped commenting on things a while back.
 
-It was Petra who spotted the complex first, not a building at first, an absence: a stretch of hillside where the stone ran a slightly different color, too straight for geology, too plain for civilian architecture. An entrance cut directly into the rock, with a reinforced metal door standing open.
+It was Petra who spotted the complex first, not a building at first, an absence, a stretch of hillside where the stone ran a slightly different color, too straight for geology, too plain for civilian architecture. An entrance cut directly into the rock, with a reinforced metal door standing open.
 
 "It's a bunker," Riku said. "I mean, literally. Like the ones from the war."
 
@@ -77,7 +77,7 @@ He changed. One second he was crouched, still, with the kind of stillness that c
 
 The military candidate threw a series of strikes calculated to close the distance. The other let them come, really let them come, no blocking, no fully dodging, and in the exact instant the last strike should have landed, he wasn't there to take it anymore.
 
-And then came the moment Oliver had already seen without knowing he was seeing it: the military candidate on his knees, breath cut short, the rest of the group still against the railing without having decided to stop and watch.
+And then came the moment Oliver had already seen without knowing he was seeing it, the military candidate on his knees, breath cut short, the rest of the group still against the railing without having decided to stop and watch.
 
 ---
 
@@ -85,19 +85,19 @@ Two instructors stood beside the pit with tablets identical to the one the man w
 
 The military candidate took three seconds to get back into guard. Three seconds that, judging by how one of the instructors tapped something on his screen without looking away from the pit, counted for something too. He charged again, aiming low this time, a takedown attempt that would have worked in any other context, Oliver had seen it work in the Center's courtyard dozens of times. Here, the other fighter simply stopped being at the height the attack expected. He didn't jump. He didn't dodge in any conventional sense. It was as if the ground under his feet had decided, for an instant, that he weighed less than he did.
 
-The military candidate got back up. He attacked again, faster this time, with the urgency of someone who understood that losing this exchange would cost him something too, on some scoreboard Oliver didn't know about yet. The other fighter waited a beat longer than he needed to, baiting him, or just measuring him, before closing the distance first. His movement now was purely animal, no visible calculation, and what followed lasted less than two seconds: a pivot, a point of contact that shouldn't have held that much weight, and the military candidate on the ground again, this time not getting up, one arm bent at an angle no arm bends naturally.
+The military candidate got back up. He attacked again, faster this time, with the urgency of someone who understood that losing this exchange would cost him something too, on some scoreboard Oliver didn't know about yet. The other fighter waited a beat longer than he needed to, baiting him, or just measuring him, before closing the distance first. His movement now was purely animal, no visible calculation, and what followed lasted less than two seconds, a pivot, a point of contact that shouldn't have held that much weight, and the military candidate on the ground again, this time not getting up, one arm bent at an angle no arm bends naturally.
 
 The sound arrived an instant after the image did. Dry. Wet. The scream cut in half when the body itself decided that screaming would hurt more than staying silent.
 
 Someone in the gallery held their breath. Oliver didn't know who.
 
-The winner stood over him for a moment, not triumphant, not cruel, simply motionless, as if waiting for his own body to decide what to do next. When he finally straightened all the way up, Oliver saw him clearly for the first time: hair cut almost to the scalp, nothing an instructor could fault at inspection, and an expression that hadn't changed once through the whole fight, not when the first attempt failed, not when he won the second, not now, with someone broken at his feet. The same hard, fixed look of someone processing what's in front of him as information and nothing else.
+The winner stood over him for a moment, not triumphant, not cruel, simply motionless, as if waiting for his own body to decide what to do next. When he finally straightened all the way up, Oliver saw him clearly for the first time, hair cut almost to the scalp, nothing an instructor could fault at inspection, and an expression that hadn't changed once through the whole fight, not when the first attempt failed, not when he won the second, not now, with someone broken at his feet. The same hard, fixed look of someone processing what's in front of him as information and nothing else.
 
 And then, in that motion, the shoulders drawing back, the posture returning to something recognizably human, Oliver felt the Registry stir before he could stop it.
 
 It wasn't a full read. It was a whip-crack, half a second of contact with something that had no shape matching any known structure, not Strength, not Density, none of the signatures Oliver had spent months cataloging. Something that changed pattern every time he tried to pin it down, as if the Domain itself refused to hold still long enough to be read.
 
-Oliver stepped back from the railing without deciding to. The instructor who'd guided them didn't turn to look at him, but said, to no one in particular:
+Oliver stepped back from the railing without deciding to. The instructor who'd guided them didn't turn to look at him, but said, to no one in particular.
 
 "That one, not yet. You'll understand that one when it's your turn."
 
@@ -119,4 +119,4 @@ The corridor ended in a windowless waiting room, metal chairs lined against the 
 
 Oliver sat where he was told. He put his hand to his jacket's outer pocket, checked that the note was still there, and didn't take it out.
 
-The question he'd been asking himself since the road still had no answer. The only thing that had changed was that it now had company: if choosing to stay had really been a choice, then what he'd just seen in the pit, someone switching fighting styles the way another person switches languages, no transition, no visible effort, had also been a choice someone made, at some point. Oliver didn't know yet whether that made it less frightening or more.
+The question he'd been asking himself since the road still had no answer. The only thing that had changed was that it now had company, if choosing to stay had really been a choice, then what he'd just seen in the pit, someone switching fighting styles the way another person switches languages, no transition, no visible effort, had also been a choice someone made, at some point. Oliver didn't know yet whether that made it less frightening or more.

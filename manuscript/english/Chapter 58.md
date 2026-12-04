@@ -1,4 +1,4 @@
-# Chapter 58 — Reconnaissance
+# Chapter 58 — Your Domain Scares People
 
 At seven-forty, the dining hall had the particular quality of a space that hadn't yet decided what kind of morning this was going to be.
 
@@ -12,11 +12,11 @@ Dara made the sound of someone processing logistical information. She poured her
 
 Nobody at the table talked about Tomás. They hadn't for days, not because anyone had decided that outright but because at the Center absences turned into architecture fast, the angle of the available space adjusted itself and the conversation kept going without anyone having to say out loud that something had changed. Everyone knew. The silence wasn't denial. It was the kind of economy you learn when living somewhere long enough teaches you which resources aren't worth wasting.
 
-Pier sat alone at the far end of the room, with a cup and no food. That wasn't unusual, Pier ate little and said less at breakfast, and his presence in the dining hall had more to do with institutional rhythm than appetite. But that morning there was something in his posture Oliver catalogued without naming it yet: the kind of presence that belongs to someone who's already processed the day before it starts.
+Pier sat alone at the far end of the room, with a cup and no food. That wasn't unusual, Pier ate little and said less at breakfast, and his presence in the dining hall had more to do with institutional rhythm than appetite. But that morning there was something in his posture Oliver catalogued without naming it yet, the kind of presence that belongs to someone who's already processed the day before it starts.
 
 "The new instructor arrives today," Pier said, from the far end.
 
-He said it the way he said every fact about the Center: no emphasis, no checking whether anyone wanted to know, carrying the weight of something worth naming out loud exactly so it wouldn't have to be named twice.
+He said it the way he said every fact about the Center, no emphasis, no checking whether anyone wanted to know, carrying the weight of something worth naming out loud exactly so it wouldn't have to be named twice.
 
 Riku looked up from his cup.
 
@@ -34,7 +34,7 @@ Yusuf's session started on time and ended forty minutes later than scheduled, wh
 
 What had happened was that Oliver had done something he hadn't done before.
 
-It wasn't a copy, Oliver had spent weeks trying to reproduce Yusuf's movement vocabulary, and the result kept coming out as what Yusuf called *reading without transfer*: Oliver saw the structure, named the structure, then moved with the structure of someone who knows what should happen but whose body hasn't filed the information in the right place yet. What had happened that morning was different.
+It wasn't a copy, Oliver had spent weeks trying to reproduce Yusuf's movement vocabulary, and the result kept coming out as what Yusuf called *reading without transfer*. Oliver saw the structure, named the structure, then moved with the structure of someone who knows what should happen but whose body hasn't filed the information in the right place yet. What had happened that morning was different.
 
 Yusuf started a lateral-pressure sequence, the kind of movement that forced the receiver to choose between redirecting and absorbing, and Oliver took the pause. Half a second, useless in real combat, and Oliver knew it. But what followed the pause was the first time in sixteen weeks Yusuf needed two steps to recover the position of advantage instead of one.
 
@@ -68,9 +68,9 @@ The afternoon session started at a quarter past four.
 
 He'd been at the Center two days before the first session.
 
-He'd spent them the way he spent the first days of any new assignment: watching before acting, reading the space before talking to the people in it. Hana had handed him the protocols on the first day with the efficiency of someone for whom that information no longer needs emphasis because it's been the same long enough. Park listened and walked the corridors in whatever time was left between the briefing and nightfall, and by the end of those two days he'd built the map of what happened when and where.
+He'd spent them the way he spent the first days of any new assignment, watching before acting, reading the space before talking to the people in it. Hana had handed him the protocols on the first day with the efficiency of someone for whom that information no longer needs emphasis because it's been the same long enough. Park listened and walked the corridors in whatever time was left between the briefing and nightfall, and by the end of those two days he'd built the map of what happened when and where.
 
-The Center had its own logic of movement. Mornings concentrated activity in the east wing, evaluation sessions, the administrative corridor with Maren and Hana coming and going at calibrated intervals. Midday was the most legible hour: the dining hall, the south courtyard, the scattering that happens when a structure grants permission to have no structure for an hour. Park used midday to watch the subjects outside the frame of a session, from the kind of distance that keeps people from adjusting their behavior because they know they're being watched.
+The Center had its own logic of movement. Mornings concentrated activity in the east wing, evaluation sessions, the administrative corridor with Maren and Hana coming and going at calibrated intervals. Midday was the most legible hour, the dining hall, the south courtyard, the scattering that happens when a structure grants permission to have no structure for an hour. Park used midday to watch the subjects outside the frame of a session, from the kind of distance that keeps people from adjusting their behavior because they know they're being watched.
 
 What he saw didn't quite match the files. Not in content, in texture. Riku moved through common spaces with the precision of someone who's spent years calibrating how much room to give other people, as if the radius of his Domain were a perimeter others learned to respect without him ever asking. Asha didn't talk to anyone at midday, but she didn't withdraw either, she occupied the space with the specific presence of something that has decided to be there, not someone waiting for the hour to end. Dara ate fast and vanished. Pier moved through the building with the economy of someone who's long since known the shortcuts.
 
@@ -80,9 +80,9 @@ Park watched him for four seconds from the upper corridor.
 
 That afternoon, with an hour left before the first session, he went through the files one last time.
 
-Riku Hayashi: seventeen years old, electromagnetic Domain, three years in the program. The progression was clean and well documented, Maren's reports had the precision of someone who understands exactly what she's measuring. Modulation was still developing. The radius asymmetry was new data, something earlier files didn't have because nobody had been able to confirm it from outside until week eleven. Park made a note: find an exercise that let Riku work precision modulation without depending on the full radius.
+Riku Hayashi, seventeen years old, electromagnetic Domain, three years in the program. The progression was clean and well documented, Maren's reports had the precision of someone who understands exactly what she's measuring. Modulation was still developing. The radius asymmetry was new data, something earlier files didn't have because nobody had been able to confirm it from outside until week eleven. Park made a note, find an exercise that let Riku work precision modulation without depending on the full radius.
 
-Dara Mihai: twenty-three, Double Domain. The reports described a synchronization between the primary instance and the projection that was functionally anticipatory, the projection acted before the conscious decision finished forming. Park read that twice. There was no standard tactical training protocol for it. He'd have to build one. He added it to the list of problems to solve in the first ten days.
+Dara Mihai, twenty-three, Double Domain. The reports described a synchronization between the primary instance and the projection that was functionally anticipatory, the projection acted before the conscious decision finished forming. Park read that twice. There was no standard tactical training protocol for it. He'd have to build one. He added it to the list of problems to solve in the first ten days.
 
 Then Oliver Webb's file.
 
@@ -94,11 +94,11 @@ Not because Oliver had failed at anything, because the progression in earlier Re
 
 Oliver's didn't.
 
-Week two: sustained active reading with four simultaneous signatures. Week nine: involuntary copy with partial structure. Week eleven: first deliberate copy with modulation, modulation that earlier files placed in the fourth or fifth month of controlled practice. A note in the margin, in Maren's hand: *The compression/release cycle isn't a documented capability of a first copy. Log as its own capability, not a variant of copied Static.*
+Week two, sustained active reading with four simultaneous signatures. Week nine, involuntary copy with partial structure. Week eleven, first deliberate copy with modulation, modulation that earlier files placed in the fourth or fifth month of controlled practice. A note in the margin, in Maren's hand, *The compression/release cycle isn't a documented capability of a first copy. Log as its own capability, not a variant of copied Static.*
 
 Park read that note again.
 
-At the end of the file, Voss's annotation: *Include in tactics sessions from week one. Priority.*
+At the end of the file, Voss's annotation, *Include in tactics sessions from week one. Priority.*
 
 Park closed the file.
 
@@ -126,15 +126,15 @@ Park held his gaze the same length of time he'd held Riku's, Asha's, and Dara's 
 
 "First session," he said. "I'm not going to explain the format. I want to see what you do when someone you don't know decides you're the problem."
 
-The cold did what it always did to sound in open stone spaces: it clarified it. No echo, just the quality of a voice arriving with nothing to soften it.
+The cold did what it always did to sound in open stone spaces, it clarified it. No echo, just the quality of a voice arriving with nothing to soften it.
 
-What followed over the next forty minutes was technical and direct. Park worked with each subject separately before building group scenarios, starting with Riku, the youngest, the most documented progression, the clearest reference point for establishing where everyone's work stood. Riku responded well to physical pressure: three years of training at the Center had given him a solid baseline, though his electromagnetic Domain created a zone of tactical uncertainty around him that made opponents tend to overestimate the safe distance. Park caught it on the second exchange and named it without softening it.
+What followed over the next forty minutes was technical and direct. Park worked with each subject separately before building group scenarios, starting with Riku, the youngest, the most documented progression, the clearest reference point for establishing where everyone's work stood. Riku responded well to physical pressure, three years of training at the Center had given him a solid baseline, though his electromagnetic Domain created a zone of tactical uncertainty around him that made opponents tend to overestimate the safe distance. Park caught it on the second exchange and named it without softening it.
 
 "Your Domain scares people," he said. "That gives you a positional advantage if you know how to use it. If you don't, it gives you opponents who give you too much room to think, and then attack once you've already got a plan formed."
 
 Riku processed that with the expression of someone receiving confirmation of something he'd sensed without being able to put it into words.
 
-Dara was more complicated, as Park had expected. The Double Domain created a decision asymmetry with no equivalent in standard protocols, the projection acted first, which made Dara look like she was anticipating movements she technically hadn't had time to anticipate. Park watched her for ten minutes before making any correction. Then:
+Dara was more complicated, as Park had expected. The Double Domain created a decision asymmetry with no equivalent in standard protocols, the projection acted first, which made Dara look like she was anticipating movements she technically hadn't had time to anticipate. Park watched her for ten minutes before making any correction. Then.
 
 "You're not fighting. You're following." Dara looked at him. "Your projection decides and you execute. That works until someone forces you to decide first."
 
@@ -144,11 +144,11 @@ Dara opened her mouth, then closed it. It was the first time anyone had named th
 
 "I don't know yet," Park said. "Tomorrow we start finding out."
 
-When it was Oliver's turn, Park didn't change his tone. He closed to a meter and a half, no warning, and came in: right shoulder forward, weight anchored on the left hip, open hand aimed at Oliver's left shoulder, not a strike, a pressure, the kind of contact that forces a decision before it turns into something else.
+When it was Oliver's turn, Park didn't change his tone. He closed to a meter and a half, no warning, and came in, right shoulder forward, weight anchored on the left hip, open hand aimed at Oliver's left shoulder, not a strike, a pressure, the kind of contact that forces a decision before it turns into something else.
 
 Oliver took the pause.
 
-Half a second. Park felt the other man's posture reorganize without moving: not bracing to absorb, not looking for room to retreat. Reading.
+Half a second. Park felt the other man's posture reorganize without moving, not bracing to absorb, not looking for room to retreat. Reading.
 
 Then Oliver moved. Not back, in. He crossed his left foot to Park's right side, took the point of contact instead of yielding it, and rotated his torso using Park's own momentum as the axis. It wasn't force against force. It was geometry. Park had to reset his footing, one step, then a second, before he recovered the advantage.
 
@@ -158,11 +158,11 @@ Park stopped.
 
 "To read what comes next."
 
-Park repeated the sequence from the left side: same approach, same pressure, but with the weight loaded on the opposite axis and the angle changed mid-movement, something that required choosing the shift before executing it, before Oliver's pause could catch up to him.
+Park repeated the sequence from the left side, same approach, same pressure, but with the weight loaded on the opposite axis and the angle changed mid-movement, something that required choosing the shift before executing it, before Oliver's pause could catch up to him.
 
 Oliver never made it to the rotation. The pressure caught him with his weight wrong. He compensated with his left forearm against Park's shoulder, not a block, a temporary brace, and lost his balance half a step without losing ground.
 
-Third time, Park came in with the same opening as the first: right shoulder, pressure to Oliver's left shoulder. Identical to the start.
+Third time, Park came in with the same opening as the first, right shoulder, pressure to Oliver's left shoulder. Identical to the start.
 
 But Oliver didn't wait for the contact to arrive.
 
@@ -184,11 +184,11 @@ Oliver let out a breath.
 
 "Then I copy what I was taught and fail usefully."
 
-Park processed that. Nodded once — not approval, acknowledgment.
+Park processed that. Nodded once, not approval, acknowledgment.
 
 The fifth time, Park announced nothing.
 
-Three steps from six meters out, and on the first one Oliver already knew something was different: Park's weight wasn't distributing the way it had the four times before. It wasn't coming from the heel, wasn't climbing the hamstring. It was coming from nowhere and everywhere at once, the momentum of three running strides compressed into the first point of contact, the Strength Domain doing what it had done in the Caracas cafeteria but in the opposite direction: not braking someone else's energy, but multiplying his own.
+Three steps from six meters out, and on the first one Oliver already knew something was different. Park's weight wasn't distributing the way it had the four times before. It wasn't coming from the heel, wasn't climbing the hamstring. It was coming from nowhere and everywhere at once, the momentum of three running strides compressed into the first point of contact, the Strength Domain doing what it had done in the Caracas cafeteria but in the opposite direction, not braking someone else's energy, but multiplying his own.
 
 Oliver read all of that in the half second the pause lasted.
 
@@ -208,7 +208,7 @@ He got up.
 
 Park moved on to the next exercise.
 
-The rest of the session was group work, two-against-one scenarios, then three simultaneous positions, the kind of work that measures how each person adjusts their Domain once more than one variable is active in the space. Asha was the most efficient in those scenarios: her Tension Domain worked on materials, and the courtyard had materials in abundance, which gave her a range of options Riku and Oliver didn't have without activating their Domains directly.
+The rest of the session was group work, two-against-one scenarios, then three simultaneous positions, the kind of work that measures how each person adjusts their Domain once more than one variable is active in the space. Asha was the most efficient in those scenarios, her Tension Domain worked on materials, and the courtyard had materials in abundance, which gave her a range of options Riku and Oliver didn't have without activating their Domains directly.
 
 Park watched all of it. He stepped in when something needed correcting, and didn't when it didn't. It was the job. It was what he'd come to do.
 
@@ -224,11 +224,11 @@ Oliver picked his jacket up off the stone where he'd left it at the start. When 
 
 "All right." Park didn't look up.
 
-Oliver turned toward the door. Before he crossed it:
+Oliver turned toward the door. Before he crossed it.
 
 "The city kept running," Park said, without looking up from the notebook.
 
-Oliver stopped. Not at the threshold, one step before it, still in the center of the courtyard. It took the sentence a second to land fully: Park, with no preamble and no context, confirming the last thing he'd told him in Grayhaven before disappearing at the next intersection.
+Oliver stopped. Not at the threshold, one step before it, still in the center of the courtyard. It took the sentence a second to land fully, Park, with no preamble and no context, confirming the last thing he'd told him in Grayhaven before disappearing at the next intersection.
 
 The question had been waiting sixteen weeks for a moment like this.
 

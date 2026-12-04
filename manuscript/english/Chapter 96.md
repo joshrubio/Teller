@@ -1,8 +1,8 @@
-# Chapter 96 — What Counts Every Month
+# Chapter 96 — A Month, Three Attempts
 
 ---
 
-The order arrived the same way it had the first time, taped to the door before breakfast: dead lift, full repetition, the whole center at once. Nadia recognized it right away, and recognized too, with a little surprise, that her stomach didn't clench the way it had the last time.
+The order arrived the same way it had the first time, taped to the door before breakfast, dead lift, full repetition, the whole center at once. Nadia recognized it right away, and recognized too, with a little surprise, that her stomach didn't clench the way it had the last time.
 
 "Better this time," Riku said, without much conviction, tying his laces in the hallway. "Or I hope so. I don't want to hear that comment about calling me dead again."
 
@@ -10,7 +10,7 @@ Nobody laughed, but nobody argued either.
 
 ---
 
-The east wall clearing was as crowded as Nadia remembered it, sandbags, cones, the slope waiting, the same uneasy overlap between groups that normally didn't even greet each other. Reber didn't repeat the whole speech: he pointed at the slope and said, with no embellishment, that the clock ran the same for everyone.
+The east wall clearing was as crowded as Nadia remembered it, sandbags, cones, the slope waiting, the same uneasy overlap between groups that normally didn't even greet each other. Reber didn't repeat the whole speech, he pointed at the slope and said, with no embellishment, that the clock ran the same for everyone.
 
 It went better this time, without being spectacular. Nadia, her collarbone fully healed now, carried the full sack without anyone needing to correct her. Dara wasn't last, Asha was, for the first time, and she took it with the same calm as always. Riku improved enough not to repeat last time's joke, though the eye still yellowed and the lip still not fully healed made clear where part of that improvement had come from.
 
@@ -102,7 +102,7 @@ The order for individual duels arrived before noon, taped next to the previous d
 
 Riku went first, against a candidate from Johanna's group who limped slightly on one ankle, nothing as bad as Riku's still-yellowed eye or his still-unhealed lip, but enough that neither of them started with a clean advantage. Riku won fast, needing no more than two well-placed Static exchanges, and stepped out of the pit without the smile Oliver expected to find on him, only something like relief, as if beating someone who was also damaged didn't fully count as a win.
 
-Nadia faced Noa shortly after. It lasted longer than Oliver expected, Nadia measuring distance carefully, not giving ground fast, something she'd spent days watching Asha do under pressure. It wasn't enough. Noa read the whole exchange before Nadia finished setting up the second one, and closed the fight with the same cold economy she brought to everything, a short wrist lock, no need for extra force. Nadia took a moment to tap out, holding on longer than expected before hitting the ground with her palm, and when she stood up she wore the same face Riku had worn in the previous day's exercise: someone who'd lost, but confirmed something real in the process.
+Nadia faced Noa shortly after. It lasted longer than Oliver expected, Nadia measuring distance carefully, not giving ground fast, something she'd spent days watching Asha do under pressure. It wasn't enough. Noa read the whole exchange before Nadia finished setting up the second one, and closed the fight with the same cold economy she brought to everything, a short wrist lock, no need for extra force. Nadia took a moment to tap out, holding on longer than expected before hitting the ground with her palm, and when she stood up she wore the same face Riku had worn in the previous day's exercise, someone who'd lost, but confirmed something real in the process.
 
 "You're still a problem for someone faster than you," Noa told her, without contempt. "That's not nothing."
 
@@ -112,7 +112,7 @@ Asha won hers with the same economy as always, wasting no extra movement. Pier d
 
 Oliver drew a candidate he didn't know by name, military, shorter than him, sitting a handful of positions above him on the Board, the kind of opponent the system put in front of you when it wanted to see whether a recent climb was real or just accumulated luck.
 
-They took their places at opposite ends of the pit, three meters of concrete between them. Oliver waited to read the other man's weight before each step, the habit that had worked for him against half a dozen bodies trained the same way. It didn't help here: the candidate didn't walk in a straight line, moving diagonally, a short turn that left him two steps off from where he should have been, and turning again before Oliver could correct the angle.
+They took their places at opposite ends of the pit, three meters of concrete between them. Oliver waited to read the other man's weight before each step, the habit that had worked for him against half a dozen bodies trained the same way. It didn't help here, the candidate didn't walk in a straight line, moving diagonally, a short turn that left him two steps off from where he should have been, and turning again before Oliver could correct the angle.
 
 This wasn't a fight of blows waiting to be read. It was constant motion, nothing still long enough to fix a tell.
 
@@ -120,7 +120,7 @@ The first contact wasn't a strike, a low sweep, the consequence of where the man
 
 "Standing still won't get you a read on me," the candidate said, already turning again, his voice arriving from a different angle than expected.
 
-Oliver stopped trying to anticipate the next move and did the only thing he could actually control: every glancing touch, an elbow, a shoulder brushing past on a turn, the edge of a foot, he absorbed instead of dodging, adding it to the reserve building up inside him. These weren't blows meant to hurt. They were noise, the kind of wear an acrobatic body used against someone trained to fight standing still.
+Oliver stopped trying to anticipate the next move and did the only thing he could actually control, every glancing touch, an elbow, a shoulder brushing past on a turn, the edge of a foot, he absorbed instead of dodging, adding it to the reserve building up inside him. These weren't blows meant to hurt. They were noise, the kind of wear an acrobatic body used against someone trained to fight standing still.
 
 The noise built up anyway.
 
@@ -138,7 +138,7 @@ The two of them stood facing each other, no longer turning, both breathing hard 
 
 "Neither did I," Oliver said.
 
-The instructor cut the fight there, not letting either of them risk their whole body over an advantage that didn't exist yet. Neither protested. They separated with the same cold courtesy Oliver had already seen from Dax and Johanna days earlier, and somewhere, without either of them seeing it happen, someone must have written down the word they already knew by heart: draw.
+The instructor cut the fight there, not letting either of them risk their whole body over an advantage that didn't exist yet. Neither protested. They separated with the same cold courtesy Oliver had already seen from Dax and Johanna days earlier, and somewhere, without either of them seeing it happen, someone must have written down the word they already knew by heart, draw.
 
 Oliver stayed a moment in the center of the pit, his breathing still full, without the euphoria he'd expected to feel. He thought about Riku, winning without smiling. About Nadia, losing with something closer to pride than defeat. About Petra, deciding again against the easy way.
 

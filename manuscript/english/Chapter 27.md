@@ -1,6 +1,6 @@
-# Chapter 27 — Trick or Treat
+# Chapter 27 — You're Allowed Not to Want To
 
-The ceiling of the cell had four water stains. Oliver had catalogued them the first day, on pure instinct, and now he knew them the same way he knew the crack in the third step of his building, or the specific screech of the subway's second door: without ever deciding to learn them.
+The ceiling of the cell had four water stains. Oliver had catalogued them the first day, on pure instinct, and now he knew them the same way he knew the crack in the third step of his building, or the specific screech of the subway's second door, without ever deciding to learn them.
 
 *Odem. Unbinding.*
 
@@ -16,13 +16,13 @@ Oliver knew it the instant he thought it with that precision, and couldn't stop 
 
 That was the first thing that really bothered him. Not the cell, not the food on a tray, not the fact that he'd neutralized a paranormal entity and was now in the custody of an organization he hadn't known existed a week ago. What bothered him was the specific image of mail piling up under the door slot. Mail was the kind of problem he knew how to picture. The others didn't have a shape yet.
 
-His job was the second point. Almost two years now at Dunmore, ringing up pledges and half-listening to Farid's radio, and none of that added up to something you could just stop showing up to. He'd missed work without calling in. No phone, they'd asked for his cell the first day, with a courtesy that wasn't really a question, he hadn't been able to call, hadn't been able to send anything. Farid didn't run the shop on policy. He ran it on patience, and Oliver had watched him spend it before on other people: a day, maybe two, no explanation required. After that, the door didn't stay open by itself.
+His job was the second point. Almost two years now at Dunmore, ringing up pledges and half-listening to Farid's radio, and none of that added up to something you could just stop showing up to. He'd missed work without calling in. No phone, they'd asked for his cell the first day, with a courtesy that wasn't really a question, he hadn't been able to call, hadn't been able to send anything. Farid didn't run the shop on policy. He ran it on patience, and Oliver had watched him spend it before on other people, a day, maybe two, no explanation required. After that, the door didn't stay open by itself.
 
 There was no way to know what had happened there. Who had explained what, or whether there was anything to explain, or whether the stool he'd spent two years sitting on was still his.
 
 And then there was Gary.
 
-His father had spent more than twenty years running roughly the same routes, with seasonal variations Oliver had learned to memorize without meaning to, the way he memorized everything else: northeast in winter, Midwest in summer, the long hauls when there was freight for them and the short ones when there wasn't. He called from truck stops, always brief, always with the background noise of a parking lot or a highway diner. *Everything okay?* And Oliver would say yes and Gary would say *good* and that was enough for both of them for another week.
+His father had spent more than twenty years running roughly the same routes, with seasonal variations Oliver had learned to memorize without meaning to, the way he memorized everything else, northeast in winter, Midwest in summer, the long hauls when there was freight for them and the short ones when there wasn't. He called from truck stops, always brief, always with the background noise of a parking lot or a highway diner. *Everything okay?* And Oliver would say yes and Gary would say *good* and that was enough for both of them for another week.
 
 It was the specific language two people develop when presence is irregular but the connection doesn't need justifying.
 
@@ -40,15 +40,15 @@ At what he guessed was one in the morning, he gave up and lay staring at the cei
 
 He had two new words and no answers about his own life, which kept running somewhere without him.
 
-What the man, Oliver's private name for Voss, since Voss hadn't given him one, had handed him was vocabulary. The technical scaffolding for something Oliver had done without knowing he was doing it. It was useful the way having the name of a disease was useful: it didn't change the diagnosis, but at least you could look it up.
+What the man, Oliver's private name for Voss, since Voss hadn't given him one, had handed him was vocabulary. The technical scaffolding for something Oliver had done without knowing he was doing it. It was useful the way having the name of a disease was useful, it didn't change the diagnosis, but at least you could look it up.
 
-He'd been turning the activation problem over since the door closed. The strongest hypothesis was also the most inconvenient: he needed a context he couldn't generate on his own. Grayhaven had had an active entity, Odem in motion at a scale he'd been able to read the way you read the current of a river from inside it. Here there was a cell with slightly wrong proportions and four water stains.
+He'd been turning the activation problem over since the door closed. The strongest hypothesis was also the most inconvenient, he needed a context he couldn't generate on his own. Grayhaven had had an active entity, Odem in motion at a scale he'd been able to read the way you read the current of a river from inside it. Here there was a cell with slightly wrong proportions and four water stains.
 
 There was no current to read.
 
 What he couldn't determine, without more information, was whether that meant the ability required an external source to activate, or simply required practice he didn't have yet. Two very different hypotheses with very different implications, and it was itself a data point that Voss had chosen not to finish the sentence when Oliver had left it open.
 
-He closed his eyes. In the dark, the attic kept existing, the exact geometry of a paused life: the desk with the half-stripped radio he'd been meaning to finish for months, the book left open face-down on the arm of the couch because he'd meant to keep reading it that night, the keys on the hook by the door because that was the only way to not lose them.
+He closed his eyes. In the dark, the attic kept existing, the exact geometry of a paused life, the desk with the half-stripped radio he'd been meaning to finish for months, the book left open face-down on the arm of the couch because he'd meant to keep reading it that night, the keys on the hook by the door because that was the only way to not lose them.
 
 ---
 
@@ -82,7 +82,7 @@ One word. Oliver let it fill the space it needed.
 
 "You're allowed not to want to," Voss said. "That's a valid response. What it doesn't change is what you are. What it does change is the framework you'll exist inside, carrying that."
 
-It wasn't a threat. It was topography: here's one road, here's another, neither leads back to the starting point.
+It wasn't a threat. It was topography, here's one road, here's another, neither leads back to the starting point.
 
 "How long?"
 
@@ -130,11 +130,11 @@ Oliver looked at him. It was an answer that carried more respect than he'd expec
 
 Oliver sat back down. Not on the edge of the bed this time, on the floor, back against the wall under the window. It was the most honest posture he could take in a space that wasn't his, and it made everything else feel more honest too.
 
-"He drives trucks," he said. "Long routes. Sometimes days go by between calls. But if he's been trying to reach me since the incident—"
+"He drives trucks," he said. "Long routes. Sometimes days go by between calls. But if he's been trying to reach me since the incident..."
 
 "He's probably tried."
 
-"Then he already knows something's wrong," Oliver said, and this time it didn't sound like a question or a deduction, it sounded like what it was: worry, with no disguise left on it.
+"Then he already knows something's wrong," Oliver said, and this time it didn't sound like a question or a deduction, it sounded like what it was, worry, with no disguise left on it.
 
 "He probably suspects," Voss said. "Knowing is something else. When was the last contact?"
 

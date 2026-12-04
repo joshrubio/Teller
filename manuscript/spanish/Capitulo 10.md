@@ -1,9 +1,9 @@
-# Capítulo 10 — Lo que no llevaba nombre
+# Capítulo 10 — Un civil inconsciente
 
 
 El sonido llegó partido en dos.
 
-Primero el impacto de Park, un estallido de aire comprimido que Oliver ya conocía, más corto esta vez, más desesperado que el anterior. Después, casi encima, algo que no era sonido sino la ausencia repentina de uno: la boca invisible cerrándose sobre el mismo brazo que acababa de golpear.
+Primero el impacto de Park, un estallido de aire comprimido que Oliver ya conocía, más corto esta vez, más desesperado que el anterior. Después, casi encima, algo que no era sonido sino la ausencia repentina de uno, la boca invisible cerrándose sobre el mismo brazo que acababa de golpear.
 
 Park no gritó. Cayó.
 
@@ -11,7 +11,7 @@ El puño le había llegado a la silueta con fuerza suficiente para deformarla ot
 
 Quedó de rodillas, los dos brazos inútiles contra el cuerpo, la respiración un silbido corto que ya no intentaba sonar entero.
 
-—No puedo... —Ni siquiera terminó la frase esta vez.
+-No puedo... -Ni siquiera terminó la frase esta vez.
 
 La silueta se replegó un instante, sacudida, y Oliver vio, con la misma claridad brutal de antes, las líneas aflojarse y empezar, de nuevo, a buscar su centro.
 
@@ -31,11 +31,11 @@ Eso, más que el miedo, fue lo que lo puso de pie del todo.
 
 Dio un paso hacia el hueco.
 
-—Oliver, no— La voz de Park le llegó rota, desde el suelo, sin fuerza para ser una orden.
+-Oliver, no- La voz de Park le llegó rota, desde el suelo, sin fuerza para ser una orden.
 
 No se detuvo. Las líneas se volvieron hacia él en cuanto notaron el movimiento, tan rápido como se habían vuelto hacia Park segundos antes, y por primera vez en toda la noche Oliver no sintió que lo estuvieran cazando. Sintió que lo estaban, por fin, mirando de frente, la misma sensación exacta que llevaba dos semanas evitando nombrar cada vez que la libreta le devolvía la mirada desde el suelo del ático.
 
-*Setenta y cuatro nombres.* Ninguno de ellos había tenido esto: alguien capaz de ver el trazo entero antes de que terminara de cerrarse.
+*Setenta y cuatro nombres.* Ninguno de ellos había tenido esto, alguien capaz de ver el trazo entero antes de que terminara de cerrarse.
 
 Metió las manos en el centro.
 
@@ -61,13 +61,13 @@ Y entonces Oliver sintió que las piernas dejaban de ser suyas.
 
 ---
 
-No hubo dolor. Solo la certeza fría de estar cayendo, y después nada, salvo un pensamiento que le llegó completo justo antes de perder el resto: *esto no debería haber costado tan poco.*
+No hubo dolor. Solo la certeza fría de estar cayendo, y después nada, salvo un pensamiento que le llegó completo justo antes de perder el resto, *esto no debería haber costado tan poco.*
 
 Park lo vio caer desde el suelo, incapaz de moverse lo bastante rápido con dos brazos que ya no le obedecían, y llegó a su lado un segundo tarde, dejándose caer de costado junto a él para usar el propio peso del cuerpo y girarlo antes de que la cara terminara de golpear el asfalto.
 
 El chico temblaba. Una línea fina de sangre le bajaba desde la nariz, oscura contra la piel pálida, y los ojos, abiertos, no se fijaban en nada, un vacío que Park no supo nombrar todavía, solo registrar, con la misma atención profesional con la que registraba cualquier otro daño.
 
-—Oye. —No pudo sacudirlo. No tenía con qué—. Oye, mírame.
+-Oye. -No pudo sacudirlo. No tenía con qué-. Oye, mírame.
 
 Oliver no lo miró. Pero respiraba, y eso, por ahora, era lo único que importaba.
 
@@ -79,13 +79,13 @@ Un hombre apareció sentado en mitad de la calzada, dos portales más allá, mir
 
 Más allá, junto a un buzón, una mujer apareció de pie, en la misma postura exacta en que debía de estar cuando la calle se la llevó, con el bolso todavía colgado del hombro y la mirada fija en un punto que ya no tenía nada delante. Tardó casi un minuto en moverse. Cuando lo hizo, fue para revisar el bolso, buscando dentro algo que ya no encontró, con la clase de gesto repetido de alguien que sabe que algo falta sin poder decir exactamente qué.
 
-Park contó tres más antes de dejar de contar. Expulsados, no destruidos, la misma distinción que había leído en un informe años atrás sin llegar a entender del todo lo que significaba de cerca: que la ciudad se los devolvía enteros por fuera y con algo menos por dentro, el mismo vacío que ya le había visto a Oliver, repartido ahora entre desconocidos, un hueco pequeño donde antes había un minuto, una cara, una certeza cualquiera que ya no iban a poder recuperar.
+Park contó tres más antes de dejar de contar. Expulsados, no destruidos, la misma distinción que había leído en un informe años atrás sin llegar a entender del todo lo que significaba de cerca, que la ciudad se los devolvía enteros por fuera y con algo menos por dentro, el mismo vacío que ya le había visto a Oliver, repartido ahora entre desconocidos, un hueco pequeño donde antes había un minuto, una cara, una certeza cualquiera que ya no iban a poder recuperar.
 
 Contó, sin decidir contar, el mismo reflejo profesional que lo llevaba a medir cualquier cosa que pudiera medirse. Diecinueve minutos desde que Dunmore se había quedado a oscuras. Quedaban, si la memoria no le fallaba de los informes que nunca había tenido que usar en campo, cinco más antes de que la red terminara de estabilizarse del todo.
 
 Cinco minutos era mucho tiempo para un chico que sangraba por la nariz y no respondía a su nombre.
 
-Con los dos brazos inútiles contra el cuerpo, Park hizo lo único que le quedaba: se dejó caer de rodillas junto a Oliver, apoyó la frente contra su hombro un segundo, no como gesto, sino porque las piernas también empezaban a fallarle, y buscó con la barbilla el bolsillo de su propia chaqueta, donde el teléfono llevaba vibrando, silencioso, desde que la Potestad había empezado a converger sobre él.
+Con los dos brazos inútiles contra el cuerpo, Park hizo lo único que le quedaba, se dejó caer de rodillas junto a Oliver, apoyó la frente contra su hombro un segundo, no como gesto, sino porque las piernas también empezaban a fallarle, y buscó con la barbilla el bolsillo de su propia chaqueta, donde el teléfono llevaba vibrando, silencioso, desde que la Potestad había empezado a converger sobre él.
 
 No podía sacarlo con las manos.
 
@@ -93,25 +93,25 @@ Se inclinó, mordió la tela del bolsillo, y tiró hasta que el teléfono cayó 
 
 Sonó una vez.
 
-—AMAT, línea de campo. —La voz al otro lado no sonaba sorprendida. Sonaba como alguien que llevaba un buen rato esperando esa llamada—. Identifíquese.
+-AMAT, línea de campo. -La voz al otro lado no sonaba sorprendida. Sonaba como alguien que llevaba un buen rato esperando esa llamada-. Identifíquese.
 
-—Park Jun-ho. Encubierto, caso GRH-094. —Le costó cada palabra más que la anterior—. Necesito un equipo. Ya.
+-Park Jun-ho. Encubierto, caso GRH-094. -Le costó cada palabra más que la anterior-. Necesito un equipo. Ya.
 
-—¿Ubicación?
+-¿Ubicación?
 
-—Halloway con... —Miró la calle, la farola muerta más cercana, cualquier cosa que sirviera de referencia—. Cerca de Dunmore. Un civil inconsciente. Contacto directo con una Potestad, neutralizada.
+-Halloway con... -Miró la calle, la farola muerta más cercana, cualquier cosa que sirviera de referencia-. Cerca de Dunmore. Un civil inconsciente. Contacto directo con una Potestad, neutralizada.
 
 Un silencio breve. El tipo de silencio que en la agencia significaba que alguien tomaba notas al otro lado.
 
-—¿Neutralizada por usted?
+-¿Neutralizada por usted?
 
 Park miró a Oliver, la sangre ya seca en el labio superior, la respiración todavía ahí, todavía suya.
 
-—No —dijo—. Por él.
+-No -dijo-. Por él.
 
 La voz no respondió de inmediato.
 
-—Quédense donde están. Equipo en camino.
+-Quédense donde están. Equipo en camino.
 
 La llamada se cortó antes de que Park pudiera preguntar cuánto.
 
@@ -123,21 +123,21 @@ El primer coche llegó sin sirena, las luces cortando la oscuridad que ya empeza
 
 Una mujer se arrodilló junto a Oliver antes de que Park pudiera decir una sola palabra sobre quién era. Le tomó el pulso, le levantó un párpado, y dijo algo por un micrófono prendido en la solapa que Park no llegó a entender del todo, las palabras resbalándole por encima como agua sobre un cristal empañado.
 
-—¿Y usted? —le preguntó otra, más joven, evaluando los dos brazos que Park ya no podía levantar.
+-¿Y usted? -le preguntó otra, más joven, evaluando los dos brazos que Park ya no podía levantar.
 
-—Funcional —dijo Park, aunque la palabra le costó más de lo que debería.
+-Funcional -dijo Park, aunque la palabra le costó más de lo que debería.
 
-—Los dos hombros dislocados y algo que suena a fisura en la muñeca izquierda no es "funcional" en ningún manual que yo haya leído —dijo ella, sin levantar la voz, ya sacando algo de un maletín que no era del todo médico ni del todo técnico—. Pero puede caminar. Eso ya es más de lo que esperaba.
+-Los dos hombros dislocados y algo que suena a fisura en la muñeca izquierda no es "funcional" en ningún manual que yo haya leído -dijo ella, sin levantar la voz, ya sacando algo de un maletín que no era del todo médico ni del todo técnico-. Pero puede caminar. Eso ya es más de lo que esperaba.
 
 Nadie le discutió la mentira delante del civil. Pero tampoco le dejaron caminar solo hasta la furgoneta.
 
 Antes de que lo separaran de Oliver del todo, alcanzó a ver cómo dos de los agentes lo levantaban entre los dos, con el mismo cuidado con el que se levanta algo que todavía no ha terminado de decidir si va a romperse. La cara de Oliver, vuelta hacia el cielo, ya no sangraba. Solo estaba quieta, del todo ausente, el mismo vacío que Park había visto en el hombre sentado en la calzada minutos antes.
 
-—Va a estar bien —dijo la mujer del micrófono, sin que Park se lo preguntara, con la clase de certeza profesional que no promete nada en realidad.
+-Va a estar bien -dijo la mujer del micrófono, sin que Park se lo preguntara, con la clase de certeza profesional que no promete nada en realidad.
 
 Park no respondió.
 
-Miró su propio reloj, torcido en la muñeca que ya no podía mover para consultarlo bien, y calculó de todas formas, por el mismo reflejo de siempre: veinticuatro minutos, casi exactos, desde que la primera luz de Dunmore había muerto.
+Miró su propio reloj, torcido en la muñeca que ya no podía mover para consultarlo bien, y calculó de todas formas, por el mismo reflejo de siempre, veinticuatro minutos, casi exactos, desde que la primera luz de Dunmore había muerto.
 
 La ciudad, a su alrededor, ya estaba completamente iluminada otra vez.
 

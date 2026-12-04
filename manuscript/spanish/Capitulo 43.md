@@ -1,61 +1,61 @@
-# Capítulo 43 — Nodo
+# Capítulo 43 — Eso no es su Domain
 
 
 El coche de Katalin llevaba doce minutos subiendo hacia el noreste, hacia un camino que ni siquiera tenía nombre en el mapa que ella intentaba seguir de memoria, cuando el teléfono volvió a vibrar. Esta vez no era Ilona con una actualización de rutina. Era una llamada, directa, y Katalin la puso en altavoz sin pedir permiso.
 
 
-—Tienen que dar la vuelta —dijo Ilona, sin preámbulo—. La lectura que seguíamos hacia las ruinas se movió. Rápido. Está otra vez en la ciudad.
+-Tienen que dar la vuelta -dijo Ilona, sin preámbulo-. La lectura que seguíamos hacia las ruinas se movió. Rápido. Está otra vez en la ciudad.
 
 
-—¿Dónde? —preguntó Park.
+-¿Dónde? -preguntó Park.
 
 
-—Puente de la Libertad. Szabadság híd. Hora punta, mitad de la tarde, tráfico normal y gente cruzando a pie. Ya desplegamos un equipo de contención antes de que ustedes contestaran.
+-Puente de la Libertad. Szabadság híd. Hora punta, mitad de la tarde, tráfico normal y gente cruzando a pie. Ya desplegamos un equipo de contención antes de que ustedes contestaran.
 
 
 Katalin ya estaba girando el coche en el arcén, sin reducir del todo la velocidad primero.
 
 
-—¿Cuántos? —preguntó Park.
+-¿Cuántos? -preguntó Park.
 
 
-—Seis. Los mejores que teníamos disponibles en menos de una hora.
+-Seis. Los mejores que teníamos disponibles en menos de una hora.
 
 
-—¿Y las ruinas?
+-¿Y las ruinas?
 
 
-—Vacías —dijo Ilona—. Lo que sea que fue a buscar ahí, ya lo tiene puesto.
+-Vacías -dijo Ilona-. Lo que sea que fue a buscar ahí, ya lo tiene puesto.
 
 
 La línea se cortó. Katalin aceleró de vuelta hacia la ciudad sin decir nada durante casi un minuto entero. Las manos en el volante, blancas en los nudillos, más de lo que el giro brusco explicaba del todo.
 
 
-—Llevo cuatro años imaginando este momento de una sola forma —dijo por fin, sin apartar los ojos del camino—. Yo encontrándolo primero. Yo hablando con él antes de que nadie más pudiera. Nunca imaginé que sería esto, un puente lleno de gente y un equipo entero de AMAT-HU ya en el suelo antes de que yo llegara siquiera a verlo.
+-Llevo cuatro años imaginando este momento de una sola forma -dijo por fin, sin apartar los ojos del camino-. Yo encontrándolo primero. Yo hablando con él antes de que nadie más pudiera. Nunca imaginé que sería esto, un puente lleno de gente y un equipo entero de AMAT-HU ya en el suelo antes de que yo llegara siquiera a verlo.
 
 
-—Si volvió a la ciudad con eso puesto —dijo por fin—, es porque necesita algo que las ruinas no tienen. Escala. Gente. El río a la vista de todos, no escondido.
+-Si volvió a la ciudad con eso puesto -dijo por fin-, es porque necesita algo que las ruinas no tienen. Escala. Gente. El río a la vista de todos, no escondido.
 
 
-—¿Por qué el puente?
+-¿Por qué el puente?
 
 
-—Porque está sobre el agua —dijo Katalin—, y porque es imposible de vaciar en el tiempo que le queda a nadie.
+-Porque está sobre el agua -dijo Katalin-, y porque es imposible de vaciar en el tiempo que le queda a nadie.
 
 
 El teléfono de Park sonó antes de que pudiera preguntar algo más. Cartwright, no Ilona.
 
 
-—Nivel 2 significaba que yo estaría al tanto —dijo Cartwright, sin saludo—. No significaba que me quedaría al teléfono si esto se convertía en lo que Ilona acaba de describirme. Voy en camino. No voy a llegar a tiempo para el puente, agente, pero voy a llegar a tiempo para lo que venga después, y quiero que eso conste, para usted y para mí.
+-Nivel 2 significaba que yo estaría al tanto -dijo Cartwright, sin saludo-. No significaba que me quedaría al teléfono si esto se convertía en lo que Ilona acaba de describirme. Voy en camino. No voy a llegar a tiempo para el puente, agente, pero voy a llegar a tiempo para lo que venga después, y quiero que eso conste, para usted y para mí.
 
 
-—¿Por qué me lo dice ahora? —preguntó Park.
+-¿Por qué me lo dice ahora? -preguntó Park.
 
 
-—Porque si esto sale como Ilona teme que salga, alguien con mi firma tiene que estar cerca cuando empiecen a preguntar qué hacía AMAT dejando que un civil coreano se enfrentara solo a esto en medio de un puente lleno de gente —dijo Cartwright—. Haga lo que tenga que hacer. Ya no está solo en el papeleo, aunque lo esté en la calle.
+-Porque si esto sale como Ilona teme que salga, alguien con mi firma tiene que estar cerca cuando empiecen a preguntar qué hacía AMAT dejando que un civil coreano se enfrentara solo a esto en medio de un puente lleno de gente -dijo Cartwright-. Haga lo que tenga que hacer. Ya no está solo en el papeleo, aunque lo esté en la calle.
 
 
-Colgó antes de que Park pudiera contestar. Katalin no dijo nada, pero algo en cómo apretó el volante le dijo a Park que había entendido la frase completa igual de bien que él: nadie llegaba a tiempo. Todos llegaban a tiempo para lo que venía después.
+Colgó antes de que Park pudiera contestar. Katalin no dijo nada, pero algo en cómo apretó el volante le dijo a Park que había entendido la frase completa igual de bien que él, nadie llegaba a tiempo. Todos llegaban a tiempo para lo que venía después.
 
 
 ---
@@ -82,13 +82,13 @@ No parecía el mismo hombre que había cojeado fuera de la sala de máquinas de 
 Un segundo agente salió despedido hacia la baranda del puente, no cayó al agua, el propio hierro remachado lo detuvo con un sonido que Park sintió en los dientes antes de oírlo del todo.
 
 
-—Ese es el Grillete —dijo Katalin, ya bajando del coche—. Nunca lo había visto puesto. Ni en fotografías.
+-Ese es el Grillete -dijo Katalin, ya bajando del coche-. Nunca lo había visto puesto. Ni en fotografías.
 
 
 ---
 
 
-Park no tuvo tiempo de procesar del todo lo que estaba viendo antes de que pasara otra vez. Los cuatro agentes que quedaban en pie se movieron a la vez. Coordinados, entrenados, uno cerrando desde el norte con algo que Park no reconoció (un Domain de contención de área, una malla de Odem visible como calor sobre asfalto), los otros dos flanqueando.
+Park no tuvo tiempo de procesar del todo lo que estaba viendo antes de que pasara otra vez. Los cuatro agentes que quedaban en pie se movieron a la vez. Coordinados, entrenados, uno cerrando desde el norte con algo que Park no reconoció, un Domain de contención de área, una malla de Odem visible como calor sobre asfalto, los otros dos flanqueando.
 
 
 Zoltán no esperó a que terminaran de posicionarse.
@@ -106,7 +106,7 @@ Los otros dos ya estaban encima cuando eso pasó. Uno de ellos consiguió lo que
 Zoltán ni siquiera retrocedió el paso completo.
 
 
-—Eso hace unas horas me habría dolido —dijo, y el agente todavía estaba procesando esa frase cuando la mano de Zoltán le rodeó la muñeca del puño que acababa de soltar.
+-Eso hace unas horas me habría dolido -dijo, y el agente todavía estaba procesando esa frase cuando la mano de Zoltán le rodeó la muñeca del puño que acababa de soltar.
 
 
 No fue un movimiento que Park hubiera visto venir de nadie hasta ahora, ni siquiera de él mismo. Zoltán no devolvió el golpe. Dejó que el Grillete tirara a través de él, un segundo entero donde algo en su cara se apagó, los ojos perdiendo enfoque como si estuviera escuchando algo que no venía de la calle, y del punto de contacto salió una descarga que no era detonación ni era Presión, una onda de fuerza compacta que reventó hacia afuera en todas direcciones desde su mano, sin necesitar concentrarla primero en un punto. El agente salió despedido seis metros. El asfalto bajo los pies de Zoltán se agrietó en un círculo perfecto.
@@ -115,7 +115,7 @@ No fue un movimiento que Park hubiera visto venir de nadie hasta ahora, ni siqui
 Katalin se quedó quieta un instante, mirando la grieta.
 
 
-—Eso no es su Domain —dijo, casi sin voz—. Eso es la entidad, sin filtrar.
+-Eso no es su Domain -dijo, casi sin voz-. Eso es la entidad, sin filtrar.
 
 
 ---
@@ -127,7 +127,7 @@ El cuarto agente, todavía en pie, vio el hierro del panel de baranda arrancado 
 Zoltán no lo esquivó. Levantó el antebrazo derecho y algo se endureció sobre la piel un instante antes del impacto. No Manto entero, apenas una capa, lo justo para que el fragmento rebotara sin cortar. El agente ya estaba corriendo hacia la cobertura de un coche detenido cuando Zoltán cerró la distancia en tres pasos, más rápido de lo que el margen entre ambos debería haber permitido.
 
 
-—Buen intento —dijo Zoltán, y el resto de la frase no llegó a salir, porque el agente ya no estaba en condiciones de escucharla.
+-Buen intento -dijo Zoltán, y el resto de la frase no llegó a salir, porque el agente ya no estaba en condiciones de escucharla.
 
 
 ---
@@ -148,7 +148,7 @@ No lo esquivó. No lo bloqueó. Lo dejó entrar, y el impacto pareció costarle 
 El agente todavía tenía el puño contra las costillas de Zoltán cuando la mano de Zoltán ya le había cerrado alrededor del cuello.
 
 
-—Bien peleado —dijo Zoltán, sin ironía esta vez, casi con algo parecido a respeto—. Mejor que los otros cuatro.
+-Bien peleado -dijo Zoltán, sin ironía esta vez, casi con algo parecido a respeto-. Mejor que los otros cuatro.
 
 
 Lo soltó antes de que Park pudiera decidir si eso era una amenaza de muerte o no. El agente cayó, consciente, respirando, pero incapaz de levantarse, algo en las piernas ya no respondía del todo, como si el contacto le hubiera desconectado más que el aire.
@@ -166,31 +166,31 @@ El puente en sí ya no era el mismo que Park había visto desde trescientos metr
 Katalin ya corría hacia el puente cuando Park la alcanzó del brazo.
 
 
-—Espera —dijo—. Míralo. No es solo velocidad. Está a un paso de rango que ninguno de los dos hemos visto de cerca.
+-Espera -dijo-. Míralo. No es solo velocidad. Está a un paso de rango que ninguno de los dos hemos visto de cerca.
 
 
-—Es mi primo —dijo Katalin, sin dejar de mirar hacia adelante—. Y ese collar lo está matando mientras habla. ¿Lo ves? Cada vez que lo usa, algo en su cara se va un segundo entero antes de volver.
+-Es mi primo -dijo Katalin, sin dejar de mirar hacia adelante-. Y ese collar lo está matando mientras habla. ¿Lo ves? Cada vez que lo usa, algo en su cara se va un segundo entero antes de volver.
 
 
 Park lo había visto. Lo había registrado sin nombrarlo del todo, el mismo vacío breve que Zoltán mostraba cada vez, como si por un instante no fuera él quien estaba ganando la pelea.
 
 
-—Si entramos ahora, solos —dijo Park—, con esto —señaló el puente entero, la gente todavía huyendo hacia ambas orillas, los cinco agentes de AMAT-HU en el suelo—, no hay refuerzo detrás de nosotros. Ilona ya usó lo mejor que tenía.
+-Si entramos ahora, solos -dijo Park-, con esto -señaló el puente entero, la gente todavía huyendo hacia ambas orillas, los cinco agentes de AMAT-HU en el suelo-, no hay refuerzo detrás de nosotros. Ilona ya usó lo mejor que tenía.
 
 
-—Si no entramos —dijo Katalin—, sigue ahí, en medio de un puente lleno de gente, con algo que ya demostró que puede tirar a seis agentes entrenados en menos de un minuto.
+-Si no entramos -dijo Katalin-, sigue ahí, en medio de un puente lleno de gente, con algo que ya demostró que puede tirar a seis agentes entrenados en menos de un minuto.
 
 
 Park no tenía una respuesta limpia para eso. Ninguno de los dos la tenía.
 
 
-—Si cae con eso puesto —dijo Park, más despacio—, ¿qué te pasa a ti?
+-Si cae con eso puesto -dijo Park, más despacio-, ¿qué te pasa a ti?
 
 
 Katalin tardó en contestar.
 
 
-—Soy la siguiente —dijo—. Eso ya lo sabes. Lo que no sé es si la sucesión funciona igual si el Guardián anterior no muere del todo como Guardián, sino como esto en lo que se está convirtiendo ahora mismo, delante de nosotros.
+-Soy la siguiente -dijo-. Eso ya lo sabes. Lo que no sé es si la sucesión funciona igual si el Guardián anterior no muere del todo como Guardián, sino como esto en lo que se está convirtiendo ahora mismo, delante de nosotros.
 
 
 Park pensó en Ji-ho, en la única vez que había visto a alguien despachar una amenaza de escala imposible sin que pareciera costarle nada, y en cómo esa comodidad nunca había sido gratis del todo, solo invisible para quien miraba desde fuera. Lo que tenía delante ahora no era eso. Zoltán no estaba ganando gratis. Cada vez que el Grillete tiraba de él, algo se quedaba un poco más adentro de lo que había estado un minuto antes.
@@ -202,13 +202,13 @@ Eso no lo hacía menos peligroso. Lo hacía, si acaso, más urgente.
 A cien metros, sobre el asfalto agrietado y las torres de hierro remachado del puente, Zoltán se giró hacia ellos por primera vez desde que habían bajado del coche, como si llevara sintiéndolos ahí desde antes de que hablaran, y solo hubiera estado esperando a que terminaran.
 
 
-—Katalin —dijo, la voz llevando lo bastante lejos sobre el puente vacío de tráfico como para que ambos la oyeran con claridad—. Ya era hora de que alguien de la familia viniera a ver esto en persona, en vez de solo leerlo en un archivo.
+-Katalin -dijo, la voz llevando lo bastante lejos sobre el puente vacío de tráfico como para que ambos la oyeran con claridad-. Ya era hora de que alguien de la familia viniera a ver esto en persona, en vez de solo leerlo en un archivo.
 
 
-—No vine a ver nada, Zoltán —contestó ella, sin acercarse un paso—. Vine a decidir qué hacer contigo.
+-No vine a ver nada, Zoltán -contestó ella, sin acercarse un paso-. Vine a decidir qué hacer contigo.
 
 
-—Eso ya lo decidiste hace cuatro años —dijo él—, la primera vez que empezaste a seguirme sin decírselo a nadie de la casa. Solo que todavía no sabías que ibas a tener que hacerlo aquí, delante de gente que no entiende nada de lo que está viendo.
+-Eso ya lo decidiste hace cuatro años -dijo él-, la primera vez que empezaste a seguirme sin decírselo a nadie de la casa. Solo que todavía no sabías que ibas a tener que hacerlo aquí, delante de gente que no entiende nada de lo que está viendo.
 
 
 No dijo nada sobre Park. No hacía falta. El agente coreano ya estaba ahí, y por la forma en que Zoltán dejó caer los hombros medio centímetro, no cansancio, algo más parecido a anticipación, Park entendió que llevaba esperando esta parte de la noche desde mucho antes de que él supiera que existía.

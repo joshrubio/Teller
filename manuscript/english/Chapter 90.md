@@ -1,4 +1,4 @@
-# Chapter 90 — Val Bedretto
+# Chapter 90 — I Know How to Hold
 
 ---
 
@@ -16,7 +16,7 @@ The Valais group stepped a few meters away to decide, and the decision came fast
 
 Asha didn't protest, and she didn't acknowledge the nomination with any special gesture. She just looked at the valley for a moment, calculating something only she could see so far, and started assigning positions with the same economy she brought to everything else.
 
-"Pier and Riku, north flank, following the treeline. Petra and Dara, center, open ground, more visibility but more exposed. Nadia, with me, we take the south flank where the rock gets worse. Oliver" — she turned toward him a moment — "you move between all three groups. Nobody else on this team can read what you read. Use it."
+"Pier and Riku, north flank, following the treeline. Petra and Dara, center, open ground, more visibility but more exposed. Nadia, with me, we take the south flank where the rock gets worse. Oliver," she turned toward him a moment, "you move between all three groups. Nobody else on this team can read what you read. Use it."
 
 Nobody argued the assignments, though Oliver noticed, as they split off toward their positions, that Pier gave Asha a brief look, almost professional approval, the kind of gesture a man with his years of experience didn't hand out easily.
 
@@ -48,9 +48,9 @@ Nadia nodded, and something in the way she did it, without her usual quick, fake
 
 ---
 
-Oliver found the target almost by accident, or so it seemed at first, an irregularity in the outline of a rock that, on a second look, turned out to be the beacon, disguised under a thin layer of artificial moss. But when he moved closer to confirm it, trying to read whether there was anything more than a simple marker waiting there, the Registry handed him something he didn't know how to interpret: a violent spike of contrast, almost painful behind his eyes, followed by nothing at all, as if the signal had cut off mid-transmission. The beacon, he understood afterward, had some kind of AMAT emitter inside it, raw Odem stuffed into an object with no Domain behind it, exactly the kind of thing the Registry didn't know how to process cleanly, for lack of structure to read, not from an excess of it.
+Oliver found the target almost by accident, or so it seemed at first, an irregularity in the outline of a rock that, on a second look, turned out to be the beacon, disguised under a thin layer of artificial moss. But when he moved closer to confirm it, trying to read whether there was anything more than a simple marker waiting there, the Registry handed him something he didn't know how to interpret, a violent spike of contrast, almost painful behind his eyes, followed by nothing at all, as if the signal had cut off mid-transmission. The beacon, he understood afterward, had some kind of AMAT emitter inside it, raw Odem stuffed into an object with no Domain behind it, exactly the kind of thing the Registry didn't know how to process cleanly, for lack of structure to read, not from an excess of it.
 
-He stood still a moment, waiting for it to settle. It didn't, not fully, it spiked and dropped twice more, with no pattern he could recognize, before leveling off into something close to normal. He didn't mention it to anyone. There was nothing to mention yet, only the suspicion, uncomfortable and shapeless, that trying to read an object with Odem stuffed inside it but no Domain organizing it produced exactly that kind of echo: a discharge with no structure, impossible to turn into anything useful.
+He stood still a moment, waiting for it to settle. It didn't, not fully, it spiked and dropped twice more, with no pattern he could recognize, before leveling off into something close to normal. He didn't mention it to anyone. There was nothing to mention yet, only the suspicion, uncomfortable and shapeless, that trying to read an object with Odem stuffed inside it but no Domain organizing it produced exactly that kind of echo, a discharge with no structure, impossible to turn into anything useful.
 
 He marked the position for Asha and helped secure the beacon without saying another word about it.
 
@@ -68,13 +68,13 @@ Back in the van, with the valley already disappearing behind them in the rearvie
 
 Nadia, her ankle already bandaged and propped on another teammate's pack, didn't say anything, but Oliver saw her smile out the window, something small and private that didn't look built for anyone else to see.
 
-The hangar screens, that afternoon, took longer than usual to update, the system, Oliver guessed, processing something more complicated than the simple time and weight of an individual exercise. When the numbers finally appeared, the whole Valais team had climbed, not just Asha: she went from #41 to #34, Pier from #59 to #51, Petra from #105 to #95, Dara from #168 to #157, Riku from #173 to #163. Oliver climbed from #110 to #93, seventeen spots, more than anyone else. Nadia climbed more than anyone: from #213, dead last on the whole list, to #192.
+The hangar screens, that afternoon, took longer than usual to update, the system, Oliver guessed, processing something more complicated than the simple time and weight of an individual exercise. When the numbers finally appeared, the whole Valais team had climbed, not just Asha, she went from #41 to #34, Pier from #59 to #51, Petra from #105 to #95, Dara from #168 to #157, Riku from #173 to #163. Oliver climbed from #110 to #93, seventeen spots, more than anyone else. Nadia climbed more than anyone, from #213, dead last on the whole list, to #192.
 
 "The Redoubt," Reber said, catching the collective surprised faces before anyone had to ask out loud, "doesn't just score each of you separately. A team that works well together is worth more, together, than the sum of what each of you would be worth alone. Today you worked. The number notices, even if you have trouble believing it."
 
 Nadia stayed looking at her own number longer than the rest of them, her face still without the manufactured smile from other times. Twenty-one spots didn't pull her all the way out of the bottom of the list, but it was, by a wide margin, the biggest jump anyone in the group had made in a single exercise.
 
-Oliver thought, watching his own number climb by more than any single piece of the day's data explained on its own, finding the beacon shouldn't have been worth that much by itself, that maybe the Board, for once, was also measuring something he couldn't name yet himself: what it cost, and what it was worth, to move between three groups reading what nobody else could read.
+Oliver thought, watching his own number climb by more than any single piece of the day's data explained on its own, finding the beacon shouldn't have been worth that much by itself, that maybe the Board, for once, was also measuring something he couldn't name yet himself, what it cost, and what it was worth, to move between three groups reading what nobody else could read.
 
 ---
 

@@ -1,9 +1,9 @@
-# Chapter 10 — What Had No Name
+# Chapter 10 — One Civilian Unconscious
 
 
 The sound came split in two.
 
-First Park's impact, a burst of compressed air Oliver already recognized, shorter this time, more desperate than the last. Then, almost on top of it, something that wasn't a sound but the sudden absence of one: the invisible mouth closing over the same arm that had just struck.
+First Park's impact, a burst of compressed air Oliver already recognized, shorter this time, more desperate than the last. Then, almost on top of it, something that wasn't a sound but the sudden absence of one, the invisible mouth closing over the same arm that had just struck.
 
 Park didn't scream. He fell.
 
@@ -31,11 +31,11 @@ That, more than fear, was what got him fully on his feet.
 
 He took a step toward the gap.
 
-"Oliver, no—" Park's voice reached him broken, from the ground, with no strength left to be an order.
+"Oliver, no..." Park's voice reached him broken, from the ground, with no strength left to be an order.
 
 He didn't stop. The lines turned toward him the moment they registered the movement, as fast as they'd turned toward Park seconds before, and for the first time all night Oliver didn't feel hunted. He felt, finally, looked at head-on, the exact same feeling he'd spent two weeks avoiding naming, every time the notebook stared back at him from the attic floor.
 
-*Seventy-four names.* None of them had ever had this: someone able to see the whole stroke before it finished closing.
+*Seventy-four names.* None of them had ever had this, someone able to see the whole stroke before it finished closing.
 
 He put his hands into the center.
 
@@ -61,7 +61,7 @@ And then Oliver felt his legs stop being his.
 
 ---
 
-There was no pain. Just the cold certainty of falling, and then nothing, except one thought that arrived whole just before the rest of him went: *this shouldn't have cost so little.*
+There was no pain. Just the cold certainty of falling, and then nothing, except one thought that arrived whole just before the rest of him went, *this shouldn't have cost so little.*
 
 Park watched him fall from the ground, unable to move fast enough with two arms that no longer obeyed him, and reached his side a second too late, dropping onto his own side next to him to use his body's weight to turn him before his face hit the asphalt.
 
@@ -79,13 +79,13 @@ A man appeared sitting in the middle of the road, two doorways down, staring at 
 
 Further on, next to a mailbox, a woman appeared standing, in the exact same posture she must have held when the street took her, her purse still slung over her shoulder, her eyes fixed on a point that no longer had anything in front of it. It took her almost a minute to move. When she did, it was to check her purse, searching inside for something she couldn't find anymore, with the kind of repeated gesture of someone who knows something is missing without being able to say exactly what.
 
-Park counted three more before he stopped counting. Expelled, not destroyed, the same distinction he'd read in a report years ago without ever really understanding, up close, what it meant: that the city gave them back whole on the outside and with something missing on the inside, the same emptiness he'd already seen in Oliver, spread now among strangers, a small gap where a minute used to be, a face, some ordinary certainty they were never getting back.
+Park counted three more before he stopped counting. Expelled, not destroyed, the same distinction he'd read in a report years ago without ever really understanding, up close, what it meant, that the city gave them back whole on the outside and with something missing on the inside, the same emptiness he'd already seen in Oliver, spread now among strangers, a small gap where a minute used to be, a face, some ordinary certainty they were never getting back.
 
 He counted without deciding to, the same professional reflex that made him measure anything that could be measured. Nineteen minutes since Dunmore had gone dark. If his memory of reports he'd never actually had to use in the field wasn't failing him, there were five more before the grid finished stabilizing completely.
 
 Five minutes was a long time for a kid bleeding from the nose who wasn't answering to his own name.
 
-With both arms useless against his body, Park did the only thing he had left: he dropped to his knees beside Oliver, pressed his forehead against his shoulder for a second, not as a gesture, but because his legs were starting to fail him too, and hunted with his chin for the pocket of his own jacket, where the phone had been buzzing, silent, ever since the Authority had started converging on him.
+With both arms useless against his body, Park did the only thing he had left, he dropped to his knees beside Oliver, pressed his forehead against his shoulder for a second, not as a gesture, but because his legs were starting to fail him too, and hunted with his chin for the pocket of his own jacket, where the phone had been buzzing, silent, ever since the Authority had started converging on him.
 
 He couldn't get it out with his hands.
 
@@ -137,7 +137,7 @@ Before they separated him from Oliver completely, he caught the two agents lifti
 
 Park didn't answer.
 
-He looked at his own watch, twisted on the wrist he could no longer move to check it properly, and calculated anyway, by the same old reflex: twenty-four minutes, almost to the second, since the first light on Dunmore had died.
+He looked at his own watch, twisted on the wrist he could no longer move to check it properly, and calculated anyway, by the same old reflex, twenty-four minutes, almost to the second, since the first light on Dunmore had died.
 
 The city around him was already fully lit again.
 

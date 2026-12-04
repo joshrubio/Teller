@@ -1,4 +1,4 @@
-# Chapter 6 — What He'd Already Decided
+# Chapter 6 — If I Were You, I'd Take It
 
 
 It took him eight years to go from knowing the number to having a plan that could do something about it.
@@ -7,13 +7,13 @@ They weren't eight lost years, though sometimes, looking back, he had trouble na
 
 His father, who'd gotten his trucker's license a year after closing the shop, the road paid better than anything else he knew how to do with his hands, and spent three or four nights a week away, never asked where the extra money came from that sometimes turned up in the jar in the kitchen. Oliver decided, without arguing it out with himself any more than he had to, that it was better that way for both of them.
 
-Gary, in those eight years, turned into a different man almost imperceptibly, the way a stair tread wears down: still kind, still laughing at his own jokes before anyone else got them, but he'd stopped proposing new plans, stopped talking about opening something else with his name on the door. Oliver saw him, on the nights his father stopped home between routes, sitting at the kitchen table with papers that weren't the shop's, rent bills, route sheets, never quite doing anything with them, just looking at them, as if looking were already, in itself, an exhausting kind of work. Oliver decided, at some point in those years, that his father had spent all the precision he had on a single attempt, and had none left over for another. He, on the other hand, still had plenty to spare.
+Gary, in those eight years, turned into a different man almost imperceptibly, the way a stair tread wears down, still kind, still laughing at his own jokes before anyone else got them, but he'd stopped proposing new plans, stopped talking about opening something else with his name on the door. Oliver saw him, on the nights his father stopped home between routes, sitting at the kitchen table with papers that weren't the shop's, rent bills, route sheets, never quite doing anything with them, just looking at them, as if looking were already, in itself, an exhausting kind of work. Oliver decided, at some point in those years, that his father had spent all the precision he had on a single attempt, and had none left over for another. He, on the other hand, still had plenty to spare.
 
 At twenty-one, with a folder of his own, his, not his father's, bought new on purpose, he showed up at the Dunmore shop on a Tuesday afternoon, the same kind of day his father had chosen twenty-two years earlier, though neither of them knew it yet.
 
 ---
 
-Farid Yamal had aged the way men age who never let anything show visibly: slowly, on the outside, with more years inside than his face let on. He looked at the kid in front of him with the same old reflex, age, clothes, how much of a hurry he was in, and took a full second, something rare for him, to match the face to a memory he hadn't needed in years.
+Farid Yamal had aged the way men age who never let anything show visibly, slowly, on the outside, with more years inside than his face let on. He looked at the kid in front of him with the same old reflex, age, clothes, how much of a hurry he was in, and took a full second, something rare for him, to match the face to a memory he hadn't needed in years.
 
 "You have a safe you never let me weigh," Oliver said, with no greeting first, because he'd rehearsed the line long enough for it to sound more natural than it was.
 
@@ -63,7 +63,7 @@ Park talked little, and when he did, he said less than it seemed. He had a way o
 
 They got along the way people get along who expect nothing from each other. Oliver made technical jokes nobody else understood; Park listened to them with a serious attention Oliver took months to recognize as the only way Park had of laughing at something.
 
-One night, closing up the Dunmore shop, Oliver explained to Park, unprompted, why the old register always jammed at the same hour every afternoon, a capacitor losing charge in the heat, nothing fifteen dollars and half an hour couldn't fix, if anyone actually cared to fix it instead of hitting it whenever it stuck. Park listened to the whole thing without interrupting, and at the end asked only:
+One night, closing up the Dunmore shop, Oliver explained to Park, unprompted, why the old register always jammed at the same hour every afternoon, a capacitor losing charge in the heat, nothing fifteen dollars and half an hour couldn't fix, if anyone actually cared to fix it instead of hitting it whenever it stuck. Park listened to the whole thing without interrupting, and at the end asked only.
 
 "So why don't you fix it?"
 
@@ -75,7 +75,7 @@ One afternoon, a client who'd been turned down for a loan got violent at the Fos
 
 ---
 
-The motorcycle showed up the same afternoon as the furious client in Foster. Oliver had stayed late at Dunmore, alone, cross-referencing on his laptop the closing numbers from the last two years on the three accounts Farid handled in person, a habit that had started out of boredom and had become, without his fully deciding it, almost a nightly ritual. They all closed the same way: never a hundred percent, always something very close to ninety, never further off that figure than rounding could explain. He was noting the third match on a separate sheet when a voice sounded right behind him, calm, almost casual.
+The motorcycle showed up the same afternoon as the furious client in Foster. Oliver had stayed late at Dunmore, alone, cross-referencing on his laptop the closing numbers from the last two years on the three accounts Farid handled in person, a habit that had started out of boredom and had become, without his fully deciding it, almost a nightly ritual. They all closed the same way, never a hundred percent, always something very close to ninety, never further off that figure than rounding could explain. He was noting the third match on a separate sheet when a voice sounded right behind him, calm, almost casual.
 
 "Doesn't that seem strange to you?"
 
@@ -89,7 +89,7 @@ Park tilted his head, just slightly. "Buddy... it's eleven forty-five."
 
 It took no more than that for him to accept.
 
-The ride started without words. It was several streets later when Park spoke, without raising his voice, like someone thinking out loud more than talking to another person:
+The ride started without words. It was several streets later when Park spoke, without raising his voice, like someone thinking out loud more than talking to another person.
 
 "Don't get fixated on things like that. Numbers fail all the time. Sometimes it's better to leave errors where they are."
 
@@ -105,7 +105,7 @@ He stayed quiet for a whole traffic light after saying that, and when he spoke a
 
 "Because it scares normal people without helping them any." The light changed. Park accelerated before finishing the sentence, as if he wanted the engine noise to carry off the last part. "And because people who aren't entirely normal, sometimes it changes them."
 
-He didn't say anything else for the rest of the ride. Oliver didn't ask either, though the sentence kept turning over in his mind with the same insistence a badly closed system keeps demanding attention in the background long after you've stopped looking at it directly. He filed it where he filed everything that still had no place: in some mental drawer sorted by date, waiting for the rest of the context that would make it fit.
+He didn't say anything else for the rest of the ride. Oliver didn't ask either, though the sentence kept turning over in his mind with the same insistence a badly closed system keeps demanding attention in the background long after you've stopped looking at it directly. He filed it where he filed everything that still had no place, in some mental drawer sorted by date, waiting for the rest of the context that would make it fit.
 
 The motorcycle took the last curve and stopped in front of the house in Shelter 9, two floors and an attic, aged brick, the faded GARY'S REPAIR sign that no one had bothered to take down.
 

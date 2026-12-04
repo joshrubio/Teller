@@ -79,7 +79,7 @@ updated: 2026-06-17
 <!-- canonical -->
 Cuestiona el patrón de reclutamiento de Kaspar a través de preguntas genuinas, no politizadas — no está informada del contexto local, pero sus preguntas simples hacen brotar dudas reales en las respuestas de Kaspar sin que él las resuelva del todo. Presencia (o se entera) del episodio de Yesenia, la niña cuyo Domain se manifiesta en público en la plaza (grietas radiales en el suelo, un jarrón levitando), y conecta explícitamente su futuro con el de Camilo, el aliado adulto de Kaspar — "vas a acabar como Camilo... y ella no va a saber que hay otra forma de que esto termine." Kaspar admite sin rodeos que se aprovecha de la soledad de la gente que recluta; ella no tiene respuesta lista para eso. Pregunta también por las velas rituales en la montaña — Kaspar responde "es una historia para otro día" (paga en Cap110).
 
-## Libro 2 — Cap 110 ("Lo que espera en la niebla", escrito 2026-09-22)
+## Libro 2 — Cap 110 ("No te pido que me creas a mí", escrito 2026-09-22)
 
 <!-- canonical -->
 Doña Zulay le cuenta la leyenda de María Lionza en el porche. De madrugada, Yusuf la encuentra junto al pozo — la reconoce del Centro (entrenaron juntos en Valais), le pregunta por Oliver, y le dice que ya avisó a AMAT de la ubicación de Kaspar: "eso te da una ventana, ahora mismo, para decidir tú misma qué hacer con ella, antes de que alguien más decida por ti otra vez." Antes de que Sisi pueda responder del todo, ambos oyen un paso a espaldas de Yusuf que no es ni de él ni de ella — cliffhanger sin resolver.

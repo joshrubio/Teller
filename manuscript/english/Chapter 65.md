@@ -1,16 +1,16 @@
-# Chapter 65 — Threshold
+# Chapter 65 — Watch the Odem, Not the Technique
 
 Spring came to the Valais from below.
 
-First it was the edges of the valley, the very pale green starting to show on the farms Pier had mentioned back in January, visible now from the north corridor windows. Then the middle slopes, snow retreating toward the peaks with the reluctance of something that knows it will lose but takes its time accepting it. The Center's inner courtyard was one of the last places to notice: at fourteen hundred meters, winter held on until it couldn't anymore, and when it gave way, it gave way all at once, a week of mud and damp cold, and then, with no visible transition, different air. More oxygen. More weight in the light.
+First it was the edges of the valley, the very pale green starting to show on the farms Pier had mentioned back in January, visible now from the north corridor windows. Then the middle slopes, snow retreating toward the peaks with the reluctance of something that knows it will lose but takes its time accepting it. The Center's inner courtyard was one of the last places to notice, at fourteen hundred meters, winter held on until it couldn't anymore, and when it gave way, it gave way all at once, a week of mud and damp cold, and then, with no visible transition, different air. More oxygen. More weight in the light.
 
 It was week twenty-four when the courtyard finally dried enough to use it differently.
 
 The subjects were around the perimeter, standing or sitting on the outer benches. Some still had their coats on, mid-April sun at that altitude barely warmed anything before noon. Pier stood by the north wall, arms crossed, the posture of someone watching because he's seen it all before and still watches anyway. Riku to his right, index finger raised without knowing it. Asha and Sisi a bit further toward the south corner, Asha in the middle of something that had the shape of an explanation. Sabine next to Oliver. Nadia on his other side, eyes on the center of the courtyard.
 
-At the center of the courtyard: Park and Yusuf.
+At the center of the courtyard, Park and Yusuf.
 
-Oliver watched them with the two layers of attention he'd spent weeks learning to keep separate. The first layer was the usual one, the Registry, the signatures, the distributed Odem of the whole group around the perimeter. The second was new: the one that didn't read signatures but Odem in motion, the one Park had taught him to separate from the noise outdoors, the one he'd first found across three straight nights with the room dark and his feet moving in socks, and had repeated almost every night since, on the cold floor, the same sequence, until finding it stopped costing him anything.
+Oliver watched them with the two layers of attention he'd spent weeks learning to keep separate. The first layer was the usual one, the Registry, the signatures, the distributed Odem of the whole group around the perimeter. The second was new, the one that didn't read signatures but Odem in motion, the one Park had taught him to separate from the noise outdoors, the one he'd first found across three straight nights with the room dark and his feet moving in socks, and had repeated almost every night since, on the cold floor, the same sequence, until finding it stopped costing him anything.
 
 The two layers weren't yet telling him the same thing about what was happening in the center of the courtyard.
 
@@ -26,7 +26,7 @@ Yusuf opened with a three-strike sequence, fast, precise, with the economy of so
 
 "How much Park's got. How much he's changed." A pause. "He always does that when it's been a while since he's watched someone work. The first two exchanges are his, not the fight's."
 
-Oliver filed that away mentally. Second exchange: Yusuf ran longer, testing Park's response at maximum extension. Park gave ground for three steps, then planted and stopped the sequence with an open hand on Yusuf's forearm. The pressure was enough to brake the movement. Yusuf felt it. He pulled back slowly.
+Oliver filed that away mentally. Second exchange, Yusuf ran longer, testing Park's response at maximum extension. Park gave ground for three steps, then planted and stopped the sequence with an open hand on Yusuf's forearm. The pressure was enough to brake the movement. Yusuf felt it. He pulled back slowly.
 
 "The hand," Nadia said.
 
@@ -192,13 +192,13 @@ Ninth exchange.
 
 Yusuf didn't attack right away.
 
-He stayed where he was, one second, two, and Oliver watched what had started at the end of the eighth finish completing: Yusuf's Odem distribution gathered in. The hands. The forearms. The ribs. It wasn't the fluid movement of Odem control the group had spent months practicing in the courtyard, it was deliberate, rapid concentration, the Odem pulling into the points of impact and reception with a gradient Oliver had learned to tell apart from technique. Technique flowed. This didn't flow. This locked in place.
+He stayed where he was, one second, two, and Oliver watched what had started at the end of the eighth finish completing. Yusuf's Odem distribution gathered in. The hands. The forearms. The ribs. It wasn't the fluid movement of Odem control the group had spent months practicing in the courtyard, it was deliberate, rapid concentration, the Odem pulling into the points of impact and reception with a gradient Oliver had learned to tell apart from technique. Technique flowed. This didn't flow. This locked in place.
 
 It was the signature of an active Domain.
 
 Then Yusuf attacked.
 
-The difference was immediate. Park gave three steps in the first two seconds, more than in any exchange before. Two strikes landed on his side and shoulder with nothing Park could put between them. He took them. The sound was different from every contact before it: drier, more final, like the seventh exchange but arriving from the wrong side.
+The difference was immediate. Park gave three steps in the first two seconds, more than in any exchange before. Two strikes landed on his side and shoulder with nothing Park could put between them. He took them. The sound was different from every contact before it, drier, more final, like the seventh exchange but arriving from the wrong side.
 
 "His Domain's active," Nadia said, without lowering her voice.
 
@@ -208,7 +208,7 @@ Nobody around the perimeter responded.
 
 Tenth exchange.
 
-Park gave ground from the start. Bought with precision, not retreat, the kind of terrain you give up in order to read. Yusuf followed and didn't let him use it. The exchanges shortened: less geometry, more weight, each strike landing before the last one had finished resolving.
+Park gave ground from the start. Bought with precision, not retreat, the kind of terrain you give up in order to read. Yusuf followed and didn't let him use it. The exchanges shortened, less geometry, more weight, each strike landing before the last one had finished resolving.
 
 Three strikes landed clean. Park's hip. His shoulder. Once, clean, the chest.
 
@@ -220,7 +220,7 @@ Oliver read Park's distribution between impact and impact. Uniform. Controlled. 
 
 "Why?"
 
-Oliver didn't answer. What he saw was that: something present in Park's signature that still had no exit. Yusuf launched a five-strike sequence at the end of the exchange. The last three landed with no possible answer.
+Oliver didn't answer. What he saw was that, something present in Park's signature that still had no exit. Yusuf launched a five-strike sequence at the end of the exchange. The last three landed with no possible answer.
 
 Park's signature didn't change.
 
@@ -234,7 +234,7 @@ Yusuf attacked and found Park exactly where he'd left him, no deflection, no bou
 
 It arrived before the first contact.
 
-It wasn't gradual. Park's distribution changed in an instant: the Odem stopped flowing toward the contact points the way technique did, the thing Oliver already knew how to read, and instead gained density across the whole body at once. More resistant to displacement. More present in the space it occupied. The signature didn't redistribute. It became more definite. Oliver had seen it once before, in the seventh exchange, but from outside it. Now he knew how to tell it apart.
+It wasn't gradual. Park's distribution changed in an instant, the Odem stopped flowing toward the contact points the way technique did, the thing Oliver already knew how to read, and instead gained density across the whole body at once. More resistant to displacement. More present in the space it occupied. The signature didn't redistribute. It became more definite. Oliver had seen it once before, in the seventh exchange, but from outside it. Now he knew how to tell it apart.
 
 It wasn't body technique. It was the Domain.
 
@@ -244,7 +244,7 @@ Park didn't move. Yusuf's Odem, concentrated to its maximum at the point of impa
 
 Park counter-struck with the Domain still active.
 
-Oliver saw the signature at the instant of contact: Park's Odem, denser than before, at the exact point of impact for the length of a heartbeat, then back to its normal distribution. Yusuf took it on the shoulder with his own Domain at maximum. The sound was different from every one before it.
+Oliver saw the signature at the instant of contact, Park's Odem, denser than before, at the exact point of impact for the length of a heartbeat, then back to its normal distribution. Yusuf took it on the shoulder with his own Domain at maximum. The sound was different from every one before it.
 
 Yusuf took a step back.
 
@@ -272,7 +272,7 @@ Nadia passed him on her way out.
 
 "Condition four," she said, without stopping. "Whenever you're ready."
 
-Oliver watched her back. It was the first time any of them had said it like that, no scheduled session, no Maren as witness. Just: *whenever you're ready.*
+Oliver watched her back. It was the first time any of them had said it like that, no scheduled session, no Maren as witness. Just, *whenever you're ready.*
 
 He continued inside.
 
@@ -304,7 +304,7 @@ Two seconds left over. Next week, maybe six.
 
 Yusuf found Park in the corridor as he came out of the east wing.
 
-They walked together a stretch without speaking, which was Yusuf's usual way of starting a conversation. Then, without looking at him:
+They walked together a stretch without speaking, which was Yusuf's usual way of starting a conversation. Then, without looking at him.
 
 "I lost."
 

@@ -1,12 +1,12 @@
-Capítulo 179 — Aire Caldeado
+Capítulo 179 — Pegas más flojo
 
-*18 de julio, 07:25 — campo roto*
+*18 de julio, 07:25, campo roto*
 
 Harlan escupió el chicle.
 
 Park lo vio por el rabillo del ojo, de rodillas en la grava, con la cadera enroscada y el pie izquierdo respondiéndole a medias. El hombre se había incorporado en el cráter con los guijarros en los bolsillos del chaleco, y escupió una bola rosa del tamaño de una moneda con un gesto de desprecio, como quien se quita de encima una mala compañía. La bola voló. Cayó entre los omóplatos del joven, que no se volvió. Se pegó a la camisa.
 
-—Cinco —dijo Harlan—. Cuatro.
+-Cinco -dijo Harlan-. Cuatro.
 
 La explosión no fue pequeña.
 
@@ -16,13 +16,13 @@ Cuando los abrió, una columna de humo negro subía deshilachándose sobre el ca
 
 Dio un paso al frente, con el hombro caído, y por primera vez Park lo oyó decir una palabra sin alegría.
 
-—Eso duele.
+-Eso duele.
 
 Se llevó la mano a la espalda, tanteó, y la sacó roja.
 
 *Harlan*, dijo Voronin por el Coro.
 
-—Ya lo sé.
+-Ya lo sé.
 
 Harlan lanzó el primer guijarro, que cruzó el campo en línea recta y se hundió en la tierra a dos metros de los pies del joven. Lanzó el segundo. El tercero. Los tres estallaron a la vez, tres golpes sordos que levantaron grava en cortina y le llenaron la cara de polvo y esquirlas al joven, que retrocedió de dos saltos, atrás y otra vez atrás, con el antebrazo ante los ojos. No lo hirieron. Lo apartaron, que era para lo que estaban. Y lo apartaron hacia el sur y hacia la izquierda, hacia el lado en el que ya no tenía brazo.
 
@@ -46,7 +46,7 @@ No era posible. Harlan, en el cráter, cubierto de grava. Kiki, a diez metros, c
 
 El joven ladeó la cabeza.
 
-—Cuál —murmuró.
+-Cuál -murmuró.
 
 Miró a Sabine. Park comprendió lo que iba a pasar un segundo antes, por el modo en que el joven dejaba de mirar a todos y miraba a una sola.
 
@@ -78,7 +78,7 @@ No se movió.
 
 Park no se detuvo a mirar. Una mirada y un hecho. Se echó tras él.
 
-—Perdona —dijo el joven, y no hubo nadie a quien pedírselo.
+-Perdona -dijo el joven, y no hubo nadie a quien pedírselo.
 
 Lev se levantó.
 
@@ -100,11 +100,11 @@ Nadie estaba donde había estado.
 
 ---
 
-*18 de julio, 07:29 — campo roto*
+*18 de julio, 07:29, campo roto*
 
 El vapor no se iba. Se abría y se cerraba sobre el campo como una respiración, y dentro no había arriba ni abajo. Park y Kiki estaban espalda contra espalda detrás de una losa caída.
 
-—¿Dónde? —dijo Kiki.
+-¿Dónde? -dijo Kiki.
 
 *Park*, dijo Voronin por el Coro. *Dime dónde.*
 
@@ -118,7 +118,7 @@ A tres metros sobre las losas, en un hueco del vapor, sin nada debajo. La piel, 
 
 Miró hacia el este, por encima de las copas, donde algo muy alto y muy lejos cruzaba el cielo sin ruido, y sonrió. Después miró a Lev, de cerca.
 
-— Buen intento —dijo, con una admiración sincera—. No te rompas todavía. Me has gustado.
+-Buen intento -dijo, con una admiración sincera-. No te rompas todavía. Me has gustado.
 
 Lo apartó hacia un costado, como se aparta una cortina, y abrió la mano.
 
@@ -126,7 +126,7 @@ Park ya se había ido. Soltó lo que traía guardado en un solo empuje de pierna
 
 Lev no se movía. Tenía todo el cuerpo rojo, de la cara a los pies, como tras una insolación brutal, las cejas chamuscadas, los labios agrietados y los dos brazos, de los hombros a las yemas, pelados en carne viva. La escarcha se le derretía en el pelo. Park le puso la oreja junto a la boca. Un aire corto, pequeño, seguido. Y le recordó a como lo había sacado del agua tiempo atrás.
 
-—Vive —dijo, por el Coro, y por primera vez en toda la mañana tuvo ganas de reírse.
+-Vive -dijo, por el Coro, y por primera vez en toda la mañana tuvo ganas de reírse.
 
 *Déjalo ahí y vuelve. Subo*, dijo Voronin, y Park oyó que hablaba corriendo.
 
@@ -136,13 +136,13 @@ Cayó con un pie en cada losa, y Pier cerró el puño desde la terraza y el pie 
 
 *Blyad, Pier*, dijo Voronin.
 
-—Estoy —dijo él, sin aire.
+-Estoy -dijo él, sin aire.
 
 La ola de grava del pisotón entró en el cráter de Harlan y lo cubrió hasta el pecho.
 
 El joven fue hacia delante, y allí estaba Whitfield, que había salido corriendo del bosque por el surco de los siete troncos, agazapado como animal, corriendo con una mano al costado, desde el cual sangraba. Los antebrazos un solo morado negro.
 
-—Cinco —dijo el párroco, apenas.
+-Cinco -dijo el párroco, apenas.
 
 Y entró con un gancho al costado derecho, sin aviso, y el joven se dobló con una palmada hueca que le hizo ceder algo desde dentro. El revés del único brazo que le quedaba, veloz cual látigo, cayó sobre los antebrazos cruzados de Whitfield y lo dobló de rodillas, sin aire.
 
@@ -158,7 +158,7 @@ Whitfield se levantó sin aire, Kiki volvió a la carrera, y el joven no pudo ap
 
 El joven no la vio venir, entró por el flanco que había dejado libre al golpear a Kiki y con todo el Odem del brazo bajado hasta las yemas, junto dos dedos, rigidos y los hundió en el hueco bajo la axila del brazo que le quedaba, donde el nervio pasa cerca de la piel. El brazo se le soltó de golpe al joven, como cortado por dentro.
 
-—Ah —dijo el joven, y miró por encima del hombro con la cara de un niño al que le han tocado la espalda—. Una más.
+-Ah -dijo el joven, y miró por encima del hombro con la cara de un niño al que le han tocado la espalda-. Una más.
 
 Giró sobre sí mismo, con el brazo dormido colgándole, y el giro barrió el círculo como una mano que barre migas. Whitfield salió despedido, Kiki rodó otra vez y Voronin se tiró hacia atrás con el aire moviendole el pelo.
 
@@ -178,11 +178,11 @@ El golpe se paró en la palma. El campo que se había plegado a su paso se despl
 
 El joven lo miró por encima del hombro, de cerca, como había mirado a Lev.
 
-—Ahora que te veo de cerca, no eres él —dijo. No era un reproche. Lo dijo como se dice la hora—. Pegas más flojo.
+-Ahora que te veo de cerca, no eres él -dijo. No era un reproche. Lo dijo como se dice la hora-. Pegas más flojo.
 
 Lo soltó. Sonreía, con la misma sonrisa de antes, y algo más.
 
-—Qué divertido, de verdad —dijo—. Pero acabo de ver a un viejo conocido, tendrán que disculparme.
+-Qué divertido, de verdad -dijo-. Pero acabo de ver a un viejo conocido, tendrán que disculparme.
 
 Y en lo que dura un parpadeo dejó de estar donde estaba. Hubo un estampido de grava en el hueco que dejaron sus pies, y el vapor se cerró sobre el sitio.
 

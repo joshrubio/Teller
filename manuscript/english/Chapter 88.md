@@ -1,10 +1,10 @@
-# Chapter 88 — 1727
+# Chapter 88 — Nobody Decides Alone
 
 ---
 
 Anka led them to a place none of the Valais group had known existed.
 
-They went down three flights on a service stairwell Oliver had never seen anyone use, the air changing temperature with every landing until it settled into the dry, constant cold of a place that never saw direct sunlight. The door at the bottom had no sign, only a numeric keypad and a sensor Anka activated without needing to look, and when it opened, it revealed a room far bigger than the door had promised: metal shelving up to the ceiling, hundreds of identical archive boxes, and the particular smell of old paper that no ventilation system ever quite managed to mask.
+They went down three flights on a service stairwell Oliver had never seen anyone use, the air changing temperature with every landing until it settled into the dry, constant cold of a place that never saw direct sunlight. The door at the bottom had no sign, only a numeric keypad and a sensor Anka activated without needing to look, and when it opened, it revealed a room far bigger than the door had promised, metal shelving up to the ceiling, hundreds of identical archive boxes, and the particular smell of old paper that no ventilation system ever quite managed to mask.
 
 "The real archive," Anka said, no ceremony to it. "Not the digitized version they use in the Classification Room. This is what's left when someone decides a case is too important to trust to a server alone."
 
@@ -18,11 +18,11 @@ All three groups had arrived together, something that hadn't happened since the 
 
 Nobody asked anything else after that.
 
-An unnamed instructor, one of the ones who came and went through the complex without anyone ever really getting to know them, handed out the boxes: three metal carts, one per group, each with a reference number hand-painted on the side. Valais's cart had a "7" in ink nearly worn away, and for no real reason it struck Oliver as heavier than a plain number had any right to feel.
+An unnamed instructor, one of the ones who came and went through the complex without anyone ever really getting to know them, handed out the boxes, three metal carts, one per group, each with a reference number hand-painted on the side. Valais's cart had a "7" in ink nearly worn away, and for no real reason it struck Oliver as heavier than a plain number had any right to feel.
 
 ---
 
-Valais's boxes came with a reference number and nothing else. Petra was the first to lift the lid, and the first file she pulled out was so thin it looked almost empty, two pages, a letter translated from German, the date smudged but legible: *1727*.
+Valais's boxes came with a reference number and nothing else. Petra was the first to lift the lid, and the first file she pulled out was so thin it looked almost empty, two pages, a letter translated from German, the date smudged but legible, *1727*.
 
 "Private correspondence," Petra said, skimming. "Between two people who never quite name themselves. Something about 'brethren' and 'the work that's beginning.' Not much more than that."
 
@@ -34,7 +34,7 @@ Nadia pulled out the third, and this one actually had some meat to it, an unsign
 
 "This isn't general history anymore," Nadia said. "This is someone inside AMAT documenting something, long after it happened."
 
-Oliver picked up the fourth document almost without thinking, different from the rest at first glance, not an administrative letter or a typed summary but a much older handwritten copy, the script careful, almost calligraphic, organized into numbered lines he recognized by shape before he recognized the language: verses. The instant his fingers touched it, something about the paper felt different from everything else in the box, not a Domain reading, nothing that clear, but the kind of faint contrast he'd spent months learning to pick out from background noise, except denser here, as if generation after generation had held this same fragment with the same intensity of conviction, layered one on top of the other, until it left an echo three hundred years hadn't fully erased.
+Oliver picked up the fourth document almost without thinking, different from the rest at first glance, not an administrative letter or a typed summary but a much older handwritten copy, the script careful, almost calligraphic, organized into numbered lines he recognized by shape before he recognized the language, verses. The instant his fingers touched it, something about the paper felt different from everything else in the box, not a Domain reading, nothing that clear, but the kind of faint contrast he'd spent months learning to pick out from background noise, except denser here, as if generation after generation had held this same fragment with the same intensity of conviction, layered one on top of the other, until it left an echo three hundred years hadn't fully erased.
 
 "This one has something," he said, not sure how else to put it. "A lot more than the others. I don't know exactly what."
 
@@ -80,17 +80,17 @@ He didn't say anything about that either. He just returned the box and kept walk
 
 ---
 
-Johanna's group moved differently from the other two, slower than Dax, more methodical than Valais, every document read twice before moving to the next. It was Johanna who found the piece that finally closed the pattern, an almost illegible fragment mentioning, among other things, "the Ephesians framework, turned inward" — and instead of keeping it for her own group, she carried it straight to the center of the room.
+Johanna's group moved differently from the other two, slower than Dax, more methodical than Valais, every document read twice before moving to the next. It was Johanna who found the piece that finally closed the pattern, an almost illegible fragment mentioning, among other things, "the Ephesians framework, turned inward," and instead of keeping it for her own group, she carried it straight to the center of the room.
 
 "I already knew this," she said, not needing to check the paper again. "Not this specific document. The history behind it. Zinzendorf, the Moravian Brethren, a network that started as private correspondence between people who'd decided to live their faith in a way Rome didn't recognize, and the Reformed churches didn't fully recognize either. 1727 is the year the tradition itself marks as the moment it stopped being a group of friends writing letters and became something with intent of its own."
 
 "How do you know that?" Iker said, from the other side of the room, the first time anyone outside Valais had asked the question out loud.
 
-"Because my own family comes from the same dissident tradition, just a branch that split off a century earlier," Johanna said. "Waldensians. Persecuted in the same Alpine valleys for generations, before anyone thought about formalizing anything. By the time people like Zinzendorf decided to organize into something that eventually became this" — she opened her arms, taking in the whole archive — "my family had already spent centuries surviving without asking any institution for permission. We never integrated. That's why I know the history from the inside, not from a file."
+"Because my own family comes from the same dissident tradition, just a branch that split off a century earlier," Johanna said. "Waldensians. Persecuted in the same Alpine valleys for generations, before anyone thought about formalizing anything. By the time people like Zinzendorf decided to organize into something that eventually became this," she opened her arms, taking in the whole archive, "my family had already spent centuries surviving without asking any institution for permission. We never integrated. That's why I know the history from the inside, not from a file."
 
 Anka, who'd been watching from the center of the room without stepping in, spoke for the first time since handing out the boxes.
 
-"Johanna's group gets there first," she said. "Complete pattern: Zinzendorf, 1727, the letter network that precedes everything this institution eventually became." She turned her head, not needing to look to know it was there, toward the document still in Oliver's hand. "And since someone's already done the work of digging up the original: that letter is the full source. Ephesians, chapter six, verse twelve. That's where the two terms this organization ended up adopting as formal vocabulary come from, 'Authorities,' which we use to name any documented anomaly, without exception, and 'Ruler,' reserved for the highest category. Neither one describes benevolent celestial forces in the original text. They describe forces you have to prepare against. AMAT was born from people who already thought that way before they had a name for themselves, and it's never once stopped to ask whether that starting point distorts everything it built on top of it."
+"Johanna's group gets there first," she said. "Complete pattern, Zinzendorf, 1727, the letter network that precedes everything this institution eventually became." She turned her head, not needing to look to know it was there, toward the document still in Oliver's hand. "And since someone's already done the work of digging up the original, that letter is the full source. Ephesians, chapter six, verse twelve. That's where the two terms this organization ended up adopting as formal vocabulary come from, 'Authorities,' which we use to name any documented anomaly, without exception, and 'Ruler,' reserved for the highest category. Neither one describes benevolent celestial forces in the original text. They describe forces you have to prepare against. AMAT was born from people who already thought that way before they had a name for themselves, and it's never once stopped to ask whether that starting point distorts everything it built on top of it."
 
 Nobody in the room said anything for a moment.
 
@@ -108,7 +108,7 @@ Johanna didn't look convinced.
 
 Anka didn't answer that directly. She stayed turned toward Johanna a moment longer than the question seemed to deserve, then went on as if the conversation hadn't quite gone there at all.
 
-Oliver didn't say anything, but he kept turning Johanna's question over long after the conversation had moved on. Anka was right about what could strictly be measured: no instrument in that archive could separate a spiritual influence from a sustained cultural tendency, and Oliver himself, with everything the Registry let him see, wouldn't have known how either. But he'd just held in his hand a three-hundred-year-old paper still carrying, in a way that was real, measurable, even if only to him, the weight of whole generations believing the same thing hard enough to leave a mark on Odem itself. If that was possible, if sustained conviction could imprint on something as simple as paper, then it didn't seem so easy, after feeling it in his fingers, to dismiss outright what Johanna had said about whole territories. He didn't need to believe it completely. It was enough that he couldn't be sure it wasn't true.
+Oliver didn't say anything, but he kept turning Johanna's question over long after the conversation had moved on. Anka was right about what could strictly be measured, no instrument in that archive could separate a spiritual influence from a sustained cultural tendency, and Oliver himself, with everything the Registry let him see, wouldn't have known how either. But he'd just held in his hand a three-hundred-year-old paper still carrying, in a way that was real, measurable, even if only to him, the weight of whole generations believing the same thing hard enough to leave a mark on Odem itself. If that was possible, if sustained conviction could imprint on something as simple as paper, then it didn't seem so easy, after feeling it in his fingers, to dismiss outright what Johanna had said about whole territories. He didn't need to believe it completely. It was enough that he couldn't be sure it wasn't true.
 
 "And in three centuries, nobody thought about renaming what they did institutionalize?" Nadia said, finally, breaking the silence a different way. "If they already knew where it came from."
 

@@ -1,4 +1,4 @@
-# Chapter 52 — What Wasn't Theirs
+# Chapter 52 — It Was Never Yours
 
 Deivis Uzcátegui had been waiting for his sister at the stop for forty-five minutes, and it was that wait, nothing else, that put him on the street at the exact hour the checkpoint appeared where there had never been a checkpoint.
 
@@ -8,7 +8,7 @@ They weren't the usual ones. He knew that even before he saw the mismatched unif
 
 "You, come here," one said, pointing at him with his chin before Deivis had made a single suspicious move. "Against the wall."
 
-"Why? I haven't—"
+"Why? I haven't..."
 
 The rifle butt didn't let him finish the sentence. It didn't hurt at first, only stunned him, and by the time the pain arrived he was already on his knees with his hands tied by a plastic zip tie that bit into his wrists every time he tried to loosen it.
 
@@ -66,7 +66,7 @@ Salcedo didn't seem surprised by either thing.
 
 "Send Arismendi what you have tonight," he said. "Even incomplete. She's better at deciding what to do with loose pieces than the two of us together."
 
-Park did, word for word, the sensation of Casimira stepping back from him, the four origins she'd named without needing any file to do it. Arismendi answered in writing, minutes later, a single line: *Confirmed. Follow the thread. Report when you have a name.*
+Park did, word for word, the sensation of Casimira stepping back from him, the four origins she'd named without needing any file to do it. Arismendi answered in writing, minutes later, a single line, *Confirmed. Follow the thread. Report when you have a name.*
 
 He stayed up longer than he should have, looking out the hotel window at a street where the only light not coming from a generator was the moon's. He'd seen cities at war without any war declared, Hartford had its four cordoned blocks, Seoul its island, Lisbon its neighborhood with an old wound. He'd never seen a whole country behave like a wound, every institution, every uniform, every checkpoint, functioning just enough to look normal and failing just enough that no one, not even the people who lived there, could say for certain who to trust on any given Tuesday. It wasn't a Ruler's territory. It was something humans had done to themselves, alone, generation after generation, with no Odem needed for it to hurt just the same.
 
@@ -80,7 +80,7 @@ He was still thinking about that when Ronald's phone buzzed for the first time.
 
 "That's what nobody knows for sure. But the route toward the base of the mountain only has two possible roads at this hour, and one of the two passes an abandoned warehouse they've been using as a stop for months."
 
-Park didn't have to ask what Ronald was proposing to do, because Ronald had already done it without asking him first: when they reached the crossroads where he'd told Park to meet him, there were seven more motorcycles waiting, not one.
+Park didn't have to ask what Ronald was proposing to do, because Ronald had already done it without asking him first, when they reached the crossroads where he'd told Park to meet him, there were seven more motorcycles waiting, not one.
 
 "Wilkins, Freddy, you'll meet the others as you need to," Ronald said, gesturing at the group with a quick wave. "All of them have someone on that wall of photos at Nélida's house, or know someone who does. We've spent months talking about doing something the day a real chance came along. Tonight it looks like it did."
 
@@ -116,7 +116,7 @@ They stayed crouched in the brush longer than Park would have liked, waiting for
 
 ---
 
-He moved on the man furthest from the group first, the one smoking alone, ten meters from the rest, the rifle slung on his shoulder instead of in his hands. Park closed the distance from behind without the packed dirt giving away his steps, and the arm that circled the man's throat wasn't looking to put him out gently: it squeezed until the man's legs stopped holding him up, the lit cigarette falling onto his own shirt with no one awake anymore to put it out.
+He moved on the man furthest from the group first, the one smoking alone, ten meters from the rest, the rifle slung on his shoulder instead of in his hands. Park closed the distance from behind without the packed dirt giving away his steps, and the arm that circled the man's throat wasn't looking to put him out gently, it squeezed until the man's legs stopped holding him up, the lit cigarette falling onto his own shirt with no one awake anymore to put it out.
 
 "Who's there?" said the second, swinging the rifle up halfway, his voice already cracked with fear before Park had finished appearing.
 
@@ -148,7 +148,7 @@ The one who'd stood his ground didn't run anywhere. He went straight for the wal
 
 "Stay right there, don't move!" he shouted, his voice too loud, too fast, the voice of someone improvising a plan he hadn't had five minutes earlier. "One more step and I finish him right here!"
 
-Park stopped. Not for the order, for the angle: the man was shaking, and a rifle shaking against someone's head was, if anything, more dangerous than one held steady.
+Park stopped. Not for the order, for the angle, the man was shaking, and a rifle shaking against someone's head was, if anything, more dangerous than one held steady.
 
 "Put the weapon down," Park said, not approaching, hands visible, open. "The other eight are already free. You've got one way out of here, and that's not it."
 

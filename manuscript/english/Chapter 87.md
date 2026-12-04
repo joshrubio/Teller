@@ -1,4 +1,4 @@
-# Chapter 87 — Second Round
+# Chapter 87 — Welcome to the Big Leagues
 
 ---
 
@@ -48,13 +48,13 @@ The session, two days later, wasn't what Voss had come to win. It was, at best, 
 
 Furrer arrived with the same meticulous notes as always, and this time he didn't stop at pointing out the angle Voss already knew he'd find, the personal insistence on the case, the speed with which he'd offered to travel there in person. He took it a step further than Voss had anticipated.
 
-"I'm formally proposing we open a conduct review into Evaluator Voss's handling of this case," Furrer said, without raising his voice, every word already drafted in advance. "Not the Valais group. Him. Six months personally documenting it from Valais Center, an insistence that's reached this room twice in one month, and a pattern this council should start looking at more closely: every Registry case documented in AMAT's historical record has, somewhere along its trajectory, Evaluator Voss's personal fingerprint, closer, more present, more involved than his position would require in any normal case. This council has a right to know whether what we're hearing is the judgment of a senior evaluator, or of someone who can no longer separate any case of this kind from himself."
+"I'm formally proposing we open a conduct review into Evaluator Voss's handling of this case," Furrer said, without raising his voice, every word already drafted in advance. "Not the Valais group. Him. Six months personally documenting it from Valais Center, an insistence that's reached this room twice in one month, and a pattern this council should start looking at more closely, every Registry case documented in AMAT's historical record has, somewhere along its trajectory, Evaluator Voss's personal fingerprint, closer, more present, more involved than his position would require in any normal case. This council has a right to know whether what we're hearing is the judgment of a senior evaluator, or of someone who can no longer separate any case of this kind from himself."
 
 The room went quieter than Voss had ever heard it. A conduct review wasn't a minor procedure, it meant weeks of an open file, colleagues summoned to testify, and in the worst case, the real possibility that Voss would be pulled off the entire case while it was resolved, leaving Oliver and the rest of the group with no one to defend them in that room.
 
 "That's precisely the definition of a conflict of interest," Furrer said. "You just call it experience."
 
-"Call it whatever you prefer," Voss said, his voice steady even though something inside him wasn't. "The result is the same: nobody in this room knows the case better than I do. Opening a conduct review doesn't change that. It only guarantees that, for weeks, nobody with that knowledge will be available to defend it."
+"Call it whatever you prefer," Voss said, his voice steady even though something inside him wasn't. "The result is the same, nobody in this room knows the case better than I do. Opening a conduct review doesn't change that. It only guarantees that, for weeks, nobody with that knowledge will be available to defend it."
 
 "That's precisely the question this council needs to resolve," Furrer said. "If the case depends on your being available, the case already has a bigger problem than anything I could propose today."
 
@@ -78,7 +78,7 @@ Furrer nodded once, not hiding that he accepted the partial defeat as exactly th
 
 "Noted," the session president said.
 
-There was no vote on the status framework. There was no time, and no appetite in the room, to get there after what had just happened, and Voss, for the first time all session, felt something close to relief that it was so: pushing for anything more today, with the shadow of the conduct review still fresh on the table, would have meant leaning on a door that was already closing on its own.
+There was no vote on the status framework. There was no time, and no appetite in the room, to get there after what had just happened, and Voss, for the first time all session, felt something close to relief that it was so, pushing for anything more today, with the shadow of the conduct review still fresh on the table, would have meant leaning on a door that was already closing on its own.
 
 "We'll return to the Valais group's status and the classification methodology at the next session," the president said. "Neither point moves forward today. That's not a no. It isn't a yes either."
 
@@ -110,7 +110,7 @@ Voss didn't answer right away, and the silence that followed carried a different
 
 "Because the fewer people who know exactly how every piece moves in this city," Voss said finally, "the harder it is for whoever sent that man from the minor branch to figure out how to stop me next time."
 
-That seemed to land differently. Cartwright started walking again, slower, and said nothing for several meters, the kind of silence Voss recognized as calculation, not offense: Cartwright reordering, in real time, how much of what he thought he knew about how Voss moved through this city was still true after tonight.
+That seemed to land differently. Cartwright started walking again, slower, and said nothing for several meters, the kind of silence Voss recognized as calculation, not offense, Cartwright reordering, in real time, how much of what he thought he knew about how Voss moved through this city was still true after tonight.
 
 "How many more times have you done this?" he said finally. "Before today, I mean. Things you haven't told me."
 
@@ -144,7 +144,7 @@ The elevator doors opened. Voss stepped in. Cartwright stayed in the hallway, no
 
 The message arrived that same night, already back at the hotel, while Voss still had his tie on and hadn't decided whether to take it off.
 
-A file access request, filed through Furrer's office, dated three days earlier, before the session, not after. That was the first thing Voss noticed, and the hardest to swallow: Furrer wasn't reacting to today. He'd spent at least three days preparing something he hadn't used yet.
+A file access request, filed through Furrer's office, dated three days earlier, before the session, not after. That was the first thing Voss noticed, and the hardest to swallow. Furrer wasn't reacting to today. He'd spent at least three days preparing something he hadn't used yet.
 
 The requested file didn't carry Oliver's name. It didn't carry Maren's name. It carried a thirty-year-old operation code, from an era when Voss still signed his reports as a field agent, not an evaluator, and a place Voss hadn't said out loud since, not even to himself.
 

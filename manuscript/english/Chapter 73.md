@@ -1,4 +1,4 @@
-# Chapter 73 — Irruption
+# Chapter 73 — I Came Here for Her
 
 ---
 
@@ -52,11 +52,11 @@ He had to give it to Sisi. That was what he'd promised.
 
 The Center had four lit windows in the north wing when the colony reached the perimeter.
 
-From outside, in the alpine cold and the differentiated black of a sky with no city to soften it, the stone building was what it had always been: old, massive, with no visible seams. The Alps behind it, the ridgelines darker than the sky, the silence of eleven at night in a valley with no traffic, no industry, nothing to make noise after that hour.
+From outside, in the alpine cold and the differentiated black of a sky with no city to soften it, the stone building was what it had always been, old, massive, with no visible seams. The Alps behind it, the ridgelines darker than the sky, the silence of eleven at night in a valley with no traffic, no industry, nothing to make noise after that hour.
 
 Kaspar stood two hundred meters from the north wall, hands in his pockets.
 
-Around him, with no camera in the building registering it, the colony was reorganizing. Weeks of reconstitution in the forest, the fragments Riku had scattered finding their way back, regrouping into functional units, growing toward the man's radius the way plants grow toward light. AMAT had searched: four days of patrols in the dispersal zone, three teams, one thousand two hundred forty-four fragment eliminations with enough coordination to trip the active-threat threshold. Below that threshold, the protocol classified a unit as residual noise. It didn't account for the noise reorganizing itself over weeks until it reached critical mass again. And the Bond that had made it possible left no signature on any instrument the Registry had. The colony's current size was twenty-four times larger than it had been then, Kaspar estimated, though the exact number didn't matter. What mattered was the coordination. The hive mind, reconstituted, oriented, ready.
+Around him, with no camera in the building registering it, the colony was reorganizing. Weeks of reconstitution in the forest, the fragments Riku had scattered finding their way back, regrouping into functional units, growing toward the man's radius the way plants grow toward light. AMAT had searched, four days of patrols in the dispersal zone, three teams, one thousand two hundred forty-four fragment eliminations with enough coordination to trip the active-threat threshold. Below that threshold, the protocol classified a unit as residual noise. It didn't account for the noise reorganizing itself over weeks until it reached critical mass again. And the Bond that had made it possible left no signature on any instrument the Registry had. The colony's current size was twenty-four times larger than it had been then, Kaspar estimated, though the exact number didn't matter. What mattered was the coordination. The hive mind, reconstituted, oriented, ready.
 
 To his left, Tomás was watching the north wall.
 
@@ -110,11 +110,11 @@ It wasn't slow, it was the time it took for the alarm to reach the right people.
 
 Oliver came out into the north corridor as Park crossed it.
 
-Park didn't stop. He was headed for the north access at the speed of someone who'd already calculated the distance and the time available. They looked at each other for a second, Park at Oliver, Oliver at Park, and in that second Park nodded without breaking stride and kept going. Nothing more. Oliver understood: it wasn't an instruction, it was acknowledgment. Protocol for subjects meant interior security, not exterior. Park didn't leave him a choice.
+Park didn't stop. He was headed for the north access at the speed of someone who'd already calculated the distance and the time available. They looked at each other for a second, Park at Oliver, Oliver at Park, and in that second Park nodded without breaking stride and kept going. Nothing more. Oliver understood, it wasn't an instruction, it was acknowledgment. Protocol for subjects meant interior security, not exterior. Park didn't leave him a choice.
 
 The conversation had already happened, even though neither of them had said a word.
 
-Riku arrived by the side corridor, left arm splinted, the active channel in his right hand, palm open, the gesture Oliver had learned to read as: I'm here, I'm functional, don't pull me out. Three weeks from Maren's discharge.
+Riku arrived by the side corridor, left arm splinted, the active channel in his right hand, palm open, the gesture Oliver had learned to read as, I'm here, I'm functional, don't pull me out. Three weeks from Maren's discharge.
 
 Oliver said nothing.
 
@@ -122,7 +122,7 @@ The first cluster came from the south end of the corridor, four colony units mov
 
 Oliver activated Anchor.
 
-Not Sabine's copy, his own. The one that had been his for weeks now, after he'd copied it, the one Maren had logged as "stable integration" in her tracker. He anchored the four points of the south corridor with the structure Sabine had taught him: find the fixing point before the target, not the other way around. The units reached that point and stopped, suddenly, as if glued to the floor.
+Not Sabine's copy, his own. The one that had been his for weeks now, after he'd copied it, the one Maren had logged as "stable integration" in her tracker. He anchored the four points of the south corridor with the structure Sabine had taught him, find the fixing point before the target, not the other way around. The units reached that point and stopped, suddenly, as if glued to the floor.
 
 Three seconds.
 
@@ -138,7 +138,7 @@ The Static field arrived in a short pulse, nothing close to the forest's Stage 3
 
 Riku lowered his arm slowly, bracing it with his right hand. Under the splint, his left hand was shaking, Oliver noticed and didn't say anything.
 
-The corridor bore marks it hadn't had before: parallel lines on the stone floor where the units had struck, the ceiling lamp swinging though no one had touched it.
+The corridor bore marks it hadn't had before, parallel lines on the stone floor where the units had struck, the ceiling lamp swinging though no one had touched it.
 
 "Good," Riku said, relief in his voice.
 
@@ -154,9 +154,9 @@ It was the same one, though, Oliver knew it the second the signature hit him, th
 
 Oliver understood two things at once.
 
-The first: the man from the square had had brown hair and been thirty-five. This one had white hair and was sixty-something. They were the same person. That was his Domain, the thing Maren had no documentation for, the thing Oliver's Registry still couldn't classify because the overlapping layers made it impossible to isolate what it was.
+The first, the man from the square had had brown hair and been thirty-five. This one had white hair and was sixty-something. They were the same person. That was his Domain, the thing Maren had no documentation for, the thing Oliver's Registry still couldn't classify because the overlapping layers made it impossible to isolate what it was.
 
-The second: if he'd reported the conversation in the square nine days ago, Park would have had this signature. He would have searched for it. The Center would have known who this was before he ever crossed the north door. Oliver couldn't know whether that would have changed tonight, but the causal chain was visible, and he couldn't unsee it.
+The second, if he'd reported the conversation in the square nine days ago, Park would have had this signature. He would have searched for it. The Center would have known who this was before he ever crossed the north door. Oliver couldn't know whether that would have changed tonight, but the causal chain was visible, and he couldn't unsee it.
 
 Nine days. The second justification. The one he'd built more carefully than the first.
 
@@ -210,7 +210,7 @@ Riku didn't ask anything else. He held his left arm against his body, the splint
 
 "Oliver!" Riku shouted. Oliver heard it in his voice. The fear.
 
-"He's going after Sisi, I have to do something" — and he didn't look back.
+"He's going after Sisi, I have to do something," and he didn't look back.
 
 ---
 

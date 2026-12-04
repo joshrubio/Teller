@@ -1,12 +1,12 @@
-# Capítulo 112 — La cuenta imposible
+# Capítulo 112 — No hace falta ganar cada día
 
 ---
 
 El agua caliente duró menos de lo que Oliver habría querido, pero para cuando se acabó ya había hecho la cuenta tres veces distintas, cada una peor que la anterior.
 
-Ciento cincuenta y seis quedaban esa tarde. Si el ritmo de bajada se mantenía, y llevaba tres días manteniéndose, casi con la regularidad de un reloj, para el último día del examen no quedarían más de setenta, tal vez menos. Veinticinco puestos entre setenta no era una cuenta imposible en sí misma. Lo imposible era la otra parte: cuántas placas necesitaban entre los seis, no solo para entrar, sino para entrar con margen suficiente de que ninguno se quedara fuera por un puesto de diferencia.
+Ciento cincuenta y seis quedaban esa tarde. Si el ritmo de bajada se mantenía, y llevaba tres días manteniéndose, casi con la regularidad de un reloj, para el último día del examen no quedarían más de setenta, tal vez menos. Veinticinco puestos entre setenta no era una cuenta imposible en sí misma. Lo imposible era la otra parte, cuántas placas necesitaban entre los seis, no solo para entrar, sino para entrar con margen suficiente de que ninguno se quedara fuera por un puesto de diferencia.
 
-Hizo la cuenta de todos modos, solo para ver qué número salía. Más de cuarenta placas entre los seis, contando las trece que ya tenían, y eso sin que el propio tablero les quitara ninguna en el proceso, sin que ninguno de ellos cayera en un encuentro directo con Reber, con Anka, o con el padre Conti. Ese último detalle le pesó más que el número en sí: la cuenta entera asumía que ningún instructor los tocaba nunca, porque hasta ahora, como grupo, se habían dedicado a evitarlos por completo. Cazar candidatos, no cruzarse con quienes de verdad podían dejarlos fuera de un plumazo. La cuenta real, la que incluyera ese riesgo, era todavía peor que la que acababa de hacer.
+Hizo la cuenta de todos modos, solo para ver qué número salía. Más de cuarenta placas entre los seis, contando las trece que ya tenían, y eso sin que el propio tablero les quitara ninguna en el proceso, sin que ninguno de ellos cayera en un encuentro directo con Reber, con Anka, o con el padre Conti. Ese último detalle le pesó más que el número en sí, la cuenta entera asumía que ningún instructor los tocaba nunca, porque hasta ahora, como grupo, se habían dedicado a evitarlos por completo. Cazar candidatos, no cruzarse con quienes de verdad podían dejarlos fuera de un plumazo. La cuenta real, la que incluyera ese riesgo, era todavía peor que la que acababa de hacer.
 
 Sonaba ridículo. Era ridículo, más placas de las que los seis juntos habían conseguido en tres días enteros, multiplicado varias veces, y todo eso sin que nadie fallara ni una sola vez.
 
@@ -20,33 +20,33 @@ Tal vez no fuera tan imposible. Tal vez, para él, no lo fuera.
 
 Salió de la ducha con el pelo todavía goteando y la toalla mal atada, y fue la voz de Asha, baja pero clara desde la sala, lo que lo detuvo antes de cruzar el pasillo.
 
-—Riku, escúchame. Sé que la idea de Oliver te suena bien porque la primera noche funcionó. Pero la primera noche fuisteis dos, no seis, y tuvisteis suerte con quién se cruzó en el camino.
+-Riku, escúchame. Sé que la idea de Oliver te suena bien porque la primera noche funcionó. Pero la primera noche fuisteis dos, no seis, y tuvisteis suerte con quién se cruzó en el camino.
 
-—No digo que tenga razón en todo —dijo Riku—. Digo que separarnos cubriría más terreno del que cubrimos hoy, y hoy perdimos un objetivo limpio por estar todos pendientes de la misma calle.
+-No digo que tenga razón en todo -dijo Riku-. Digo que separarnos cubriría más terreno del que cubrimos hoy, y hoy perdimos un objetivo limpio por estar todos pendientes de la misma calle.
 
-—Hay otra forma de cubrir más terreno sin separarnos del todo —dijo Asha—. El primer día vi hacia dónde se movía el grupo de Johanna cuando salimos del almacén, hacia el norte, más allá de donde nosotros hemos estado cazando. Nadie ha tocado esa zona todavía. Podríamos probar ahí antes de romper nada.
+-Hay otra forma de cubrir más terreno sin separarnos del todo -dijo Asha-. El primer día vi hacia dónde se movía el grupo de Johanna cuando salimos del almacén, hacia el norte, más allá de donde nosotros hemos estado cazando. Nadie ha tocado esa zona todavía. Podríamos probar ahí antes de romper nada.
 
-—Y si eso tampoco da nada —dijo Pier, la voz calmada de siempre—, todavía nos queda la otra apuesta. No hace falta ganar cada día. Si el ritmo de bajada se mantiene, para el último día quedan setenta, ochenta como mucho. Podemos pasar los días que quedan solo reuniendo datos —dónde duerme cada quien, cómo se mueven, quién baja la guardia— y jugárnoslo todo el último día, cuando el margen de error para todos sea el más pequeño que va a ser en toda la semana.
+-Y si eso tampoco da nada -dijo Pier, la voz calmada de siempre-, todavía nos queda la otra apuesta. No hace falta ganar cada día. Si el ritmo de bajada se mantiene, para el último día quedan setenta, ochenta como mucho. Podemos pasar los días que quedan solo reuniendo datos -dónde duerme cada quien, cómo se mueven, quién baja la guardia- y jugárnoslo todo el último día, cuando el margen de error para todos sea el más pequeño que va a ser en toda la semana.
 
-—Eso también es descabellado —dijo Riku.
+-Eso también es descabellado -dijo Riku.
 
-—Menos que lo que Oliver quiere hacer ahora mismo —dijo Asha—. Habla con él. A ti te escucha de un modo que a nosotros no.
+-Menos que lo que Oliver quiere hacer ahora mismo -dijo Asha-. Habla con él. A ti te escucha de un modo que a nosotros no.
 
 Fue en ese momento cuando Nadia y Dara entraron por la puerta principal, cargadas de bolsas, y el «hola» de Dara, dirigido a Oliver, todavía de pie en el pasillo con la toalla mal atada, cortó la conversación en seco. Asha, Pier y Riku se giraron a la vez, y en la forma en que lo hicieron, Oliver supo que ya no había forma de fingir que no había oído nada.
 
 ---
 
-—Está bien —dijo Oliver, dejándose ver del todo—. Lo que proponen es razonable. Es un buen plan, para la situación adecuada.
+-Está bien -dijo Oliver, dejándose ver del todo-. Lo que proponen es razonable. Es un buen plan, para la situación adecuada.
 
 Nadie dijo nada todavía, esperando el resto.
 
-—Pero para mí es lo mismo que quedarme quieto. —Lo dijo sin levantar la voz, sin rabia esta vez, algo más frío y más cansado que lo de la tarde—. Hice la cuenta en la ducha. Con lo que tenemos ahora, ni siquiera esperando al último día nos alcanza a los seis. Y no soy el único que puede hacer esa cuenta, así que sé que ya lo saben, aunque nadie lo haya dicho en voz alta todavía.
+-Pero para mí es lo mismo que quedarme quieto. -Lo dijo sin levantar la voz, sin rabia esta vez, algo más frío y más cansado que lo de la tarde-. Hice la cuenta en la ducha. Con lo que tenemos ahora, ni siquiera esperando al último día nos alcanza a los seis. Y no soy el único que puede hacer esa cuenta, así que sé que ya lo saben, aunque nadie lo haya dicho en voz alta todavía.
 
-—Por eso mismo hay que jugarlo bien, no rápido —dijo Asha.
+-Por eso mismo hay que jugarlo bien, no rápido -dijo Asha.
 
-—O hay que conseguir que sobre lo suficiente para que nadie tenga que quedarse fuera —dijo Oliver—. Eso es lo único que me importa de verdad. No que mi número se vea bien. Que alcance para los seis. Y ahora mismo no alcanza, hagamos lo que hagamos juntos, tan despacio como estamos yendo.
+-O hay que conseguir que sobre lo suficiente para que nadie tenga que quedarse fuera -dijo Oliver-. Eso es lo único que me importa de verdad. No que mi número se vea bien. Que alcance para los seis. Y ahora mismo no alcanza, hagamos lo que hagamos juntos, tan despacio como estamos yendo.
 
-—Oliver —empezó Asha.
+-Oliver -empezó Asha.
 
 Él ya se había dado la vuelta hacia su cuarto, sin esperar a que terminara.
 
@@ -64,15 +64,15 @@ Tenía un pie ya sobre el marco cuando la puerta se abrió detrás de él.
 
 Riku no dijo nada al principio. Se quedó ahí, la mano todavía en el picaporte, y los dos se sostuvieron la mirada el tiempo exacto que hacía falta para que ninguno de los dos fingiera que no sabía lo que estaba pasando.
 
-—Me dijiste que me iría —dijo Oliver, al fin—. Tenías razón.
+-Me dijiste que me iría -dijo Oliver, al fin-. Tenías razón.
 
-—No quería tenerla.
+-No quería tenerla.
 
-—Lo sé. —Oliver ya tenía medio cuerpo fuera de la ventana—. Perdón. Por esto, y por lo de esta mañana.
+-Lo sé. -Oliver ya tenía medio cuerpo fuera de la ventana-. Perdón. Por esto, y por lo de esta mañana.
 
 Riku no se movió para detenerlo.
 
-—Voy a volver —dijo Oliver, y saltó antes de que nadie, ni siquiera él mismo, pudiera decir algo que lo hiciera cambiar de opinión.
+-Voy a volver -dijo Oliver, y saltó antes de que nadie, ni siquiera él mismo, pudiera decir algo que lo hiciera cambiar de opinión.
 
 ---
 
@@ -98,11 +98,11 @@ Una segunda persona llegó unos ocho minutos después, una mujer joven, delgada,
 
 Contó las salidas mientras esperaba, la principal, por donde habían entrado los dos; una lateral, hacia un callejón de servicio; ninguna otra, por lo que alcanzaba a ver desde ahí arriba. Suficiente. Decidió entrar.
 
-Un tercero apareció justo cuando Oliver terminaba de bajar al borde exacto sobre la puerta, flaco, chándal gris, una mochila cruzada al pecho, y esperó a que llegara del todo antes de moverse: dejarlo entrar solo habría sido más limpio, pero llegar con él era más rápido, y rápido era lo que necesitaba esa noche.
+Un tercero apareció justo cuando Oliver terminaba de bajar al borde exacto sobre la puerta, flaco, chándal gris, una mochila cruzada al pecho, y esperó a que llegara del todo antes de moverse, dejarlo entrar solo habría sido más limpio, pero llegar con él era más rápido, y rápido era lo que necesitaba esa noche.
 
 Dentro, alguien miró por una mirilla de ojo de pez. La puerta se abrió.
 
-Oliver saltó en el instante exacto, Canje activado antes de tocar el suelo, y el mundo se intercambió sin ruido: el del chándal gris desapareció del umbral, y fue Oliver quien cruzó la puerta en su lugar, un paso detrás del que la había abierto.
+Oliver saltó en el instante exacto, Canje activado antes de tocar el suelo, y el mundo se intercambió sin ruido, el del chándal gris desapareció del umbral, y fue Oliver quien cruzó la puerta en su lugar, un paso detrás del que la había abierto.
 
 ---
 

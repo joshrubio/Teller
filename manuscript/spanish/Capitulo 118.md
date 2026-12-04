@@ -1,4 +1,4 @@
-# Capítulo 118 — Medianoche
+# Capítulo 118 — Es un contrato con fecha de expiración
 
 ---
 
@@ -14,7 +14,7 @@ No recordaba haber caído.
 
 Lo último que tenía, nítido, era el paso adelante, la distancia cerrándose entre él y Dax en un instante, todo lo que le quedaba puesto en ese cruce, y después nada, un corte limpio, como si alguien hubiera apagado la luz a mitad de una frase. Entre eso y el cielo actual había un hueco que su cabeza no lograba llenar.
 
-Alguien se lo llenó por él, más tarde, cuando pudo sentarse: Conti había aparecido de la nada, entre los dos, en el mismo instante en que el reloj de todo el examen marcaba las 00:00, ni un segundo antes, ni uno después, como si hubiera estado esperando ese número exacto para moverse. No dijo nada que nadie recordara con claridad. Solo estaba ahí, y después Oliver ya no estaba de pie.
+Alguien se lo llenó por él, más tarde, cuando pudo sentarse. Conti había aparecido de la nada, entre los dos, en el mismo instante en que el reloj de todo el examen marcaba las 00:00, ni un segundo antes, ni uno después, como si hubiera estado esperando ese número exacto para moverse. No dijo nada que nadie recordara con claridad. Solo estaba ahí, y después Oliver ya no estaba de pie.
 
 Cuánto tiempo había pasado desde entonces, no lo sabía. Lo bastante para que el caos inmediato del combate se hubiera convertido en otra cosa, más lenta, más ordenada, el tipo de calma que solo llega después de que algo termina de verdad.
 
@@ -28,43 +28,43 @@ Y Dax, del otro lado del cráter más grande, seguía en el suelo también, la r
 
 Treinta y ocho habían llegado al estadio. Oliver no sabía todavía cuántos de esos treinta y ocho iban a levantarse por su propio pie esa noche.
 
-—No te muevas todavía —dijo una voz a su lado, antes de que Oliver la hubiera oído acercarse.
+-No te muevas todavía -dijo una voz a su lado, antes de que Oliver la hubiera oído acercarse.
 
 Anka se sentó en cuclillas junto a él, sin tocarlo, la cabeza ladeada en ese ángulo suyo que nunca terminaba de apuntar a donde debería.
 
-—Aún sigue doliendo —dijo Oliver, la cabeza entre las manos—. ¿Cuanto tiempo te tomó? —la voz cargada de dolor. 
+-Aún sigue doliendo -dijo Oliver, la cabeza entre las manos-. ¿Cuanto tiempo te tomó? -la voz cargada de dolor. 
 
 Anka se extrañó.
 
-—Perder la vista —aclaró Oliver—. Se quien eres, no soy estúpido.
+-Perder la vista -aclaró Oliver-. Se quien eres, no soy estúpido.
 
 Anka bajó la vista, casi con vergüenza. Hubo un silencio.
 
-— Once años, pero no somos iguales —dijo, algo en su voz que no terminaba de estar segura. Oliver se tomó un momento para procesarlo.
+-Once años, pero no somos iguales -dijo, algo en su voz que no terminaba de estar segura. Oliver se tomó un momento para procesarlo.
 
-— Treinta años no parece la mejor edad para quedarme ciego, aunque supongo que ninguna lo es— respondió Oliver, más con sorna que con humor. 
+-Treinta años no parece la mejor edad para quedarme ciego, aunque supongo que ninguna lo es- respondió Oliver, más con sorna que con humor. 
 
-—Es distinto, tu tienes más... —replicó ella—. Yo nunca fui capaz de copiar nada que no fuesen movimientos, Odem crudo —la aclaración parecía importante—. Siempre dependí de mis ojos para salir viva, apenas entera, de cada enfrentamiento.
+-Es distinto, tu tienes más... -replicó ella-. Yo nunca fui capaz de copiar nada que no fuesen movimientos, Odem crudo -la aclaración parecía importante-. Siempre dependí de mis ojos para salir viva, apenas entera, de cada enfrentamiento.
 
 Oliver frunció los ojos, un latigazo de dolor cruzándole desde la parte de atrás de los ojos hasta el cuello.
 
-Fue cuando los abrió cuando lo vio, del otro lado del campo, casi fuera del alcance de los focos: el padre Conti, quieto, las manos entrelazadas por delante, observando todo aquello con la misma calma con la que había observado la caída libre de Oliver días atrás.
+Fue cuando los abrió cuando lo vio, del otro lado del campo, casi fuera del alcance de los focos, el padre Conti, quieto, las manos entrelazadas por delante, observando todo aquello con la misma calma con la que había observado la caída libre de Oliver días atrás.
 
 Oliver recordó, sin buscarlo, la última cosa que Conti le había dicho antes de soltarlo en el aire sobre Milán. Ahora, viendo la figura inmóvil de Conti al otro lado del cráter, la pregunta volvió con la misma fuerza de la primera vez, sin que él hubiera decidido pensarla.
 
-— Voss me dijo algo una vez, acerca de como usar esto que llevo dentro —preguntó Oliver, la voz más baja de lo que pretendía —¿Tu... volverías a elegir quedarte? —
+-Voss me dijo algo una vez, acerca de como usar esto que llevo dentro -preguntó Oliver, la voz más baja de lo que pretendía -¿Tu... volverías a elegir quedarte?
 
 Anka no respondió enseguida. Ladeó la cabeza hacia él y por un momento pareció que sí iba a contestar, limpio, sin rodeos, por primera vez desde que Oliver la conocía.
 
-—Esa es la pregunta que llevo veinte años sin hacerme en voz alta —dijo, al fin—. No porque no sepa la respuesta. Porque sé exactamente cuál es, y algunos días eso pesa más que no saberla.
+-Esa es la pregunta que llevo veinte años sin hacerme en voz alta -dijo, al fin-. No porque no sepa la respuesta. Porque sé exactamente cuál es, y algunos días eso pesa más que no saberla.
 
 Oliver sopesó eso durante un par de segundos, y suspiró.
 
-—Eso me imaginaba— 
+-Eso me imaginaba- 
 
 Anka se puso de pie, la mirada perdida en algún sitio donde Oliver supo que no estaba mirando.
 
-—Pregúntamelo otra vez cuando lleves veinte años tú también. A ver si coincidimos.
+-Pregúntamelo otra vez cuando lleves veinte años tú también. A ver si coincidimos.
 
 Se fue entre los escombros, y Oliver se quedó con su respuesta todavía flotando en el aire. Veinte años era mucho tiempo.
 
@@ -72,7 +72,7 @@ Se fue entre los escombros, y Oliver se quedó con su respuesta todavía flotand
 
 El tablero se actualizó por última vez un poco después de las dos de la madrugada, proyectado sobre los dispositivos que cada uno llevaba encima. Nadie gritó, nadie celebró, a esas alturas, solo quedaban ganas de ver el número final y sentarse.
 
-Dax cerraba el top: primero, con la misma ventaja que había cargado toda la semana, intacta pese a todo lo que le habían quitado esa noche. Oliver, segundo, justo donde había estado desde antes de que empezara la ronda final. Johanna entraba tercera pese a la derrota.
+Dax cerraba el top, primero, con la misma ventaja que había cargado toda la semana, intacta pese a todo lo que le habían quitado esa noche. Oliver, segundo, justo donde había estado desde antes de que empezara la ronda final. Johanna entraba tercera pese a la derrota.
 
 Lo que de verdad hizo que Oliver se quedara mirando la pantalla más tiempo del necesario fue lo que vino después. Asha, dieciocho. Pier, veinte. Riku, veintitrés. Nadia, veinticuatro. Dara, seguía en veintidós, sin moverse del puesto que ya tenía desde antes de que la noche empezara.
 
@@ -88,53 +88,53 @@ Voss la vio venir antes de que empezara, el mismo cálculo que hacía siempre, e
 
 Dejó de contar cuando llegó a la mitad de la mesa. No servía de nada terminar la cuenta si el resultado ya no dependía de nada que él pudiera todavía cambiar.
 
-—Denegado —dijo Furrer, cuando las manos terminaron de contarse—. Por escrutinio, no por rechazo.
+-Denegado -dijo Furrer, cuando las manos terminaron de contarse-. Por escrutinio, no por rechazo.
 
 No sonaba a triunfo. Furrer nunca sonaba a nada. Pero era, de todas formas, la victoria más completa que Voss le había visto conseguir en meses de intentarlo.
 
 La sala se vació. Nadie lo alcanzó en el pasillo.
 
-—Ahora —dijo una voz, a su espalda, cuando ya estaba solo— hablamos de lo que sí se puede aprobar hoy mismo.
+-Ahora -dijo una voz, a su espalda, cuando ya estaba solo- hablamos de lo que sí se puede aprobar hoy mismo.
 
 Marcus Hale llevaba el mismo traje que nunca se arrugaba, la misma sonrisa calculada para parecer casual sin serlo.
 
-—Marcus.
+-Marcus.
 
-—Viktor. —Hale no le ofreció la mano, ni falta que hacía—. Sabía que esto iba a salir así. No hacía falta ser adivino, solo haber estado en esta sala antes.
+-Viktor. -Hale no le ofreció la mano, ni falta que hacía-. Sabía que esto iba a salir así. No hacía falta ser adivino, solo haber estado en esta sala antes.
 
-—Si viene a decirme que lo lamenta, ya he tenido suficiente cortesía por un día.
+-Si viene a decirme que lo lamenta, ya he tenido suficiente cortesía por un día.
 
-—No vengo a lamentar nada. Vengo a cobrar. —La sonrisa no cambió, pero algo detrás de ella sí—. Me debe un favor. De hace unos días, cuando le ofrecí mi apoyo con esto. Nunca especifiqué cuándo lo cobraría. Lo cobro ahora, antes de que salga de este edificio.
+-No vengo a lamentar nada. Vengo a cobrar. -La sonrisa no cambió, pero algo detrás de ella sí-. Me debe un favor. De hace unos días, cuando le ofrecí mi apoyo con esto. Nunca especifiqué cuándo lo cobraría. Lo cobro ahora, antes de que salga de este edificio.
 
-—¿Qué quiere?
+-¿Qué quiere?
 
-—Sus candidatos de Valais. —Hale lo dijo con la misma ligereza con la que hablaba de todo lo demás, lo cual no engañaba a nadie que llevara suficiente tiempo escuchándolo—. AMAT-NA los reclama de inmediato.
+-Sus candidatos de Valais. -Hale lo dijo con la misma ligereza con la que hablaba de todo lo demás, lo cual no engañaba a nadie que llevara suficiente tiempo escuchándolo-. AMAT-NA los reclama de inmediato.
 
-—¿Para qué exactamente?
+-¿Para qué exactamente?
 
-—Para algo que les va a dar lo que este consejo acaba de negarle. Estatus legal de agente. Libertad completa, sin supervisión de evaluación, sin expediente abierto indefinidamente. —Hale hizo una pausa que no era duda, sino cortesía—. A cambio de un periodo de servicio. Misiones que otros agentes no toman. El tipo de trabajo donde la clasificación de riesgo deja de ser una cifra en un informe y empieza a ser una condición de empleo.
+-Para algo que les va a dar lo que este consejo acaba de negarle. Estatus legal de agente. Libertad completa, sin supervisión de evaluación, sin expediente abierto indefinidamente. -Hale hizo una pausa que no era duda, sino cortesía-. A cambio de un periodo de servicio. Misiones que otros agentes no toman. El tipo de trabajo donde la clasificación de riesgo deja de ser una cifra en un informe y empieza a ser una condición de empleo.
 
 Voss lo miró.
 
-—¿Que clase de treta es esta?
+-¿Que clase de treta es esta?
 
-—No es una treta, es un contrato con fecha de expiración —Hale no elaboró, y el hecho de que no elaborara era, en sí mismo, la elaboración—. Algunos lo terminan rápido. Otros nunca. La rama que lo supervisa no publica estadísticas de retención, y no porque le falten datos.
+-No es una treta, es un contrato con fecha de expiración -Hale no elaboró, y el hecho de que no elaborara era, en sí mismo, la elaboración-. Algunos lo terminan rápido. Otros nunca. La rama que lo supervisa no publica estadísticas de retención, y no porque le falten datos.
 
 Voss lo procesó despacio, pieza por pieza, de la misma forma en que procesaba cualquier cosa que cambiara la forma de una situación por completo. Riesgo sin cifra publicada. Retención sin estadística. Un nombre interno que Voss había visto una vez, años atrás, en un memorando que nunca le correspondió leer del todo, *Wardogs*, archivado entonces como jerga de otra rama, irrelevante para su trabajo.
 
 Ya no lo era.
 
-—No me está pidiendo que les dé una salida —dijo, al fin—. Me está pidiendo que decida si vale la pena arriesgar sus vidas por una libertad que todavía no tienen.
+-No me está pidiendo que les dé una salida -dijo, al fin-. Me está pidiendo que decida si vale la pena arriesgar sus vidas por una libertad que todavía no tienen.
 
-—Yo no le estoy pidiendo nada —dijo Hale—. El consejo ya decidió por usted hace cinco minutos. Yo solo le estoy diciendo qué puerta queda abierta.
+-Yo no le estoy pidiendo nada -dijo Hale-. El consejo ya decidió por usted hace cinco minutos. Yo solo le estoy diciendo qué puerta queda abierta.
 
-—Tendrán que decidir ellos por su cuenta, no soy más su dueño de lo que ellos mismos lo son, ya ha visto como ha acabado la votación —dijo Voss.
+-Tendrán que decidir ellos por su cuenta, no soy más su dueño de lo que ellos mismos lo son, ya ha visto como ha acabado la votación -dijo Voss.
 
-—Eso es cierto, pero AMAT lo sigue siendo —la expresión de Hale se dividió en algo más parecido a acusación que a complicidad—. Y usted es el único que tiene el poder de señalarles la única salida que tienen, o de dejarlos a la deriva en un sistema que no los ve como lo que son, personas. —Y por un segundo, Voss le creyó.
+-Eso es cierto, pero AMAT lo sigue siendo -la expresión de Hale se dividió en algo más parecido a acusación que a complicidad-. Y usted es el único que tiene el poder de señalarles la única salida que tienen, o de dejarlos a la deriva en un sistema que no los ve como lo que son, personas. -Y por un segundo, Voss le creyó.
 
-Hale ya se estaba dando la vuelta cuando añadió, casi de pasada, con el mismo tono con que se ofrece algo que no cuesta nada dar:
+Hale ya se estaba dando la vuelta cuando añadió, casi de pasada, con el mismo tono con que se ofrece algo que no cuesta nada dar.
 
-—Hay una plaza abierta en la unidad que supervisa el programa. Coordinación, no campo. Si quiere seguir teniendo ojos sobre ellos, es suya con una llamada. —Una sonrisa mínima—. No se lo ofrezco por generosidad, Viktor. Un supervisor que ya conoce a los sujetos me ahorra semanas de transición. Pero no deja de ser una oferta real.
+-Hay una plaza abierta en la unidad que supervisa el programa. Coordinación, no campo. Si quiere seguir teniendo ojos sobre ellos, es suya con una llamada. -Una sonrisa mínima-. No se lo ofrezco por generosidad, Viktor. Un supervisor que ya conoce a los sujetos me ahorra semanas de transición. Pero no deja de ser una oferta real.
 
 Se fue por el mismo pasillo por el que había llegado, sin que nadie lo hubiera visto entrar ni lo viera salir del todo.
 

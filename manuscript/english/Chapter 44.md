@@ -1,4 +1,4 @@
-# Chapter 44 — What's Left Standing
+# Chapter 44 — Nobody Ever Told Me How
 
 "I didn't come to see anything, Zoltán," Katalin had said, and the sentence was still hanging in the air when she closed the distance first, not waiting for Park to say anything.
 
@@ -92,7 +92,7 @@ Off to the side, Katalin had already pulled the unconscious agent out of the cra
 
 Neither of them stayed down long enough for the other to finish it. Zoltán moved first, grabbing Park by the collar of his coat with one hand and throwing him, not hitting him, throwing him, toward the sagging stretch of cable Katalin had been holding together minutes before.
 
-Park turned in the air, reaching for the cable with both hands instead of trying to brace against the impact with the steel. He half managed it, the taut metal sliced his right palm, but it also gave him something to absorb: all the tension built up in that stretch since the anchor started to give. He let go at the exact angle where the tension threw him back toward Zoltán instead of into the void beneath the bridge, the cable's own inertia adding to his, and he reached the second strike faster than his own body should have been able to accelerate on its own.
+Park turned in the air, reaching for the cable with both hands instead of trying to brace against the impact with the steel. He half managed it, the taut metal sliced his right palm, but it also gave him something to absorb, all the tension built up in that stretch since the anchor started to give. He let go at the exact angle where the tension threw him back toward Zoltán instead of into the void beneath the bridge, the cable's own inertia adding to his, and he reached the second strike faster than his own body should have been able to accelerate on its own.
 
 Zoltán raised his forearm to block, but Park wasn't aiming for the forearm. His heel connected with the knee that had already been limping since Lisbon, bending it the wrong way, and this time it was Zoltán who went down, a short cry, real, the kind of pain no Shackle could fully switch off.
 
@@ -116,7 +116,7 @@ The groan from the north tower rose in volume again. Somewhere over their heads,
 
 That was when Mariana arrived.
 
-Not running, not shouting a name: she crossed what was left of the bridge's north lane with the same calm stride Park had seen her use in Mouraria, as if the chaos around her were familiar ground instead of a crisis. She wore the same dark coat from Lisbon, an old burn still visible on the back of her left hand, and carried nothing else, no weapon, no backup, as if she'd decided the only thing she needed for what was coming was to be there. She stopped ten meters from the three of them, and the air around her started emptying in a way Park recognized immediately, the same ambient void of A Saudade, but directed, concentrated, not the slow diffusion he'd seen in Lisbon.
+Not running, not shouting a name, she crossed what was left of the bridge's north lane with the same calm stride Park had seen her use in Mouraria, as if the chaos around her were familiar ground instead of a crisis. She wore the same dark coat from Lisbon, an old burn still visible on the back of her left hand, and carried nothing else, no weapon, no backup, as if she'd decided the only thing she needed for what was coming was to be there. She stopped ten meters from the three of them, and the air around her started emptying in a way Park recognized immediately, the same ambient void of A Saudade, but directed, concentrated, not the slow diffusion he'd seen in Lisbon.
 
 "Zoltán," she said, and her voice carried more weight than anything Park or Katalin had said in the whole fight. "Rafa is dead."
 
@@ -158,7 +158,7 @@ It wasn't entirely true and they both knew it. But the arm wasn't responding, an
 
 ---
 
-Zoltán, on the other side, was getting ready to close the distance with Mariana again, faster now, the Shackle pulling at him with something that no longer looked entirely like his own will, and this time he jumped. Not a normal jump: fifteen meters from one end of the damaged span to the other, the kind of jump no unreinforced human body should survive landing, and when his feet hit the asphalt the shockwave from the impact knocked down Park, Mariana, and the nearest abandoned cars in a ten-meter radius, windows blowing out in a cascade the whole length of the central span.
+Zoltán, on the other side, was getting ready to close the distance with Mariana again, faster now, the Shackle pulling at him with something that no longer looked entirely like his own will, and this time he jumped. Not a normal jump, fifteen meters from one end of the damaged span to the other, the kind of jump no unreinforced human body should survive landing, and when his feet hit the asphalt the shockwave from the impact knocked down Park, Mariana, and the nearest abandoned cars in a ten-meter radius, windows blowing out in a cascade the whole length of the central span.
 
 Park got up with his mouth bleeding, a loose tooth he didn't bother checking. Mariana was already on her feet, the void around her tighter than before, like a rope about to snap.
 

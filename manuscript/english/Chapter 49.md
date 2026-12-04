@@ -1,4 +1,4 @@
-# Chapter 49 — Transit
+# Chapter 49 — It's Institutional Survival
 
 The meeting had started at seven.
 
@@ -16,7 +16,7 @@ What the agency needed this week was someone who could walk through walls.
 
 The news reached the dining hall before breakfast.
 
-Not all at once, that wasn't how things arrived at the Center. It arrived the way almost everything did: in the way someone was sitting, in the silences between sentences that normally had sentences, in the specific absence of Tomás at the table where Tomás always ate breakfast alone, because Tomás ate breakfast alone by choice, and that morning the choice was no longer his.
+Not all at once, that wasn't how things arrived at the Center. It arrived the way almost everything did, in the way someone was sitting, in the silences between sentences that normally had sentences, in the specific absence of Tomás at the table where Tomás always ate breakfast alone, because Tomás ate breakfast alone by choice, and that morning the choice was no longer his.
 
 Oliver arrived at eight-twenty, read the dining hall in the first ten seconds, and didn't pour himself coffee.
 
@@ -120,7 +120,7 @@ Pier continued.
 
 Petra picked up the thread.
 
-"The formal collaboration protocol has two variants." Her calm wasn't borrowed from a file. She knew this firsthand. "The one Sabine and I have is continuous residence: we stay at the Center, we work with AMAT on terms we've negotiated, we have a degree of continuity. The other variant is external assignment. You don't choose to go. You don't know where. You don't negotiate the terms."
+"The formal collaboration protocol has two variants." Her calm wasn't borrowed from a file. She knew this firsthand. "The one Sabine and I have is continuous residence, we stay at the Center, we work with AMAT on terms we've negotiated, we have a degree of continuity. The other variant is external assignment. You don't choose to go. You don't know where. You don't negotiate the terms."
 
 "That's what happened to Tomás."
 

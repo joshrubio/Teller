@@ -1,12 +1,12 @@
-# Chapter 112 — The Impossible Math
+# Chapter 112 — We Don't Need to Win Every Day
 
 ---
 
 The hot water lasted less than Oliver would have liked, but by the time it ran out he'd already run the math three separate times, each worse than the last.
 
-A hundred fifty-six were left that afternoon. If the rate of decline held, and it had held for three days, almost with the regularity of a clock, by the exam's last day there wouldn't be more than seventy left, maybe fewer. Twenty-five spots among seventy wasn't an impossible math problem by itself. The impossible part was the other half: how many badges the six of them needed, not just to make it in, but to make it in with enough margin that none of them got left out by a single spot.
+A hundred fifty-six were left that afternoon. If the rate of decline held, and it had held for three days, almost with the regularity of a clock, by the exam's last day there wouldn't be more than seventy left, maybe fewer. Twenty-five spots among seventy wasn't an impossible math problem by itself. The impossible part was the other half, how many badges the six of them needed, not just to make it in, but to make it in with enough margin that none of them got left out by a single spot.
 
-He ran the numbers anyway, just to see what came out. More than forty badges between the six of them, counting the thirteen they already had, and that was without the Board itself taking any away in the process, without any of them falling into a direct encounter with Reber, Anka, or Father Conti. That last detail weighed on him more than the number itself: the whole calculation assumed no instructor ever touched them, because up to now, as a group, they'd dedicated themselves entirely to avoiding them, hunting candidates, not crossing paths with the people who could actually knock them out in one stroke. The real math, the one that included that risk, was even worse than the one he'd just done.
+He ran the numbers anyway, just to see what came out. More than forty badges between the six of them, counting the thirteen they already had, and that was without the Board itself taking any away in the process, without any of them falling into a direct encounter with Reber, Anka, or Father Conti. That last detail weighed on him more than the number itself, the whole calculation assumed no instructor ever touched them, because up to now, as a group, they'd dedicated themselves entirely to avoiding them, hunting candidates, not crossing paths with the people who could actually knock them out in one stroke. The real math, the one that included that risk, was even worse than the one he'd just done.
 
 It sounded ridiculous. It was ridiculous, more badges than the six of them together had gathered in three full days, multiplied several times over, and all of it without a single failure anywhere along the way.
 
@@ -32,7 +32,7 @@ He came out of the shower with his hair still dripping and the towel tied badly,
 
 "Less crazy than what Oliver wants to do right now," Asha said. "Talk to him. He listens to you in a way he doesn't to us."
 
-That was the moment Nadia and Dara walked in through the front door, loaded down with bags, and Dara's "hey" — aimed at Oliver, still standing in the hallway with the towel tied badly, cut the conversation dead. Asha, Pier, and Riku all turned at once, and in the way they did it, Oliver knew there was no longer any way to pretend he hadn't heard.
+That was the moment Nadia and Dara walked in through the front door, loaded down with bags, and Dara's "hey," aimed at Oliver, still standing in the hallway with the towel tied badly, cut the conversation dead. Asha, Pier, and Riku all turned at once, and in the way they did it, Oliver knew there was no longer any way to pretend he hadn't heard.
 
 ---
 
@@ -46,7 +46,7 @@ No one said anything yet, waiting for the rest.
 
 "Or we have to get enough of a surplus that no one has to be left out," Oliver said. "That's the only thing I actually care about. Not that my number looks good. That it's enough for all six of us. And right now it isn't, no matter what we do together, moving as slowly as we're moving."
 
-"Oliver—" Asha started.
+"Oliver..." Asha started.
 
 He'd already turned toward his room, not waiting for her to finish.
 
@@ -98,11 +98,11 @@ A second person arrived about eight minutes later, a young woman, thin, a dark c
 
 He counted the exits while he waited, the main one, where both of them had gone in; a side one, toward a service alley; no others, as far as he could see from up there. Enough. He decided to go in.
 
-A third appeared just as Oliver finished dropping down to the exact edge above the door, thin, gray tracksuit, a backpack slung across his chest, and he waited for the man to fully arrive before moving: letting him go in alone would have been cleaner, but arriving with him was faster, and fast was what he needed tonight.
+A third appeared just as Oliver finished dropping down to the exact edge above the door, thin, gray tracksuit, a backpack slung across his chest, and he waited for the man to fully arrive before moving, letting him go in alone would have been cleaner, but arriving with him was faster, and fast was what he needed tonight.
 
 Inside, someone checked through a fisheye peephole. The door opened.
 
-Oliver jumped at the exact instant, Swap active before he touched the ground, and the world traded places without a sound: the man in the gray tracksuit vanished from the threshold, and it was Oliver who crossed through the door in his place, one step behind whoever had opened it.
+Oliver jumped at the exact instant, Swap active before he touched the ground, and the world traded places without a sound, the man in the gray tracksuit vanished from the threshold, and it was Oliver who crossed through the door in his place, one step behind whoever had opened it.
 
 ---
 

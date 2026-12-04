@@ -1,10 +1,10 @@
-# Chapter 16 — Shape
+# Chapter 16 — Give Me the Two Seconds
 
 What was left of his reserve at 23:51 was enough for what he did under normal conditions.
 
 He closed the distance between the figure and Bauer in four strides. The first blow he intercepted landed across his crossed forearm, the Authority's enormous mass of Odem against the accumulated inertia of his Strength Domain. The balance held for less than a second. Park felt the impact in his shoulder.
 
-He didn't get driven back. He took three steps of his own, turning the pressure into distance and then into momentum, and used that inertia to load the next blow: hips rotating first, force climbing his back to his shoulder and then his hand, all the weight built up over four exchanges plus this moment, concentrated in his right fist.
+He didn't get driven back. He took three steps of his own, turning the pressure into distance and then into momentum, and used that inertia to load the next blow, hips rotating first, force climbing his back to his shoulder and then his hand, all the weight built up over four exchanges plus this moment, concentrated in his right fist.
 
 The blow caught the figure in the torso.
 
@@ -24,7 +24,7 @@ The space where Park had it pinned emptied in under a second. He was left with h
 
 The figure was twenty meters out, on the north axis.
 
-Bauer discharged. Not at full power, Hartford's grid couldn't take a complete pulse without stirring up the saturated field in ways no one could control, but enough. The electrical arc swept the whole north axis. The crack of arcing electricity made the air shriek. The figure absorbed it, but the grid answered with a kickback: the ground lit up along the buried conduits, the asphalt glowed at its seams for two seconds, and the figure lost partial coherence in that window.
+Bauer discharged. Not at full power, Hartford's grid couldn't take a complete pulse without stirring up the saturated field in ways no one could control, but enough. The electrical arc swept the whole north axis. The crack of arcing electricity made the air shriek. The figure absorbed it, but the grid answered with a kickback, the ground lit up along the buried conduits, the asphalt glowed at its seams for two seconds, and the figure lost partial coherence in that window.
 
 Park didn't make it across the twenty meters.
 
@@ -38,7 +38,7 @@ Park looked at Hendricks. Hendricks looked north. The figure wasn't advancing. I
 
 He took stock of what was left. Brandt standing. Bauer standing. Reyes with his hand on the ground, reading. Morales against the west facade, Hendricks had confirmed she was breathing, that was all they knew. Osei outside the interior perimeter. Kim unresponsive on the channel since contact began.
 
-"Control," Hendricks said. "Status: casualties on the channel, four operatives active. I need extraction for the east sector. And evaluation for two operatives at the crossing's edge."
+"Control," Hendricks said. "Status, casualties on the channel, four operatives active. I need extraction for the east sector. And evaluation for two operatives at the crossing's edge."
 
 "Heat signal in the east sector," Reyes said, palm still on the ground. "The substrate's picking it up. He's alive."
 
@@ -76,7 +76,7 @@ He'd find it once.
 
 "Give me the two seconds," Park said.
 
-Hendricks looked over the team. Morales: no independent movement, breathing. Kim: heat signal in the substrate, position recoverable. Osei outside the perimeter. Brandt and Bauer functional.
+Hendricks looked over the team. Morales, no independent movement, breathing. Kim, heat signal in the substrate, position recoverable. Osei outside the perimeter. Brandt and Bauer functional.
 
 "Twelve minutes," Holt said from control.
 
@@ -110,7 +110,7 @@ Not metaphorically, it pushed against the substrate's Odem at the same moment Re
 
 It was enough.
 
-Brandt threw the implosion from the left flank. The figure didn't absorb it passively, it redirected the collapse outward, vented the energy out the opposite side, and the building behind Brandt took the discharge: the second floor's concrete shattered inward, dust rolling out to the edge of the crossing. Brandt didn't move.
+Brandt threw the implosion from the left flank. The figure didn't absorb it passively, it redirected the collapse outward, vented the energy out the opposite side, and the building behind Brandt took the discharge, the second floor's concrete shattered inward, dust rolling out to the edge of the crossing. Brandt didn't move.
 
 But the edges of the figure's torso lost definition for two seconds.
 
@@ -118,11 +118,11 @@ But the edges of the figure's torso lost definition for two seconds.
 
 She didn't need more.
 
-They went in together. Brandt from the right angle, implosion at point-blank range, close enough that the collapse radius would catch her too, and she knew it. The figure split its attention: part of its outer Odem toward Brandt, part toward Park. It couldn't cover both directions at the same density. The coherence on its right flank fractured partway under Brandt's pressure.
+They went in together. Brandt from the right angle, implosion at point-blank range, close enough that the collapse radius would catch her too, and she knew it. The figure split its attention, part of its outer Odem toward Brandt, part toward Park. It couldn't cover both directions at the same density. The coherence on its right flank fractured partway under Brandt's pressure.
 
 Park found the opening and came in from the left. Fast, faster than the human eye could follow.
 
-Instead of spreading his Odem through his body, he collapsed it all into the point of contact, his own Odem as mass, compressed into the radius of his fist. And in the same instant, the accumulated inertia: nearly two weeks in the active zone, plus everything spent in tonight's fight.
+Instead of spreading his Odem through his body, he collapsed it all into the point of contact, his own Odem as mass, compressed into the radius of his fist. And in the same instant, the accumulated inertia, nearly two weeks in the active zone, plus everything spent in tonight's fight.
 
 The blow caught the figure dead center in the torso. The air distorted on the far side, the impact punching through the entity's slight body and out the other side.
 
@@ -134,7 +134,7 @@ But the figure didn't give. A thread of blood ran from its nose. It coughed, and
 
 And for a moment, there was calm.
 
-In that same moment, Park felt the cost in his left arm: the imprecision in timing mass against inertia had sent part of the load back to the point of contact. The arm still answered, but with the kind of resistance that comes before something worse.
+In that same moment, Park felt the cost in his left arm, the imprecision in timing mass against inertia had sent part of the load back to the point of contact. The arm still answered, but with the kind of resistance that comes before something worse.
 
 Functional. For now.
 
@@ -150,7 +150,7 @@ Brandt reacted before Hendricks said a word. A direct implosion against the oute
 
 "Hendricks," Bauer said.
 
-Hendricks was already doing it. The suppression field, pushed past its standard radius, Park felt it from inside as pressure pinning the Odem around him in place. The cost showed on Hendricks from any angle: the posture of an agent who's gone past the range where a Domain responds without a physical toll. The border the Authority had drawn started shrinking.
+Hendricks was already doing it. The suppression field, pushed past its standard radius, Park felt it from inside as pressure pinning the Odem around him in place. The cost showed on Hendricks from any angle, the posture of an agent who's gone past the range where a Domain responds without a physical toll. The border the Authority had drawn started shrinking.
 
 Bauer discharged. Past the threshold. Hartford's grid answered with everything it had spent seventy-two years accumulating, the electrical arc swept the entire north sector, and the ground lit up along every seam in the asphalt, the buried conduits tracing the whole neighborhood's map in white light. The figure absorbed part of the discharge. Redirected part. It couldn't manage all of it at once.
 
@@ -168,7 +168,7 @@ It had watched him calculate through the whole fight. It saw he was going to try
 
 It had to make a decision.
 
-The Odem field started closing in from every angle, not to wrap around him, to crush. Park felt it before he saw it: pressure rising at the field's edge.
+The Odem field started closing in from every angle, not to wrap around him, to crush. Park felt it before he saw it, pressure rising at the field's edge.
 
 Brandt appeared on the right flank.
 

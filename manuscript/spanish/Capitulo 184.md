@@ -1,6 +1,6 @@
-Capítulo 184 — Una vez
+Capítulo 184 — Ha sido bonito
 
-*18 de julio, 07:58 — borde de la grieta*
+*18 de julio, 07:58, borde de la grieta*
 
 Le faltaba el lado izquierdo, de la cintura a la cabeza.
 
@@ -16,7 +16,7 @@ Belcebú dio un paso y escupió sangre. Un chorro corto sobre la grava, y otro. 
 
 Se quedó de pie. Sonrió, porque era lo que hacía.
 
-—Vaya —dijo, y la tos le cortó el resto.
+-Vaya -dijo, y la tos le cortó el resto.
 
 Miró a Daniel. Daniel ya lo miraba.
 
@@ -36,17 +36,17 @@ Belcebú volvía hacia él, escupiendo rojo a cada zancada, con la prisa de quie
 
 Calloway abrió la mano. No le quedaba casi nada, y lo gastó en una sola lanza, delgada y blanca, que salió del aire entre los dos y se clavó en el muslo de Belcebú a medio paso, antes de que se oyera. No lo detuvo. Pero dos pasos fueron tres, y Ji-ho tuvo tiempo de decir una palabra.
 
-—Padre.
+-Padre.
 
-—Sí.
+-Sí.
 
 Conti le puso la mano izquierda en el hombro, ligera, de las que apenas pesan.
 
-—No tenemos lucha contra sangre y carne —dijo, bajo, en voz de cosa aprendida de niño.
+-No tenemos lucha contra sangre y carne -dijo, bajo, en voz de cosa aprendida de niño.
 
 El mundo se plegó, sin un solo paso en medio. Ji-ho reapareció a la espalda de Belcebú, a un palmo de la nuca, y soltó lo que le quedaba.
 
-—Sino contra principados, potestades y huestes de maldad.
+-Sino contra principados, potestades y huestes de maldad.
 
 El puño entró. Belcebú no tuvo tiempo de girar. Empezó a deshacerse por los bordes, como un papel que alguien acerca a una lámpara, y de las orillas salieron moscas negras, y el temblor subió hasta la cabeza.
 
@@ -60,7 +60,7 @@ Estaba de rodillas, con las costillas rotas y la sangre en el ojo, con el puño 
 
 ---
 
-*18 de julio, 08:04 — borde de la grieta*
+*18 de julio, 08:04, borde de la grieta*
 
 María Lionza andaba.
 
@@ -110,7 +110,7 @@ Levantó los puños juntos por encima de la cabeza y se alzó sobre lo que le qu
 
 ---
 
-*18 de julio, 08:06 — borde de la grieta*
+*18 de julio, 08:06, borde de la grieta*
 
 Park estaba a diez pasos de ella, y diez pasos eran más de lo que duraba la ventana.
 
@@ -156,7 +156,7 @@ Sisi estaba a veinte pasos, y estaba a uno. Donde había estado, rodó un bloque
 
 Sisi se arrodilló delante de la niña.
 
-—Anaís —dijo.
+-Anaís -dijo.
 
 La niña parpadeó. Tardó. Y algo que había estado de pie dentro de ella, muy grande y muy sordo, se sentó, como se sienta quien llega por fin a una mesa que le han puesto. Park no habría sabido decir cómo lo supo.
 
@@ -166,7 +166,7 @@ El brazo derecho de Park colgaba, y lo miró como se mira una herramienta ajena.
 
 ---
 
-*18 de julio, 08:06 — borde de la grieta*
+*18 de julio, 08:06, borde de la grieta*
 
 Ji-ho llevaba la cuenta.
 
@@ -178,21 +178,21 @@ Lo que Daniel había tendido sobre la explanada era una jaula, y los barrotes er
 
 Sabía por qué. Lo sabía de sus propias pasadas. El tiempo no se cansa de repetirse. Se cansa de repetirse igual. Cuando el final es el mismo dos veces, a la tercera no da otra, y no hay jaula que lo cambie. Por eso había decidido que fuera igual, el mismo golpe en el mismo sitio, y que lo encontrara Conti dondequiera que Daniel pusiera a Belcebú.
 
-—Padre.
+-Padre.
 
-—Sí.
+-Sí.
 
 Daniel no miraba a Belcebú. Miraba un punto del aire a tres pasos de él, y Ji-ho lo tomó por cansancio.
 
 Conti le puso la mano izquierda en el hombro.
 
-—No tenemos lucha contra sangre y carne.
+-No tenemos lucha contra sangre y carne.
 
 El mundo se plegó. Ji-ho reapareció a la espalda de Belcebú, a un palmo de la nuca, y soltó lo que le quedaba.
 
 No fue un puñetazo. Fue abrir el dique. El lago entero, hasta donde llegaba el fondo, de una vez. La línea negra subió de la mandíbula al pómulo como agua por una grieta, y un escalón se fue y no lo sintió.
 
-—Sino contra principados, potestades y huestes de maldad.
+-Sino contra principados, potestades y huestes de maldad.
 
 El aire delante del puño se apretó hasta tener cuerpo, y el puño entró, y el aire no tuvo dónde. Salió por los bordes en un anillo que se hizo cresta, con el filo torcido, y echó a correr hacia el sur con la piedra levantándose delante en láminas. Se llevó los escombros del borde norte, los restos de las casas caídas, el suelo mismo. Detrás dejó la roca pelada, en una franja ancha como una calle.
 
@@ -206,13 +206,13 @@ Daniel cerró los ojos, como se cierran para buscar una puerta en una casa a osc
 
 Abrió los ojos. Por primera vez en toda la mañana parecía un hombre que llega a un sitio y lo encuentra cerrado.
 
-—¿Otra vez? —preguntó Belcebú, contento, mirándolo.
+-¿Otra vez? -preguntó Belcebú, contento, mirándolo.
 
-—No se puede —dijo Daniel.
+-No se puede -dijo Daniel.
 
 Belcebú se miró las manos, que ya no terminaban. La sonrisa seguía, pero era otra, la de quien ha entendido una regla.
 
-—Entonces gracias —dijo—. Ha sido bonito.
+-Entonces gracias -dijo-. Ha sido bonito.
 
 Lo que había sido un joven descalzo fue de pronto un temblor negro, y el temblor tenía alas, y se alzó por el aire del pozo, hacia arriba y hacia el este, y las moscas cayeron como ceniza donde la raja las dejó.
 
@@ -226,6 +226,6 @@ Fue lo único que sintió. No hubo ruido.
 
 Giró la cabeza. A su izquierda, donde Conti había estado un instante antes, el aire guardaba todavía la forma de un hombre con las manos juntas. Después ni eso. A tres pasos, Daniel bajaba la palma, abierta, despacio, como quien termina de pasar una mano por un paño. Ji-ho conocía esa palma. La conocía de antes de saber de quién era.
 
-—Padre —dijo.
+-Padre -dijo.
 
 Nadie contestó.

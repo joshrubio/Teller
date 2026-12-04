@@ -1,4 +1,4 @@
-# Chapter 42 — Outnumbered
+# Chapter 42 — This Was Never About This Station
 
 The pumping station was a single-story brick building, sunk half a floor below street level, with two rusted generators that hadn't turned in years and a perimeter fence someone had cut clean through at one corner. Katalin parked a hundred meters back, lights off.
 
@@ -104,7 +104,7 @@ Katalin stood still for a full second, already back at the door, the adrenaline 
 
 "I can try. Nobody in my family has gone there in generations, not even to look. There's no marked path, only whatever's left of my great-aunt's memory, if she still has it." She dragged a hand down her face, suddenly exhausted. "If Zoltán found something there his own family buried on purpose, Agent, it isn't going to be anything we want him to have."
 
-Park thought of the thing Ilona had mentioned that morning without knowing she was mentioning it: the file no branch fully shares, not even among themselves. He wondered how much of what he was about to find would still have a name once it was in front of him, and how much of what he'd seen that night, Rafa's tremor, Báthory's detonation, now this, was still, underneath it all, the same unanswered question from Hartford: how long something old takes to stop pretending it's asleep.
+Park thought of the thing Ilona had mentioned that morning without knowing she was mentioning it, the file no branch fully shares, not even among themselves. He wondered how much of what he was about to find would still have a name once it was in front of him, and how much of what he'd seen that night, Rafa's tremor, Báthory's detonation, now this, was still, underneath it all, the same unanswered question from Hartford, how long something old takes to stop pretending it's asleep.
 
 ---
 

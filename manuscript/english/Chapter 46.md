@@ -1,4 +1,4 @@
-# Chapter 46 — Closing
+# Chapter 46 — You Never Control the Whole Sea
 
 The first Hungarian police cars arrived almost twenty minutes after it was all over, too late to have helped, in time to start deciding what story would get told about that street. An AMAT-HU agent Park had never seen before, wearing a vest with no visible markings, was already talking to the first one by the time Park still had Katalin sitting against the wall of the wrecked shop.
 
@@ -32,7 +32,7 @@ Ilona looked at him for a moment before answering, as if deciding how much it wa
 
 Cartwright arrived forty minutes later, in an unmarked car with diplomatic plates, and for the first time since Lisbon Park had him in front of him in person instead of on the phone. He stood for a moment looking at the crater before saying anything, hands in his coat pockets.
 
-"When I said Level 2," he said finally, "I wasn't picturing a bridge. I was picturing a building, maybe two blocks. This" — he tipped his chin toward the north tower, still visible from the street — "is going to cost me a meeting I've been avoiding since I signed the paperwork."
+"When I said Level 2," he said finally, "I wasn't picturing a bridge. I was picturing a building, maybe two blocks. This," he tipped his chin toward the north tower, still visible from the street, "is going to cost me a meeting I've been avoiding since I signed the paperwork."
 
 "Do you regret it?" Park asked.
 

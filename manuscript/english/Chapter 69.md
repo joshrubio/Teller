@@ -1,10 +1,10 @@
-# Chapter 69 — Operation
+# Chapter 69 — The Origin Is You
 
 ---
 
 They'd spent three weeks looking for something that shouldn't exist.
 
-Not an Authority without a threat, that was a contradiction in terms. But one that was a threat in the right measure: enough for the intervention to carry weight, not so much that the emergency protocol activated before they arrived. A zone with controlled access. Minimal civilian exposure. Terrain Riku could isolate without side effects Geneva's containment unit would have to justify afterward.
+Not an Authority without a threat, that was a contradiction in terms. But one that was a threat in the right measure, enough for the intervention to carry weight, not so much that the emergency protocol activated before they arrived. A zone with controlled access. Minimal civilian exposure. Terrain Riku could isolate without side effects Geneva's containment unit would have to justify afterward.
 
 Maren had called it "an intersection of improbable conditions."
 
@@ -18,7 +18,7 @@ Hana walked in without knocking, a habit Voss had stopped correcting after it pr
 
 Maren crossed the room without saying anything.
 
-On the screen: a satellite image. A secondary valley unnamed in AMAT's archives, too small and too seasonal to appear on any active operational map. A village of twenty-two houses, all closed until June. Last confirmed civilian presence: eleven days ago. The terrain was dense forest on the flanks and open at the far end, with a watercourse the cartographic archives marked as "meltwater stream, seasonal, March through May."
+On the screen, a satellite image. A secondary valley unnamed in AMAT's archives, too small and too seasonal to appear on any active operational map. A village of twenty-two houses, all closed until June. Last confirmed civilian presence, eleven days ago. The terrain was dense forest on the flanks and open at the far end, with a watercourse the cartographic archives marked as "meltwater stream, seasonal, March through May."
 
 The Authority appeared as an irregular heat point in the thermal image. No defined shape. No documented movement in the last six hours.
 
@@ -60,7 +60,7 @@ He still didn't like it.
 
 Hana started on time. She projected the satellite image, the same map, and proceeded with the efficiency of someone who'd prepared carefully.
 
-Authority, estimated level three to four. Secondary valley, northeast sector, forty-six kilometers. Empty village. Civilian exposure: zero documented. Primary objective: locate and neutralize. Secondary objective: document behavior under real field conditions.
+Authority, estimated level three to four. Secondary valley, northeast sector, forty-six kilometers. Empty village. Civilian exposure, zero documented. Primary objective, locate and neutralize. Secondary objective, document behavior under real field conditions.
 
 "The tactical distribution is as follows," Hana said. "Riku isolates the zone with EM interference on the outer perimeter. Nadia and Sabine act as security backup to keep that perimeter clean." She looked at the three of them. "The rest of the team enters in direct confrontation from separate flanks, west and north. Oliver, besides taking part in the entry, provides continuous intelligence before penetration, during the advance, and on the way out."
 
@@ -70,7 +70,7 @@ Asha didn't ask what that meant. Neither did anyone else.
 
 "The Authority has no name on file," Hana continued. "The thermal profile is irregular, with no documented behavioral history. The level estimate is from this morning. With six hours of no visible movement."
 
-Riku touched the base of his left thumb with his right, a brief movement. Oliver saw it and understood what it meant: he was calculating the radius the closure would need.
+Riku touched the base of his left thumb with his right, a brief movement. Oliver saw it and understood what it meant, he was calculating the radius the closure would need.
 
 "Can the level vary?" Pier asked.
 
@@ -86,7 +86,7 @@ That was all.
 
 Asha's shoulders dropped a centimeter. Dara uncrossed her arms. Riku let go of his left thumb.
 
-Oliver said nothing, but he noted the effect: three people who'd been invisibly measuring something until that moment stopped measuring it. One sentence, and Voss had calibrated the room.
+Oliver said nothing, but he noted the effect, three people who'd been invisibly measuring something until that moment stopped measuring it. One sentence, and Voss had calibrated the room.
 
 ---
 
@@ -182,7 +182,7 @@ Dara nodded slowly, as if that were the right answer rather than the opposite of
 
 They left at ten to four.
 
-The air in the valley at that hour had a specific quality: dry cold, with a smell of wet earth and pine Oliver hadn't found concentrated like that since arriving at the Center. The team split between two vehicles with no further instructions. Everyone knew where they were going.
+The air in the valley at that hour had a specific quality, dry cold, with a smell of wet earth and pine Oliver hadn't found concentrated like that since arriving at the Center. The team split between two vehicles with no further instructions. Everyone knew where they were going.
 
 Yusuf was at the rendezvous point when they arrived. He'd left four hours earlier with three technicians from the Center, and the perimeter of safety beacons was already up, a line of passive sensors eight hundred meters from the Authority's last sighting, marked on Hana's tablet as a green grid.
 
@@ -192,7 +192,7 @@ Hana logged it without comment.
 
 Oliver scanned the perimeter.
 
-The mountain at night was different. Not threatening in the way someone without the Registry would have described it, dense instead. The vegetation's signatures were background noise, distributed presence of vegetal Odem that did nothing but occupied perceptual space. Beyond that: the team's members, familiar signatures with their recognizable patterns. Asha with her usual contained structural tension. Nadia with the directional pulse Oliver had learned to distinguish from Impulse at rest. Riku with the latent static that was always there, more pronounced now, preparing to expand.
+The mountain at night was different. Not threatening in the way someone without the Registry would have described it, dense instead. The vegetation's signatures were background noise, distributed presence of vegetal Odem that did nothing but occupied perceptual space. Beyond that, the team's members, familiar signatures with their recognizable patterns. Asha with her usual contained structural tension. Nadia with the directional pulse Oliver had learned to distinguish from Impulse at rest. Riku with the latent static that was always there, more pronounced now, preparing to expand.
 
 No sign of Park's signature anywhere visible on the perimeter.
 
@@ -202,7 +202,7 @@ He widened the radius by a degree.
 
 There.
 
-A signature deep in the valley, further in than any team member, in the sector that corresponded to the grid's center. No Domain activation, no apparent movement. Just presence: dense, absolutely still, in the exact point someone would choose who wanted to see the whole terrain before the team arrived.
+A signature deep in the valley, further in than any team member, in the sector that corresponded to the grid's center. No Domain activation, no apparent movement. Just presence, dense, absolutely still, in the exact point someone would choose who wanted to see the whole terrain before the team arrived.
 
 Park had gotten there first, as always.
 
@@ -218,20 +218,20 @@ Riku was the first to move.
 
 He headed toward the southern sector with Nadia and Sabine, unhurried, with the methodical precision of someone who'd practiced this exact movement many times and knew urgency wouldn't change the result. Oliver watched them move off and observed Riku's Domain signature begin to expand, slowly at first, growing in radius, until it crossed the tree line and Oliver lost sight of him but not the reading.
 
-Riku in the field was different from Riku at the Center. Three months of outdoor training had changed the equation since winter, the Domain that in January dispersed and lost shape in open space had learned to stabilize. There were no walls to reflect it, no ceiling to compress it, but it no longer needed either. It distributed itself in an asymmetric arc, more pronounced to the left as always, but controlled now: greater coverage on that axis, not an error.
+Riku in the field was different from Riku at the Center. Three months of outdoor training had changed the equation since winter, the Domain that in January dispersed and lost shape in open space had learned to stabilize. There were no walls to reflect it, no ceiling to compress it, but it no longer needed either. It distributed itself in an asymmetric arc, more pronounced to the left as always, but controlled now, greater coverage on that axis, not an error.
 
 "Riku in position," came over the intercom. Low voice, no tension. "Closing in three. Two. One."
 
-The closing was silent to most. To Oliver it was visible: the environment's electronic Odem flickered, Hana's sensors, a fraction of a second before Riku calibrated the tactical frequency outside the interference range, and then stabilized. The southern perimeter was sealed.
+The closing was silent to most. To Oliver it was visible, the environment's electronic Odem flickered, Hana's sensors, a fraction of a second before Riku calibrated the tactical frequency outside the interference range, and then stabilized. The southern perimeter was sealed.
 
 "West flank," Asha said.
 
 Oliver moved with her.
 
-The forest at that hour was dark in a way the headlamps didn't fully solve, they lit the immediate space but made the background darker. Oliver calibrated the Registry not to rely on optical vision: Odem contours across the whole radius he could sustain without strain, enough to orient himself among the trees, to know where every team member was without having to look.
+The forest at that hour was dark in a way the headlamps didn't fully solve, they lit the immediate space but made the background darker. Oliver calibrated the Registry not to rely on optical vision. Odem contours across the whole radius he could sustain without strain, enough to orient himself among the trees, to know where every team member was without having to look.
 
-Three signatures to his left: Asha, Dara, Pier advancing with him on the west flank.
-Two signatures stopped at the beacons: Yusuf and Hana coordinating.
+Three signatures to his left, Asha, Dara, Pier advancing with him on the west flank.
+Two signatures stopped at the beacons. Yusuf and Hana coordinating.
 Riku static in the south, Domain active and stable.
 Nadia and Sabine flanking the perimeter.
 
@@ -239,17 +239,17 @@ No Park, though Oliver knew exactly where he was.
 
 Six minutes of continuous reading.
 
-He logged it without urgency, as a peripheral fact: six. Four more to the previous threshold. Six to the target Voss had named. Still functional, no perceptible degradation. The difference from training in the room was that here every signature was a new variable, none processed by weeks of accumulated familiarity. More load per unit of time.
+He logged it without urgency, as a peripheral fact, six. Four more to the previous threshold. Six to the target Voss had named. Still functional, no perceptible degradation. The difference from training in the room was that here every signature was a new variable, none processed by weeks of accumulated familiarity. More load per unit of time.
 
 *Moderate,* he thought. *Don't read everything. Read what's necessary.*
 
-He narrowed the radius. Dropped the vegetation as background. Kept only: the team, the northern sector where the Authority should be, and Park's still signature at the far end of the valley.
+He narrowed the radius. Dropped the vegetation as background. Kept only, the team, the northern sector where the Authority should be, and Park's still signature at the far end of the valley.
 
 "Coordinate delta," Asha said.
 
 They stopped.
 
-The forest ahead was more open, pines further apart, ground flatter. The village should be two hundred meters in a straight line. Oliver couldn't see it but he felt it: an absence of human Odem, houses closed for weeks, that particular emptiness places with structure but no life have.
+The forest ahead was more open, pines further apart, ground flatter. The village should be two hundred meters in a straight line. Oliver couldn't see it but he felt it, an absence of human Odem, houses closed for weeks, that particular emptiness places with structure but no life have.
 
 "Oliver," Asha said.
 
@@ -275,19 +275,19 @@ Brief silence on the intercom.
 
 Oliver widened the radius to the sustainable maximum.
 
-The underground points had drawn closer over the last few minutes. It wasn't an Authority moving as a single mass, it was dozens of independent parts moving in coordination, each with its own tiny Odem, all oriented in the same direction. Like a collection network with no single boss to report to: no epicenter, no head, no one name that, struck out, would stop the rest.
+The underground points had drawn closer over the last few minutes. It wasn't an Authority moving as a single mass, it was dozens of independent parts moving in coordination, each with its own tiny Odem, all oriented in the same direction. Like a collection network with no single boss to report to, no epicenter, no head, no one name that, struck out, would stop the rest.
 
 Eight minutes of continuous reading.
 
 "North flank in position," came Pier's voice over the intercom, from the other side of the grid.
 
-"Received," Asha said. "Advancing in—"
+"Received," Asha said. "Advancing in..."
 
 ---
 
 They heard it before they saw it.
 
-It wasn't a single sound. It was a sequence: first the ground, a vibration that traveled up through their boot soles before it reached their ears, not the impact of something falling but the pressure of something pushing from inside. Then the trees: the pines in the northern sector shook, not from wind. The movement came from the roots, bottom to top, as if the tension accumulated in the substrate had found the weakest point and used it.
+It wasn't a single sound. It was a sequence, first the ground, a vibration that traveled up through their boot soles before it reached their ears, not the impact of something falling but the pressure of something pushing from inside. Then the trees, the pines in the northern sector shook, not from wind. The movement came from the roots, bottom to top, as if the tension accumulated in the substrate had found the weakest point and used it.
 
 Pier raised his right hand. Signal to pause.
 
@@ -303,11 +303,11 @@ Black shapes. Thin, the width of a finger, the length of a forearm. They moved i
 
 They weren't just the ones crossing Dara's light beam.
 
-Oliver felt the others: underground, converging from three or four different directions, dozens of points moving in parallel. Each with its own Odem. Each oriented.
+Oliver felt the others, underground, converging from three or four different directions, dozens of points moving in parallel. Each with its own Odem. Each oriented.
 
 "Confirming visual contact," Dara said over the intercom. Voice completely flat.
 
-From the far end of the valley came a dull sound, not a blow, not an explosion. Something more like pressure: air displaced by something large moving at shallow depth, pushing the ground upward across a ten-meter stretch. One of the older pines in the sector groaned at the roots. Its crown swayed with no wind.
+From the far end of the valley came a dull sound, not a blow, not an explosion. Something more like pressure, air displaced by something large moving at shallow depth, pushing the ground upward across a ten-meter stretch. One of the older pines in the sector groaned at the roots. Its crown swayed with no wind.
 
 The intercom crackled for a second.
 
@@ -325,9 +325,9 @@ And what emerged wasn't earth.
 
 It was mass. In motion. Thousands of small shapes stacking on top of each other, each the size of a forearm, black and unreflective, moving in the dark with the coherence of a single thing though they weren't one. Oliver's flashlight reached the edge of the formation and what it lit had no clear edge, it moved, reorganized, gained height at the flanks while the center kept emerging from the ground.
 
-In the Registry: hundreds of tiny signatures that suddenly had a pattern. Not an Authority. A colony becoming something bigger than the sum of its parts every time enough of them joined together.
+In the Registry, hundreds of tiny signatures that suddenly had a pattern. Not an Authority. A colony becoming something bigger than the sum of its parts every time enough of them joined together.
 
-"Um..." Oliver heard his own voice on the intercom before he decided to use it. "Guys, I think—"
+"Um..." Oliver heard his own voice on the intercom before he decided to use it. "Guys, I think..."
 
 "Nobody advances," came Pier's voice from the north. Dry. Unhurried. "Let it finish forming."
 

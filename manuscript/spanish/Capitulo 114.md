@@ -1,4 +1,4 @@
-# Capítulo 114 — Caída libre
+# Capítulo 114 — No voy a pelear contigo así
 
 ---
 
@@ -8,25 +8,25 @@ Conti caía a su lado, o algo parecido a caer, la sotana apenas agitándose, las
 
 Ver eso, de algún modo, hizo más por Oliver que cualquier cosa que hubiera podido decirse a sí mismo. Si el padre no tenía prisa, todavía quedaba tiempo. No mucho. Pero algo.
 
-—¿Por qué a mí? —consiguió decir, la voz rota por el viento—. Había otros cinco ahí abajo.
+-¿Por qué a mí? -consiguió decir, la voz rota por el viento-. Había otros cinco ahí abajo.
 
-—Porque llevo toda la semana viéndolo cazar solo, y esta noche por fin he podido ver cómo —dijo Conti, sin necesitar alzar la voz por encima del viento, como si la física no se aplicara del todo a lo que salía de su boca—. Cuatro placas, en un cuarto de hora, de gente que no le había hecho nada a usted directamente. Cuenta bien. Elige bien a quién golpear primero. Pero no ha dejado de robarle a quien ya estaba perdiendo.
+-Porque llevo toda la semana viéndolo cazar solo, y esta noche por fin he podido ver cómo -dijo Conti, sin necesitar alzar la voz por encima del viento, como si la física no se aplicara del todo a lo que salía de su boca-. Cuatro placas, en un cuarto de hora, de gente que no le había hecho nada a usted directamente. Cuenta bien. Elige bien a quién golpear primero. Pero no ha dejado de robarle a quien ya estaba perdiendo.
 
-—Ellos estaban cazando a los débiles primero.
+-Ellos estaban cazando a los débiles primero.
 
-—Y usted les quitó lo que habían cazado, en vez de dejarlos ir. —Conti lo miró un momento, sin acusación real en la voz—. Milan diría lo mismo de los suyos, si se lo preguntara. Que también caza para que alcance para más. Para su gente, no para él solo.
+-Y usted les quitó lo que habían cazado, en vez de dejarlos ir. -Conti lo miró un momento, sin acusación real en la voz-. Milan diría lo mismo de los suyos, si se lo preguntara. Que también caza para que alcance para más. Para su gente, no para él solo.
 
-—No es lo mismo.
+-No es lo mismo.
 
-—No —concedió Conti—. Pero se ha pasado toda la semana usando la misma cuenta que le repugnó en él, sin llamarla por su nombre.
+-No -concedió Conti-. Pero se ha pasado toda la semana usando la misma cuenta que le repugnó en él, sin llamarla por su nombre.
 
-—No lo hago por mí.
+-No lo hago por mí.
 
-—Lo sé. —Conti lo miró un momento, la caída entera desplegándose debajo de los dos sin que ninguno pareciera notarla del todo—. Ese es precisamente el problema que no ha terminado de ver.
+-Lo sé. -Conti lo miró un momento, la caída entera desplegándose debajo de los dos sin que ninguno pareciera notarla del todo-. Ese es precisamente el problema que no ha terminado de ver.
 
 Oliver no tuvo respuesta lista, y no le hizo falta tenerla, Conti ya no esperaba una.
 
-—Cuente lo que quiera —dijo el padre, la voz tan tranquila como si estuvieran sentados en el almacén y no cayendo hacia el asfalto de una ciudad entera—. Pero pregúntese, cuando aterrice, si el número que le falta es el que cree.
+-Cuente lo que quiera -dijo el padre, la voz tan tranquila como si estuvieran sentados en el almacén y no cayendo hacia el asfalto de una ciudad entera-. Pero pregúntese, cuando aterrice, si el número que le falta es el que cree.
 
 No dio tiempo a réplica. Un paso al lado, el mismo gesto de siempre, y dejó de estar ahí.
 
@@ -58,31 +58,31 @@ Oliver se quedó quieto un instante, la sorpresa tardando más de lo normal en l
 
 Pasaron varios minutos así, cada uno a su lado del murete, antes de que Oliver encontrara la voz.
 
-—¿Vas solo? —preguntó.
+-¿Vas solo? -preguntó.
 
-—Sí.
+-Sí.
 
 Nada más. Oliver esperó, y cuando quedó claro que no iba a llegar nada más sin insistir, insistió.
 
-—¿Por qué?
+-¿Por qué?
 
 Dax tardó en responder, la vista todavía puesta en algo que Oliver no alcanzaba a distinguir entre los tejados.
 
-—Por lo mismo que tú, imagino —dijo, al fin—. Aunque no sé si por lo mismo exacto.
+-Por lo mismo que tú, imagino -dijo, al fin-. Aunque no sé si por lo mismo exacto.
 
-—¿Eso es un problema?
+-¿Eso es un problema?
 
-—No. —Dax se encogió de hombros, un gesto mínimo—. Es raro. Ustedes siempre se movían juntos. Tú más que nadie.
+-No. -Dax se encogió de hombros, un gesto mínimo-. Es raro. Ustedes siempre se movían juntos. Tú más que nadie.
 
 No sonó a reproche. Sonó a alguien anotando un dato que no terminaba de encajar en el patrón que tenía guardado.
 
 Oliver lo miró un momento más de lo necesario. Dax llevaba la misma ropa desde el primer día, sin nadie con quien repartirse turnos de guardia, sin nadie que le guardara la espalda mientras dormía. La soledad no parecía pesarle del modo en que a Oliver le habría pesado, o tal vez sí, y simplemente no era algo que Dax dejara ver.
 
-—¿Por qué no me has atacado ya? —preguntó Oliver, al fin, la pregunta que llevaba rondándole desde que había reconocido la silueta.
+-¿Por qué no me has atacado ya? -preguntó Oliver, al fin, la pregunta que llevaba rondándole desde que había reconocido la silueta.
 
-—No he necesitado atacar a nadie en días —dijo Dax, sin nada parecido al orgullo en la voz, solo el hecho desnudo—. Me he mantenido visible. Nadie se ha atrevido a intentarlo dos veces, y a la primera no he perdido ni un cruce.
+-No he necesitado atacar a nadie en días -dijo Dax, sin nada parecido al orgullo en la voz, solo el hecho desnudo-. Me he mantenido visible. Nadie se ha atrevido a intentarlo dos veces, y a la primera no he perdido ni un cruce.
 
-—¿Quieres la revancha?
+-¿Quieres la revancha?
 
 Fue la primera vez en toda la conversación que algo parecido a interés le cruzó la cara a Dax.
 
@@ -90,15 +90,15 @@ Oliver se levantó, cada músculo del costado protestando de golpe, y se prepar�
 
 Dax negó con la cabeza.
 
-—No voy a pelear contigo así.
+-No voy a pelear contigo así.
 
-—¿Qué?
+-¿Qué?
 
-—Otro día. —Dax volvió a mirar hacia los tejados, dando el tema por cerrado—. No vale nada ganarte medio muerto de una caída. Toma la primera guardia si quieres, o duerme. Yo vigilo.
+-Otro día. -Dax volvió a mirar hacia los tejados, dando el tema por cerrado-. No vale nada ganarte medio muerto de una caída. Toma la primera guardia si quieres, o duerme. Yo vigilo.
 
 Oliver no entendió del todo qué acababa de pasar, pero el cuerpo, aliviado, decidió por él antes de que la cabeza terminara de discutirlo.
 
-—No voy a tocar tus placas —añadió Dax, sin que nadie se lo hubiera preguntado, la vista todavía fija en la distancia—. Están en tu mochila. Ahí se quedan.
+-No voy a tocar tus placas -añadió Dax, sin que nadie se lo hubiera preguntado, la vista todavía fija en la distancia-. Están en tu mochila. Ahí se quedan.
 
 Veintiuna. Contó Oliver, ya medio dormido contra el murete, todo lo reunido desde la primera noche hasta las cuatro robadas unas horas antes en Scalo Farini. Veintiuna placas, un número que unos días antes le había parecido casi imposible de alcanzar solo, y que ahora pesaba menos que el cansancio que tenía encima.
 
@@ -110,33 +110,33 @@ No por falta de intento. Habían seguido el plan de Pier al pie de la letra desd
 
 Era el sexto día. Se reunieron esa mañana en torno al dispositivo, como cada mañana, y esta vez la pantalla tardó más de lo normal en asentarse en un número.
 
-—Setenta y uno —dijo Nadia, cuando por fin se estabilizó—. Menos de lo que calculábamos.
+-Setenta y uno -dijo Nadia, cuando por fin se estabilizó-. Menos de lo que calculábamos.
 
 Nadie dijo nada durante un momento. Setenta y uno significaba que la caída de los últimos dos días había sido más brutal de lo que ninguno de ellos había presenciado directamente. Gente desapareciendo de la lista en silencio, sin que Valais hubiera visto ni una fracción de esas caídas.
 
-—Miren las posiciones —dijo Asha, deslizando el dedo por la pantalla.
+-Miren las posiciones -dijo Asha, deslizando el dedo por la pantalla.
 
 Dax seguía en el uno, intocable. Johanna había subido hasta el seis, su grupo entero manteniéndose casi intacto en la tabla desde la última vez que la habían mirado. Del club de pelea que llevaba toda la semana cazando en manada no quedaba casi nadie. Fuera Milan, fuera los que Oliver se había cruzado en Scalo Farini sin que ellos supieran todavía los detalles, fuera casi todos salvo Yegor, que aparecía todavía colgado en un puesto bajo, ileso de algún modo en medio de todo lo que le había pasado a su propio grupo.
 
-—¿Y nosotros? —preguntó Riku.
+-¿Y nosotros? -preguntó Riku.
 
 Los números fueron llegando uno a uno, ninguno espectacular, todos sostenibles, el precio de haber jugado seguro toda la semana.
 
 Fue Dara quien encontró el nombre de Oliver, y quien se quedó mirando la pantalla el tiempo suficiente para que los demás se acercaran a ver qué había visto.
 
-—Eso no puede ser correcto —dijo.
+-Eso no puede ser correcto -dijo.
 
 Cuatro. Oliver Webb, solo, sin nadie que le cubriera la espalda en toda la semana, aparecía en el puesto cuatro de setenta y uno, por delante de todos ellos juntos, por delante de cualquier otro grupo salvo el de Johanna y el propio Dax.
 
 Lo era.
 
-—Entonces hacemos lo que hemos estado evitando toda la semana —dijo Asha, cuando el silencio ya empezaba a pesar más que el número en sí.
+-Entonces hacemos lo que hemos estado evitando toda la semana -dijo Asha, cuando el silencio ya empezaba a pesar más que el número en sí.
 
-Nadie le preguntó a qué se refería. Todos sabían de qué grupo hablaba, doce personas durmiendo juntas, sin dividirse en nada parecido a un techo por pareja, instaladas desde hacía dos días completos en un aparcamiento subterráneo cerca de Sant'Ambrogio. Reber lo había dicho el primer día: nadie los descalificaba por romper esa regla, pero doce cuerpos bajo el mismo techo dejaban un rastro que ni la mejor disciplina individual podía borrar del todo. Habían apostado la discreción por la fuerza del número, y esa apuesta era precisamente lo que los hacía encontrables. Un edificio, además, que Valais conocía mejor que ellos por pura casualidad: Pier lo había marcado en su libreta la primera noche, cuando todavía buscaban dónde dormir ellos mismos, y lo había descartado por demasiado grande para pasar desapercibidos.
+Nadie le preguntó a qué se refería. Todos sabían de qué grupo hablaba, doce personas durmiendo juntas, sin dividirse en nada parecido a un techo por pareja, instaladas desde hacía dos días completos en un aparcamiento subterráneo cerca de Sant'Ambrogio. Reber lo había dicho el primer día, nadie los descalificaba por romper esa regla, pero doce cuerpos bajo el mismo techo dejaban un rastro que ni la mejor disciplina individual podía borrar del todo. Habían apostado la discreción por la fuerza del número, y esa apuesta era precisamente lo que los hacía encontrables. Un edificio, además, que Valais conocía mejor que ellos por pura casualidad. Pier lo había marcado en su libreta la primera noche, cuando todavía buscaban dónde dormir ellos mismos, y lo había descartado por demasiado grande para pasar desapercibidos.
 
-—Doce es mucho —dijo Riku.
+-Doce es mucho -dijo Riku.
 
-—Doce en un sitio fijo, con rutinas, es mucho menos que doce en movimiento —dijo Asha—. Los reducimos antes de entrar. Progresivo. Cada vez que alguien salga solo o en pareja, cae. Para la noche, entramos a lo que quede.
+-Doce en un sitio fijo, con rutinas, es mucho menos que doce en movimiento -dijo Asha-. Los reducimos antes de entrar. Progresivo. Cada vez que alguien salga solo o en pareja, cae. Para la noche, entramos a lo que quede.
 
 Funcionó mejor de lo que ninguno esperaba. Pier y Petra, no, Pier solo, se corrigió Asha en su cabeza, la costumbre de nombrarlos juntos todavía sin borrarse del todo, interceptaron a dos que salieron a por provisiones a media mañana, limpio, sin ruido. Riku y Nadia se llevaron a otro que hacía guardia en la rampa de salida, un golpe cargado directo al costado, la descarga metida en el punto de contacto antes de que el hombre llegara a girarse del todo. Asha y Dara esperaron casi cuatro horas a que un cuarto se alejara lo suficiente de la entrada principal para no ser oído, y cuando por fin lo hizo, no hizo falta pelear, Dara ya tenía un Doble esperándolo al otro lado del callejón antes de que él supiera que había dos caminos, no uno.
 
@@ -154,7 +154,7 @@ El primero en reaccionar fue un hombre corpulento que dormía apoyado contra un 
 
 Riku no le dio tiempo a que la nota terminara de crecer. No soltó nada al aire, llevaba meses sin volver a pelear así, desde la única vez que le había servido de algo de verdad. Cargó Estática en la planta del pie y dio el primer paso, el impulso de apoyo empujando contra el propio hormigón en el instante exacto del contacto, la misma trampa con la física del suelo que una vez le habían enseñado a la fuerza. Cerró la distancia más rápido de lo que su cuerpo solo habría permitido, y cuando el puño conectó, no fue solo el puño, el golpe cargado se metió directo en el punto de contacto, el mismo principio, aplicado ahora por él en vez de sufrido.
 
-El hombre se dobló, pero no cayó del todo, sostuvo la vibración con una terquedad que Riku no esperaba, las manos todavía abiertas hacia el suelo, buscando reconstruir la nota interrumpida. Riku no le dio el segundo que necesitaba. Dejó que el propio contrataque llegara, un antebrazo grueso buscando su cuello, y en vez de esquivarlo lo recibió con la palma abierta, cerrando los dedos alrededor del punto exacto de contacto antes de que el agarre se completara. Recepción activa: la descarga viajó por el mismo canal que el hombre acababa de abrir él mismo, y esta vez no hubo terquedad que sostener nada. Cayó entero, la vibración muriendo de golpe, el pulso de su propio cuerpo interrumpido antes de que pudiera terminar de organizarse.
+El hombre se dobló, pero no cayó del todo, sostuvo la vibración con una terquedad que Riku no esperaba, las manos todavía abiertas hacia el suelo, buscando reconstruir la nota interrumpida. Riku no le dio el segundo que necesitaba. Dejó que el propio contrataque llegara, un antebrazo grueso buscando su cuello, y en vez de esquivarlo lo recibió con la palma abierta, cerrando los dedos alrededor del punto exacto de contacto antes de que el agarre se completara. Recepción activa, la descarga viajó por el mismo canal que el hombre acababa de abrir él mismo, y esta vez no hubo terquedad que sostener nada. Cayó entero, la vibración muriendo de golpe, el pulso de su propio cuerpo interrumpido antes de que pudiera terminar de organizarse.
 
 Dos más salieron de entre los coches al mismo tiempo, una mujer con las palmas brillando de una luz blanca demasiado intensa para mirar directamente, y un tercero que corría hacia Asha con algo cargado en los puños, Foco concentrado y directo. Asha no retrocedió. Extendió la mano hacia los cables de tensión que sostenían una de las estructuras de iluminación colgantes sobre sus cabezas, y los apretó desde dentro, sin tocarlos, el cable entero se rompió con un chasquido seco, la estructura completa cayendo justo en la trayectoria del tercero, que tuvo que romper el ataque para no quedar aplastado.
 
@@ -164,9 +164,9 @@ No una Dara. Tres.
 
 La primera absorbió el destello de lleno, sacrificándose sin necesitar palabras; la segunda cerró la distancia mientras la mujer todavía parpadeaba, cegada por su propia luz reflejada en el hormigón; la tercera, y la Dara real detrás de las tres, coordinaron un movimiento en tenaza que ninguna mujer sola habría podido leer a tiempo. Cayó entre las tres sin que ninguna de las copias necesitara más de un golpe cada una.
 
-—Nunca te había visto hacer eso —dijo Riku, sin aliento, sin apartar la vista del caos que él mismo seguía sosteniendo.
+-Nunca te había visto hacer eso -dijo Riku, sin aliento, sin apartar la vista del caos que él mismo seguía sosteniendo.
 
-—Yo tampoco —dijo Dara, y no sonó a broma.
+-Yo tampoco -dijo Dara, y no sonó a broma.
 
 El del Foco recuperó el equilibrio y volvió a la carga, esta vez contra Nadia, que hasta ese momento se había mantenido cubriendo la retaguardia. Ella no necesitó acercarse, Impulso en línea recta, directo al pecho, y el hombre salió despedido contra una furgoneta abandonada, la chapa cediendo bajo el impacto con un estruendo que resonó por los tres niveles enteros.
 
@@ -178,6 +178,6 @@ Nadie los persiguió. No hacía falta.
 
 Recogieron las placas de los que quedaban en el suelo, uno por uno, sin prisa ahora que el ruido se había apagado casi del todo. Cuatro, contaron entre los caídos del aparcamiento, el del hormigón agrietado había perdido la suya bajo los escombros del propio suelo que había intentado romper, irrecuperable sin pasar media hora removiendo cascotes que ninguno de los cinco tenía ganas de tocar. Aun así, la mejor cosecha que Valais había conseguido de una sola vez en toda la semana, sumada a las dos de la tarde.
 
-—Veinticuatro —dijo Nadia, guardando la cuenta como siempre—. Entre los cinco.
+-Veinticuatro -dijo Nadia, guardando la cuenta como siempre-. Entre los cinco.
 
 Nadie lo celebró demasiado. Pero por primera vez en días, el silencio que siguió no pesaba como derrota.

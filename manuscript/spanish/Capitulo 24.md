@@ -1,4 +1,4 @@
-\# Capítulo 24 — Reserva
+\# Capítulo 24 — ¿Qué carajo es eso?
 
 
 
@@ -6,11 +6,11 @@ Park estaba a ocho metros de las entidades cuando el lector terminó de procesar
 
 
 
-**Dokkaebi.** Clasificación AMAT-KR, categoría espíritu de lugar u objeto, no de persona. La diferencia con un gwisin no era de grado, era de origen: un gwisin cargaba la forma de alguien que había existido. Un dokkaebi no cargaba ninguna forma previa. Era lo que quedaba cuando el Odem de un sitio se acumulaba sin un molde humano que copiar, y el sustrato terminaba construyendo un cuerpo con lo que tenía a mano. Proporciones que no venían de ninguna anatomía, solo de la cantidad de Odem disponible y la forma más eficiente de contenerlo. Por eso las tres del claro no tenían cara, ni ropa, ni rasgos que un formulario pudiera describir como "persona." Eran la isla, no un recuerdo de la isla.
+**Dokkaebi.** Clasificación AMAT-KR, categoría espíritu de lugar u objeto, no de persona. La diferencia con un gwisin no era de grado, era de origen, un gwisin cargaba la forma de alguien que había existido. Un dokkaebi no cargaba ninguna forma previa. Era lo que quedaba cuando el Odem de un sitio se acumulaba sin un molde humano que copiar, y el sustrato terminaba construyendo un cuerpo con lo que tenía a mano. Proporciones que no venían de ninguna anatomía, solo de la cantidad de Odem disponible y la forma más eficiente de contenerlo. Por eso las tres del claro no tenían cara, ni ropa, ni rasgos que un formulario pudiera describir como "persona." Eran la isla, no un recuerdo de la isla.
 
 
 
-Park había leído el archivo de referencia en la base, dos páginas, sin fotografías, la mayoría de los casos catalogados en la costa oeste. La nota común en todos los expedientes: quemadura al contacto, resistencia mayor a la contención estándar, comportamiento errático que no correspondía ni a instinto de presa ni a instinto de depredador. Nadie había clasificado el patrón porque no había un patrón consistente que clasificar.
+Park había leído el archivo de referencia en la base, dos páginas, sin fotografías, la mayoría de los casos catalogados en la costa oeste. La nota común en todos los expedientes, quemadura al contacto, resistencia mayor a la contención estándar, comportamiento errático que no correspondía ni a instinto de presa ni a instinto de depredador. Nadie había clasificado el patrón porque no había un patrón consistente que clasificar.
 
 
 
@@ -42,11 +42,11 @@ Nadie encendió luz. Nadie lo propuso. La oscuridad progresiva se sentía como p
 
 
 
-El Odem en el sustrato era diferente al del claro: no activo, no en movimiento, sino acumulado, como sedimento de décadas. Park lo sentía en la planta del pie con cada paso, una densidad distinta, más antigua, que hacía que los pasos costaran ligeramente más que en terreno normal. No resistencia. Peso. El lector no daba saltos ahora, subía de forma continua, lineal, sin techo visible todavía.
+El Odem en el sustrato era diferente al del claro, no activo, no en movimiento, sino acumulado, como sedimento de décadas. Park lo sentía en la planta del pie con cada paso, una densidad distinta, más antigua, que hacía que los pasos costaran ligeramente más que en terreno normal. No resistencia. Peso. El lector no daba saltos ahora, subía de forma continua, lineal, sin techo visible todavía.
 
 
 
-—¿Cuánto más? —la voz del agente más joven, casi un susurro, el tipo de pregunta que no busca respuesta sino compañía en el silencio.
+-¿Cuánto más? -la voz del agente más joven, casi un susurro, el tipo de pregunta que no busca respuesta sino compañía en el silencio.
 
 
 
@@ -62,7 +62,7 @@ El sendero abrió en una depresión natural.
 
 
 
-Era un cuenco de unos treinta metros de diámetro, los árboles formando un anillo en el borde. En el perímetro del cuenco: metal oxidado clavado en el suelo a intervalos irregulares, algunos derechos, la mayoría inclinados, dos o tres arrancados de raíz con el metal doblado hacia afuera como si algo los hubiera empujado desde dentro hacia fuera. Los anclajes de 1954. Setenta años en el suelo. Park contó los que seguían en pie: siete de los doce visibles.
+Era un cuenco de unos treinta metros de diámetro, los árboles formando un anillo en el borde. En el perímetro del cuenco, metal oxidado clavado en el suelo a intervalos irregulares, algunos derechos, la mayoría inclinados, dos o tres arrancados de raíz con el metal doblado hacia afuera como si algo los hubiera empujado desde dentro hacia fuera. Los anclajes de 1954. Setenta años en el suelo. Park contó los que seguían en pie, siete de los doce visibles.
 
 
 
@@ -70,11 +70,11 @@ En el centro del cuenco, trabajando alrededor de los anclajes que quedaban como 
 
 
 
-Park miró la pantalla: el indicador de Nivel parpadeó entre lecturas durante tres segundos y se quedó en blanco. La pantalla no daba error, simplemente no encontraba categoría.
+Park miró la pantalla, el indicador de Nivel parpadeó entre lecturas durante tres segundos y se quedó en blanco. La pantalla no daba error, simplemente no encontraba categoría.
 
 
 
-Nadie habló. Ni siquiera el agente que llevaba diez minutos queriendo hablar. Park sintió el silencio del grupo detrás de él como una presión física, la misma pregunta del lector repetida en cada uno de ellos sin que nadie la dijera en voz alta: qué es eso.
+Nadie habló. Ni siquiera el agente que llevaba diez minutos queriendo hablar. Park sintió el silencio del grupo detrás de él como una presión física, la misma pregunta del lector repetida en cada uno de ellos sin que nadie la dijera en voz alta, qué es eso.
 
 
 
@@ -86,7 +86,7 @@ El dokkaebi era más largo que alto, la proporción equivocada para cualquier co
 
 
 
-—Mierda —dijo uno de los agentes, muy bajo, la palabra más que la voz.
+-Mierda -dijo uno de los agentes, muy bajo, la palabra más que la voz.
 
 
 
@@ -98,7 +98,7 @@ El agente de contención a la izquierda de Park sacó el aparato y avanzó dos p
 
 
 
-—Voy a intentar—
+-Voy a intentar...
 
 
 
@@ -114,7 +114,7 @@ El agente no gritó. Se sacudió una vez, entero, el cuerpo convulsionando por e
 
 
 
-—¡AL SUELO! —Park gritó a los otros dos, ya moviéndose.
+-¡AL SUELO! -Park gritó a los otros dos, ya moviéndose.
 
 
 
@@ -130,15 +130,15 @@ Park no tuvo tiempo de procesar el conteo, el borde este del cuenco ya se abría
 
 
 
-—¿Qué carajo es eso? —el tercer agente, la voz quebrada, el arma ya en la mano pero sin apuntar a nada fijo.
+-¿Qué carajo es eso? -el tercer agente, la voz quebrada, el arma ya en la mano pero sin apuntar a nada fijo.
 
 
 
-El lector de Park vibró: Nivel 2, Nivel 4, Nivel 1, la pantalla incapaz de fijar un número mientras la quimera cruzaba el cuenco hacia ellos sin la lentitud de aproximación de un gwisin normal. Directa, rápida, los rostros cambiando de posición a cada paso.
+El lector de Park vibró, Nivel 2, Nivel 4, Nivel 1, la pantalla incapaz de fijar un número mientras la quimera cruzaba el cuenco hacia ellos sin la lentitud de aproximación de un gwisin normal. Directa, rápida, los rostros cambiando de posición a cada paso.
 
 
 
-—¡Muévete! —Park ya corría hacia el tercer agente cuando el anciano, todavía en el punto donde había dejado al segundo, giró hacia ellos también.
+-¡Muévete! -Park ya corría hacia el tercer agente cuando el anciano, todavía en el punto donde había dejado al segundo, giró hacia ellos también.
 
 
 
@@ -310,7 +310,7 @@ Ji-ho miró el lector en su mano. No al interior, al norte, hacia el claro y má
 
 
 
-—Kiki —dijo.
+-Kiki -dijo.
 
 
 

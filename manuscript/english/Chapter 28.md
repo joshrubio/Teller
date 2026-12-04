@@ -1,4 +1,4 @@
-# Chapter 28 — Altitude
+# Chapter 28 — Just Be There
 
 Voss took his time answering.
 
@@ -42,7 +42,7 @@ The nine o'clock session opened with the same question it always did.
 
 "Fine," Oliver said.
 
-Maren Steiger noted something on her tablet without looking up, with the kind of concentration Oliver had learned to read over the six weeks he'd spent at the center: not indifference, but distributed attention. Maren paid attention to several things at once without any of them looking neglected. It was a trait Oliver had mentally filed as useful, because it meant he could say true things while Maren was writing and not have to manage them right away.
+Maren Steiger noted something on her tablet without looking up, with the kind of concentration Oliver had learned to read over the six weeks he'd spent at the center, not indifference, but distributed attention. Maren paid attention to several things at once without any of them looking neglected. It was a trait Oliver had mentally filed as useful, because it meant he could say true things while Maren was writing and not have to manage them right away.
 
 "Fine as in uninterrupted, or fine as in rested?"
 
@@ -96,7 +96,7 @@ Not because of protocol. For the specific reason that looking at them too long m
 
 He'd gone three weeks without telling Maren any of this.
 
-Not to hide it. For the same reason he applied to all his new data: he needed to understand it before turning it into information, because at the center, new information cost something before he could assign it a value. He'd learned that here too.
+Not to hide it. For the same reason he applied to all his new data, he needed to understand it before turning it into information, because at the center, new information cost something before he could assign it a value. He'd learned that here too.
 
 Asha had the clearest signature.
 
@@ -124,7 +124,7 @@ Asha had looked at him then, for the first time since they'd started talking, wi
 
 "It passes." She'd taken her cup and left.
 
-Oliver hadn't told her that pressure regulation was exactly what his Domain did. He'd taken his coffee and kept the image: Asha looking at the coffee machine with that specific concentration of someone who sees variables where other people see appliances.
+Oliver hadn't told her that pressure regulation was exactly what his Domain did. He'd taken his coffee and kept the image. Asha looking at the coffee machine with that specific concentration of someone who sees variables where other people see appliances.
 
 Oliver recognized it.
 
@@ -134,7 +134,7 @@ Asha's signature was denser than the others'. Not more intense, dense. Like more
 
 Between the morning session and the afternoon one, Oliver had two hours with no protocol.
 
-The center called it free time. Oliver used it the way he'd learned to use the silence in his sessions with Maren: without trying to produce anything with it. He walked the perimeter of the building when the cold allowed it, which in the Alps in October was rare. He read the technical books in the center's library, systems theory, forensic accounting, nothing he hadn't read before, but here reading had a different quality. Like rereading a manual after you've already used the tool.
+The center called it free time. Oliver used it the way he'd learned to use the silence in his sessions with Maren, without trying to produce anything with it. He walked the perimeter of the building when the cold allowed it, which in the Alps in October was rare. He read the technical books in the center's library, systems theory, forensic accounting, nothing he hadn't read before, but here reading had a different quality. Like rereading a manual after you've already used the tool.
 
 Sometimes he sat in the main corridor, on the stone bench facing the window that looked out on the valley, not doing anything in particular.
 
@@ -146,13 +146,13 @@ Asha was constant. Present no matter where she was in the building.
 
 That afternoon's session ran longer than usual.
 
-Maren had added a new test to the protocol, Oliver with his eyes closed, describing what he perceived in the room with no visual support. It wasn't the first time they'd done this, but the focus was different: Maren wanted to know whether the signature Oliver perceived from people varied with distance.
+Maren had added a new test to the protocol, Oliver with his eyes closed, describing what he perceived in the room with no visual support. It wasn't the first time they'd done this, but the focus was different. Maren wanted to know whether the signature Oliver perceived from people varied with distance.
 
-It did. Oliver described it with the terminology he'd built over the previous weeks: contours, density, frequency. Maren wrote it all down without interrupting.
+It did. Oliver described it with the terminology he'd built over the previous weeks, contours, density, frequency. Maren wrote it all down without interrupting.
 
 At the end of the session, when Oliver opened his eyes, Maren closed the tablet with a deliberate gesture. Which meant whatever came next wasn't part of the standard protocol.
 
-"There's an observation session scheduled tomorrow," she said. "Cross-evaluation protocol: you observe from the secondary space while another subject runs an exercise with their Domain active."
+"There's an observation session scheduled tomorrow," she said. "Cross-evaluation protocol, you observe from the secondary space while another subject runs an exercise with their Domain active."
 
 Oliver waited.
 
@@ -174,7 +174,7 @@ But that was new information. He didn't understand its value yet.
 
 Oliver's room had a window facing north, toward the irregular profile of the Alps in the distance. At night, with the valley lights off, the mountains' outline stood visible against the sky, darker than the darkness, present as a mass before it was ever a shape.
 
-Oliver had picked up a new habit in his second week: sitting on the edge of the bed with the window cracked two centimeters, the cold just enough to keep his body from fully settling into sleep, and thinking without trying to produce anything with those thoughts. He'd never had that habit in Grayhaven. In Grayhaven there had always been something to do or something to ignore.
+Oliver had picked up a new habit in his second week, sitting on the edge of the bed with the window cracked two centimeters, the cold just enough to keep his body from fully settling into sleep, and thinking without trying to produce anything with those thoughts. He'd never had that habit in Grayhaven. In Grayhaven there had always been something to do or something to ignore.
 
 Here there wasn't much he could ignore.
 
@@ -184,7 +184,7 @@ He'd hung up and sat staring at the phone for a moment before handing it back to
 
 He hadn't asked about Park.
 
-Not because he didn't want to know. For the same calculation he applied to everything else: the question had a cost Oliver was still working out. If Park was on another assignment, that would be the answer, and Oliver wouldn't have any more information than before. If Park had tried to ask about him, knowing that didn't change anything from here either. And if Park hadn't asked, that possibility, Oliver left exactly where it was, still unopened.
+Not because he didn't want to know. For the same calculation he applied to everything else, the question had a cost Oliver was still working out. If Park was on another assignment, that would be the answer, and Oliver wouldn't have any more information than before. If Park had tried to ask about him, knowing that didn't change anything from here either. And if Park hadn't asked, that possibility, Oliver left exactly where it was, still unopened.
 
 There was time.
 

@@ -1,4 +1,4 @@
-# Chapter 110 — What Waits in the Mist
+# Chapter 110 — I'm Not Asking You to Believe Me
 
 ---
 
@@ -16,7 +16,7 @@ Doña Zulay smiled, not mockingly, with the patience of someone who's heard that
 
 "That's what people offer it, hoping it's enough." Doña Zulay got to her feet, gathering the plates with the same tired motion as always. "My grandmother used to say it was different before, that it had guardians, people who knew how to ask it for things without it hurting. Not anymore. Now it's just alone, with no one to teach it manners." She stopped at the door. "Don Martín goes up more than anyone I know, for a man who says he doesn't believe in stories."
 
-She left without waiting for an answer to that. Sisi stayed watching the mist a moment longer, and didn't say what she was thinking: that for weeks now she'd watched Kaspar look toward that exact slope with the same attention a man gives something he still hasn't decided whether to save or to fear.
+She left without waiting for an answer to that. Sisi stayed watching the mist a moment longer, and didn't say what she was thinking, that for weeks now she'd watched Kaspar look toward that exact slope with the same attention a man gives something he still hasn't decided whether to save or to fear.
 
 ---
 
@@ -26,7 +26,7 @@ It wasn't what he'd imagined.
 
 He'd expected a bunker, a hidden operation, something that needed to hide. Instead he found a small clinic with freshly painted walls, a new generator humming under an unpaved street, and a plaza where three old men played dominoes in the shade of a roof that, according to the conversation he caught without getting too close, "Don Martín" had paid for himself the year before. No one spoke of him with fear. They spoke of him the way people speak of someone who's done more for a place than the very institution that should have.
 
-That was the real fragment, and it cost him something to admit it to himself: whatever Kaspar was, forty years running from AMAT, decades of patient recruitment and disappearances no one investigated, he wasn't just building a cover. He was building something the people here genuinely needed, and sustaining it with a consistency no front operation required.
+That was the real fragment, and it cost him something to admit it to himself, whatever Kaspar was, forty years running from AMAT, decades of patient recruitment and disappearances no one investigated, he wasn't just building a cover. He was building something the people here genuinely needed, and sustaining it with a consistency no front operation required.
 
 What he still couldn't see was the rest. Why. To what end. What happened to the people Kaspar actually recruited, beyond Aubry, beyond the accountant in Geneva and the lab technician in Fribourg. That gap was still as dark as the day he'd flown to Venezuela.
 
@@ -36,7 +36,7 @@ He'd been in Void since before crossing the first field, signature fully shut of
 
 A young man, twentysomething, eyes closed even while walking, something Yusuf had never seen in a body that moved with that kind of certainty, crossed the trail fifty meters away and stopped dead, his head turning slowly toward the exact spot where Yusuf stood.
 
-Yusuf didn't move. Years of training had taught him that absolute stillness was, almost always, more invisible than flight. He counted the seconds: the young man wasn't looking at him, not directly, he was reading the ground around him, the underbrush, the exact arrangement of fallen leaves on the damp earth, with the same attention as someone reading a page in a language he knew by heart. It wasn't the Domain. Yusuf, fully shut off, had nothing that Domain could sense. It was the terrain itself, a trace that Yusuf, trained to leave nothing an instrument could pick up, had never learned to hide from someone who'd known every inch of that hillside since childhood: a branch bent at the wrong angle, earth turned where it shouldn't be, the exact tread of a man who walked like someone who came from somewhere else.
+Yusuf didn't move. Years of training had taught him that absolute stillness was, almost always, more invisible than flight. He counted the seconds, the young man wasn't looking at him, not directly, he was reading the ground around him, the underbrush, the exact arrangement of fallen leaves on the damp earth, with the same attention as someone reading a page in a language he knew by heart. It wasn't the Domain. Yusuf, fully shut off, had nothing that Domain could sense. It was the terrain itself, a trace that Yusuf, trained to leave nothing an instrument could pick up, had never learned to hide from someone who'd known every inch of that hillside since childhood, a branch bent at the wrong angle, earth turned where it shouldn't be, the exact tread of a man who walked like someone who came from somewhere else.
 
 The young man never quite looked in the right direction. He stayed a moment longer, head tilted, something close to certainty crossing his face without turning into action, and then he turned back toward the center of town, unhurried.
 
@@ -46,7 +46,7 @@ Yusuf let his breath out slowly, convinced he'd held. He had no way of knowing t
 
 Before that, much farther up than any marked trail, Kaspar stood on the water itself, in the same clearing as the first night, where a stream dammed itself against a stone drop, forming a dark pool the size of a small room, and the usual candles marked the stone edge. The mist around him was thick enough that he'd stopped being able to tell where the air ended and the other thing began.
 
-He wasn't speaking out loud. There was no one there to hear him if he had. His arms were spread to either side, palms up, and something answered, a slow gathering in the air around his hands, a growing weight with no clear shape or boundary, only a direction: toward him, from the stone bank, from the water itself, from the mist that drifted down between the trees and hung over the pool as if it didn't want to touch it.
+He wasn't speaking out loud. There was no one there to hear him if he had. His arms were spread to either side, palms up, and something answered, a slow gathering in the air around his hands, a growing weight with no clear shape or boundary, only a direction, toward him, from the stone bank, from the water itself, from the mist that drifted down between the trees and hung over the pool as if it didn't want to touch it.
 
 She was sitting on the bank, among the roots of the same old tree from the first night, her feet almost touching the water without getting wet. She hadn't walked there, Kaspar hadn't seen her arrive, and he'd been standing in the same spot for half an hour with nothing moving before she appeared, simply, in the mist, as though she'd always been there and had only just decided to let herself be seen.
 
@@ -62,7 +62,7 @@ It wasn't a grip. It was more a sustained pressure, cold in a way that had nothi
 
 "I'm not here to take you anywhere," he said, the same words he'd used the first night, weeks back, because they seemed to be the only ones that hadn't made her pull away. "Still not here for that."
 
-Something passed through the contact that wasn't quite a word, but that Kaspar understood anyway, a hunger with no shape, no clear direction, something that didn't yet know how to ask without frightening whoever came close. Behind that, further down, fragments that weren't hers: a voice that wasn't the girl's, repeating a name Kaspar couldn't hold on to, as if it wasn't built to stay in any memory but her own.
+Something passed through the contact that wasn't quite a word, but that Kaspar understood anyway, a hunger with no shape, no clear direction, something that didn't yet know how to ask without frightening whoever came close. Behind that, further down, fragments that weren't hers, a voice that wasn't the girl's, repeating a name Kaspar couldn't hold on to, as if it wasn't built to stay in any memory but her own.
 
 "Not yet," Kaspar said, quieter now. "But soon. I've owed you this since the first night, and I haven't stopped paying it since."
 

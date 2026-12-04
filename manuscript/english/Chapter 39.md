@@ -1,4 +1,4 @@
-# Chapter 39 — Free Agent - Arc 4
+# Chapter 39 — I'm Giving You Paper
 
 The sun hadn't fully risen yet when Park understood the obvious thing.
 
@@ -16,7 +16,7 @@ Ferreira was the first to move. He closed the folder that had been open all nigh
 
 "Then take this," he said. "Filipa's full pattern, the fourteen years, the four cities. And this." He pulled out a card with a name and number written by hand. "Salgado's contact at AMAT-HU. Owes her a favor from years back. It won't open doors for you, but it'll return your calls."
 
-Filipa already had the rest printed out: the flight manifest, the grainy taxi camera photo, the connecting route through Frankfurt. Vitória put a charger that wasn't hers into his hand without saying anything. Rui didn't say anything either, but he was the one who handed him a bag with what was left over from the night, bandages, something for the arm Park still hadn't looked at clearly.
+Filipa already had the rest printed out, the flight manifest, the grainy taxi camera photo, the connecting route through Frankfurt. Vitória put a charger that wasn't hers into his hand without saying anything. Rui didn't say anything either, but he was the one who handed him a bag with what was left over from the night, bandages, something for the arm Park still hadn't looked at clearly.
 
 Park went over to Mariana before leaving. She was still wrapped in the blanket, her eyes dry now, something worse than tears settled in behind them.
 
@@ -66,13 +66,13 @@ The call cut off before Park could say anything else, the kind of deliberate cut
 
 The flight to Frankfurt had half its seats empty and no distraction capable of competing with what Park had been running on a loop in his head since sitting down.
 
-He rebuilt it whole, again, the way he'd been doing since the curb in front of the Santa Justa elevator. The exact point where it could have gone differently. Not the strike on the drum, he'd done that well, or as well as anything can be done with two variables held together for barely long enough. He looked further back: the visit to the house in Mouraria, when he'd brought Bruno for Mariana to show. But that didn't quite fit either, Báthory had known Mariana before any of this started. He'd known Rafa long before Park had, probably his whole life. Park's visit to Mouraria hadn't taught Báthory that Rafa existed. There was no point of origin to find there, no matter how much Park wanted there to be.
+He rebuilt it whole, again, the way he'd been doing since the curb in front of the Santa Justa elevator. The exact point where it could have gone differently. Not the strike on the drum, he'd done that well, or as well as anything can be done with two variables held together for barely long enough. He looked further back, the visit to the house in Mouraria, when he'd brought Bruno for Mariana to show. But that didn't quite fit either, Báthory had known Mariana before any of this started. He'd known Rafa long before Park had, probably his whole life. Park's visit to Mouraria hadn't taught Báthory that Rafa existed. There was no point of origin to find there, no matter how much Park wanted there to be.
 
-He found no other moment that fit better. Every version he built came apart the moment he looked at it more closely, too late to have changed anything, too early for Park to have known. Maybe there was no exact point. Maybe that was the part hardest for him to accept: that sometimes there's no mistake to point to, only a chain of reasonable decisions that end up in the same place anyway.
+He found no other moment that fit better. Every version he built came apart the moment he looked at it more closely, too late to have changed anything, too early for Park to have known. Maybe there was no exact point. Maybe that was the part hardest for him to accept, that sometimes there's no mistake to point to, only a chain of reasonable decisions that end up in the same place anyway.
 
-Without him calling it up, the voice he'd been carrying since childhood arrived, the institution's vocabulary, climbing from the specific to the general before he could stop it: *every arc you resolve leaves something worse behind. Not from bad luck. From the simple fact of having been there.* It echoed something Ji-ho had told him without quite telling him, months earlier, at a camp in Korea, about how long the substrate takes to forget. The answer was still the same: never. Only now Park had a concrete name to put where the abstract answer used to be.
+Without him calling it up, the voice he'd been carrying since childhood arrived, the institution's vocabulary, climbing from the specific to the general before he could stop it, *every arc you resolve leaves something worse behind. Not from bad luck. From the simple fact of having been there.* It echoed something Ji-ho had told him without quite telling him, months earlier, at a camp in Korea, about how long the substrate takes to forget. The answer was still the same, never. Only now Park had a concrete name to put where the abstract answer used to be.
 
-He thought of Cartwright assessing his judgment in Alfama, not his strength, his judgment, the ability to read a situation and choose well inside it. He asked himself, without arriving at an answer that helped, whether going to Mouraria had been good judgment or just the option that had seemed most human in the moment. Both things could be true at once. That was, maybe, what no one had ever fully explained to him about strength: that sometimes the same gesture that proves it is the one that opens the door for something worse to come in behind it.
+He thought of Cartwright assessing his judgment in Alfama, not his strength, his judgment, the ability to read a situation and choose well inside it. He asked himself, without arriving at an answer that helped, whether going to Mouraria had been good judgment or just the option that had seemed most human in the moment. Both things could be true at once. That was, maybe, what no one had ever fully explained to him about strength, that sometimes the same gesture that proves it is the one that opens the door for something worse to come in behind it.
 
 He hadn't reached a conclusion by the time the plane started descending. He put the thought away where he kept everything he still didn't know how to solve, and let the weight stay there, nameless, waiting for a moment when it would hurt less to look at it straight on.
 
@@ -80,7 +80,7 @@ He hadn't reached a conclusion by the time the plane started descending. He put 
 
 Budapest, in a sense, had been waiting longer than Lisbon.
 
-It wasn't a single old wound reopening every century, like the earthquake Portugal still mourned every November. It was a different kind of accumulation: a hundred and fifty years of Ottoman occupation, the Hungarian Shoah, the siege of the city in the winter of 1944, the 1956 uprising crushed by tanks that still had a name and a date in the memory of the people who'd lived through it. A pattern closer to Korea's than to Portugal's, repeated trauma, not singular, and a branch of AMAT built accordingly: sturdier than AMAT-PT, capable of standing on its own without depending on anyone else, though smaller in scale than the full machinery of AMAT-KR.
+It wasn't a single old wound reopening every century, like the earthquake Portugal still mourned every November. It was a different kind of accumulation, a hundred and fifty years of Ottoman occupation, the Hungarian Shoah, the siege of the city in the winter of 1944, the 1956 uprising crushed by tanks that still had a name and a date in the memory of the people who'd lived through it. A pattern closer to Korea's than to Portugal's, repeated trauma, not singular, and a branch of AMAT built accordingly, sturdier than AMAT-PT, capable of standing on its own without depending on anyone else, though smaller in scale than the full machinery of AMAT-KR.
 
 Here the Odem isn't inherited as a diffuse longing or a sharp shape defined by collective belief. It's inherited as a physical mark, the same principle that in actual folklore gave shape to the *táltos*, the shaman born already marked, an extra finger or an odd tooth, recognized as chosen from childhood without anyone needing to teach it to him. Not an outsider to the system, a respected specialist within it. That's the cultural legitimacy a lineage like the Báthorys had used as a front for generations, they hadn't invented anything foreign to Hungary in industrializing the awakening. They'd simply taken something old and accelerated it further than anyone before them had dared.
 
@@ -110,7 +110,7 @@ Something in Ilona's face closed off, the kind of gesture of someone who's answe
 
 "That has mandate to spare," she said. "What it doesn't have is a single target. There's no building to storm, no one person to stop, to bring the awakening rate down. We've spent months documenting the increase without being able to say for certain how much is Báthory and how much is something that no longer depends on him." She closed the folder in front of her, ending the meeting. "Welcome to Budapest, Agent. Nothing gets solved here with a well-planned operation. It gets contained, and you wait for it to get worse more slowly than it could."
 
-That was all he got from the official channel. The rest, Park had to piece together himself: a call to Filipa that got him the name of a hotel near Nyugati station where the pattern from Prague, Vienna, and Marseille suggested Báthory tended to recover before moving on again; a message from Vitória with the address of a pharmacy that had, that very morning, dispensed burn-treatment supplies to a man who paid in cash and gave no name; a photograph that Rui, without anyone asking, had pulled from a traffic camera and sent with no comment, the same scorched coat crossing a bridge over the Danube before dawn.
+That was all he got from the official channel. The rest, Park had to piece together himself, a call to Filipa that got him the name of a hotel near Nyugati station where the pattern from Prague, Vienna, and Marseille suggested Báthory tended to recover before moving on again; a message from Vitória with the address of a pharmacy that had, that very morning, dispensed burn-treatment supplies to a man who paid in cash and gave no name; a photograph that Rui, without anyone asking, had pulled from a traffic camera and sent with no comment, the same scorched coat crossing a bridge over the Danube before dawn.
 
 It wasn't much. It was, still, more than anyone else in that city was willing to give him.
 
@@ -124,7 +124,7 @@ On the nightstand, half hidden under the pillow like someone who doesn't want it
 
 This wasn't a man fleeing toward the border. This was a man heading toward something specific, in a direction no pattern from Prague, Vienna, or Marseille had predicted.
 
-Park pocketed the ticket and was dialing Filipa's number when the phone buzzed first, a message from Vitória with a local news link and a single line above it:
+Park pocketed the ticket and was dialing Filipa's number when the phone buzzed first, a message from Vitória with a local news link and a single line above it.
 
 *This just happened. 40 minutes ago. Fifteen kilometers from where you are.*
 

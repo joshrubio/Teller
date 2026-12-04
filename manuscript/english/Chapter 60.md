@@ -1,14 +1,14 @@
-# Chapter 60 — Contours
+# Chapter 60 — Some Come Because the Alternatives Were Worse
 
 In the morning, before getting up, Oliver ran the inventory.
 
-It wasn't a new ritual, he'd been doing it for weeks without naming it. But that morning he did it with intention, slowly, the way Maren had taught him to run through a reading: without forcing it, without anticipating, letting the room's Odem arrive on its own.
+It wasn't a new ritual, he'd been doing it for weeks without naming it. But that morning he did it with intention, slowly, the way Maren had taught him to run through a reading, without forcing it, without anticipating, letting the room's Odem arrive on its own.
 
 The contours of the bed. The ceiling. The window, with January light filtering through the closed blinds, white and directionless, the kind of light that in the Valais winter arrived already spent by the peaks before it touched the Center's walls. The armchair in the corner with yesterday's clothes on it, precise contours, loaded. The notebook on the table, closed, with the underlined note he hadn't reread but hadn't forgotten either.
 
 *Seeing the signature ≠ reading the structure.*
 
-That much he knew. What he didn't know yet was where the signature ended and the structure began, whether there was a line, or whether it was closer to adjusting a camera lens: same object, same eye, but the level of detail depended on how much deliberate attention sat behind it.
+That much he knew. What he didn't know yet was where the signature ended and the structure began, whether there was a line, or whether it was closer to adjusting a camera lens, same object, same eye, but the level of detail depended on how much deliberate attention sat behind it.
 
 He sat up. Stretched his left hand, spread his fingers over the desk.
 
@@ -22,11 +22,11 @@ He wrote that down too. Under the underlined line from the night before.
 
 ---
 
-The Valais Center occupied a stone building at the bottom of a side valley in the canton, fourteen kilometers from the main road and fourteen hundred meters up. The stone matched the valley, quarried from the same ground the building sat on, worked into the walls so thoroughly that from the road below it was hard to tell where the terrain ended and the construction began. What the building had been before AMAT claimed it showed in the details nobody had needed to change: the north corridor's arches, too ornamental for functional use, the ground floor's high ceilings, the wide windows facing the valley with the specific proportions of someone who'd built the place to make the mountain part of the interior. Someone, at some point before the Center existed, had wanted this place to be beautiful.
+The Valais Center occupied a stone building at the bottom of a side valley in the canton, fourteen kilometers from the main road and fourteen hundred meters up. The stone matched the valley, quarried from the same ground the building sat on, worked into the walls so thoroughly that from the road below it was hard to tell where the terrain ended and the construction began. What the building had been before AMAT claimed it showed in the details nobody had needed to change, the north corridor's arches, too ornamental for functional use, the ground floor's high ceilings, the wide windows facing the valley with the specific proportions of someone who'd built the place to make the mountain part of the interior. Someone, at some point before the Center existed, had wanted this place to be beautiful.
 
-The main building had three stories, with the valley stone worked into the walls so thoroughly that from the road below it was hard to tell where the terrain ended and the construction began. Ground floor: common areas, dining hall, the theory room in the north wing, the administrative corridor. First floor: subject rooms, east and west residential wings. Second floor: staff offices, the archive, the evaluation lab where Maren spent most mornings. The inner courtyard sat between the east and north wings, stone, roofless, visible from the first-floor corridor, and there was another outdoor space at the back of the building, the east courtyard, bigger, with dark wood benches and the uneven stone floor Oliver knew well by now.
+The main building had three stories, with the valley stone worked into the walls so thoroughly that from the road below it was hard to tell where the terrain ended and the construction began. Ground floor, common areas, dining hall, the theory room in the north wing, the administrative corridor. First floor, subject rooms, east and west residential wings. Second floor, staff offices, the archive, the evaluation lab where Maren spent most mornings. The inner courtyard sat between the east and north wings, stone, roofless, visible from the first-floor corridor, and there was another outdoor space at the back of the building, the east courtyard, bigger, with dark wood benches and the uneven stone floor Oliver knew well by now.
 
-The first-floor north corridor had four windows facing the valley. Not the inner courtyard, the real outdoors: the slope running down toward the access road, the fir trees lining its edges, the mountain sky that in January was almost always pale gray or white, rarely blue. That was where you'd see any vehicle arrive.
+The first-floor north corridor had four windows facing the valley. Not the inner courtyard, the real outdoors, the slope running down toward the access road, the fir trees lining its edges, the mountain sky that in January was almost always pale gray or white, rarely blue. That was where you'd see any vehicle arrive.
 
 Oliver was at that window at a quarter past eleven Thursday morning when the black SUV appeared on the straight stretch of the access road, about two hundred meters from the building.
 
@@ -38,7 +38,7 @@ Voss got out of the passenger seat first. That alone was unusual, Voss didn't le
 
 And then, from the back door, her.
 
-Oliver watched her from the window, far enough away that the details arrived in layers. First the contours, the Odem of someone present, whole, no gaps. Ordinary. Then the figure: not tall, a dark coat too large for her frame, a small bag held with both hands in front of her body as if the weight mattered less than having something to hold onto. And the hair, long, very long, down to her waist, wavy with the texture of hair that hasn't been tamed but simply let grow, a dark brown that in the January light leaned almost to red, falling over one side and covering part of her face.
+Oliver watched her from the window, far enough away that the details arrived in layers. First the contours, the Odem of someone present, whole, no gaps. Ordinary. Then the figure, not tall, a dark coat too large for her frame, a small bag held with both hands in front of her body as if the weight mattered less than having something to hold onto. And the hair, long, very long, down to her waist, wavy with the texture of hair that hasn't been tamed but simply let grow, a dark brown that in the January light leaned almost to red, falling over one side and covering part of her face.
 
 She didn't look at the building when she got out. She looked at the ground, then the fir trees, then the sky for a second, one exact second, as if checking it was still there, and then followed Voss toward the entrance without gesturing, without speaking, with the economy of movement of someone who's learned that moving less means exposing less.
 
@@ -54,7 +54,7 @@ Oliver stayed at the window until they disappeared through the entrance, and it 
 
 ---
 
-That was what Maren had told him in one of their first sessions, back when the Registry still felt like something that happened to him rather than something he did: *passive reading has no switch*. He'd taken that as a technical limit, the system always on because he hadn't learned to turn it off. But sitting in the north corridor with the window empty now and the fir trees still on the slope, Oliver thought maybe that wasn't quite it.
+That was what Maren had told him in one of their first sessions, back when the Registry still felt like something that happened to him rather than something he did, *passive reading has no switch*. He'd taken that as a technical limit, the system always on because he hadn't learned to turn it off. But sitting in the north corridor with the window empty now and the fir trees still on the slope, Oliver thought maybe that wasn't quite it.
 
 It was more like a kid who hasn't learned that staring at people is rude. It's not that he can't look away, it's that he hasn't internalized yet that he should. The impulse to read arrived before the thought that reading was a choice. And that, sixteen weeks after the first involuntary copy, wasn't a technical limit. It was a habit.
 
@@ -72,15 +72,15 @@ It wasn't a speech. Voss didn't give speeches, he made statements with the minim
 
 That was all.
 
-She stood beside him, coat still on, hair falling over the right side of her face, eyes fixed somewhere between the nearest table and the floor. She wasn't looking at anyone directly. It wasn't shyness, Oliver could tell the difference by now, seventeen weeks learning to read people as well as Odem, it was closer to calibration: she was taking in the room, measuring it, calculating how much of herself was safe to give before she knew what everyone in it was.
+She stood beside him, coat still on, hair falling over the right side of her face, eyes fixed somewhere between the nearest table and the floor. She wasn't looking at anyone directly. It wasn't shyness, Oliver could tell the difference by now, seventeen weeks learning to read people as well as Odem, it was closer to calibration, she was taking in the room, measuring it, calculating how much of herself was safe to give before she knew what everyone in it was.
 
-Riku, on Oliver's left, said nothing. Dara, across the table, watched her with the direct attention Oliver had always read as evaluation but now thought was closer to classification: problem or not a problem, known variable or unknown?
+Riku, on Oliver's left, said nothing. Dara, across the table, watched her with the direct attention Oliver had always read as evaluation but now thought was closer to classification, problem or not a problem, known variable or unknown?
 
 Pier nodded from his chair with the economy of someone who's watched too many new people arrive and learned that the newcomer's first impression matters more than the one already there.
 
-Oliver didn't say anything either. He looked at her, he couldn't help it, or didn't decide not to, which was different, and searched for the signature he found in everyone else. Riku: the background EM oscillation, always present, like hearing a radio playing downstairs. Dara: the double density, the Odem with that latent-duplication edge to it. Pier: the specific weight of someone who controls local gravity, which showed up in how gravity seemed to decide where he was instead of the other way around.
+Oliver didn't say anything either. He looked at her, he couldn't help it, or didn't decide not to, which was different, and searched for the signature he found in everyone else. Riku, the background EM oscillation, always present, like hearing a radio playing downstairs. Dara, the double density, the Odem with that latent-duplication edge to it. Pier, the specific weight of someone who controls local gravity, which showed up in how gravity seemed to decide where he was instead of the other way around.
 
-Her: crisp contours. Whole Odem. And then nothing more.
+Her, crisp contours. Whole Odem. And then nothing more.
 
 As if whatever she did left no trace in the space she occupied.
 
@@ -116,7 +116,7 @@ Oliver stayed at the window a moment. The afternoon was closing in, the January 
 
 ---
 
-Hana's session was at two. Classification by activation cost, what she'd promised on Tuesday. Nadia took three pages of notes. Lev took none and answered two questions with the precision of someone who's studied the subject on his own for years. Oliver occupied the space between the two of them: enough to follow the thread, enough to know what to ask.
+Hana's session was at two. Classification by activation cost, what she'd promised on Tuesday. Nadia took three pages of notes. Lev took none and answered two questions with the precision of someone who's studied the subject on his own for years. Oliver occupied the space between the two of them, enough to follow the thread, enough to know what to ask.
 
 Yusuf's session was at four, in the inner courtyard.
 
@@ -164,7 +164,7 @@ Her tests were starting.
 
 He stayed in the courtyard a moment longer. The cold was dry, mountain cold, the kind that didn't hurt so much as simply occupy space. Riku had already gone in. So had Dara. The courtyard was just stone and snow and the steam of his own breath.
 
-He thought about the note in his notebook, *passive reading = habit*, and then about Park's signature in the snowy courtyard the day before, building with no exit, and then about that afternoon: four seconds of clean reading under physical load. Four seconds. Seventeen weeks at the Center, and the attention threshold still climbed whenever the body was under load.
+He thought about the note in his notebook, *passive reading = habit*, and then about Park's signature in the snowy courtyard the day before, building with no exit, and then about that afternoon, four seconds of clean reading under physical load. Four seconds. Seventeen weeks at the Center, and the attention threshold still climbed whenever the body was under load.
 
 What didn't climb was Lev's signature. Not during the circuit, not under load, not when he finished and walked off. The passive Heat extraction had stayed exactly the same through the whole session, no fluctuation, no visible effort, none of the shift in level Oliver noticed in everyone else when a Domain moved from latent to active. As if Lev didn't have two states. Just one, continuous, so integrated the body no longer distinguished it from the rest.
 

@@ -1,4 +1,4 @@
-# Chapter 55 — Third of January
+# Chapter 55 — Tell Her I Found Him
 
 At two-oh-one in the morning, Caracas time, a contingent of American special forces crossed into Venezuelan airspace with an authorization no diplomatic channel had ever granted before for an operation of this kind against a sitting head of state. Twelve years of government, two decades of a political project that had promised to redistribute an entire country and ended up concentrating it into fewer hands than it started with, were settled in a little under forty minutes, at a residence the international press would spend months calling by different names depending on which side of the debate a given piece came from. By the time the sun rose over Caracas, Nicolás Maduro would be on a plane bound for a tribunal on another continent, and the country he left behind wouldn't know yet, not for weeks, whether that meant freedom or just a new emptiness shaped exactly like the old one.
 
@@ -46,7 +46,7 @@ The man who came out to intercept him by the second pickup wasn't wearing the sa
 
 "Doesn't help much," Park said. "But thanks for the introduction."
 
-Contreras faked at the torso, and Park didn't take the bait, until he understood, half a second too late, that the fake was the real attack: a low kick, not a punch, aimed at Park's forward knee. It connected. It hurt for real, the kind of pain Park hadn't felt since the first shots of the night.
+Contreras faked at the torso, and Park didn't take the bait, until he understood, half a second too late, that the fake was the real attack, a low kick, not a punch, aimed at Park's forward knee. It connected. It hurt for real, the kind of pain Park hadn't felt since the first shots of the night.
 
 "There it is," Contreras said, almost pleased. "Thought this was going to be boring."
 
@@ -94,7 +94,7 @@ He was wrong about that. Not about the logic, any agent with half his experience
 
 ---
 
-He found her in a back room, no windows, a single bulb hanging from the ceiling, and for the first time since the boulder, he saw her up close. Barefoot. Her braids already coming undone on one side, as if she'd slept badly that night, the way any nine-year-old sleeps badly when something in the house isn't right. Her eyes, when she saw him walk in covered in other men's blood, didn't show the fear Park expected. They showed something older, something he recognized with a real chill: the same kind of cold calculation he'd seen in Zoltán's eyes on that last night in Budapest, looking out through a face that wasn't even ten years old yet.
+He found her in a back room, no windows, a single bulb hanging from the ceiling, and for the first time since the boulder, he saw her up close. Barefoot. Her braids already coming undone on one side, as if she'd slept badly that night, the way any nine-year-old sleeps badly when something in the house isn't right. Her eyes, when she saw him walk in covered in other men's blood, didn't show the fear Park expected. They showed something older, something he recognized with a real chill, the same kind of cold calculation he'd seen in Zoltán's eyes on that last night in Budapest, looking out through a face that wasn't even ten years old yet.
 
 "Are you the one who killed everyone?" she asked, her voice small, without any tremor Park could recognize as a child's fear.
 
@@ -178,7 +178,7 @@ Yorman was screaming his brother's name when Park reached them and dropped to hi
 
 Yorman kept repeating his name, his voice climbing higher each time, his hands stained with the same blood Park couldn't stop.
 
-"Don't do this to me, Ronald, not now, not when I just—" He couldn't finish the sentence, any of the times he started it.
+"Don't do this to me, Ronald, not now, not when I just..." He couldn't finish the sentence, any of the times he started it.
 
 "Take care of yourself, brother," Ronald said, his voice nearly gone now, but still with something like a deliberate smile, the last gift he had left to give. "And tell Mom... tell her I found him. That she wasn't imagining it. That it was worth looking."
 

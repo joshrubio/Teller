@@ -1,4 +1,4 @@
-# Chapter 64 — No Signal
+# Chapter 64 — Everyone's New at First
 
 Seven weeks. Tomás had kept count up to that point, in the notebook that wasn't for writing down anything useful, because nothing that had happened in seven weeks was especially useful to write down.
 
@@ -10,7 +10,7 @@ Tomás had spent seven weeks learning things like that about Kaspar. The total s
 
 The apartment door opened at a quarter past four. Kaspar came in with the outside cold still on his coat and went straight to the kitchen. Tomás heard him from the couch, book open on his knees, the page unturned for half an hour now.
 
-What he noticed, what he always noticed when Kaspar came back from outside, was the vitality. It wasn't the energy of someone who'd exercised, or the good mood of someone who'd had an interesting conversation. It was something more physical, harder to name: Kaspar came back from outside always slightly younger than he'd left. Not in the features, the features stayed the same, the wrinkles around the eyes, the fully white hair. But in something about his posture, in the way he moved around the kitchen.
+What he noticed, what he always noticed when Kaspar came back from outside, was the vitality. It wasn't the energy of someone who'd exercised, or the good mood of someone who'd had an interesting conversation. It was something more physical, harder to name. Kaspar came back from outside always slightly younger than he'd left. Not in the features, the features stayed the same, the wrinkles around the eyes, the fully white hair. But in something about his posture, in the way he moved around the kitchen.
 
 The first time, Tomás had put it down to the light. The second, to fatigue from the days before compared to the rest of an afternoon out. By the seventh week he'd filed it in the category of things about Kaspar with no satisfying explanation, and probably never would have one.
 
@@ -22,7 +22,7 @@ The first time, Tomás had put it down to the light. The second, to fatigue from
 
 Tomás didn't argue that because it was probably true.
 
-He got up and went to the kitchen. Kaspar had his back turned, coat still on, stirring something in the pot, and Tomás had the same split second he always had: Kaspar's silhouette from behind didn't look like a man in his sixties. It looked like something else. Different shoulders, a different height, a different way of occupying space. Then Kaspar turned around and it was Kaspar, and the split second had passed.
+He got up and went to the kitchen. Kaspar had his back turned, coat still on, stirring something in the pot, and Tomás had the same split second he always had. Kaspar's silhouette from behind didn't look like a man in his sixties. It looked like something else. Different shoulders, a different height, a different way of occupying space. Then Kaspar turned around and it was Kaspar, and the split second had passed.
 
 Tomás picked up a bowl.
 
@@ -82,7 +82,7 @@ They kept going. Lev, who'd been at the Center as long as Pier, but about whom T
 
 Kaspar accepted that without pushing.
 
-"And the staff? Hana, Maren—"
+"And the staff? Hana, Maren..."
 
 Tomás stopped.
 
@@ -174,7 +174,7 @@ In itself that wasn't unusual. Kaspar left without warning and came back without
 
 Tomás waited until ten. Then he went out.
 
-The village in February at that hour was basically a stage set, the bar with the three coffee men, the hardware store closed (it was Tuesday), a dog that was always in the same doorway with nobody sure whose it was. Tomás walked without a specific direction, which was how he usually walked since he'd been here. He passed the edge of the village and kept going up the trail that climbed toward the eastern ridge.
+The village in February at that hour was basically a stage set, the bar with the three coffee men, the hardware store closed, it was Tuesday, a dog that was always in the same doorway with nobody sure whose it was. Tomás walked without a specific direction, which was how he usually walked since he'd been here. He passed the edge of the village and kept going up the trail that climbed toward the eastern ridge.
 
 The snow was hard, packed down by the last few weeks' cold. Tomás had no specific destination. He had the feeling that if he walked far enough in the right direction he'd find something that explained the empty hook at six in the morning.
 
@@ -222,7 +222,7 @@ He grabbed his coat.
 
 The pharmacist was a woman in her fifties who handed him the envelope without a second look, with the manner of someone who's done that exchange before and has instructions not to ask questions. Tomás signed the register with the name Kaspar had given him, a name that wasn't his either.
 
-On the bus back, the envelope in his coat's inner pocket, he looked at the valley through the window. The snow on the lower slopes had that end-of-season texture: gray at the edges, more porous, less definitive than in January. Somewhere in the valley was a stone building with people he'd known who probably didn't think about him, because he didn't think about them either, or at least that was what he told himself.
+On the bus back, the envelope in his coat's inner pocket, he looked at the valley through the window. The snow on the lower slopes had that end-of-season texture, gray at the edges, more porous, less definitive than in January. Somewhere in the valley was a stone building with people he'd known who probably didn't think about him, because he didn't think about them either, or at least that was what he told himself.
 
 He handed over the envelope at the apartment. Kaspar opened it unhurriedly, read something Tomás couldn't make out, and closed it.
 

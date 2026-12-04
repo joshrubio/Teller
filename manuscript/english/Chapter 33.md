@@ -1,4 +1,4 @@
-# Chapter 33 — File
+# Chapter 33 — Don't Trust That Photo
 
 The access came through at nine in the morning, with no advance notice, carrying the kind of administrative seal that usually takes weeks to process between branches.
 
@@ -28,7 +28,7 @@ Park stared at the two words a moment longer than necessary. A name shouldn't we
 
 "Start from the beginning," Ferreira said, already seated, arms crossed. "All of it."
 
-"He was an AMAT-HU agent," Filipa said. "Trained inside the system, not a guardian the organization discovered late, someone who knew the protocols from the inside before deciding they didn't serve him. That explains a lot about how he's moved these past years without any branch catching him: he knows exactly which classification to avoid, which incident to keep under the threshold that triggers a joint investigation."
+"He was an AMAT-HU agent," Filipa said. "Trained inside the system, not a guardian the organization discovered late, someone who knew the protocols from the inside before deciding they didn't serve him. That explains a lot about how he's moved these past years without any branch catching him, he knows exactly which classification to avoid, which incident to keep under the threshold that triggers a joint investigation."
 
 "So he knows how we think," Rui said, the first thing he'd said since Park walked in.
 
@@ -36,7 +36,7 @@ Park stared at the two words a moment longer than necessary. A name shouldn't we
 
 "Why did he leave?" Park asked.
 
-"The files don't say it in so many words, but the reading between the lines is clear." Filipa advanced another slide: a family tree, a whole branch of it marked in a different shade. "His own family rejected him first. The traditional Báthory lineage manages their Domain with a method a lot closer to the Vasconcelos' than he'd ever admit, patient, ritual, contained. When he proposed speeding the process up at scale, industrializing it, most of his own blood said no. Some of them, according to this, actively avoid him now. They consider him a disgrace."
+"The files don't say it in so many words, but the reading between the lines is clear." Filipa advanced another slide, a family tree, a whole branch of it marked in a different shade. "His own family rejected him first. The traditional Báthory lineage manages their Domain with a method a lot closer to the Vasconcelos' than he'd ever admit, patient, ritual, contained. When he proposed speeding the process up at scale, industrializing it, most of his own blood said no. Some of them, according to this, actively avoid him now. They consider him a disgrace."
 
 Salgado, who hadn't said anything until then, leaned forward.
 
@@ -60,7 +60,7 @@ Filipa and Ferreira exchanged a glance, the kind two people share when deciding 
 
 "That's everything Budapest lets us see from here," Ferreira said. "And probably more than we should know without setting foot in the city."
 
-"There's more," Filipa said, and something in her tone shifted, slower, like someone who knows the next part matters more than everything before it. "October twenty-third, 2011. The fifty-fifth anniversary of the 1956 uprising. The Hungarian opposition protests that day are real, documented, you probably remember them from the news: tens of thousands in front of Parliament, several days of tension."
+"There's more," Filipa said, and something in her tone shifted, slower, like someone who knows the next part matters more than everything before it. "October twenty-third, 2011. The fifty-fifth anniversary of the 1956 uprising. The Hungarian opposition protests that day are real, documented, you probably remember them from the news, tens of thousands in front of Parliament, several days of tension."
 
 "I remember," Ferreira said. "It was in every paper in Europe that week."
 
@@ -116,7 +116,7 @@ She looked at it, frowned, and instead of pocketing it sat back down in front of
 
 "How odd?" Ferreira asked.
 
-"Odd enough that the system dismissed it as a calibration error the first time." Filipa turned the screen toward them: a heat map, a red stain growing around the Carmo ruins. "And today is November first."
+"Odd enough that the system dismissed it as a calibration error the first time." Filipa turned the screen toward them, a heat map, a red stain growing around the Carmo ruins. "And today is November first."
 
 Salgado was the first to understand, and something in his face went out.
 
@@ -128,7 +128,7 @@ Salgado was the first to understand, and something in his face went out.
 
 "Grief, yes," Salgado said, "but synchronized, at a scale not even Mariana could replicate on her own, no matter how many more generations she tried. She has a lineage. He has an entire city agreeing with itself, once a year, with nobody having to convince it of anything."
 
-Nobody said anything for a moment, because nobody needed to say the obvious out loud: it was exactly the fuel A Saudade had been feeding on for generations, concentrated into one single night, at the exact point where the earthquake had started.
+Nobody said anything for a moment, because nobody needed to say the obvious out loud, it was exactly the fuel A Saudade had been feeding on for generations, concentrated into one single night, at the exact point where the earthquake had started.
 
 Ferreira was already moving toward the door.
 
@@ -146,9 +146,9 @@ Salgado stayed standing by the table, Filipa's folder still open on the name tha
 
 Chiado at nine at night looked like nothing Park had seen in that city before.
 
-The November cold had emptied the outdoor cafés, but the streets climbing toward the Carmo were full of something else: silent lines of people walking in the same direction, an unlit candle in every hand, dark coats, almost nobody speaking above a whisper. Every so often a bell rang out in some nearby church, a single toll, and the whole line stopped for a second before walking on. No music. No wine. Just the sound of thousands of footsteps on wet cobblestone and, above them, the broken facade of the Carmo convent cut against a moonless sky, the same roofless walls that had stood there since 1755, left that way on purpose, so nobody would forget.
+The November cold had emptied the outdoor cafés, but the streets climbing toward the Carmo were full of something else, silent lines of people walking in the same direction, an unlit candle in every hand, dark coats, almost nobody speaking above a whisper. Every so often a bell rang out in some nearby church, a single toll, and the whole line stopped for a second before walking on. No music. No wine. Just the sound of thousands of footsteps on wet cobblestone and, above them, the broken facade of the Carmo convent cut against a moonless sky, the same roofless walls that had stood there since 1755, left that way on purpose, so nobody would forget.
 
-Park felt the weight before he recognized where it came from. Not a point. An entire background, diffuse, and he understood this wasn't absence, and it wasn't the joyful excess he'd pictured back in the meeting room either. It was something stiller and heavier than either: thousands of people holding the exact same grief at the same time, generation after generation, that shared mourning settling on his chest like something almost physical, dense, cold, impossible to locate because it came from nowhere in particular. For the first time since arriving in Lisbon, he felt something close to what Mariana must feel every time she walked into her own house.
+Park felt the weight before he recognized where it came from. Not a point. An entire background, diffuse, and he understood this wasn't absence, and it wasn't the joyful excess he'd pictured back in the meeting room either. It was something stiller and heavier than either, thousands of people holding the exact same grief at the same time, generation after generation, that shared mourning settling on his chest like something almost physical, dense, cold, impossible to locate because it came from nowhere in particular. For the first time since arriving in Lisbon, he felt something close to what Mariana must feel every time she walked into her own house.
 
 "You feel that?" he asked Ferreira, not looking at him, pushing between two lines moving up toward the Carmo hillside.
 
@@ -188,17 +188,17 @@ The other four scattered without a word soon after, swallowed one by one into th
 
 The first sign wasn't a scream. It was the ground.
 
-It started so faint Park nearly wrote it off as his own legs playing tricks, a low vibration climbing up through the cobblestone, the kind a heavy truck two streets over could explain. Nobody around him seemed to notice it yet. But it didn't stop. A second later it wasn't vibration anymore, it was movement: the ground under his feet actually moving, a slow sway from side to side, and somewhere up the hillside glass shattered against the stones.
+It started so faint Park nearly wrote it off as his own legs playing tricks, a low vibration climbing up through the cobblestone, the kind a heavy truck two streets over could explain. Nobody around him seemed to notice it yet. But it didn't stop. A second later it wasn't vibration anymore, it was movement, the ground under his feet actually moving, a slow sway from side to side, and somewhere up the hillside glass shattered against the stones.
 
 "Báthory," Park said, more to himself than to anyone, when the tremor had already run five seconds and was still climbing instead of dropping.
 
-That was when people started to notice. A candle fell from one hand, then another, then ten at once, and the murmur of the procession broke into a single collective sound, halfway between question and panic. Above them, a piece of masonry broke loose from the top of one of the Carmo's roofless walls and fell into the crowd with a dull impact someone screamed at. The tremor kept going. Ten seconds now, stronger than at the start, not weaker, something no real earthquake did, and Park, his stomach dropping, understood before he'd even finished feeling it: this wasn't going to fade on its own.
+That was when people started to notice. A candle fell from one hand, then another, then ten at once, and the murmur of the procession broke into a single collective sound, halfway between question and panic. Above them, a piece of masonry broke loose from the top of one of the Carmo's roofless walls and fell into the crowd with a dull impact someone screamed at. The tremor kept going. Ten seconds now, stronger than at the start, not weaker, something no real earthquake did, and Park, his stomach dropping, understood before he'd even finished feeling it, this wasn't going to fade on its own.
 
-The silence that followed the first real scream was worse than the tremor itself, a sudden void where a second earlier there had been a thousand overlapping voices, as if someone had cut the sound off the whole hillside at once. Then, with no pause at all, the panic: a woman halfway up the slope dropping to her knees with both hands on her chest, another dragging a child toward the staircase, someone else shouting that the convent was coming down even though the convent had had no roof for two hundred seventy years.
+The silence that followed the first real scream was worse than the tremor itself, a sudden void where a second earlier there had been a thousand overlapping voices, as if someone had cut the sound off the whole hillside at once. Then, with no pause at all, the panic, a woman halfway up the slope dropping to her knees with both hands on her chest, another dragging a child toward the staircase, someone else shouting that the convent was coming down even though the convent had had no roof for two hundred seventy years.
 
-Park felt it at the same moment he saw it: the dense, cold undertow of shared grief, the whole tide he'd felt rising since they'd arrived, swinging all at once into pure terror, the same substance, far more concentrated, far easier to move now that the ground itself had just reminded the whole city, with fifteen seconds of real shaking, exactly what it was there to commemorate.
+Park felt it at the same moment he saw it, the dense, cold undertow of shared grief, the whole tide he'd felt rising since they'd arrived, swinging all at once into pure terror, the same substance, far more concentrated, far easier to move now that the ground itself had just reminded the whole city, with fifteen seconds of real shaking, exactly what it was there to commemorate.
 
-And then he understood what Filipa had told them that morning, for real: that in 2011 Báthory hadn't provoked anything, he'd only found the rage of an already-furious crowd and pushed it where he wanted it to go. Tonight he hadn't had to invent the fear either. He'd only had to hand it back to a city that had spent two hundred seventy years waiting for the ground to shake again on that exact date, and hand it back strong enough that nobody would doubt it was real.
+And then he understood what Filipa had told them that morning, for real, that in 2011 Báthory hadn't provoked anything, he'd only found the rage of an already-furious crowd and pushed it where he wanted it to go. Tonight he hadn't had to invent the fear either. He'd only had to hand it back to a city that had spent two hundred seventy years waiting for the ground to shake again on that exact date, and hand it back strong enough that nobody would doubt it was real.
 
 "Ferreira!" he shouted, already moving against the current of people who'd stopped walking and started running.
 

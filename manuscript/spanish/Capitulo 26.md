@@ -1,4 +1,4 @@
-\# Capítulo 26 — Cicatriz
+\# Capítulo 26 — El sustrato no olvida
 
 
 
@@ -26,7 +26,7 @@ Era el imugi.
 
 
 
-El mito coreano lo describe como un dragón interrumpido — una serpiente que lleva siglos intentando completar la transformación en yong, el dragón real, y que no puede hacerlo porque le falta la yeouiju, la perla que otorga la forma final. Sin ella queda varado entre lo que fue y lo que quiere ser: serpentino, masivo, con fragmentos de escama donde la transformación avanzó y piel desnuda donde no llegó a tocarla. AMAT no tiene una categoría para eso. El protocolo lo archiva como "acumulador de umbral" — un eufemismo administrativo para algo que ningún formulario predijo tener que nombrar.
+El mito coreano lo describe como un dragón interrumpido, una serpiente que lleva siglos intentando completar la transformación en yong, el dragón real, y que no puede hacerlo porque le falta la yeouiju, la perla que otorga la forma final. Sin ella queda varado entre lo que fue y lo que quiere ser, serpentino, masivo, con fragmentos de escama donde la transformación avanzó y piel desnuda donde no llegó a tocarla. AMAT no tiene una categoría para eso. El protocolo lo archiva como "acumulador de umbral", un eufemismo administrativo para algo que ningún formulario predijo tener que nombrar.
 
 Hasta mediados del siglo pasado, antes de que la isla fuera una operación, había sido un templo. Los restos seguían ahí, en algún punto del interior que ninguna generación de agentes había cartografiado del todo. Piedra tallada, un altar sin ofrendas desde antes de la guerra. La gente de la costa lo había adorado como se adora a algo que puede ahogarte o puede darte la pesca del año, sin diferencia real entre las dos cosas. AMAT llegó después. El culto no.
 
@@ -72,7 +72,7 @@ Se expandió desde el punto de contacto y barrió el bosque en un radio que Park
 
 
 
-Cuando el polvo se asentó, minutos después, la marca que había quedado en el terreno tenía una forma que ningún agente en el perímetro reconoció esa noche pero que los satélites de reconocimiento sí captarían al amanecer: un arco alargado, casi una media luna, que partía desde el punto exacto donde Ji-ho había golpeado y se abría hacia el norte como si algo hubiera trazado la trayectoria de una explosión que solo tuvo una dirección posible.
+Cuando el polvo se asentó, minutos después, la marca que había quedado en el terreno tenía una forma que ningún agente en el perímetro reconoció esa noche pero que los satélites de reconocimiento sí captarían al amanecer, un arco alargado, casi una media luna, que partía desde el punto exacto donde Ji-ho había golpeado y se abría hacia el norte como si algo hubiera trazado la trayectoria de una explosión que solo tuvo una dirección posible.
 
 
 
@@ -84,7 +84,7 @@ No en el sentido en que un gwisin se deshace, ni en el sentido en que el anciano
 
 
 
-—Deposición se encarga de esto —dijo Ji-ho, ya de vuelta, como si acabara de mover un mueble.
+-Deposición se encarga de esto -dijo Ji-ho, ya de vuelta, como si acabara de mover un mueble.
 
 
 
@@ -112,7 +112,7 @@ Después se giró hacia el resto del equipo con la autoridad de alguien que llev
 
 
 
-—Nivel 2 confirmado en la entidad del cuenco sur —dijo, la voz de reporte, no la de padre—. Nivel 3 en la entidad evolucionada, pendiente de reclasificación final, probablemente Nivel 2 también, pero eso lo decide el laboratorio, no el campo. Imugi, Nivel 1. Sector norte, gwisin y dokkaebi estándar, Nivel 4.
+-Nivel 2 confirmado en la entidad del cuenco sur -dijo, la voz de reporte, no la de padre-. Nivel 3 en la entidad evolucionada, pendiente de reclasificación final, probablemente Nivel 2 también, pero eso lo decide el laboratorio, no el campo. Imugi, Nivel 1. Sector norte, gwisin y dokkaebi estándar, Nivel 4.
 
 
 
@@ -124,15 +124,15 @@ Taeho caminó hasta quedar frente a Park. Lo miró de arriba abajo una vez, el b
 
 
 
-—En Hartford te dije que este resultado dejaría registro de eliminaciones de alto nivel —dijo, sin preámbulo, la voz todavía de reporte pero algo debajo de ella que no lo era del todo—. No mentí. Nivel 1, Jun-ho. Nadie en esta rama ha tenido eso en su hoja de servicio antes de Rango 2.
+-En Hartford te dije que este resultado dejaría registro de eliminaciones de alto nivel -dijo, sin preámbulo, la voz todavía de reporte pero algo debajo de ella que no lo era del todo-. No mentí. Nivel 1, Jun-ho. Nadie en esta rama ha tenido eso en su hoja de servicio antes de Rango 2.
 
 
 
-—No lo resolví yo —dijo Park. No fue modestia. Fue exactitud.
+-No lo resolví yo -dijo Park. No fue modestia. Fue exactitud.
 
 
 
-—No —confirmó Taeho, sin suavizarlo—. Pero estuviste ahí cuando importaba, y el que resolvió el resto lo hizo sabiendo que tú sostenías el frente mientras él decidía cuándo intervenir. Eso también cuenta en el informe, aunque el informe no lo diga con esas palabras.
+-No -confirmó Taeho, sin suavizarlo-. Pero estuviste ahí cuando importaba, y el que resolvió el resto lo hizo sabiendo que tú sostenías el frente mientras él decidía cuándo intervenir. Eso también cuenta en el informe, aunque el informe no lo diga con esas palabras.
 
 
 
@@ -140,7 +140,7 @@ Se quedó un segundo más de lo necesario, como si fuera a añadir algo distinto
 
 
 
-—Rango 3 —dijo en cambio—. Asegúrate de firmas los papeles. Cartwright te contactará para el resto.
+-Rango 3 -dijo en cambio-. Asegúrate de firmas los papeles. Cartwright te contactará para el resto.
 
 
 
@@ -148,19 +148,19 @@ Debería haber sentido algo más grande que lo que sintió. Había ascendido de 
 
 
 
-—Rango 2 —dijo Taeho, girándose hacia Kiki.
+-Rango 2 -dijo Taeho, girándose hacia Kiki.
 
 
 
-Kiki no dijo nada. Miró a su padre un segundo, después a Park, y en ese segundo Park entendió lo que Taeho no había necesitado explicar: su hermana de diecisiete años acababa de superar su rango en la misma noche en que él lo alcanzaba.
+Kiki no dijo nada. Miró a su padre un segundo, después a Park, y en ese segundo Park entendió lo que Taeho no había necesitado explicar, su hermana de diecisiete años acababa de superar su rango en la misma noche en que él lo alcanzaba.
 
 
 
-—Papá —dijo Kiki, y por primera vez en toda la noche su voz no tuvo nada de la ligereza habitual—. Él estuvo…
+-Papá -dijo Kiki, y por primera vez en toda la noche su voz no tuvo nada de la ligereza habitual-. Él estuvo…
 
 
 
-—Lo sé —la cortó Taeho, no con dureza. Con la certeza de alguien que ya había visto el dato y no necesitaba que se lo repitieran—. Los rangos miden lo que cada agente resolvió, no lo que resolvieron juntos. Eso no es una jerarquía entre ustedes dos. Es un formulario.
+-Lo sé -la cortó Taeho, no con dureza. Con la certeza de alguien que ya había visto el dato y no necesitaba que se lo repitieran-. Los rangos miden lo que cada agente resolvió, no lo que resolvieron juntos. Eso no es una jerarquía entre ustedes dos. Es un formulario.
 
 
 
@@ -168,7 +168,7 @@ No sonó a consuelo. Sonó a algo que Taeho creía de verdad, lo cual era, de al
 
 
 
-—Buen trabajo —añadió, ya girándose hacia el siguiente grupo de agentes, la frase dirigida a nadie en particular y a los dos a la vez. No hubo abrazo, no hubo mano en el hombro. Para cuando Park levantó la vista, su padre ya estaba a diez metros, revisando algo en la tableta de uno de sus asistentes.
+-Buen trabajo -añadió, ya girándose hacia el siguiente grupo de agentes, la frase dirigida a nadie en particular y a los dos a la vez. No hubo abrazo, no hubo mano en el hombro. Para cuando Park levantó la vista, su padre ya estaba a diez metros, revisando algo en la tableta de uno de sus asistentes.
 
 
 
@@ -180,7 +180,7 @@ No dijo nada al principio. Se sentó en un tronco caído a un metro de Park, los
 
 
 
-—El imugi no vino por el temblor de la pelea —dijo Ji-ho al fin, sin que Park le hubiera preguntado nada—. Setenta años sintiendo entrar y salir gente de esta isla y nunca se había movido así. Vino por ti.
+-El imugi no vino por el temblor de la pelea -dijo Ji-ho al fin, sin que Park le hubiera preguntado nada-. Setenta años sintiendo entrar y salir gente de esta isla y nunca se había movido así. Vino por ti.
 
 
 
@@ -188,17 +188,17 @@ Park no dijo nada.
 
 
 
-—No sé qué llevas encima —siguió Ji-ho—, pero lo que sea que pasó en Hartford, esto lo reconoció. —Se quedó mirando el punto donde había estado el imugi, ahora vacío—. El sustrato no olvida. Ya te lo dije.
+-No sé qué llevas encima -siguió Ji-ho-, pero lo que sea que pasó en Hartford, esto lo reconoció. -Se quedó mirando el punto donde había estado el imugi, ahora vacío-. El sustrato no olvida. Ya te lo dije.
 
 
 
-—¿Por eso esperaste? —preguntó Park—. ¿Toda la noche, viéndonos pelear, y no interviniste hasta que apareció eso?
+-¿Por eso esperaste? -preguntó Park-. ¿Toda la noche, viéndonos pelear, y no interviniste hasta que apareció eso?
 
 Ji-ho no respondió de inmediato. Cuando lo hizo, no fue exactamente una respuesta.
 
 
 
-—Si hubiera entrado antes, nunca sabrías qué eras capaz de hacer sin mí ahí. —hizo una pausa—. Ahora lo sabes. Y yo también.
+-Si hubiera entrado antes, nunca sabrías qué eras capaz de hacer sin mí ahí. -hizo una pausa-. Ahora lo sabes. Y yo también.
 
 
 
@@ -222,7 +222,7 @@ Kiki lo encontró en el helipuerto, horas después, los dos todavía con el unif
 
 
 
-Se sentó a su lado sin preguntar si podía. El sol ya estaba lo bastante alto para que Park pudiera verla con claridad por primera vez desde el claro, y lo que vio no lo había registrado del todo en medio del combate. La quemadura de Odem no se quedaba en los dedos y la muñeca derecha: subía por el antebrazo en una franja irregular, más oscura donde el contacto había sido directo, y otra marca menor le cruzaba el dorso de la mano izquierda que Park no recordaba de qué intercambio había salido. Heridas que la noche entera de adrenalina no le había dejado sentir del todo, y que ahora, quietas, empezaban a doler de verdad. El pelo suelto de la coleta que se había hecho horas antes, mechones pegados a la sien por el sudor seco.
+Se sentó a su lado sin preguntar si podía. El sol ya estaba lo bastante alto para que Park pudiera verla con claridad por primera vez desde el claro, y lo que vio no lo había registrado del todo en medio del combate. La quemadura de Odem no se quedaba en los dedos y la muñeca derecha, subía por el antebrazo en una franja irregular, más oscura donde el contacto había sido directo, y otra marca menor le cruzaba el dorso de la mano izquierda que Park no recordaba de qué intercambio había salido. Heridas que la noche entera de adrenalina no le había dejado sentir del todo, y que ahora, quietas, empezaban a doler de verdad. El pelo suelto de la coleta que se había hecho horas antes, mechones pegados a la sien por el sudor seco.
 
 
 
@@ -230,15 +230,15 @@ No dijo nada sobre el rango. No dijo nada sobre el imugi, ni sobre el padre, ni 
 
 
 
-—Tu brazo —dijo, en cambio, mirando cómo Park lo sostenía contra el cuerpo.
+-Tu brazo -dijo, en cambio, mirando cómo Park lo sostenía contra el cuerpo.
 
 
 
-—Va a estar bien.
+-Va a estar bien.
 
 
 
-—El mío también.
+-El mío también.
 
 
 
@@ -246,15 +246,15 @@ Ninguno de los dos lo creía del todo, y ninguno de los dos lo dijo.
 
 
 
-—Ha sido raro —dijo Kiki después de un momento, la voz más baja de lo normal en ella, casi tanteando el terreno—. Verte pelear así. No sabía que… —se detuvo, buscó otra forma de decirlo—. Siempre pensé que tenía que cuidarte un poco. Porque siempre estás lejos, porque siempre te tratan, no sé, como un extraño... Hoy no fue así.
+-Ha sido raro -dijo Kiki después de un momento, la voz más baja de lo normal en ella, casi tanteando el terreno-. Verte pelear así. No sabía que… -se detuvo, buscó otra forma de decirlo-. Siempre pensé que tenía que cuidarte un poco. Porque siempre estás lejos, porque siempre te tratan, no sé, como un extraño... Hoy no fue así.
 
 
 
-— Ki-yeon, si alguien debe proteger a alguien, soy yo a ti, eres mi hermana menor —dijo Park.
+-Ki-yeon, si alguien debe proteger a alguien, soy yo a ti, eres mi hermana menor -dijo Park.
 
 
 
-—Sí tengo que protegerte —Lo dijo sin dramatismo, un hecho, no una confesión—. Todos necesitan a alguien que los proteja, y tu me tienes a mi. Aquí, en America, donde sea.
+-Sí tengo que protegerte -Lo dijo sin dramatismo, un hecho, no una confesión-. Todos necesitan a alguien que los proteja, y tu me tienes a mi. Aquí, en America, donde sea.
 
 
 
@@ -262,15 +262,15 @@ Park no supo qué responder a eso, así que no respondió nada. Se quedaron así
 
 
 
-—Rango 2 —dijo Park al fin, no como pregunta.
+-Rango 2 -dijo Park al fin, no como pregunta.
 
 
 
-—Sí.
+-Sí.
 
 
 
-—Estoy orgulloso de ti.
+-Estoy orgulloso de ti.
 
 
 
@@ -278,11 +278,11 @@ Kiki lo miró, algo cruzando su cara demasiado rápido para que Park lo leyera d
 
 
 
-—Nadie me había dicho eso hoy —dijo.
+-Nadie me había dicho eso hoy -dijo.
 
 
 
-—Yo tampoco lo había dicho en voz alta antes.
+-Yo tampoco lo había dicho en voz alta antes.
 
 
 
