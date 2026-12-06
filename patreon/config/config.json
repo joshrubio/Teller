@@ -1,7 +1,8 @@
 {
   "campaign_url": "https://www.patreon.com/cw/jdrubio",
-  "mode": "two-posts",
   "publish_time": "12:00",
+  "pausa_segundos": 60,
+  "margen_minutos": 15,
   "rr_hours": [
     {"from": 12, "to": 16, "time": "17:00"},
     {"from": 17, "to": 44, "odd": "14:00", "even": "20:00"},
@@ -13,8 +14,9 @@
     "p10": ["Reader"]
   },
   "browser": {
-    "executable_path": "",
-    "channel": "chrome",
-    "user_data_dir": "profile"
+    "executable_path": "C:\\Users\\Joshue\\AppData\\Local\\Programs\\Opera\\opera.exe",
+    "channel": "",
+    "fuera_de_pantalla": true,
+    "user_data_dir": "C:\\Users\\Joshue\\AppData\\Roaming\\Opera Software\\Opera Stable"
   }
 }

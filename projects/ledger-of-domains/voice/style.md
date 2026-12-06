@@ -53,7 +53,9 @@ updated: 2026-06-19
 
 ---
 
-## AI detection — patterns to eliminate
+## Statistical-average prose — patterns to eliminate
+
+> Measured and curated by the `prosa-viva` skill (`.claude/skills/prosa-viva/`). New patterns go to its `patterns.json` and `curation-log.md`; the tables below are the older, manually-found list. The goal is prose worth reading, not passing classifiers.
 
 ### Eliminated in editorial review — do NOT reintroduce
 

@@ -48,6 +48,7 @@ When a project's `state.md` declares `parent-project: [id]`, the `load:` block i
 | `planifiquemos` / `planifica` / `planning` | `bundles/plan.md` |
 | `edita` / `revisa` / `quiero editar` | `bundles/edit.md` |
 | `verifica continuidad` | `bundles/continuity-check.md` |
+| `poda` / `humaniza` / `mide el cap` / `tics` | skill `prosa-viva` |
 | `quiero empezar` / `nueva historia` / `new story` | confirm → `bundles/develop.md` |
 | `/session-close` | `.claude/commands/session-close.md` |
 | `/new-book` | `.claude/commands/new-book.md` |

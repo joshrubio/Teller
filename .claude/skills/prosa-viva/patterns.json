@@ -1,0 +1,153 @@
+{
+  "_doc": "Source of truth for meter.py. limit = max hits per 1000 words before the pattern is flagged (0 = any hit is flagged). Curate here and log every change in curation-log.md.",
+  "es": [
+    {
+      "id": "negar-corregir",
+      "regex": "\\bno\\b[^.;\\n]{1,80}\\bsino\\b|\\b[Nn]o (fue|era|es)\\b[^.\\n]{1,60}\\. (Fue|Era|Es)\\b|[a-záéíóúñ]+, no (por|alguien|algo|un|una|el|la|lo) ",
+      "limit": 0.5,
+      "fix": "Afirmar directamente lo que es. La negación previa casi nunca aporta."
+    },
+    {
+      "id": "exacto-justo",
+      "regex": "\\b(exact[oa]s?|exactamente|justo en|lo justo|momento justo)\\b",
+      "limit": 1,
+      "fix": "Quitar el intensificador o dar el dato concreto."
+    },
+    {
+      "id": "como-se-generico",
+      "regex": "\\bcomo (se|quien) [a-záéíóúñ]+",
+      "limit": 1.5,
+      "fix": "Símil genérico. Cambiarlo por una imagen propia de la escena o cortarlo."
+    },
+    {
+      "id": "como-si",
+      "regex": "\\bcomo si\\b",
+      "limit": 1,
+      "fix": "Máximo uno cada mil palabras. Preferir el hecho al supuesto."
+    },
+    {
+      "id": "distancias",
+      "regex": "\\b[a-záéíóúñ]+ pasos\\b",
+      "limit": 2,
+      "fix": "La distancia exacta solo cuando importa para la acción."
+    },
+    {
+      "id": "silencio-respuesta",
+      "regex": "\\bno (contestó|respondió|dijo nada)\\b|\\bsu (manera|forma) de (decir|responder|contestar)\\b",
+      "limit": 0.5,
+      "fix": "El silencio como respuesta se gastó. Que el personaje haga algo."
+    },
+    {
+      "id": "triada-anafora",
+      "regex": "\\b(cada|qué|ni|sin|un|una|el que|lo que) [^,.;\\n]{1,30}, \\1 [^,.;\\n]{1,30}, (y |o )?\\1\\b",
+      "limit": 0.5,
+      "fix": "Enumeración de tres con la misma palabra al frente. Dejar dos o una."
+    },
+    {
+      "id": "inciso-arranque",
+      "regex": "(^|\\. )[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+, [^,.\\n]{3,40}, [a-záéíóúñ]",
+      "limit": 1,
+      "fix": "Inciso entre comas justo tras la primera palabra. Reordenar la frase."
+    },
+    {
+      "id": "esa-era-la-parte",
+      "regex": "\\b(Esa|Eso|Ese) era (la|lo|el)\\b",
+      "limit": 0.3,
+      "fix": "Fórmula de remate. Cortar."
+    },
+    {
+      "id": "explica-lo-mostrado",
+      "regex": "\\b(entendió|comprendió|supo|se dio cuenta)\\b[^.\\n]{0,40}\\bque\\b",
+      "limit": 0.7,
+      "fix": "Revisar si la escena ya lo mostró. Si sí, cortar la explicación."
+    },
+    {
+      "id": "anticipacion",
+      "regex": "\\b[Nn]o (tenía|había) forma de saber\\b|\\b(todavía|aún) no sabía\\b|\\bestaba a punto de\\b",
+      "limit": 0,
+      "fix": "El narrador anticipa lo que viene y desinfla el gancho."
+    }
+  ],
+  "en": [
+    {
+      "id": "negate-correct",
+      "regex": "\\bnot\\b[^.;\\n]{1,60}\\bbut\\b|\\b(It|He|She|That) (wasn't|isn't)\\b[^.\\n]{1,60}\\. (It|He|She|That) (was|is)\\b|[a-z]+, not (because|someone|something|a|the) ",
+      "limit": 0.5,
+      "fix": "State what it is. The negation rarely earns its place."
+    },
+    {
+      "id": "exact-precise",
+      "regex": "\\b(exact(ly)?|precisely|just the right)\\b",
+      "limit": 1,
+      "fix": "Drop the intensifier or give the concrete fact."
+    },
+    {
+      "id": "the-way-someone",
+      "regex": "\\bthe way (someone|a man|a woman|people|you) [a-z]+|\\blike someone who\\b",
+      "limit": 1.5,
+      "fix": "Generic simile. Use an image from this scene or cut it."
+    },
+    {
+      "id": "as-if",
+      "regex": "\\bas (if|though)\\b",
+      "limit": 1,
+      "fix": "One per thousand words at most."
+    },
+    {
+      "id": "paces",
+      "regex": "\\b[a-z]+ (paces|steps) (away|from|behind|to|off)\\b",
+      "limit": 2,
+      "fix": "Exact distance only when the action needs it."
+    },
+    {
+      "id": "silence-answer",
+      "regex": "\\bdidn't (answer|reply|say anything)\\b|\\b(his|her|their) way of (saying|answering)\\b",
+      "limit": 0.5,
+      "fix": "Silence as an answer is worn out. Give the character an action."
+    },
+    {
+      "id": "triad-anaphora",
+      "regex": "\\b(every|each|no|without|what|a|the one) [^,.;\\n]{1,30}, \\1 [^,.;\\n]{1,30}, (and |or )?\\1\\b",
+      "limit": 0.5,
+      "fix": "Three-item list with the same lead word. Keep two or one."
+    },
+    {
+      "id": "opening-aside",
+      "regex": "(^|\\. )[A-Z][a-z]+, [^,.\\n]{3,40}, [a-z]",
+      "limit": 1,
+      "fix": "Aside right after the first word. Reorder."
+    },
+    {
+      "id": "that-was-the-part",
+      "regex": "\\b(That|This) was (the|what)\\b",
+      "limit": 0.3,
+      "fix": "Closing formula. Cut."
+    },
+    {
+      "id": "explains-shown",
+      "regex": "\\b(understood|realized|knew)\\b[^.\\n]{0,40}\\bthat\\b",
+      "limit": 0.7,
+      "fix": "Check whether the scene already showed it."
+    },
+    {
+      "id": "foreshadow",
+      "regex": "\\bhad no way of knowing\\b|\\bdidn't know yet\\b|\\bwas about to\\b",
+      "limit": 0,
+      "fix": "The narrator spoils what comes next."
+    }
+  ],
+  "punctuation": {
+    "_doc": "Author rules, both languages. Title line and clock times are exempt.",
+    "colon": ":",
+    "paren": "(",
+    "em_dash": "—"
+  },
+  "one_line_paragraph": {
+    "max_words": 3,
+    "limit": 1.5
+  },
+  "ngram": {
+    "n": 5,
+    "min_repeats": 2
+  }
+}

@@ -24,6 +24,10 @@ Parent task. Infers sub-task from scene description, or user calls a sub-task di
 - Scene mixes types → load multiple sub-task bundles
 - Chapter led by an elevated narrator (a layer the POV cannot see) or built as a mosaic of places and hours → also load `voice/narration.md`
 
+## Prose quality (always)
+
+Follow the `prosa-viva` skill: ask the author for their scene material before drafting, discard the obvious version of each key beat, and run `meter.py` on the draft before delivering it (show the table).
+
 ## Default context (always, no exceptions)
 
 - `projects/[project]/state.md` — active chapter, next step, open threads
