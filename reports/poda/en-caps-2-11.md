@@ -40,7 +40,15 @@ Todos salen de objetos o personajes que ya estaban en la escena.
 | 4 | Asociación con el oficio del personaje | Gary, al salir, se ofrece a arreglar el cojinete del ventilador en veinte minutos; Farid contesta "Leave it". **Toca el ventilador del Cap 1**; revisa que no choque con lo que venga después |
 | 9 | Diálogo que descarrila bajo el shock | Cuando la boca se traga al vecino, Oliver dice "He had slippers on" |
 
-Los caps 5, 6, 7, 8, 10 y 11 no recibieron rasgos nuevos porque ya tenían detalle propio (la ruta del cartero, el bolsillo mordido de Park, la radio del pastor).
+Además, tres retoques pequeños que no se listaron en la primera versión de este informe:
+
+| Cap | Rasgo | Línea |
+|---|---|---|
+| 4 | Refrán del padre reformulado | "a man who understands what things are worth pays you back for years, and a man who only knows how to haggle pays you once" |
+| 5 | Detalle concreto | El niño le cuenta a su madre la ruta del cartero "and which houses he'd skipped" |
+| 8 | Símil nuevo | Oliver lleva el cuaderno todo el día "like a man carrying a library book hours overdue" |
+
+Los caps 6, 7, 10 y 11 no recibieron rasgos nuevos.
 
 ## Puntos de carga para que los reescribas tú
 
@@ -54,6 +62,6 @@ Los caps 5, 6, 7, 8, 10 y 11 no recibieron rasgos nuevos porque ya tenían detal
 ## Dudas de canon
 
 - **Cap 3.** Se quitó que Farid descubriría "much later" la cuenta de Silas. Silas sigue llevando su cuenta; solo se cortó el aviso.
-- **Cap 4.** Se quitó el párrafo que adelantaba que Oliver llevaría los libros en ese mostrador y que la deuda de Gary acabaría "paid off in a way neither could imagine". Si esa siembra la necesitas, vuelve a ponerla en el capítulo donde se cosecha.
+- **Cap 4.** La siembra de que Oliver llevaría los libros en ese mostrador y de que la deuda de Gary acabaría pagada se cortó y, a petición del autor, se restauró con la redacción aligerada.
 - **Cap 6.** Se quitó que Silas llevaba años apuntando sospechas "en un papel". Ya estaba en el Cap 4.
 - **Español.** Los caps 2-11 en español conservan todo lo cortado. Hay que sincronizarlos en una pasada aparte, o decidir que el inglés es ahora la versión de referencia.

@@ -77,6 +77,8 @@ On Thursday Gary came back with the same folder and a lease agreement folded in 
 
 Farid did know. He'd heard it with minor variations hundreds of times. He let Gary leave believing they'd closed a deal in good faith between equals. It cost less than explaining what it was, a calculated bet dressed up as trust, understood by only one of the two men.
 
+No one could have told him, not even the man who'd sold him the notebook so he'd never have to know anything more, that this name would outlast every other in his books across more than two decades of the trade. That the kid on the way would someday keep the accounts at that very counter, in handwriting he hadn't yet learned to form. That Gary Webb's debt, unlike so many others, would never end up crossed out. It would end paid off, in a way neither Farid nor Gary could have imagined that Tuesday afternoon.
+
 A month later, when Gary returned with the first installment, on time, hands stained again, Farid had to look at the name in the book a second before he placed the face.
 
 It was, in every sense that mattered to Farid, the most ordinary loan he'd made in years. Two decades later, that ordinariness would be the only thing Oliver Webb could tell anyone about how it started. His father took out a loan on a Tuesday, got it without trouble, and no one in the family thought about the name Yamal again until it was too late for thinking to do any good.
