@@ -1,4 +1,4 @@
-# Capítulo 20 — La rama más grande
+# Capítulo 20 — Fue otra cosa
 
 Penínsulas del mar Amarillo al oeste, del mar del Japón al este, del estrecho de Korea al sur. Catorce mil kilómetros de costa, montañas en los dos tercios del territorio, un terreno que durante milenios canalizó todo movimiento humano por los mismos pasos, las mismas cuencas, las mismas rutas. Lo que vivía en ese territorio aprendió a moverse por las mismas vías.
 

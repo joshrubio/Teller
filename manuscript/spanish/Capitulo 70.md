@@ -74,7 +74,7 @@ El pino cedió igualmente treinta segundos después. Pero Pier ya no estaba all�
 
 Pier había creado la zona de peso mientras el árbol todavía crujía. Oliver vio el campo, denso, concentrado, un radio de cuatro metros donde la gravedad local había multiplicado el coste de moverse. La sección de gusanos que atravesaba ese sector se comprimió contra el suelo, avanzó, pero despacio, el movimiento fluido de antes convertido en algo que costaba. Durante cuatro segundos esa sección quedó fuera del patrón ofensivo. La criatura redistribuyó alrededor del campo sin intentar romperlo. El peso no era suficiente para fijarla, solo para cobrarle algo.
 
-El coste llegó, no dolor, sino ruido. El Registro se llenó de interferencia en el radio donde había aplicado la Tensión, como si el canal hubiera estado limpio y ahora tardara en recuperar resolución. Oliver redujo el radio. Esperó dos segundos. Volvió.
+El coste llegó, no dolor, sino ruido. El Registro se llenó de interferencia en el radio donde había aplicado la Tensión, como agua removida que tarda en volver a dejar ver el fondo. Oliver redujo el radio. Esperó dos segundos. Volvió.
 
 Once minutos.
 
@@ -182,7 +182,7 @@ Park llegó al borde de la masa. Se detuvo.
 
 No porque no pudiera entrar. Sino porque entrar con fuerza física en una criatura hecha de miles de partes independientes era empujar agua.
 
-Oliver amplió el radio al máximo. Trece minutos. El Registro funcionaba pero era ruido, firmas borrosas, resolución degradada, el contorno de cada lectura con un segundo de lag que no había tenido antes. Pero veía la firma de Riku. Todavía ahí. Débil, cubierta, pero ahí.
+Oliver amplió el radio al máximo. Trece minutos. El Registro funcionaba pero era ruido, firmas borrosas, contornos gastados, cada lectura llegando con un segundo de retraso que no había tenido antes. Pero veía la firma de Riku. Todavía ahí. Débil, cubierta, pero ahí.
 
 Luego la firma de Riku cambió.
 
@@ -198,7 +198,7 @@ No fue una explosión en el sentido visual. No hubo luz, no hubo detonación.
 
 Fue el Registro vaciándose.
 
-En un radio de quince metros, todas las firmas dejaron de existir. No como cuando Oliver las soltaba deliberadamente, sino como cuando un monitor pierde señal y la pantalla queda blanca. Blanco absoluto durante tres segundos. Cuatro. Y luego, desde el centro hacia afuera, las firmas volviendo, la tierra, los árboles, el equipo, todo gradual, como si el mundo se estuviera reinstalando.
+En un radio de quince metros, todas las firmas dejaron de existir. No como cuando Oliver las soltaba deliberadamente; esto era otra cosa. Blanco absoluto durante tres segundos. Cuatro. Y luego, desde el centro hacia afuera, las firmas volviendo, la tierra, los árboles, el equipo, todo gradual, como si alguien volviera a colocar el mundo pieza a pieza en sus estantes.
 
 Los gusanos negros estaban por el suelo. Miles de ellos, inmóviles. Algunos todavía moviéndose un poco, pero sin patrón, sin dirección. No había nada que los coordinara. La red que los había convertido en una sola cosa durante horas había dejado de existir, y sin ella eran solo lo que eran físicamente, gusanos.
 

@@ -124,7 +124,7 @@ Park cogió la hoja. Era el resumen del incidente, una página, sin nombre de su
 
 -¿Cuántos sujetos saben sobre esto?
 
--El núcleo lo sabe que algo ocurrió. Webb lo sabe que hubo una anomalía. Pier se lo comunicó la noche que llegué. -Una pausa-. No saben lo del análisis de las restricciones.
+-El núcleo sabe que algo ocurrió. Webb sabe que hubo una anomalía. Pier se lo comunicó la noche que usted llegó. -Una pausa-. No saben lo del análisis de las restricciones.
 
 Park devolvió la hoja.
 
@@ -238,7 +238,7 @@ Park estaba en el centro del patio. Ropa de entrenamiento, sin chaqueta, solo en
 
 No era lo que hacía. Era lo que Oliver leía mientras lo hacía.
 
-La firma de Park en la sesión del miércoles, los tres pasos, la inercia descargada contra el suelo de piedra, había sido una liberación. Presión acumulada que encontraba salida en el movimiento. Lo que Oliver veía ahora era la otra mitad de eso, acumulación sin salida. La firma creciendo, construyéndose en cada desplazamiento, sin que ningún paso la liberara todavía. Como un sistema cargando. Como un archivo que no termina de ejecutarse porque nadie ha dado la instrucción.
+La firma de Park en la sesión del miércoles, los tres pasos, la inercia descargada contra el suelo de piedra, había sido una liberación. Presión acumulada que encontraba salida en el movimiento. Lo que Oliver veía ahora era la otra mitad de eso, acumulación sin salida. La firma creciendo, construyéndose en cada desplazamiento, sin que ningún paso la liberara todavía. Como una columna que nadie ha sumado todavía.
 
 Park no estaba practicando los movimientos.
 

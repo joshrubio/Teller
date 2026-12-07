@@ -29,6 +29,20 @@ git diff 5f2be77~1 HEAD -- "manuscript/english/Chapter N.md"
 | 72-180 | Sin podar | — | — | — |
 | 112 | Versión de estados aprobada por el autor (experimento de raíz, ver `reports/raiz/exp112/`) | — | `reports/raiz/exp112/informe.md` | Sincronizado: añadidos los estados; la poda ligera del inglés no se llevó |
 
+## Correcciones de canon ya aplicadas en las dos versiones (2026-12-07)
+
+No hay que llevarlas: ya están en español y en inglés.
+- Cartwright es hombre (caps 39, 41, 54, 56 en inglés; el español ya era neutro). Fijado en su ficha.
+- Cap 12: el sector norte, setenta y dos años, como el resto del capítulo.
+- Cap 18: título "No soy un experimento". Cap 20: título "Fue otra cosa". Actualizado `chapters/index.md`.
+- Cap 21: Park relee el mensaje dos semanas después de la operación, no seis.
+- Cap 30: cuarenta mil muertos en 1755, como en el Cap 29.
+- Cap 43 (ES): seis agentes, no cinco.
+- Cap 59 (ES): "la noche que usted llegó"; quitado el "lo" sobrante.
+- Cap 61: Park llama "Webb" a Oliver, no "Hayashi".
+- Cap 69 (ES): Pier va solo al flanco norte y pide la pausa por el intercomunicador, como en inglés.
+- Sin tocar por decisión del autor: "Three missions" seguido de cuatro en el Cap 57.
+
 ## Caps 2-11, cambios que importan para el español
 
 | Cap | Cortes con peso | Voz añadida que hay que traducir |
@@ -43,3 +57,5 @@ git diff 5f2be77~1 HEAD -- "manuscript/english/Chapter N.md"
 | 9 | Nada de trama | Oliver: "He had slippers on" |
 | 10 | El párrafo de Dunmore y "Only a twenty-two-year-old kid... was still dark on the inside" | — |
 | 11 | Poda ligera, sin cortes de trama | — |
+| 59 (afina) | Escena de Voss a solas fundida en la de Park; ediciones del autor de RR en el diálogo Voss–Park (espejo, "on the record", Grayhaven); diálogos aclarados, ver `reports/afina/en-cap-59.md` | — |
+| varios (oficio) | Analogías informáticas del Oliver anterior al retcon sustituidas en ES y EN a la vez, ver `reports/afina/oficio-oliver.md`; ya sincronizado | — |

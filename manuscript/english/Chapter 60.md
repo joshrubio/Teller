@@ -48,7 +48,7 @@ And then he tried to read more.
 
 Her Odem was clear, the signature of existence, defined contours, the normal density of someone carrying Odem with no visible wear. But underneath, where every other subject at the Center had something more, a frequency, a background tension, the passive footprint of a Domain even at rest, there was nothing.
 
-Not absence. Not a gap. Just... no signal. A system switched on that emitted nothing.
+Not absence. Not a gap. Just... no signal. A shop with the lights on and the shutter down.
 
 Oliver stayed at the window until they disappeared through the entrance, and it took him a moment to realize he'd been reading from the instant she stepped out of the vehicle, without ever deciding to.
 

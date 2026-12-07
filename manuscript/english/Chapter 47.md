@@ -8,7 +8,7 @@ That didn't happen often. The Center's schedules tended to spread out the overla
 
 Oliver felt the difference the moment he walked in.
 
-It came gradually, like a monitor's contrast climbing too fast while the eye takes a second to adjust. Everyone's passive signatures were manageable on their own. Together they produced something between noise and clean signal. It was overlap. Asha's dense, organized signature layered over Lev's constant thermal gradient, which layered over Riku's oscillation, arriving from the far right of the room at the cadence Oliver recognized without having to search for it. Under all of it, quieter, Pier with his calculated weight and the two fainter signatures at the back, Sabine and Petra, formal collaboration, low but constant.
+It came gradually, like stepping out of the back room onto the shop floor in full sun while the eye takes a second to adjust. Everyone's passive signatures were manageable on their own. Together they produced something between noise and clean signal. It was overlap. Asha's dense, organized signature layered over Lev's constant thermal gradient, which layered over Riku's oscillation, arriving from the far right of the room at the cadence Oliver recognized without having to search for it. Under all of it, quieter, Pier with his calculated weight and the two fainter signatures at the back, Sabine and Petra, formal collaboration, low but constant.
 
 Tomás, standing by the back wall with his arms crossed, didn't have a loud signature. The Transit Domain was the hardest to read in a passive state, more a texture in the Odem than a presence. Oliver registered it as an absence of resistance, a quality of the space around Tomás he couldn't name.
 

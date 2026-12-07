@@ -4,7 +4,7 @@ The ceiling of the cell had four water stains. Oliver had catalogued them the fi
 
 *Odem. Unbinding.*
 
-The two words had found their slots during the day. They worked as levers. Every time he pulled on them to build something new, the mechanism responded and opened nothing. It felt like remembering the right procedure for software you no longer had installed.
+The two words had found their slots during the day. They worked as levers. Every time he pulled on them to build something new, the mechanism responded and opened nothing. It felt like knowing the combination to a safe that was no longer in the shop.
 
 He gave up around what he guessed was midnight. There was no clock in the cell. The omission was deliberate; he'd worked that out on the second day, when he noticed the medical technician kept his watch in his pocket instead of on his wrist.
 

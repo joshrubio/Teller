@@ -76,7 +76,7 @@ El capitán se presentó como Calder. Alto, ancho, el pelo corto entrecano, la v
 
 La firma le llegó a Oliver sin que la buscara.
 
-No se dejó leer de una vez. Se abrió en capas, una, tres, siete, más, cada una con su propio grosor y su propia temperatura, ninguna que coincidiera con la de encima. Había visto algo parecido una sola vez, en la firma de Kaspar, compuesta y superpuesta como un archivo que alguien hubiera sobreescrito decenas de veces sin llegar a borrar del todo la versión anterior. Dejó de contar en la novena.
+No se dejó leer de una vez. Se abrió en capas, una, tres, siete, más, cada una con su propio grosor y su propia temperatura, ninguna que coincidiera con la de encima. Había visto algo parecido una sola vez, en la firma de Kaspar, compuesta y superpuesta como un libro de cuentas raspado y vuelto a escribir decenas de veces sin llegar a borrar del todo los asientos anteriores. Dejó de contar en la novena.
 
 Atención selectiva. Oliver apoyó la palma de la mano contra el costado del chaleco, dejó que el peso de las placas ocupara el sitio, y la lectura bajó de volumen. No desapareció.
 

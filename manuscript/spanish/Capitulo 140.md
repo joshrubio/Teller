@@ -18,7 +18,7 @@ Estaba apoyado contra el contenedor con el brazo izquierdo cruzado sobre las rod
 
 Oliver quiso decir algo y no encontró qué. Siguió leyendo, porque era lo único que sabía hacer con las manos.
 
-La Erosión no tenía dueño. Eso era lo que le helaba. No había una voluntad al otro extremo, ni presión, ni cansancio, solo el movimiento pasando de grano a grano, como un proceso que sigue ejecutándose cuando el usuario ya ha cerrado la sesión. Podía ser eso. Podía ser un hombre dormido bajo la roca con la mano todavía abierta. Oliver no sabía distinguirlo, y no iba a inventarlo.
+La Erosión no tenía dueño. Eso era lo que le helaba. No había una voluntad al otro extremo, ni presión, ni cansancio, solo el movimiento pasando de grano a grano, como un reloj al que nadie le da cuerda y que sigue andando. Podía ser eso. Podía ser un hombre dormido bajo la roca con la mano todavía abierta. Oliver no sabía distinguirlo, y no iba a inventarlo.
 
 -No lo sé -dijo, antes de que Riku preguntara-. Es suya. No puedo decirte si él sigue ahí.
 

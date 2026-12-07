@@ -48,7 +48,7 @@ Y luego intentó leer más.
 
 El Odem de ella era claro, la firma de existencia, los contornos definidos, la densidad normal de alguien que llevaba Odem sin desgaste visible. Pero debajo de eso, donde en cualquier otro sujeto del Centro había algo más, una frecuencia, una tensión de fondo, la huella pasiva del Domain aunque estuviera inactivo, no había nada.
 
-No ausencia. No nodo vacío. Solo... ninguna señal. Como un sistema encendido que no emitía.
+No ausencia. No nodo vacío. Solo... ninguna señal. Como una tienda con las luces encendidas y la persiana bajada.
 
 Oliver se quedó en la ventana hasta que desaparecieron por la entrada, y tardó un momento en darse cuenta de que había estado leyendo desde el instante en que la vio bajar del vehículo sin decidir hacerlo.
 

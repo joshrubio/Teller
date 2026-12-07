@@ -70,7 +70,7 @@ El aire, incluso a esa distancia, tenía el mismo peso que Park había sentido c
 Un hombre mayor arrastraba a una mujer del brazo hacia la salida sur del puente, gritando algo en húngaro que Park no necesitó traducir para entender. Un coche había quedado abandonado con la puerta abierta y el motor todavía encendido, a medio carril, nadie volviendo a por él. Nadie estaba grabando con el teléfono, eso, más que ninguna otra cosa, le dijo a Park que la gente todavía huyendo entendía, sin necesitar que se lo explicaran, que esto no era algo que quisieran tener cerca el tiempo suficiente para sacar una foto.
 
 
-A ciento cincuenta metros, el primero de los cinco agentes de AMAT-HU ya estaba en el suelo. No inmóvil del todo, un brazo moviéndose sin coordinación, como si la señal que debía llegar del cerebro se hubiera perdido a mitad de camino.
+A ciento cincuenta metros, el primero de los seis agentes de AMAT-HU ya estaba en el suelo. No inmóvil del todo, un brazo moviéndose sin coordinación, como si la señal que debía llegar del cerebro se hubiera perdido a mitad de camino.
 
 
 A cien metros, Park pudo ver a Zoltán por primera vez desde Lisboa.
@@ -175,7 +175,7 @@ Katalin ya corría hacia el puente cuando Park la alcanzó del brazo.
 Park lo había visto. Lo había registrado sin nombrarlo del todo, el mismo vacío breve que Zoltán mostraba cada vez, como si por un instante no fuera él quien estaba ganando la pelea.
 
 
--Si entramos ahora, solos -dijo Park-, con esto -señaló el puente entero, la gente todavía huyendo hacia ambas orillas, los cinco agentes de AMAT-HU en el suelo-, no hay refuerzo detrás de nosotros. Ilona ya usó lo mejor que tenía.
+-Si entramos ahora, solos -dijo Park-, con esto -señaló el puente entero, la gente todavía huyendo hacia ambas orillas, los seis agentes de AMAT-HU en el suelo-, no hay refuerzo detrás de nosotros. Ilona ya usó lo mejor que tenía.
 
 
 -Si no entramos -dijo Katalin-, sigue ahí, en medio de un puente lleno de gente, con algo que ya demostró que puede tirar a seis agentes entrenados en menos de un minuto.

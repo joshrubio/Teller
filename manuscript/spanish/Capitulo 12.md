@@ -236,7 +236,7 @@ Los agentes de Exploración se reorganizaron sin comentario, uno al frente, Park
 
 ---
 
-El sector norte tenía doscientos metros de anchura y llevaba setenta y tres años sin que nadie entrara de noche sin equipo de contención activo.
+El sector norte tenía doscientos metros de anchura y llevaba setenta y dos años sin que nadie entrara de noche sin equipo de contención activo.
 
 El equipo de Exploración entró de todas formas. Era el protocolo.
 

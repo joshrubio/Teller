@@ -172,7 +172,7 @@ Riku looked at his left hand again.
 
 "When I'm calm it's smaller. When I'm... not calm, it's bigger." He flexed his fingers. "What nobody had told me was why or from where. Just the effect."
 
-Oliver understood. Reading that a system fails is one thing and reading the failure's log is another. The result is the same and the use is completely different.
+Oliver understood. Knowing that an account doesn't balance is one thing and having the exact entry where it went wrong in front of you is another. The result is the same and the use is completely different.
 
 "How long have you been here?" he asked.
 
@@ -188,7 +188,7 @@ Oliver sat down too. The stone was cold through his clothes.
 
 "What was that like?"
 
-"Confusing." He thought about the most honest way to say it. "Like trying to debug a system with no documentation and no idea what it's supposed to do. You just see the errors."
+"Confusing." He thought about the most honest way to say it. "Like being handed a box of receipts with no dates and no idea which business they belong to. You just see that they don't add up."
 
 Riku considered the analogy.
 
@@ -234,7 +234,7 @@ Riku nodded slowly and let it go.
 
 "Yeah. That's different."
 
-Oliver watched Riku's passive signature, the meter of constant oscillation, the left asymmetry that now had a name and an origin. Nothing in it had changed, but Oliver now had enough structure of his own to follow it without straining. Like turning down the contrast on a screen that's too bright. The content stays; what you can read changes.
+Oliver watched Riku's passive signature, the meter of constant oscillation, the left asymmetry that now had a name and an origin. Nothing in it had changed, but Oliver now had enough structure of his own to follow it without straining. Like shading your eyes with your hand in front of a shop window in full sun. The content stays; what you can read changes.
 
 "There's one more thing I haven't told you," he said.
 

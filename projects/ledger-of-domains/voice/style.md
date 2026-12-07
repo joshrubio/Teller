@@ -68,7 +68,7 @@ updated: 2026-06-19
 ### Global patterns to monitor
 
 - **"Performative cleverness"** — scenes that try to be "cool" without tonal support. AMAT's defense against AI detection is restraint — narrator does not try to be funny or impressive.
-- Oliver's analogies — maximum **one per scene**. Never stack multiple in the same paragraph.
+- Oliver's analogies — maximum **one per scene**, drawn from bookkeeping and the pawnshop counter, never computing (retcon 2026-09-26, see `pov-oliver.md`). Never stack multiple in the same paragraph.
 - Specific measurements in Voss's voice — only when the number matters narratively.
 - **`Oliver procesó eso`** as transition — vary or eliminate.
 

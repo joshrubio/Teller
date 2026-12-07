@@ -120,7 +120,7 @@ The line went quiet, longer than the last time. No typing.
 
 "Because the boy died anyway, whatever I do with the paperwork," Cartwright said. "At least this way, if something goes wrong again tonight, it won't be because nobody gave you what you needed in time."
 
-She didn't say the word trust.
+He didn't say the word trust.
 
 "I'll try to make sure you don't need it," Park said.
 

@@ -64,7 +64,7 @@ The usual question. Oliver answered it with calibrated care, enough for Maren to
 
 Maren looked up. "The contours of what?"
 
-"Of everything." Oliver chose his words. "Like calibrating a monitor and turning up the contrast. The difference between what has Odem and what doesn't. It's more pronounced in the mornings."
+"Of everything." Oliver chose his words. "Like holding a pawn ticket up to the lamp to read the small print. The difference between what has Odem and what doesn't. It's more pronounced in the mornings."
 
 "Since when?"
 
@@ -90,7 +90,7 @@ Most had been there longer than Oliver. It showed in the way they moved through 
 
 Oliver had learned not to look at them too much.
 
-Looking at them too long made the contours Maren asked about grow sharper, with more detail than he knew what to do with yet. Every subject had a signature, neither visual nor quite auditory. The closest he could get was the difference between reading a text file and reading an executable. Same hallway, same breakfast, same space. But some of them did something at the edge of what he could perceive that the rest didn't, an extra frequency the rest of the world didn't broadcast.
+Looking at them too long made the contours Maren asked about grow sharper, with more detail than he knew what to do with yet. Every subject had a signature, neither visual nor quite auditory. The closest he could get was the difference between a figure written down and a figure still earning interest. Same hallway, same breakfast, same space. But some of them did something at the edge of what he could perceive that the rest didn't, an extra frequency the rest of the world didn't broadcast.
 
 He'd gone three weeks without telling Maren any of this.
 
@@ -184,7 +184,7 @@ There was time.
 
 He lay down without closing the window all the way.
 
-Asha's signature reached him from across the corridor, constant as always, not intrusive. Present, like the hum of a system somebody had left running. Oliver perceived it with the part of himself that had learned to read Odem without looking for it, the way he used to know, without opening the ledger, that an account wasn't going to balance.
+Asha's signature reached him from across the corridor, constant as always, not intrusive. Present. Oliver perceived it with the part of himself that had learned to read Odem without looking for it, the way he used to know, without opening the ledger, that an account wasn't going to balance.
 
 Tomorrow, Asha would activate her Domain for real. Level four, Maren had said. Controlled.
 

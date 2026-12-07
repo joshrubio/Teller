@@ -1,4 +1,4 @@
-# Capítulo 18 — El hombre del traje
+# Capítulo 18 — No soy un experimento
 
 Oliver había aprendido a escuchar el corredor.
 

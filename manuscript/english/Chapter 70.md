@@ -74,7 +74,7 @@ The pine gave way anyway thirty seconds later. But Pier was no longer there.
 
 Pier had created the weight zone while the tree was still groaning. Oliver saw the field, dense, concentrated, a four-meter radius where local gravity had tripled the cost of moving. The section of worms crossing that sector compressed against the ground, advanced, but slowly, the fluid movement from before turned into something that cost. For four seconds that section fell out of the offensive pattern. The creature redistributed around the field without trying to break it. The weight wasn't enough to pin it, only enough to charge it something.
 
-The cost arrived as noise. The Registry filled with interference in the radius where he'd applied the Tension, a clean channel suddenly needing time to recover resolution. Oliver narrowed the radius. Waited two seconds. Came back.
+The cost arrived as noise. The Registry filled with interference in the radius where he'd applied the Tension, like stirred water taking its time to show the bottom again. Oliver narrowed the radius. Waited two seconds. Came back.
 
 Eleven minutes.
 
@@ -182,7 +182,7 @@ Park reached the edge of the mass. Stopped.
 
 He could have gone in. But going in with physical force against a creature made of thousands of independent parts was pushing water.
 
-Oliver pushed the Registry as far as it would go. Thirteen minutes. It worked, but it was noise, blurred signatures, degraded resolution, every reading with a second of lag it hadn't had before. But he could see Riku's signature. Still there. Weak, covered, but there.
+Oliver pushed the Registry as far as it would go. Thirteen minutes. It worked, but it was noise, blurred signatures, worn contours, every reading arriving a second late in a way it hadn't before. But he could see Riku's signature. Still there. Weak, covered, but there.
 
 Then Riku's signature changed.
 
@@ -198,7 +198,7 @@ No light, no detonation.
 
 The Registry emptied out.
 
-In a fifteen-meter radius, every signature stopped existing. Not the way they did when Oliver released them deliberately; the way a monitor loses signal and the screen goes white. Absolute white for three seconds. Four. And then, from the center outward, the signatures coming back, the ground, the trees, the team, all gradual, the world reinstalling itself.
+In a fifteen-meter radius, every signature stopped existing. Not the way they did when Oliver released them deliberately; this was something else. Absolute white for three seconds. Four. And then, from the center outward, the signatures coming back, the ground, the trees, the team, all gradual, as if someone were putting the world back on its shelves piece by piece.
 
 The black worms were on the ground. Thousands of them, motionless. Some still twitching a little, but with no pattern, no direction. Nothing coordinated them anymore. The network that had made them a single thing for hours had stopped existing, and without it they were just what they were physically, worms.
 

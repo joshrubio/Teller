@@ -72,7 +72,7 @@ No eran los pasos de uno. Eran miles de patas y raíces, subiendo a la vez, y ve
 
 Oliver lo oyó antes de leerlo.
 
-Estaba en la roca de la ladera, a cinco pasos de Voss, con los ojos abiertos y el Registro tan estirado que le dolían las sienes. A trescientos metros, cuesta abajo, tres filas de algo enorme subían hacia las casas. No las veía todavía. Las sentía como cantidad, como peso y capas, una cola de procesos que se desborda, cada fila más gruesa que la anterior.
+Estaba en la roca de la ladera, a cinco pasos de Voss, con los ojos abiertos y el Registro tan estirado que le dolían las sienes. A trescientos metros, cuesta abajo, tres filas de algo enorme subían hacia las casas. No las veía todavía. Las sentía como cantidad, como peso y capas, un libro mayor que se desborda, cada fila más gruesa que la anterior.
 
 -Veinte segundos -dijo Voss, sin volver la cabeza.
 

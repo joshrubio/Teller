@@ -68,7 +68,7 @@ No corría. No hacía falta. Cada paso abría una estrella en la losa, y las est
 
 *Léela*, dijo Voronin por el Coro, desde muy lejos. *En voz alta.*
 
-Abrió el Registro y esta vez no se quedó en la superficie. Había tres cosas, puestas una encima de otra como las versiones de un mismo archivo guardadas sin borrar las anteriores. Arriba la ancha, la sorda, la que andaba. Debajo las voces, tantas que solo se podían contar por los bordes. Y en el fondo una brasa pequeña, de niña, que se encendía un poco cada vez que ella pisaba una losa y miraba hacia el abrigo gris.
+Abrió el Registro y esta vez no se quedó en la superficie. Había tres cosas, puestas una encima de otra como papeletas de empeño grapadas una encima de otra sobre el mismo objeto. Arriba la ancha, la sorda, la que andaba. Debajo las voces, tantas que solo se podían contar por los bordes. Y en el fondo una brasa pequeña, de niña, que se encendía un poco cada vez que ella pisaba una losa y miraba hacia el abrigo gris.
 
 *Tres*, dijo. *La ancha, las voces y una brasa. Cada vez que mira a Sisi, la brasa sube.*
 

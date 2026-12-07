@@ -3,7 +3,7 @@
 
 It took him eight years to go from knowing the number to having a plan that could do something about it.
 
-They weren't lost years, though looking back he sometimes had trouble saying where they'd gone. He learned to fix things more complicated than radios, a secondhand computer a neighbor was about to throw out, then another, then the public library's entire network, which they let him touch on Saturdays in exchange for not telling anyone that a sixteen-year-old knew more about it than the librarian in charge. He learned the difference between a system that was broken and one that only looked broken because no one had looked at it calmly. At fifteen he fixed the register at a corner store that had been dead for months, and the owner, instead of paying him, gave him a stack of technical manuals nobody else in the neighborhood wanted. He read all of them twice, sitting in the attic his father had never finished turning into a room. He didn't tell Gary. Sharing something good with his father almost always meant watching him try to turn it into a business plan, and they'd had enough business plans for one lifetime.
+They weren't lost years, though looking back he sometimes had trouble saying where they'd gone. He learned to fix things more complicated than radios, the butcher's scale, which weighed heavy, then the butcher's accounts themselves, then the parish books, which they let him go through on Saturdays in exchange for not telling anyone that a sixteen-year-old balanced them better than the treasurer. He learned the difference between an account that was broken and one that only looked broken because no one had added it up calmly. At fifteen he fixed the register at a corner store that had been dead for months, and the owner, instead of paying him, gave him a stack of old accounting books nobody else in the neighborhood wanted. He read all of them twice, sitting in the attic his father had never finished turning into a room. He didn't tell Gary. Sharing something good with his father almost always meant watching him try to turn it into a business plan, and they'd had enough business plans for one lifetime.
 
 Gary had gotten his trucker's license a year after closing the shop, because the road paid better than anything else he knew how to do with his hands, and he spent three or four nights a week away. He never asked where the extra money came from that sometimes turned up in the jar in the kitchen. Oliver decided it was better that way for both of them.
 
@@ -105,7 +105,7 @@ He stayed quiet for a whole traffic light, and when he spoke again his voice was
 
 "Because it scares normal people without helping them any." The light changed, and Park accelerated before finishing, so the engine took half of the last part. "And the ones who aren't entirely normal, sometimes it changes them."
 
-He kept his eyes on the road the rest of the way. Oliver didn't ask, though the sentence kept running in the back of his mind like a process nobody had closed. He filed it in the drawer sorted by date, to wait for the rest of the context.
+He kept his eyes on the road the rest of the way. Oliver didn't ask, though the sentence kept running in the back of his mind like an account nobody had closed at the end of the month. He filed it in the drawer sorted by date, to wait for the rest of the context.
 
 The motorcycle took the last curve and stopped in front of the house in Shelter 9, two floors and an attic, aged brick, and the faded GARY'S REPAIR sign no one had taken down.
 

@@ -68,7 +68,7 @@ El hombre asintió como si fuera una respuesta suficiente.
 
 ---
 
-No dijo nada más durante un momento. Oliver dejó que el Registro siguiera intentando resolver la firma. Seguía sin cargarse, seguía en ese bucle de capas que se superponían sin cancelarse. Como si el formato fuera conocido pero el codec, no.
+No dijo nada más durante un momento. Oliver dejó que el Registro siguiera intentando resolver la firma. Seguía sin resolverse, atascada en esas capas que se superponían sin cancelarse. Como una caligrafía que reconocía letra a letra sin poder leer ni una palabra.
 
 El hombre pidió algo al camarero que había abierto una ventana del bar, café, aparentemente. Se volvió hacia Oliver.
 
@@ -160,7 +160,7 @@ Llevaba semanas sin nombrar lo que Martin acababa de nombrar. El protocolo de Si
 
 Se levantó sin señalar que la conversación había terminado. Dejó dinero en la mesa del bar, más de lo que costaba el café, sin ostentación. Se fue en dirección a la calle que subía al norte.
 
-Oliver siguió la firma en el Registro hasta que la línea de visión se cortó por el ángulo de un edificio. Luego siguió intentando leerla a distancia, sabiendo que el radio no llegaba. La firma se fue atenuando, no con la curva predecible de algo que se aleja en línea recta. Se apagó más deprisa de lo que debería. Gradual al principio, luego casi vertical. Como un proceso que se repliega activamente hacia un estado mínimo de emisión.
+Oliver siguió la firma en el Registro hasta que la línea de visión se cortó por el ángulo de un edificio. Luego siguió intentando leerla a distancia, sabiendo que el radio no llegaba. La firma se fue atenuando, no con la curva predecible de algo que se aleja en línea recta. Se apagó más deprisa de lo que debería. Gradual al principio, luego casi vertical. Como si alguien la estuviera recogiendo desde dentro, a propósito.
 
 Oliver no se movió durante varios minutos.
 

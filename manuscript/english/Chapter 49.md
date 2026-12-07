@@ -2,7 +2,7 @@
 
 The meeting had started at seven.
 
-Maren arrived last, which was unusual, and sat down without explaining the delay, which was not. Hana already had the documents arranged on the table. Yusuf stood by the back wall with his arms crossed, in the posture he used when he'd rather not take part but felt he should be present. Voss occupied the head of the table, and to her right, with a thin folder and the air of someone who has come to announce a decision rather than discuss it, sat Brenner.
+Maren arrived last, which was unusual, and sat down without explaining the delay, which was not. Hana already had the documents arranged on the table. Yusuf stood by the back wall with his arms crossed, in the posture he used when he'd rather not take part but felt he should be present. Voss occupied the head of the table, and to his right, with a thin folder and the air of someone who has come to announce a decision rather than discuss it, sat Brenner.
 
 Oliver didn't know Brenner yet. But the name was in the email Hana had sent that morning to call the meeting, and Pier had read it over her shoulder while she looked for something else, and that was enough for Pier to know what the meeting meant before it began.
 

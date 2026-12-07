@@ -4,7 +4,7 @@ El techo de la celda tenía cuatro manchas de humedad. Oliver las había catalog
 
 *Odem. Desvinculación.*
 
-Las dos palabras habían encontrado sus ranuras durante el día. No como conceptos abstractos, como palancas. Cada vez que intentaba tirar de ellas para construir algo nuevo, el mecanismo respondía pero no abría nada. La misma sensación que recordar el procedimiento correcto para un software que ya no tienes instalado.
+Las dos palabras habían encontrado sus ranuras durante el día. No como conceptos abstractos, como palancas. Cada vez que intentaba tirar de ellas para construir algo nuevo, el mecanismo respondía pero no abría nada. La misma sensación que saberse la combinación de una caja fuerte que ya no está en la tienda.
 
 Dejó de intentarlo alrededor de la medianoche, o lo que estimó como medianoche. No había reloj en la celda. Era una omisión deliberada, lo había deducido el segundo día, cuando notó que el técnico médico llevaba el suyo en el bolsillo en lugar de en la muñeca.
 

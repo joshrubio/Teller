@@ -20,7 +20,7 @@ He was leaning against the container with his left arm laid across his knees, li
 
 Oliver wanted to say something and found nothing. He went on reading, because it was the only thing he knew how to do with his hands.
 
-The Erosion had no owner. That was what chilled him. There was no will at the other end, no pressure, no fatigue, only the movement passing from grain to grain, like a process that keeps running after the user has closed the session. It could be that. It could be a man asleep under the rock with his hand still open. Oliver couldn't tell the difference, and wasn't going to make it up.
+The Erosion had no owner. That was what chilled him. There was no will at the other end, no pressure, no fatigue, only the movement passing from grain to grain, like a clock nobody winds that keeps going anyway. It could be that. It could be a man asleep under the rock with his hand still open. Oliver couldn't tell the difference, and wasn't going to make it up.
 
 "I don't know," he said, before Riku could ask. "It's his. I can't tell you whether he's still there."
 

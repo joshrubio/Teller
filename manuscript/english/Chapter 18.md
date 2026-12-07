@@ -1,4 +1,4 @@
-# Chapter 18 — The Man in the Suit
+# Chapter 18 — I'm Not an Experiment
 
 Oliver had learned to listen to the corridor.
 

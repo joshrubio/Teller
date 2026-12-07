@@ -24,7 +24,7 @@ Oliver chose the most central chair, facing the glass. On the other side, the ma
 
 Oliver nodded and looked at the glass.
 
-With the blindfold on during transfers, Oliver had learned that his perception of the Odem sharpened the moment it came off, like a contrast adjustment, the difference between seeing without light and seeing with it. Here, with full vision and Asha's signature more organized than ever, the contours were different. More structured, like a file that had finished loading.
+With the blindfold on during transfers, Oliver had learned that his perception of the Odem sharpened the moment it came off, like a contrast adjustment, the difference between seeing without light and seeing with it. Here, with full vision and Asha's signature more organized than ever, the contours were different. More structured, like an entry that finally balanced.
 
 Asha turned and looked at him through the panel. She nodded, no particular expression. Oliver nodded back.
 
@@ -32,7 +32,7 @@ Maren started the monitoring.
 
 Nothing visible happened in the first thirty seconds.
 
-Asha stood in front of the table, arms at her sides, still. But the Odem was visible. Her signature started to shift more openly. It condensed and took on direction, a field orienting itself before the current passes through it. Oliver watched it happen and found no better comparison than a system loading before it runs.
+Asha stood in front of the table, arms at her sides, still. But the Odem was visible. Her signature started to shift more openly. It condensed and took on direction, a field orienting itself before the current passes through it. Oliver watched it happen. Preparation, not action yet.
 
 Then Asha looked at the first rod, and the rod began to move.
 
@@ -90,7 +90,7 @@ The chair legs beneath him creaked too.
 
 "I know," he said.
 
-He hadn't decided this, and he still didn't know how to explain it. He hadn't made any decision, he hadn't done anything but watch, and something in the space around him was answering Asha's pattern anyway, imitating it without instructions. A process that runs on its own because it finds the right conditions.
+He hadn't decided this, and he still didn't know how to explain it. He hadn't made any decision, he hadn't done anything but watch, and something in the space around him was answering Asha's pattern anyway, imitating it without instructions.
 
 He closed his eyes.
 
@@ -118,7 +118,7 @@ Asha took a second with that.
 
 "I'm not criticizing you. It's a technical observation."
 
-Oliver looked at his hands again. The density was gone, but something at the edges of his perception was still different, a residue, like a closed program that hasn't released its memory. It was there. Not active. Just loaded.
+Oliver looked at his hands again. The density was gone, but something at the edges of his perception was still different, a residue. It was there. Not active. Just loaded.
 
 Maren tore a strip of tape from a roll in the drawer, stuck it on the glass beside the crack and wrote the time on it in marker. Then she looked at both of them.
 
@@ -172,7 +172,7 @@ Asha looked at him.
 
 Oliver searched for the right comparison.
 
-"Like a corrupted file the system is trying to read. It's still there but the format's wrong. Every time I open it, it loses something."
+"Like a ledger that got wet. The figures are still there, but the ink has run. Every time I open it, it loses something."
 
 Asha considered that, deciding whether to give the technical opinion she'd clearly already formed.
 
@@ -226,11 +226,11 @@ Oliver had the pen in his hand, one of the metal ones from the desk, silver, the
 
 He tried to reach what was left of the copy.
 
-The residue was still there, smaller, more diffuse, a weak signal on a narrow channel. Oliver focused on it the way he focused on an error log, looking for the structure instead of the result. The pattern of how Asha applied tension inward. The direction. The anchor point.
+The residue was still there, smaller, more diffuse. Oliver focused on it the way he went over a column that wouldn't balance, looking for the structure instead of the result. The pattern of how Asha applied tension inward. The direction. The anchor point.
 
 The pen bent.
 
-Badly. Nothing like the clean curve of Asha's test rods. An irregular angle, too much force at one point and none at the others, an instruction run with half the code. Oliver let go and the pen lay bent on the desk.
+Badly. Nothing like the clean curve of Asha's test rods. An irregular angle, too much force at one point and none at the others. Oliver let go and the pen lay bent on the desk.
 
 He picked it up again and drew a line on the back of his hand. It still wrote.
 
@@ -238,7 +238,7 @@ It was nothing. It was what had happened in Grayhaven when he unbound the Author
 
 So he'd have to learn to read the map. Asha's pattern in operation, read with deliberate attention, with the third condition active, instead of letting the Registry grab it because the conditions happened to be favorable.
 
-A system that runs because it can is one thing. A system that runs because you tell it to is another. Oliver had spent weeks being the first kind.
+Something that works because it can is one thing. Something that works because you ask it to is another. Oliver had spent weeks being the first kind.
 
 Tomorrow Maren would change the protocol. Oliver knew it without anyone telling him, from the way she'd closed the tablet at the end of the meeting, a woman already reorganizing what came next. More joint sessions, probably. More supervision. More variables under someone else's control instead of his own.
 

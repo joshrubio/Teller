@@ -56,7 +56,7 @@ The phone rang while the taxi was crossing the city toward the airport.
 
 "Why are you doing this?"
 
-"Because last night a twenty-year-old boy died in a room nobody's going to be able to explain in a standard report," Cartwright said, and her professional tone cracked. "And because if the man who did it reaches Budapest before anyone from AMAT picks up his trail, a year from now we'll be having this conversation about a whole city instead of a room."
+"Because last night a twenty-year-old boy died in a room nobody's going to be able to explain in a standard report," Cartwright said, and his professional tone cracked. "And because if the man who did it reaches Budapest before anyone from AMAT picks up his trail, a year from now we'll be having this conversation about a whole city instead of a room."
 
 Park let a few seconds of road go by.
 
@@ -64,7 +64,7 @@ Park let a few seconds of road go by.
 
 "Eight, if you're lucky. Use them well."
 
-The call cut off before Park could say anything else. Cartwright hung up that way when she'd said everything she meant to say and didn't want to leave room for anyone, even Park, to ask her to reconsider.
+The call cut off before Park could say anything else. Cartwright hung up that way when he'd said everything he meant to say and didn't want to leave room for anyone, even Park, to ask him to reconsider.
 
 ---
 

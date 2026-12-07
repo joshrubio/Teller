@@ -24,7 +24,7 @@ Oliver eligió la silla más central, frente al vidrio. Al otro lado, la sala pr
 
 Oliver asintió. Miró el vidrio.
 
-Con la venda puesta en los traslados, Oliver había aprendido a notar cuándo su percepción del Odem se volvía más activa al retirársela, como ajuste de contraste, la diferencia entre ver sin luz y ver con ella. Aquí, con visión completa y la firma de Asha más organizada que nunca, los contornos eran distintos. No más brillantes. Más estructurados. Como un archivo que ha terminado de cargar.
+Con la venda puesta en los traslados, Oliver había aprendido a notar cuándo su percepción del Odem se volvía más activa al retirársela, como ajuste de contraste, la diferencia entre ver sin luz y ver con ella. Aquí, con visión completa y la firma de Asha más organizada que nunca, los contornos eran distintos. No más brillantes. Más estructurados. Como un asiento que por fin cuadra.
 
 Asha se giró y lo miró brevemente a través del panel. Asintió con la cabeza, sin expresión particular. Oliver asintió también.
 
@@ -32,7 +32,7 @@ Maren activó el monitoreo.
 
 Los primeros treinta segundos no pasó nada visible.
 
-Asha estaba de pie frente a la mesa con los brazos a los lados, sin moverse, con la concentración quieta de alguien que está haciendo algo que Oliver no podía ver todavía desde su ángulo. Pero el Odem sí era visible. La firma de Asha, que esa mañana ya se había organizado distinto a los días anteriores, empezó a cambiar de forma más explícita, se condensaba, tomaba dirección, como un campo que se orienta antes de que la corriente lo atraviese. Oliver lo veía ocurrir en tiempo real y no encontró comparación mejor que un sistema cargando antes de ejecutar. Preparación, no acción todavía.
+Asha estaba de pie frente a la mesa con los brazos a los lados, sin moverse, con la concentración quieta de alguien que está haciendo algo que Oliver no podía ver todavía desde su ángulo. Pero el Odem sí era visible. La firma de Asha, que esa mañana ya se había organizado distinto a los días anteriores, empezó a cambiar de forma más explícita, se condensaba, tomaba dirección, como un campo que se orienta antes de que la corriente lo atraviese. Oliver lo veía ocurrir en tiempo real. Preparación, no acción todavía.
 
 Luego Asha miró la primera varilla y la varilla empezó a moverse.
 
@@ -90,7 +90,7 @@ Las patas de la silla debajo de él emitieron el mismo crujido.
 
 -Lo sé -dijo él.
 
-No lo había decidido. Eso era lo que no sabía cómo explicar todavía, que no había tomado ninguna decisión, que no había hecho nada más que mirar, y que de todas formas algo estaba ocurriendo en el espacio alrededor de él que respondía al patrón de Asha como si lo imitara sin instrucciones. Como un proceso que se ejecuta solo porque encuentra las condiciones correctas en el sistema.
+No lo había decidido. Eso era lo que no sabía cómo explicar todavía, que no había tomado ninguna decisión, que no había hecho nada más que mirar, y que de todas formas algo estaba ocurriendo en el espacio alrededor de él que respondía al patrón de Asha como si lo imitara sin instrucciones.
 
 Cerró los ojos.
 
@@ -118,7 +118,7 @@ Asha procesó eso durante un segundo.
 
 -No te estoy criticando. Es una observación técnica.
 
-Oliver miró sus manos otra vez. La sensación densa ya no estaba, pero algo en los bordes de su percepción seguía diferente, un residuo. Como cuando un proceso del sistema cierra pero no libera bien la memoria. Estaba ahí. No activo. Solo cargado.
+Oliver miró sus manos otra vez. La sensación densa ya no estaba, pero algo en los bordes de su percepción seguía diferente, un residuo. Estaba ahí. No activo. Solo cargado.
 
 Maren había dejado de anotar y los miraba a los dos.
 
@@ -172,7 +172,7 @@ Asha lo miró.
 
 Oliver buscó la comparación correcta.
 
--Como un archivo corrupto que el sistema está intentando leer. Sigue ahí pero el formato está mal. Cada vez que lo accedo pierde algo.
+-Como un libro de cuentas que se ha mojado. Las cifras siguen ahí, pero la tinta se ha corrido. Cada vez que lo abro pierde algo.
 
 Asha consideró eso con la concentración específica de alguien que tiene una opinión técnica formada y está decidiendo si darla.
 
@@ -228,11 +228,11 @@ Oliver tenía el bolígrafo en la mano, uno de los metálicos del escritorio, pl
 
 Intentó acceder a lo que quedaba de la copia.
 
-El residuo seguía ahí, más pequeño, más difuso, señal degradada en canal de poco ancho de banda. Oliver concentró la atención en él de la misma forma en que concentraba la atención en un log de errores, no buscando el resultado, sino buscando la estructura. El patrón de cómo Asha aplicaba la tensión hacia adentro. La dirección. El punto de ancla.
+El residuo seguía ahí, más pequeño, más difuso. Oliver concentró la atención en él de la misma forma en que repasaba una columna que no cuadraba, no buscando el resultado, sino buscando la estructura. El patrón de cómo Asha aplicaba la tensión hacia adentro. La dirección. El punto de ancla.
 
 El bolígrafo se dobló.
 
-No bien. No en la curva limpia que hacía Asha con sus varillas de prueba. En un ángulo irregular, con demasiada fuerza concentrada en un punto y ninguna en los demás, como una instrucción ejecutada con el código a medias. Oliver lo soltó y el bolígrafo quedó torcido sobre el escritorio.
+No bien. No en la curva limpia que hacía Asha con sus varillas de prueba. En un ángulo irregular, con demasiada fuerza concentrada en un punto y ninguna en los demás. Oliver lo soltó y el bolígrafo quedó torcido sobre el escritorio.
 
 Lo miró durante un momento.
 
@@ -240,7 +240,7 @@ No era nada. Era exactamente lo que había pasado en Grayhaven cuando desvincul�
 
 Lo cual significaba que tendría que aprender a leer el mapa. No el patrón de Asha en abstracto, el patrón de Asha en funcionamiento, con atención deliberada, con la condición tres activa. Ver la estructura y entenderla lo suficiente para reproducirla con intención en lugar de dejar que el Registro la capturara solo porque las condiciones eran favorables.
 
-Había una diferencia entre un sistema que ejecuta porque puede y un sistema que ejecuta porque le dices que lo haga. Oliver llevaba semanas siendo lo primero.
+Había una diferencia entre algo que funciona porque puede y algo que funciona porque se lo pides. Oliver llevaba semanas siendo lo primero.
 
 Mañana Maren cambiaría el protocolo. Oliver lo sabía sin que nadie se lo hubiera dicho todavía, lo había visto en la forma en que cerró la tableta al final de la reunión, con el gesto específico de quien está reorganizando lo que viene. Más sesiones conjuntas, probablemente. Más supervisión. Más variables bajo control de alguien que no era él.
 

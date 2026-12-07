@@ -18,7 +18,7 @@ Strauss closed the folder.
 
 "And the fourth case?"
 
-Voss kept her eyes on the courtyard.
+Voss kept his eyes on the courtyard.
 
 "That's what we're calculating today."
 
@@ -60,9 +60,9 @@ Below, Riku stood in the center of the east courtyard. Oliver arrived two minute
 
 "She gave him instruction?"
 
-"Unofficially. To look for the object's resistance before applying the Domain. Two simultaneous readings." Voss didn't smile, but her face held what comes just before one. "Maren doesn't know that conversation happened yet."
+"Unofficially. To look for the object's resistance before applying the Domain. Two simultaneous readings." Voss didn't smile, but his face held what comes just before one. "Maren doesn't know that conversation happened yet."
 
-Strauss looked at her.
+Strauss looked at him.
 
 "And you're fine with that?"
 
@@ -150,7 +150,7 @@ Strauss looked down at the bench.
 
 "None." Voss finally turned from the window. "The south corridor has Maren in it. Maren has paper and a pen. What failed there was the metal clip on her folder. That's not risk. That's documentation."
 
-"Someone will still want a form for the clip," Strauss said, and looked at her for a second. "Thirteen weeks ahead of schedule."
+"Someone will still want a form for the clip," Strauss said, and looked at him for a second. "Thirteen weeks ahead of schedule."
 
 "At least," Voss said.
 

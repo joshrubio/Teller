@@ -22,7 +22,7 @@ No hubo ninguna señal visible. No hubo cambio en la postura, en la expresión, 
 
 Eso era lo que había.
 
-Los contornos de Sisi seguían presentes. Su Odem estaba ahí, distribuido en el cuerpo como en cualquier otra persona, con la densidad normal, con la temperatura normal. Pero donde en cualquier otra persona habría una firma debajo de eso, el patrón que el Domain imprimía en el Odem, la estructura que el Registro podía leer, no había nada. No ausencia como cuando alguien no tiene Domain. Algo diferente. Como un sistema completamente encendido que no emite.
+Los contornos de Sisi seguían presentes. Su Odem estaba ahí, distribuido en el cuerpo como en cualquier otra persona, con la densidad normal, con la temperatura normal. Pero donde en cualquier otra persona habría una firma debajo de eso, el patrón que el Domain imprimía en el Odem, la estructura que el Registro podía leer, no había nada. No ausencia como cuando alguien no tiene Domain. Algo diferente. Como una radio encendida en una emisora muerta, con el piloto rojo y ni un ruido.
 
 Oliver lo sostuvo.
 

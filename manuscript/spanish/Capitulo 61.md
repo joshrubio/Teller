@@ -118,7 +118,7 @@ Dara lo estaba diseccionando mientras lo procesaba.
 
 Park llegó a Oliver cuando el grupo estaba en el tercer bloque de la sesión.
 
--Hayashi. -Park se detuvo a dos metros-. ¿Cómo funciona el Domain de Riku?
+-Webb. -Park se detuvo a dos metros-. ¿Cómo funciona el Domain de Riku?
 
 Oliver tardó un segundo. No era la pregunta que esperaba.
 
@@ -152,7 +152,7 @@ El silencio que siguió no era incómodo, era el tipo de silencio que Park usaba
 
 -¿Y tú, cuando usas la copia, qué haces?
 
-Oliver abrió la boca. Fue a decir *lo activo* y se detuvo porque la pregunta era exactamente sobre eso. Sobre qué significaba activar, sobre desde dónde ocurría. Había asumido durante semanas que copiar era aplicar una estructura, como ejecutar un programa. No había pensado en quién ejecutaba.
+Oliver abrió la boca. Fue a decir *lo activo* y se detuvo porque la pregunta era exactamente sobre eso. Sobre qué significaba activar, sobre desde dónde ocurría. Había asumido durante semanas que copiar era aplicar una estructura, como seguir una receta. No había pensado en quién cocinaba.
 
 Park esperó.
 

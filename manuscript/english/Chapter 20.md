@@ -1,4 +1,4 @@
-# Chapter 20 — The Largest Branch
+# Chapter 20 — It Was Something Else
 
 Peninsulas on the Yellow Sea to the west, the Sea of Japan to the east, the Korea Strait to the south. Fourteen thousand kilometers of coastline, mountains across two-thirds of the territory, terrain that for millennia had channeled every human movement through a handful of passes, basins and routes. Whatever lived in that territory learned to move along those lines too.
 

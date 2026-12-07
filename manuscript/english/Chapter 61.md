@@ -112,7 +112,7 @@ Oliver watched Dara's jaw tighten, something colder than frustration. Classifica
 
 Park got to Oliver during the session's third block.
 
-"Hayashi." Park stopped two meters away. "How does Riku's Domain work?"
+"Webb." Park stopped two meters away. "How does Riku's Domain work?"
 
 It wasn't the question Oliver had expected.
 
@@ -146,7 +146,7 @@ Park let the sentence stand. Oliver ran it back. *The body. The Odem. Not the sa
 
 "And you, when you use the copy, what do you do?"
 
-Oliver opened his mouth. He was about to say *I activate it* and stopped, because that was the question, what activating meant, where it happened from. He'd spent weeks assuming that copying meant applying a structure, like running a program. He hadn't thought about who was running it.
+Oliver opened his mouth. He was about to say *I activate it* and stopped, because that was the question, what activating meant, where it happened from. He'd spent weeks assuming that copying meant applying a structure, like following a recipe. He hadn't thought about who was cooking.
 
 Park waited.
 

@@ -78,7 +78,7 @@ The captain introduced himself as Calder. Tall, broad, short graying hair, the c
 
 The signature reached Oliver without his looking for it.
 
-It wouldn't let itself be read all at once. It opened in layers, one, three, seven, more, each with its own thickness and its own temperature, none matching the one above. He had seen something similar only once, in Kaspar's signature, composed and overlaid like a file someone had overwritten dozens of times without ever fully erasing the earlier version. He stopped counting at the ninth.
+It wouldn't let itself be read all at once. It opened in layers, one, three, seven, more, each with its own thickness and its own temperature, none matching the one above. He had seen something similar only once, in Kaspar's signature, composed and overlaid like a ledger scraped and rewritten dozens of times without ever fully erasing the earlier entries. He stopped counting at the ninth.
 
 Selective attention. Oliver pressed his palm against the side of his vest, let the weight of the plates take up the space, and the reading dropped in volume. It didn't disappear.
 

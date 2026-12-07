@@ -110,7 +110,7 @@ The creature had stopped speaking.
 
 Oliver felt it change before he saw it.
 
-Until then its signature had been enormous, old, without edges, everything in the cavern inside it, like a note in a chorus. Now the edges were appearing. Slowly, like a file finishing loading. Where it ended. What it was. The attention that had included them all withdrew from each of them at once and gathered inward, and what had been a mountain of flies and amber horns began to shrink.
+Until then its signature had been enormous, old, without edges, everything in the cavern inside it, like a note in a chorus. Now the edges were appearing. Slowly, like the face on a worn coin when you tilt it to the light. Where it ended. What it was. The attention that had included them all withdrew from each of them at once and gathered inward, and what had been a mountain of flies and amber horns began to shrink.
 
 It didn't fall. It *concentrated*. The horns grew shorter, finer. The broad ox head dissolved into a cloud of insects that folded back on itself. The body of the whole thing that had filled thirty meters of cavern contracted, like a rag being wrung of water, toward a single point, and the air bent around that point with a sound Oliver didn't hear but felt in his sternum, an enormous door slamming shut.
 

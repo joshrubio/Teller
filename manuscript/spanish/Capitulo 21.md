@@ -184,7 +184,7 @@ Park no sabía lo que eso significaba. Sabía que significaba algo.
 
 El fuego estaba a veinte metros; desde aquí era ruido y luz sin voces distinguibles. Kiki estaba en algún punto de ese ruido, en alguna conversación que no necesitaba su presencia para seguir adelante. La línea del bosque no se movía.
 
-Ji-ho había enviado el mensaje durante el primer contacto con la Saturación. No después, durante. Cuatro palabras, canal no oficial, sin firma. *No es solo Hartford.* Park lo había releído seis semanas después de la operación, cuando Hartford ya tenía nombre y número de expediente y veintitrés páginas de informe, y las cuatro palabras seguían siendo más precisas que todo eso. Ji-ho no le había dicho algo que no supiera. Le había dicho que Ji-ho lo sabía también. Eso era diferente.
+Ji-ho había enviado el mensaje durante el primer contacto con la Saturación. No después, durante. Cuatro palabras, canal no oficial, sin firma. *No es solo Hartford.* Park lo había releído dos semanas después de la operación, cuando Hartford ya tenía nombre y número de expediente y veintitrés páginas de informe, y las cuatro palabras seguían siendo más precisas que todo eso. Ji-ho no le había dicho algo que no supiera. Le había dicho que Ji-ho lo sabía también. Eso era diferente.
 
 -¿Sabes cuánto tarda el sustrato en olvidar?
 

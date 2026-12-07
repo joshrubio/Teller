@@ -152,7 +152,7 @@ This silence had a different quality from Maren's.
 
 "The right heel first. Then the turn from the left axis. The arms follow, they don't lead."
 
-Yusuf did the movement again, slower. Oliver saw the layers again, in the order he'd named them. A file running at reduced speed.
+Yusuf did the movement again, slower. Oliver saw the layers again, in the order he'd named them, at a different pace.
 
 "Can you reproduce it?"
 
@@ -194,7 +194,7 @@ What the eyes saw wasn't what Oliver had expected.
 
 Riku's passive signature had none of Asha's density, no volume or mass filling a space. It was movement. The Odem around Riku oscillated in a radius of about a meter, with the cadence of something that can't stop because stopping isn't in its nature. It had no edge or boundary. It was like looking at the air near a strong heat source, that refraction that bends the background, except the background stayed put and what moved was the Odem itself, at a frequency Oliver could follow if he concentrated, that vanished the moment he tried to pin it down.
 
-Like trying to read text on a screen with too high a refresh rate.
+Like trying to read the price on a tag someone keeps turning between their fingers.
 
 "You don't have a phone," Riku said.
 

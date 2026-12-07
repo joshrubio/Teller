@@ -154,7 +154,7 @@ El silencio que siguió tenía una calidad diferente a los silencios de Maren.
 
 -El talón derecho primero. Luego el giro desde el eje izquierdo. Los brazos siguen, no lideran.
 
-Yusuf hizo el movimiento otra vez, más despacio. Oliver lo vio igual, las mismas capas, el mismo orden, la misma lógica interna. Como un archivo ejecutándose a menor velocidad.
+Yusuf hizo el movimiento otra vez, más despacio. Oliver lo vio igual, las mismas capas, el mismo orden, la misma lógica interna, a otro ritmo.
 
 -¿Puedes reproducirlo?
 
@@ -196,7 +196,7 @@ Lo que los ojos veían era distinto a lo que Oliver había esperado.
 
 La firma pasiva de Riku no era densa como la de Asha. No era volumen ni masa en el mismo espacio. Era movimiento. El Odem alrededor de Riku oscilaba en un radio de aproximadamente un metro, con la cadencia específica de algo que no puede detenerse porque detenerse no forma parte de su naturaleza. No era visible de la misma forma en que eran visibles los contornos de las cosas sólidas. No era borde ni límite. Era como mirar el aire cerca de una fuente de calor intenso, ese efecto de refracción que distorsiona el fondo, excepto que el fondo no se distorsionaba, lo que se movía era el Odem mismo, oscilando a una frecuencia que Oliver podía seguir con los ojos si se concentraba pero que desaparecía en cuanto intentaba fijarla.
 
-Como intentar leer texto en una pantalla con una frecuencia de refresco demasiado alta.
+Como intentar leer el precio de una etiqueta que alguien sigue girando entre los dedos.
 
 -No tienes teléfono -dijo Riku.
 

@@ -52,7 +52,7 @@ Ferreira and Salgado exchanged a glance.
 
 Ferreira nodded. That fit what he knew of how Cartwright worked.
 
-"A Saudade is what's been under this city since before the 1755 earthquake. It wasn't born from it. We believe it stirred that day, and what moved down there is what broke half of Lisbon apart in a couple of hours. Seventy thousand dead from a tremor that started, as best we've been able to reconstruct across generations, inside something that was already here long before there was a kingdom to govern.
+"A Saudade is what's been under this city since before the 1755 earthquake. It wasn't born from it. We believe it stirred that day, and what moved down there is what broke half of Lisbon apart in a couple of hours. Forty thousand dead from a tremor that started, as best we've been able to reconstruct across generations, inside something that was already here long before there was a kingdom to govern.
 
 "And the family I told you about a few hours ago has spent generations doing what no AMAT instrument knows how to do well, keeping it calm. They don't feed it out of ambition. They feed it because every time it stirs, something is lost in the city that doesn't come back, and they're the only ones who've found a way to make that happen as rarely as possible." Ferreira looked at the slab, not at Park. "This isn't that. A Saudade doesn't leave marks. It doesn't need to. This is something else, and it comes from somewhere else, and I don't like either piece of news, together or apart."
 

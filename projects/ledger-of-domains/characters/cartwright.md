@@ -16,6 +16,7 @@ updated: 2026-07-07
 | | |
 |---|---|
 | **Name** | Cartwright |
+| **Gender** | Hombre (fijado por el autor 2026-12-07; en inglés, "he") |
 | **Role** | Director regional AMAT-NA noreste |
 | **Rank** | Rango 1 — mismo rango operativo que Voss, distinta autoridad institucional (cargo administrativo vs. seniority técnico). |
 

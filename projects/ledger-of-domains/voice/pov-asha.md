@@ -27,7 +27,7 @@ updated: 2026-06-17
 
 - "variable de entrada / variable de salida / predecir la salida" — Cap 28
 - "resistencia del objeto antes de la estructura del Dominio" — Cap 47
-- "archivo que ha terminado de cargar" (Oliver describing her signature) — Cap 36
+- "un asiento que por fin cuadra" (Oliver describing her signature) — Cap 36, sustituye a una analogía informática del oficio anterior al retcon
 
 ## Watch for
 

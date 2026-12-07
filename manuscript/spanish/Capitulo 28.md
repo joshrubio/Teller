@@ -70,7 +70,7 @@ Maren levantó la vista.
 
 -¿Los contornos de qué?
 
--De todo. -Oliver eligió las palabras con cuidado-. Como cuando calibras un monitor y ajustas el contraste. La diferencia entre lo que tiene Odem y lo que no lo tiene. Por las mañanas es más marcada.
+-De todo. -Oliver eligió las palabras con cuidado-. Como cuando acercas una papeleta a la lámpara para leer la letra pequeña. La diferencia entre lo que tiene Odem y lo que no lo tiene. Por las mañanas es más marcada.
 
 -¿Desde cuándo?
 
@@ -96,7 +96,7 @@ La mayoría de los sujetos llevaban más tiempo que Oliver. Se notaba en la form
 
 Oliver había aprendido a no mirarlos demasiado.
 
-No por protocolo. Por la razón específica de que mirarlos demasiado hacía que los contornos que Maren le había preguntado se volvieran más definidos, y definidos con más detalle del que Oliver sabía qué hacer con él todavía. Cada sujeto tenía una firma, no visual, no exactamente auditiva. Algo que Oliver solo sabía describir como la diferencia entre leer un archivo de texto y leer un archivo ejecutable. El mismo espacio, el mismo corredor, el mismo desayuno. Pero algunos de ellos hacían algo en la periferia de lo que Oliver podía percibir que era diferente a los demás. Como una frecuencia adicional que el resto del mundo no emitía.
+No por protocolo. Por la razón específica de que mirarlos demasiado hacía que los contornos que Maren le había preguntado se volvieran más definidos, y definidos con más detalle del que Oliver sabía qué hacer con él todavía. Cada sujeto tenía una firma, no visual, no exactamente auditiva. Algo que Oliver solo sabía describir como la diferencia entre una cifra anotada y una cifra que todavía genera intereses. El mismo espacio, el mismo corredor, el mismo desayuno. Pero algunos de ellos hacían algo en la periferia de lo que Oliver podía percibir que era diferente a los demás. Como una frecuencia adicional que el resto del mundo no emitía.
 
 Llevaba tres semanas sin decirle esto a Maren.
 
@@ -194,7 +194,7 @@ Había tiempo.
 
 Se tumbó sin cerrar del todo la ventana.
 
-La firma de Asha llegaba desde el corredor de enfrente con la misma constancia de siempre, no intrusiva, no molesta. Solo presente, como la frecuencia de fondo de un sistema que alguien había dejado encendido. Oliver la percibía con la parte de él que había aprendido a leer el Odem sin buscarlo, de la misma forma en que antes percibía, sin necesidad de abrir la libreta, que una cuenta no iba a cuadrar.
+La firma de Asha llegaba desde el corredor de enfrente con la misma constancia de siempre, no intrusiva, no molesta. Solo presente. Oliver la percibía con la parte de él que había aprendido a leer el Odem sin buscarlo, de la misma forma en que antes percibía, sin necesidad de abrir la libreta, que una cuenta no iba a cuadrar.
 
 Mañana, Asha activaría su Dominio de verdad. Nivel cuatro, había dicho Maren. Controlado.
 

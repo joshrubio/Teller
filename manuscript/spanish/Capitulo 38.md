@@ -174,7 +174,7 @@ Riku miró su mano izquierda otra vez.
 
 -Cuando estoy calmado es más pequeño. Cuando estoy... no calmado, es más grande. -Riku miró sus propias manos-. Lo que nadie me había dicho era por qué ni desde dónde. Solo el efecto.
 
-Oliver entendía eso. Era la diferencia entre leer que un sistema falla y leer el log del fallo, el resultado era el mismo pero la utilidad era completamente distinta.
+Oliver entendía eso. Era la diferencia entre saber que una cuenta no cuadra y tener delante el asiento exacto donde se torció, el resultado era el mismo pero la utilidad era completamente distinta.
 
 -¿Desde cuándo estás aquí? -preguntó.
 
@@ -190,7 +190,7 @@ Oliver se sentó también. El suelo de piedra estaba frío a través de la ropa.
 
 -¿Y cómo fue eso?
 
--Confuso. -Pensó en la forma más honesta de decirlo-. Como cuando intentas depurar un sistema sin documentación y sin saber qué se supone que tiene que hacer. Solo ves los errores.
+-Confuso. -Pensó en la forma más honesta de decirlo-. Como cuando te dan una caja de recibos sin fecha y sin saber de qué negocio son. Solo ves que no suman.
 
 Riku consideró la analogía.
 
@@ -236,7 +236,7 @@ Riku asintió despacio.
 
 -Ya. -Riku miró el espacio entre ellos-. Eso es diferente.
 
-Oliver miró la firma pasiva de Riku, el metro de oscilación constante, la asimetría izquierda que ahora tenía nombre y origen. El Odem oscilaba igual que antes, pero Oliver tenía ahora suficiente estructura interna para seguirlo sin intentar fijarlo. Era la diferencia entre mirar una pantalla con demasiado brillo y ajustar el contraste, el contenido no cambiaba, cambiaba lo que podías leer.
+Oliver miró la firma pasiva de Riku, el metro de oscilación constante, la asimetría izquierda que ahora tenía nombre y origen. El Odem oscilaba igual que antes, pero Oliver tenía ahora suficiente estructura interna para seguirlo sin intentar fijarlo. Era la diferencia entre mirar de frente un escaparate al sol y hacerse sombra con la mano, el contenido no cambiaba, cambiaba lo que podías leer.
 
 -Hay una cosa más que no te he dicho -dijo.
 

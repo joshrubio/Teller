@@ -232,7 +232,7 @@ The Exploration agents repositioned without comment, one at point, Park in the m
 
 ---
 
-The north sector was two hundred meters wide and had gone seventy-three years without anyone entering at night without active containment gear.
+The north sector was two hundred meters wide and had gone seventy-two years without anyone entering at night without active containment gear.
 
 The Exploration team went in anyway. It was protocol.
 

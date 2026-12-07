@@ -66,7 +66,7 @@ The man nodded, satisfied with that.
 
 ---
 
-For a moment he added nothing. Oliver let the Registry keep trying to resolve the signature. It still wouldn't load, still stuck in that loop of overlapping layers that never cancelled out. The format was familiar; the codec wasn't.
+For a moment he added nothing. Oliver let the Registry keep trying to resolve the signature. It still wouldn't resolve, stuck in those overlapping layers that never cancelled out. Like handwriting he could make out letter by letter without reading a single word.
 
 The man ordered something from the bartender, who'd opened one of the bar's windows, coffee, apparently. He turned back to Oliver.
 
@@ -158,7 +158,7 @@ He'd spent weeks not naming what Martin had just named. Sisi's protocol was more
 
 He stood without signaling that the conversation was over. He left money on the bar's counter, more than the coffee cost, without ostentation. He headed up the street that climbed north.
 
-Oliver followed the signature in the Registry until the line of sight cut off at the angle of a building. Then he kept trying to read it at a distance, knowing the radius wouldn't reach. The signature didn't fade on the predictable curve of something moving away in a straight line. It shut down faster than that, like a process pulling itself back toward a minimum-emission state.
+Oliver followed the signature in the Registry until the line of sight cut off at the angle of a building. Then he kept trying to read it at a distance, knowing the radius wouldn't reach. The signature didn't fade on the predictable curve of something moving away in a straight line. It shut down faster than that, as if someone were drawing it in from the inside, on purpose.
 
 Oliver didn't move for several minutes.
 

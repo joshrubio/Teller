@@ -22,7 +22,7 @@ There was no visible signal. No change in posture, in expression, in anything Ol
 
 The nothing was the reading.
 
-Sisi's contours stayed present. Her Odem was there, distributed through the body like anyone else's, with the normal density, the normal temperature. But where in anyone else there would be a signature underneath that, the pattern the Domain stamped into the Odem, the structure the Registry could read, there was nothing. It didn't feel like someone with no Domain. It felt like a system fully switched on that emits nothing.
+Sisi's contours stayed present. Her Odem was there, distributed through the body like anyone else's, with the normal density, the normal temperature. But where in anyone else there would be a signature underneath that, the pattern the Domain stamped into the Odem, the structure the Registry could read, there was nothing. It didn't feel like someone with no Domain. It felt like a radio switched on to a dead station, the red light glowing and not a sound.
 
 Oliver held it.
 

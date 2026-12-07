@@ -230,7 +230,8 @@ Oliver se movió con ella.
 
 El bosque a esa hora era oscuro de una manera que las linternas frontales no resolvían del todo. Iluminaban el espacio inmediato pero hacían el fondo más negro. Oliver calibró el Registro para no depender de la visión óptica, contornos de Odem en todo el radio que podía mantener sin carga, suficiente para orientarse entre los árboles, para saber dónde estaba cada persona del equipo sin tener que mirar.
 
-Tres firmas a su izquierda, Asha, Dara, Pier avanzando con él en el flanco oeste.
+Dos firmas a su izquierda, Asha y Dara avanzando con él en el flanco oeste.
+Pier más lejos, solo, abriéndose hacia el flanco norte.
 Dos firmas detenidas junto a las balizas. Yusuf y Hana en coordinación.
 Riku estático en el sur, Domain activo y estable.
 Nadia y Sabine flanqueando el perímetro.
@@ -279,7 +280,7 @@ Los puntos subterráneos se habían acercado durante los últimos minutos. No er
 
 Ocho minutos de lectura continua.
 
-"Flanco norte en posición," llegó la voz de Pier por el intercomunicador, desde el otro lado de la cuadrícula.
+-Flanco norte en posición -llegó la voz de Pier por el intercomunicador, desde el otro lado de la cuadrícula.
 
 "Recibido," dijo Asha. "Avanzamos en..."
 
@@ -289,7 +290,7 @@ Lo oyeron antes de verlo.
 
 No fue un sonido único. Fue una secuencia, primero el suelo, una vibración que subió por las suelas de las botas antes de llegar a los oídos. No el impacto de algo que cae sino la presión de algo que empuja desde dentro. Luego los árboles, los pinos del sector norte temblaron, no por viento. El movimiento venía de las raíces, de abajo hacia arriba, como si la tensión acumulada en el sustrato encontrara el punto más débil y lo usara.
 
-Pier levantó la mano derecha. Señal de pausa.
+Por el intercomunicador, Pier pidió una pausa.
 
 El equipo se detuvo.
 

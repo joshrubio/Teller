@@ -184,7 +184,7 @@ Park didn't know what that meant. He knew it meant something.
 
 The fire was twenty meters off; from here it was noise and light with no distinguishable voices. Kiki was somewhere in that noise, in a conversation that didn't need her to keep going. The treeline didn't move.
 
-Ji-ho had sent the message during first contact. Not after. Four words, unofficial channel, no signature. *It's not just Hartford.* Park had reread it six weeks after the operation, when Hartford already had a name and a file number and twenty-three pages of report, and the four words still said more than all of that. Ji-ho hadn't told him something he didn't know. He'd told him that Ji-ho knew it too.
+Ji-ho had sent the message during first contact. Not after. Four words, unofficial channel, no signature. *It's not just Hartford.* Park had reread it two weeks after the operation, when Hartford already had a name and a file number and twenty-three pages of report, and the four words still said more than all of that. Ji-ho hadn't told him something he didn't know. He'd told him that Ji-ho knew it too.
 
 "Do you know how long it takes the substrate to forget?"
 

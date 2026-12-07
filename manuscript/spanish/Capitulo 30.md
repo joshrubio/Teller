@@ -53,7 +53,7 @@ Ferreira y Salgado se miraron un segundo antes de que Ferreira respondiera.
 
 Ferreira asintió, como si eso confirmara algo que ya sospechaba de cómo trabajaba Cartwright.
 
--A Saudade es lo que hay debajo de esta ciudad desde antes del terremoto de 1755. No nació de él. Nosotros creemos que se agitó ese día, y lo que se movió ahí abajo fue lo que rompió media Lisboa en un par de horas. Setenta mil muertos de una sacudida que empezó, según todo lo que hemos podido reconstruir en generaciones, dentro de algo que ya estaba aquí mucho antes de que hubiera un reino que gobernar.
+-A Saudade es lo que hay debajo de esta ciudad desde antes del terremoto de 1755. No nació de él. Nosotros creemos que se agitó ese día, y lo que se movió ahí abajo fue lo que rompió media Lisboa en un par de horas. Cuarenta mil muertos de una sacudida que empezó, según todo lo que hemos podido reconstruir en generaciones, dentro de algo que ya estaba aquí mucho antes de que hubiera un reino que gobernar.
 
 -Y la familia que te presenté hace unas horas lleva generaciones haciendo lo que ningún instrumento de AMAT sabe hacer bien, mantenerla tranquila. No la alimentan por ambición. La alimentan porque cada vez que se agita, algo se pierde en la ciudad que no vuelve, y ellos son los únicos que han encontrado la forma de que eso pase lo menos posible. -Ferreira miró la losa, no a Park-. Esto no es eso. A Saudade no deja marcas. No necesita hacerlo. Esto es otra cosa, y viene de otro sitio, y las dos noticias juntas no me gustan nada.
 

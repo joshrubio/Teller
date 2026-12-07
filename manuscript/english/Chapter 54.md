@@ -94,7 +94,7 @@ Casimira didn't need Park to translate the weight of that.
 
 Park's phone buzzed before he could answer her. He stepped a few meters away and recognized the prefix before he picked up.
 
-"Agent," Cartwright said, without preamble, her voice tighter and faster than on the first call in Budapest. "What I told you was coming in weeks or days. It's today. It started a few minutes ago, two-oh-one, local time, if anyone ever asks you the hour."
+"Agent," Cartwright said, without preamble, his voice tighter and faster than on the first call in Budapest. "What I told you was coming in weeks or days. It's today. It started a few minutes ago, two-oh-one, local time, if anyone ever asks you the hour."
 
 "How much time do I have?"
 

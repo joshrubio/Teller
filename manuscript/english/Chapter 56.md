@@ -90,9 +90,9 @@ Park didn't know what to answer for a long while. In the end he wrote three word
 
 ---
 
-Cartwright called two days later, with the contained satisfaction she only allowed herself when something had gone better than her own numbers predicted.
+Cartwright called two days later, with the contained satisfaction he only allowed himself when something had gone better than his own numbers predicted.
 
-"Successful mission, agent," she said, without preamble. "You identified the phenomenon, classified it, and contained what needed containing inside the window it needed containing in. The Washington operation went off clean partly because you made sure nothing on that mountain complicated it that morning. That's not going to show up in any official report, but I know it, and now Arismendi does too."
+"Successful mission, agent," he said, without preamble. "You identified the phenomenon, classified it, and contained what needed containing inside the window it needed containing in. The Washington operation went off clean partly because you made sure nothing on that mountain complicated it that morning. That's not going to show up in any official report, but I know it, and now Arismendi does too."
 
 "It's not a victory, ma'am," Park said. "It's one more thing, bigger and more dangerous, loose in a forest, and a report filed on a server no one with real authority is going to open this week, or next."
 
@@ -100,9 +100,9 @@ Cartwright called two days later, with the contained satisfaction she only allow
 
 "Don't let it sit," Park said. "I already saw what happens when something like that gets left waiting ten years for someone with authority to decide to look at it. I saw what it produces."
 
-Cartwright went quiet, the kind of pause Park had learned meant she was calculating.
+Cartwright went quiet, the kind of pause Park had learned meant he was calculating.
 
-"I can't promise you a containment operation for an uncategorized entity in a country that doesn't even have a stable government yet," she said finally. "But I can keep you close to where the problem's still a problem. Washington's going to need people in Caracas the next few weeks, maybe months, securing zones, easing the transition, containing whatever needs containing while the country decides what it's becoming. I'm assigning you that phase. You're going to keep doing what you did in Yaracuy, contain, secure, ease the way, only now with authorization to spare and a whole city watching instead of a mountain no one wants to name."
+"I can't promise you a containment operation for an uncategorized entity in a country that doesn't even have a stable government yet," he said finally. "But I can keep you close to where the problem's still a problem. Washington's going to need people in Caracas the next few weeks, maybe months, securing zones, easing the transition, containing whatever needs containing while the country decides what it's becoming. I'm assigning you that phase. You're going to keep doing what you did in Yaracuy, contain, secure, ease the way, only now with authorization to spare and a whole city watching instead of a mountain no one wants to name."
 
 "And the girl?"
 

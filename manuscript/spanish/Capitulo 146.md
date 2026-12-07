@@ -108,7 +108,7 @@ La criatura había dejado de hablar.
 
 Oliver la sintió cambiar antes de verla.
 
-Hasta entonces su firma había sido enorme, vieja, sin bordes, todo lo que había en la caverna estaba dentro de ella, como una nota en un coro. Ahora los bordes aparecían. Despacio, como un archivo que termina de cargar. Dónde terminaba. Qué era. La atención que los había incluido a todos se retiró de golpe de cada uno y se recogió hacia dentro, y lo que había sido una montaña de moscas y de cuernos de ámbar empezó a encogerse.
+Hasta entonces su firma había sido enorme, vieja, sin bordes, todo lo que había en la caverna estaba dentro de ella, como una nota en un coro. Ahora los bordes aparecían. Despacio, como el dibujo de una moneda gastada cuando la inclinas contra la luz. Dónde terminaba. Qué era. La atención que los había incluido a todos se retiró de golpe de cada uno y se recogió hacia dentro, y lo que había sido una montaña de moscas y de cuernos de ámbar empezó a encogerse.
 
 No cayó. Se *concentró*. Los cuernos se volvieron más cortos, más finos. La cabeza ancha de buey se deshizo en una nube de insectos que se replegó sobre sí misma. El cuerpo de toda aquella cosa que había llenado treinta metros de caverna se contrajo, como un trapo al que se le retuerce el agua, hacia un único punto, y el aire se dobló alrededor de ese punto con un sonido que Oliver no oyó, pero sintió en el esternón, una puerta enorme cerrándose de golpe.
 
