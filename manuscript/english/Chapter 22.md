@@ -6,7 +6,7 @@ They'd gone out at 02:15. Seo up front, Kim and Bak behind, three meters between
 
 Twenty minutes in, Seo raised her fist.
 
-The gwisin was in the clearing, about twelve meters off. Standing, still. Seo had been seeing gwisin in Korea since she was nineteen, and the ones in sector two still took her a second to absorb. The face was too much of a face. It had the features of an actual person, the shape of the nose, the lines around the eyes, the weight of the jaw. It wore clothes from the fifties, dark wool, and the clothes were also too much clothes, the folds fell where folds fall, the hem was frayed from use. The first time Seo had seen one in this zone, it had taken her three seconds to activate the protocol because her brain kept looking for the person behind the shape. There was no person.
+The gwisin was in the clearing, about twelve meters off. Standing, still. Seo had been seeing gwisin in Korea since she was nineteen, and the ones in sector two still took her a second to absorb. The face was too much of a face. It had the features of an actual person, the shape of the nose, the lines around the eyes, the weight of the jaw. It wore clothes from the fifties. The first time Seo had seen one in this zone, it had taken her three seconds to activate the protocol because her brain kept looking for the person behind the shape. There was no person.
 
 The gwisin didn't move. It watched.
 
@@ -16,7 +16,7 @@ The second one appeared to the left.
 
 Fifteen meters, between two trees. Fifties clothing again, a different face, a man's, older, hands hanging at his sides. It was looking at them.
 
-Bak saw it while Seo was still counting. Sector two was territory of individual gwisin, a known presence pattern. Two in proximity was rare but not unheard of if they shared a zone of origin. Seo had her hand up to signal Kim on when the reader beeped.
+Bak saw it while Seo was still counting. Two in proximity was rare but not unheard of if they shared a zone of origin. Seo had her hand up to signal Kim on when the reader beeped.
 
 The third one was behind them. Thirty meters. Between the team and the way back.
 
@@ -28,9 +28,9 @@ The unit closed. Reading on the screen, Level 3.
 
 The sector marked Level 2.
 
-The other two moved. A gwisin shifted position without using legs to do it, presence changing place more than body advancing. The direction was toward them, and the angles Seo had wanted to break were closing anyway. Bak put himself between Seo and the closer one, the older man with the hanging hands, and the gwisin passed through the space Bak occupied without stopping.
+The other two moved. Not fast, a gwisin's movement wasn't fast to start, they appeared and disappeared. Without announcing anything.
 
-It passed through him.
+It passed through the space Bak occupied.
 
 Seo had no words for what it was. The gwisin's Odem field, crossing the area where Bak stood, did something to the volume of that space, compressed it or folded it or replaced the air with something his body didn't know how to handle. Bak didn't fall. He stopped being oriented. He kept standing, kept breathing, and for several seconds he didn't know which way was up. In the dark, with trees three meters off in every direction, that was enough.
 
