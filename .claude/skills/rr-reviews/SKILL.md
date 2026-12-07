@@ -31,13 +31,15 @@ El usuario pega en Royal Road, desde su cuenta, lo que aquí se redacta. Claude 
 - En inglés, 1 a 3 frases, tono de lector que disfruta.
 - Cada uno cita o nombra algo concreto de ese capítulo. Se permite una cita corta del propio texto.
 - Varía la forma: reacción a un giro, risa con una línea, pregunta o teoría sobre lo que viene. Que no empiecen todos igual.
-- Sin críticas en los comments; las notas constructivas van en la review.
+- Sin críticas en los comments.
 - No reveles en un comment lo que pasa en capítulos posteriores.
 
 ## Review
 
-- **Longitud parecida a las del resto**: unas 150 a 200 palabras, en un solo bloque, sin encabezados por categoría aunque sea advance review.
-- Estructura: un gancho concreto (lo que más atrapó), uno o dos aciertos con capítulo, una sola nota constructiva amable y un cierre corto.
+- **Longitud**: entre 220 y 260 palabras, porque Royal Road exige un mínimo de 200 y hay que dejar margen. Un solo bloque de párrafos, sin encabezados por categoría aunque sea advance review.
+- **Solo elogios**, sin crítica constructiva, salvo que el usuario la pida para esa obra. Los fallos detectados se le cuentan al usuario aparte, no van en la review.
+- Estructura: un gancho concreto (lo que más atrapó), dos o tres aciertos con capítulo y un cierre corto.
+- Si el usuario aporta una frase propia, intégrala con su voz y corrige solo la ortografía.
 - Un título breve que no sea un elogio genérico.
 - Indica el capítulo al que se reviewea (`Reviewed at`).
 - Sin raya larga (—), sin listas, sin palabras de relleno tipo "tapestry", "testament", "delve".
