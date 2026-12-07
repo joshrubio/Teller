@@ -47,6 +47,10 @@ Identifiqué esto:
 4. Ask only for TBD fields — never re-ask for data already provided
 5. If input touches multiple node types simultaneously → show all extractions at once, then resolve TBDs node by node
 
+### Prose system
+
+After the bible intake, the `escritura` skill (story level) adds questions for the author: the discomfort at the core of the story, two or three concrete tastes and one habit per main character, and any personal interest that should cross the work. It asks; it never proposes content.
+
 ### Core rule (both modes)
 
 Do NOT suggest plot ideas, character traits, themes, or names the user has not provided.  

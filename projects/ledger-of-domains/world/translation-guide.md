@@ -492,7 +492,7 @@ Before calling a chapter translated:
 7. Compression ratio within band (§4.1).
 8. No prohibited pattern reintroduced (§2.2) — especially `X paused`.
 9. Language references checked (§1.8): `español` / `castellano` → `English`.
-10. `prosa-viva` meter run on the English file (`en` patterns); no tic removed from the Spanish re-enters through the English.
+10. `.claude/prosa/meter.py` run on the English file (`en` patterns); no tic removed from the Spanish re-enters through the English.
 
 ---
 

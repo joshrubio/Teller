@@ -4,6 +4,7 @@ Usage:
   python meter.py CHAPTER.md [CHAPTER2.md ...] [--lang es|en] [--compare PREV.md ...] [--lines]
 
 Patterns and limits live in patterns.json next to this script.
+Shared by the poda and escritura skills.
 The meter is a floor, not a goal: it points at places to reread.
 """
 import argparse

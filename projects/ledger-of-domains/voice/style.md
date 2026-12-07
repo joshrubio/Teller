@@ -55,7 +55,7 @@ updated: 2026-06-19
 
 ## Statistical-average prose — patterns to eliminate
 
-> Measured and curated by the `prosa-viva` skill (`.claude/skills/prosa-viva/`). New patterns go to its `patterns.json` and `curation-log.md`; the tables below are the older, manually-found list. The goal is prose worth reading, not passing classifiers.
+> Measured and curated by the shared prose base (`.claude/prosa/`), used by the `poda` and `escritura` skills. New patterns go to its `patterns.json` and `curation-log.md`; the tables below are the older, manually-found list. The goal is prose worth reading, not passing classifiers.
 
 ### Eliminated in editorial review — do NOT reintroduce
 

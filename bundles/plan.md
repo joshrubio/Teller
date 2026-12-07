@@ -42,13 +42,13 @@ Output: flow table first, then beat sheets per cap on request or if N ≤ 3.
 
 Load: `plot/arcs.md` + `plot/timeline.md`
 
-Output: dramatic question for the arc, act structure (beginning / escalation / resolution), cap range, key beats per act, open threads entering and exiting.
+Output: dramatic question for the arc, act structure (beginning / escalation / resolution), cap range, key beats per act, open threads entering and exiting. Then the `escritura` skill, arc level: seeds and payoffs, one quiet scene between two characters, at most one travelling line, the price of power, prepared combat.
 
 ## Level: Book — "el Libro X" / "¿cómo estructuramos el siguiente libro?"
 
 Load: `state.md` + `plot/arcs.md` + open threads from previous book
 
-Output: dramatic question proposal, 3-arc skeleton (1–2 sentences each), open threads feeding in. No beat sheets — structural only.
+Output: dramatic question proposal, 3-arc skeleton (1–2 sentences each), open threads feeding in. No beat sheets — structural only. Ask the author for the discomfort or interest that carries the book (`escritura` skill, story level).
 
 ## Level: Event — user names a scene or moment without specifying a cap
 

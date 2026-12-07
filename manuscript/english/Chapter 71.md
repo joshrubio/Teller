@@ -16,7 +16,7 @@ Oliver didn't see Riku arrive at the clinic. He was on the other side of the str
 
 Maren went in with Riku. Hana followed her, phone still in hand. The rest of the team spread through the waiting room or stood by the door.
 
-Pier found a chair in the corner and a cup of coffee and settled into that radius with the economy of someone who'd learned to wait in uncomfortable places. Dara fell asleep on a bench with her head on her crossed arms before Oliver finished sitting down. Nadia and Sabine talked quietly by the window. Asha stood, looking out at the street, arms crossed in the posture Oliver had come to identify as active analysis rather than cold.
+Pier found a chair in the corner and a cup of coffee and settled in to wait. Dara fell asleep on a bench with her head on her crossed arms before Oliver finished sitting down. Nadia and Sabine talked quietly by the window, mostly about whether the bar on the square would open before eleven and whether it served anything but coffee. Asha stood, looking out at the street, arms crossed in the posture Oliver had come to identify as active analysis rather than cold.
 
 Park wasn't in the waiting room. Oliver searched for him with the Registry, which worked, but with less resolution than usual, the radius costing more than it had at the start of the night, and located him somewhere in the building, still. Probably with Riku.
 
@@ -24,23 +24,21 @@ Park wasn't in the waiting room. Oliver searched for him with the Registry, whic
 
 Voss arrived at nine.
 
-Oliver watched him cross the street from the other side, no van in sight, with no one seeming to have brought him, simply present, as if the village had been part of his itinerary before the mission even existed. He went straight into the inner room without passing through the waiting area. Four minutes later he came out, spoke with Hana for three more, and then crossed the waiting room toward the exit.
+Oliver watched him cross the street from the other side, no van in sight, with no one seeming to have brought him, simply present. He went straight into the inner room without passing through the waiting area. Four minutes later he came out, spoke with Hana for three more, and then crossed the waiting room toward the exit.
 
 Halfway there he stopped and looked at Oliver.
 
-He didn't say anything. The look lasted two seconds, long enough for Oliver to understand that Voss had read Maren's preliminary report and had filed the fourteen-minute figure in the same folder as Riku's Stage 3. Then Voss kept walking toward the door.
-
-Oliver understood, fourteen minutes was a documentable threshold. Riku's Stage 3 was also a documentable threshold. Right now, Riku's was the one that mattered more.
+The look lasted two seconds, no words, long enough for Oliver to understand that Voss had read Maren's preliminary report and had filed the fourteen-minute figure in the same folder as Riku's Stage 3. Then Voss kept walking toward the door.
 
 ---
 
 By ten in the morning he'd been three hours in the waiting room and the Registry still wouldn't settle.
 
-It wasn't active reading, he'd had it in passive mode since they crossed the forest road. It was that every time the fatigue eased off a little, the field charged back up on its own with the density of the room, nine people with an active or recovering Domain, their signatures present even though nobody was doing anything with them. Odem under stress and exhaustion had a different frequency than Odem at rest. Oliver had learned to identify it without meaning to. It was like trying to ignore the hum of something that's been running too long.
+He'd had it in passive mode since they crossed the forest road. The trouble was that every time the fatigue eased off a little, the field charged back up on its own with the density of the room, nine people with an active or recovering Domain, their signatures present even though nobody was doing anything with them. Odem under stress and exhaustion had a different frequency than Odem at rest. Oliver had learned to identify it without meaning to. It was like trying to ignore the hum of something that's been running too long.
 
 He went outside.
 
-The village square had three benches, a fountain, and a bar with its shutters closed until eleven. The morning had that alpine kind of cold that never quite commits, direct sun on the upper slopes, still shadow in the street. Oliver sat on the bench farthest from the medical building, facing the fountain, and let the Registry settle without forcing it.
+The village square had three benches, a fountain, and a bar with its shutters closed until eleven. The morning had that alpine kind of cold that never quite commits, direct sun on the upper slopes, still shadow in the street. Oliver sat on the bench farthest from the medical building, facing the fountain, and let the Registry settle without forcing it. The knees of his trousers were still stiff with forest mud.
 
 He closed his eyes for a moment.
 
@@ -50,7 +48,7 @@ When he opened them, there was a man sitting two meters away.
 
 The signature arrived before any other impression.
 
-It wasn't active reading, it was that something at the edge of the passive layer didn't fit, and the Registry flagged it before Oliver decided to pay attention. The signature was wrong. Not the way a gap was wrong, which Oliver knew well from Grayhaven. Not the way an active Domain was, which always had a recognizable frequency even in someone new. This was something else, overlapping layers the Registry tried to resolve simultaneously and couldn't, as if the same account were written twenty times across twenty different ledgers and no one could decide which entry was the real one. The result wasn't cacophony. It was old. That was the only word that kept coming back whenever Oliver tried to classify it. The signature was older than the body carrying it.
+Something at the edge of the passive layer didn't fit, and the Registry flagged it before Oliver decided to pay attention. The signature was wrong. Not the way a gap was wrong, which Oliver knew well from Grayhaven. Not the way an active Domain was, which always had a recognizable frequency even in someone new. This was something else, overlapping layers the Registry tried to resolve simultaneously and couldn't, as if the same account were written twenty times across twenty different ledgers and no one could decide which entry was the real one. The result wasn't cacophony. It was old. The word kept coming back whenever Oliver tried to classify it. The signature was older than the body carrying it.
 
 Oliver looked at him.
 
@@ -64,11 +62,11 @@ Oliver took a second.
 
 "I don't know."
 
-The man nodded as if that were answer enough.
+The man nodded, satisfied with that.
 
 ---
 
-He didn't say anything else for a moment. Oliver let the Registry keep trying to resolve the signature. It still wouldn't load, still stuck in that loop of overlapping layers that never cancelled out. As if the format were familiar but the codec wasn't.
+For a moment he added nothing. Oliver let the Registry keep trying to resolve the signature. It still wouldn't load, still stuck in that loop of overlapping layers that never cancelled out. The format was familiar; the codec wasn't.
 
 The man ordered something from the bartender, who'd opened one of the bar's windows, coffee, apparently. He turned back to Oliver.
 
@@ -78,15 +76,15 @@ The man ordered something from the bartender, who'd opened one of the bar's wind
 
 "People come through and end up staying longer than planned." A minimal pause, no emphasis. "Martin."
 
-He gave a last name. Oliver registered it and couldn't recover it a second later, not like something forgotten, but like something that hadn't fully landed. He gave his own.
+He gave a last name. Oliver registered it and couldn't recover it a second later. It hadn't been forgotten so much as it had never fully landed. He gave his own.
 
 "And what brings you here?" Martin glanced at the van parked in front of the clinic, without pointing at it directly. "Looks like it's been a long night."
 
-"Training," Oliver said. The same cover Hana used.
+"Training," Oliver said. Hana's cover.
 
 "Sure."
 
-The tone wasn't ironic. It was the tone of someone who accepts the answer without believing it and decides that doesn't change the conversation.
+There was no irony in it. He accepted the answer without believing it and let the conversation go on anyway.
 
 "Do you have one?" Oliver said. It was direct, and he knew it. But the signature still wasn't resolving, and the direct question was the only path left.
 
@@ -104,15 +102,15 @@ The word shouldn't be used outside the Center. Martin didn't blink, didn't tense
 
 Neither of them spoke for a moment.
 
-Oliver read the signature again. The layers kept overlapping. The outer layer was consistent with the man's apparent age, thirty-something, no visible active tension. But underneath there was another. And under that, another still. The number of layers he could distinguish before the Registry lost resolution was higher than in anyone he'd ever read. As if someone had printed the same document thirty times on top of the last, and the ink from the first copy was still visible through everything else.
+Oliver read the signature again. The layers kept overlapping. The outer layer was consistent with the man's apparent age, thirty-something, no visible active tension. But underneath there was another. And under that, another still. The number of layers he could distinguish before the Registry lost resolution was higher than in anyone he'd ever read. Like the same document printed thirty times over itself, the ink of the first copy still showing through the rest.
 
 "The fatigue after sustained reading," Martin said, with no change of tone, no visible transition to justify it. "It isn't like physical fatigue. It doesn't hurt that way. It's closer to silence. As if a signal had been present for so long you'd stopped registering it as a signal, until it stops."
 
-Oliver didn't answer.
+Oliver kept his eyes on the fountain.
 
 "And when the silence arrives," Martin went on, "there's a moment where the line between what you see and what you are is less clear than it was before you started."
 
-Nobody had described that to him. Not Maren, not Pier, not Maren's protocol, not six months of sessions. It was too specific to be speculation.
+Nobody had described that to him. Not Maren, not Pier, not the protocol, not six months of sessions. It was too specific to be speculation.
 
 "How do you know that?" Oliver said.
 
@@ -120,7 +118,7 @@ Nobody had described that to him. Not Maren, not Pier, not Maren's protocol, not
 
 "How much time?"
 
-Martin looked at his own hands. A brief gesture, not Riku's kind, searching for the origin of something, but the kind of someone checking that something he already knows is there, is there.
+Martin glanced at his hands, briefly, like a man checking that something he already knows is there is still there.
 
 "Enough that what I just described feels completely abstract to me now. Like trying to remember what it felt like not to know how to read."
 
@@ -144,15 +142,15 @@ He didn't say the name.
 
 Oliver went still.
 
-"I've seen earlier versions of that protocol. Different institution, same logic, when you can't evaluate something, you contain it." A pause, exactly three seconds. "And the person inside that has been in that kind of system longer than anyone should have to be."
+"I've seen earlier versions of that protocol. Different institution, same logic, when you can't evaluate something, you contain it." A pause, three seconds. "And the person inside that has been in that kind of system longer than anyone should have to be."
 
 "Do you know her?" The question came out sharper than he meant it to.
 
-"Not personally." The precision was deliberate. "I know her situation. I know how the system works with profiles like hers."
+"Not personally. I know her situation. I know how the system works with profiles like hers."
 
 Oliver said nothing.
 
-He'd spent weeks not naming what Martin had just named. Sisi's protocol was more restrictive than anyone else's at the Center, no unsupervised outings, no sessions without staff present, no unmonitored communication. The reasons he'd been given were coherent. They were still coherent right now. And they still felt insufficient in the same way they'd felt insufficient the first day and every day since, only Oliver hadn't found the exact phrase for it until a stranger with an impossible signature said it out loud in the square of a village whose name he didn't know.
+He'd spent weeks not naming what Martin had just named. Sisi's protocol was more restrictive than anyone else's at the Center, no unsupervised outings, no sessions without staff present, no unmonitored communication. The reasons he'd been given were coherent. They were still coherent right now. And they still felt insufficient in the same way they'd felt insufficient the first day and every day since, only Oliver hadn't found the phrase for it until a stranger with an impossible signature said it out loud in the square of a village whose name he didn't know.
 
 "I'm not asking you to do anything," Martin said. "I'm just naming what you already know."
 
@@ -160,7 +158,7 @@ He'd spent weeks not naming what Martin had just named. Sisi's protocol was more
 
 He stood without signaling that the conversation was over. He left money on the bar's counter, more than the coffee cost, without ostentation. He headed up the street that climbed north.
 
-Oliver followed the signature in the Registry until the line of sight cut off at the angle of a building. Then he kept trying to read it at a distance, knowing the radius wouldn't reach. The signature faded, not with the predictable curve of something moving away in a straight line. It shut down faster than it should have. Gradual at first, then almost vertical. Like a process actively retreating toward a minimum-emission state.
+Oliver followed the signature in the Registry until the line of sight cut off at the angle of a building. Then he kept trying to read it at a distance, knowing the radius wouldn't reach. The signature didn't fade on the predictable curve of something moving away in a straight line. It shut down faster than that, like a process pulling itself back toward a minimum-emission state.
 
 Oliver didn't move for several minutes.
 
@@ -170,13 +168,13 @@ He should tell Park. Or Pier. The signature, the description, the false name, al
 
 What kept him on the bench wasn't the signature.
 
-It was that Martin had named exactly what Oliver had spent weeks managing as if it had no name. And naming something out loud, even in a stranger's mouth, made it harder to keep treating as an abstraction.
+Martin had named what Oliver had spent weeks managing without a name, and once a thing was said out loud, even in a stranger's mouth, it got harder to treat as an abstraction.
 
 He went back inside.
 
 ---
 
-Park was back in the waiting room. He looked up when Oliver opened the door, not a question, but not neutral either.
+Park was back in the waiting room. He looked up when Oliver opened the door, a look somewhere short of a question.
 
 "Air," Oliver said.
 
@@ -186,15 +184,15 @@ Pier was still in his corner. Dara was still asleep. Asha had switched windows. 
 
 At half past twelve, Maren opened the inner door.
 
-She looked at the group. Then she looked specifically at Oliver, with the attention of someone confirming a data point rather than seeking contact.
+She looked at the group. Then she looked at Oliver, the way she'd confirm a data point.
 
 "He's awake," she said. "The signature's stabilizing."
 
 And she went back in.
 
-Oliver looked at the closed door. He thought about Riku's left arm. About what had come out of him in the forest. About what it meant to have carried something for two years without knowing exactly what it was, and to find the conditions that made it necessary all at once, from the inside, surrounded by whatever the creature had been.
+Oliver looked at the closed door. He thought about Riku's left arm. About what had come out of him in the forest. About what it meant to have carried something for two years without knowing what it was, and to have it called out all at once, from the inside, surrounded by whatever the creature had been.
 
-He thought about a thirty-five-year-old man with a signature decades deep who described that as if he remembered it firsthand.
+He thought about a thirty-five-year-old man with a signature decades deep who described it like a memory.
 
 He didn't say anything.
 

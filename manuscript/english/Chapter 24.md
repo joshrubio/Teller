@@ -2,157 +2,159 @@
 
 Park was eight meters from the entities when the reader finished processing the signature and gave it a name.
 
-**Dokkaebi.** AMAT-KR classification, category spirit of place or object, not of person. The difference from a gwisin wasn't one of degree, it was one of origin, a gwisin carried the shape of someone who had existed. A dokkaebi carried no prior shape. It was what was left when a place's Odem accumulated with no human mold to copy, and the substrate ended up building a body out of whatever was at hand, proportions that came from no anatomy, only from the amount of available Odem and the most efficient way to contain it. That was why the three from the clearing had no face, no clothes, no features a form could describe as "person." They were the island, not a memory of the island.
+**Dokkaebi.** AMAT-KR classification, spirit of place or object, not of person. The difference from a gwisin was one of origin. A gwisin carried the shape of someone who had existed. A dokkaebi carried no prior shape. It was what was left when a place's Odem accumulated with no human mold to copy, and the substrate built a body out of whatever was at hand, proportions that came from no anatomy, only from the amount of Odem available and the most efficient way to hold it. That was why the three from the clearing had no face and no clothes, nothing a form could describe as "person." They were the island itself.
 
-Park had read the reference file at the base, two pages, no photographs, most of the cataloged cases on the west coast. The common note in every file, burn on contact, resistance higher than standard containment, erratic behavior that matched neither prey instinct nor predator instinct. Nobody had classified the pattern because there wasn't a consistent pattern to classify.
+Park had read the reference file at the base, two pages, no photographs, most of the cataloged cases on the west coast. The note common to every case was burn on contact, resistance above standard containment, and erratic behavior that matched neither prey instinct nor predator instinct. Nobody had classified the pattern because there wasn't one to classify.
 
 What he had in front of him now, eight meters off, wasn't one of the three from the clearing.
 
-Ji-ho appeared at the entrance to the interior.
+Ji-ho came to the entrance of the interior.
 
-He didn't come in. He pointed at three agents from the base and then at the trail where Park stood. A gesture to advance. The three agents crossed the edge of the vegetation and Park waited without moving. The reader in his hand kept marking dense readings downward.
+He didn't come in. He pointed at three agents from the base and then at the trail where Park stood. Advance. The three crossed the edge of the vegetation and Park waited without moving. The reader in his hand kept marking dense readings downward.
 
-When the three reached his position, Park turned and headed down.
+When the three reached him, Park turned and headed down.
 
-The dokkaebi that had orbited the trail didn't attack them. They let them pass and closed in behind.
+The dokkaebi that had orbited the trail didn't attack. They let the group pass and closed in behind.
 
-The terrain dropped at a steady angle. The trees changed proportions every fifty meters, more trunk, less canopy, roots above the ground instead of under it. At a hundred meters the outside light no longer reached the ground clean, the foliage above too closed, the terrain below too dark for what was midday on the surface. The agents behind Park had no flashlights, moving along the trodden trail.
+The terrain dropped at a steady angle. Every fifty meters the trees changed proportions, more trunk, less canopy, roots above the ground instead of under it. At a hundred meters the outside light no longer reached the ground clean, the foliage above too closed, the terrain below too dark for midday on the surface. The agents behind Park had no flashlights and kept to the trodden trail.
 
-Nobody turned on a light. Nobody suggested it. The progressive darkness felt like part of an unwritten protocol of the island, something nobody had put down on paper but everyone understood without being told.
+Nobody turned on a light or suggested it. The darkness belonged to some protocol of the island nobody had put on paper and everyone followed.
 
-The Odem in the substrate was different from the clearing's, not active, not moving, but accumulated, like decades of sediment. Park felt it in the soles of his feet with every step, a different density, older, that made each step cost slightly more than on normal ground. Not resistance. Weight. The reader wasn't jumping now, it climbed steadily, linearly, no visible ceiling yet.
+The Odem in the substrate differed from the clearing's. It had stopped moving and settled, decades of sediment. Park felt it in the soles of his feet with every step, an older density that made each step cost a little more than on normal ground. Weight more than resistance. The reader wasn't jumping now. It climbed in a straight line, no ceiling in sight.
 
-"How much further?" The youngest agent's voice, almost a whisper, the kind of question that isn't looking for an answer so much as company in the silence.
+"How much further?" The youngest agent's voice, almost a whisper, a question that wanted company more than an answer.
 
-Nobody answered. The sound of the forest had changed without Park being able to say at what point, there were no birds here, there hadn't been at any point in the descent, and only now, with the question hanging unanswered, did he notice he'd gone ten minutes without hearing anything but his own footsteps and the others'.
+Nobody answered. The sound of the forest had changed and Park couldn't say when. There were no birds here, there hadn't been at any point in the descent, and only now, with the question hanging, did he notice he'd gone ten minutes hearing nothing but footsteps.
 
-One of the agents said something else, so low Park didn't catch all of it, something about the silence, about not liking it. Park didn't answer. The dokkaebi that had been on the trail kept moving parallel to them between the trees, not closing in, not falling back, the distance so constant it seemed measured, not pursuit, escort. That was worse.
+"Even the mosquitoes left," another agent said, low.
+
+Park didn't answer. The dokkaebi from the trail kept moving parallel to them between the trees, never closing in, never falling back, at a distance that held so steady it felt measured. An escort. That was worse.
 
 The trail opened into a natural depression.
 
-It was a bowl about thirty meters across, the trees forming a ring at the edge. Around the bowl's perimeter, rusted metal driven into the ground at irregular intervals, some upright, most tilted, two or three torn out by the root with the metal bent outward as if something had pushed them from inside out. The 1954 anchors. Seventy years in the ground. Park counted the ones still standing, seven of the twelve visible.
+It was a bowl about thirty meters across, trees forming a ring at the rim. Around the perimeter, rusted metal stood driven into the ground at irregular intervals, some upright, most tilted, two or three torn out by the root with the metal bent outward, pushed from inside. The 1954 anchors. Seventy years in the ground. One still had a stamped serial under the rust, the last digits eaten away. Park counted the ones still standing, seven of the twelve visible.
 
 At the center of the bowl, working around the remaining anchors like a river around stones, was something the reader didn't know how to number.
 
-Park looked at the screen, the Level indicator flickered between readings for three seconds and went blank. The screen wasn't throwing an error, it simply couldn't find a category.
+The Level indicator flickered between readings for three seconds and went blank. No error. The screen simply couldn't find a category.
 
-Nobody spoke. Not even the agent who'd wanted to talk for the last ten minutes. Park felt the group's silence behind him as physical pressure, the same question from the reader repeated in each of them without anyone saying it out loud, what is that.
+Nobody spoke, not even the agent who'd wanted to talk for the last ten minutes. Park felt the group's silence at his back like pressure, the reader's question repeating in each of them. What is that.
 
-Then they saw it. First as movement on the opposite side of the bowl, a shift of shadow that could have been the wind, if there had been wind. Then as a silhouette that didn't fit any of the surrounding trees. And then, with no recognizable transition between silhouette and shape, it appeared.
+They saw it first as movement on the far side of the bowl, a shift of shadow that could have been the wind, if there had been wind. Then as a silhouette that didn't belong to any of the trees. And then, with no transition between silhouette and shape, it was there.
 
-The dokkaebi was longer than it was tall, the wrong proportion for anything Park had encountered before. It looked older, ancient. The torso too long for the limbs holding it up, the shoulders at a height that didn't match the rest. No identifiable face, what should have been a forehead was the same dense, irregular material as the rest of the body, no feature to indicate where to look. The edges of the central core were visible from the bowl's rim, twenty meters off, like pressure in the air, like the space immediately around the entity had more resistance than the rest. The Odem on the surface heated the surrounding air in a way that wasn't temperature, the kind of heat the body reads as a warning before there's any damage.
+The dokkaebi was longer than it was tall, the wrong proportion for anything Park had faced. It looked ancient. The torso too long for the limbs holding it up, the shoulders at a height that didn't match the rest. No face. Where a forehead should have been there was the same dense, irregular material as the rest of the body, nothing to tell the eye where to look. From the rim, twenty meters off, the edges of its core showed as pressure in the air, the space around it denser than the rest. The Odem on its surface heated the air with a heat that wasn't temperature, the kind the body reads as a warning before any damage.
 
-"Shit," one of the agents said, very low, the word more than the voice.
+"Shit," one of the agents said, very low.
 
-The dokkaebi from the trail that had followed Park and the team stopped at the edge of the bowl. They didn't go down. They stayed there, at the exact boundary of the depression, as if they knew something about the space that Park didn't know yet.
+The dokkaebi that had followed them stopped at the rim. They didn't go down. They stayed on the boundary of the depression and no further.
 
-The containment agent to Park's left pulled out the unit and stepped forward two paces to the edge of the bowl.
+The containment agent to Park's left pulled out the unit and stepped two paces forward to the edge.
 
 "I'm going to try..."
 
 The Elder was already coming.
 
-There was no protocol, no reading, no time for the sentence to finish. It crossed the fifteen meters in under a second, the body that a moment earlier had been working slowly around the anchors turned into a mass moving at a speed that didn't match anything about its size. The agent didn't even manage to raise the unit. The long, disproportionate arm grabbed him by the shoulder and slammed him into the floor of the bowl with a sound that wasn't just impact, something broke inside the sound, a dry crack Park recognized from Hartford.
+There was no protocol, no time for the sentence to finish. It crossed fifteen meters in under a second, the body that had been working slowly around the anchors turned into a mass moving faster than anything its size should. The agent didn't even raise the unit. The long arm took him by the shoulder and slammed him into the floor of the bowl with a sound that had something breaking inside it, a dry crack Park recognized from Hartford.
 
-The agent didn't scream. He convulsed once, whole body, shaking from the Odem entering through the point of contact, and then went still, eyes open, breathing too fast to be conscious.
+The agent didn't scream. He convulsed once, his whole body shaking from the Odem entering at the point of contact, and then went still, eyes open, breathing too fast to be conscious.
 
 "GET DOWN!" Park shouted at the other two, already moving.
 
-The Elder didn't wait for the first agent to finish falling. It turned toward the second, the same impossible speed, and the second agent only managed to raise his arm, a reflex gesture, not real defense, before the impact threw him against a tree at the edge. The Class-R on his forearm lit up to maximum at the instant of contact and the bone still gave, an angle an arm shouldn't have. The agent fell at the foot of the tree and didn't move.
+The Elder didn't wait for the first agent to finish falling. It turned toward the second, and the second agent only managed to raise his arm, a reflex, before the impact threw him against a tree at the rim. The Class-R on his forearm flared to maximum at the instant of contact and the bone gave anyway, at an angle an arm shouldn't have. He fell at the foot of the tree and didn't move.
 
 Two out in under four seconds.
 
-Park had no time to process the count, the east edge of the bowl was already opening at the same time, the air between two trunks distorting, compressing, and then it appeared. A second creature. Grotesque, visceral, made up of what looked like dozens of gwisin parts imitating a human appearance. The chimera articulated itself out of that without a pause between one thing and the other, as if the two entities had been waiting for the same signal.
+Park had no time to process the count. The east edge of the bowl was already opening, the air between two trunks distorting, compressing, and then it came through. A second creature. Grotesque, visceral, built out of what looked like dozens of gwisin parts imitating a human shape. The chimera assembled itself out of that without a pause, answering the same signal as the Elder.
 
-"What the hell is that?" The third agent, voice cracked, weapon already in hand but not aimed at anything fixed.
+"What the hell is that?" The third agent, voice cracked, weapon in hand and aimed at nothing fixed.
 
-Park's reader buzzed, Level 2, Level 4, Level 1, the screen unable to settle on a number as the chimera crossed the bowl toward them without the slow approach of a normal gwisin, direct, fast, the faces shifting position with every step.
+Park's reader buzzed, Level 2, Level 4, Level 1, unable to settle as the chimera crossed the bowl toward them, with none of a gwisin's slow approach, the faces shifting position with every step.
 
-"Move!" Park was already running toward the third agent when the Elder, still at the point where it had left the second one, turned toward them too.
+"Move!" Park was running for the third agent when the Elder, still beside the second one, turned toward them too.
 
 The two converged.
 
-Park got there first, by half a second. He planted his right foot and absorbed the Elder's arm on his right forearm at the same instant the chimera reached the third agent from the flank, he couldn't cover both. The chimera's field passed through the agent along an axis no protocol predicted, and the agent dropped to his knees screaming something that wasn't a word, hands on his head, his spatial orientation broken in a way that wasn't visible, only audible in how he stopped being able to speak sense.
+Park got there first by half a second. He planted his right foot and took the Elder's arm on his right forearm in the same instant the chimera reached the third agent from the flank. He couldn't cover both. The chimera's field passed through the agent along an axis no protocol predicted, and the agent dropped to his knees screaming something that wasn't a word, hands on his head. Whatever broke in him didn't show. You heard it in how he lost the ability to make sense.
 
 Three agents down. Less than a minute since the Elder had first moved.
 
-The Elder's impact on Park's arm pushed him back two full steps, more force than he'd absorbed in any exchange of the operation. There was no time to read anything. Park turned his body with what he had and released the inertia to the northwest, the Elder went, fifteen meters, the edge of the bowl giving where it hit.
+The impact pushed Park back two full steps, more force than he'd taken in any exchange of the operation. There was no time to read anything. He turned his body with what he had and released the inertia to the northwest. The Elder went fifteen meters, and the rim of the bowl gave where it hit.
 
-The second step back landed him on a fragment of a torn-out anchor, half a meter of rusted metal with a broken edge at an angle. Park grabbed it without breaking his motion, the hand closing on the metal in the same instant his foot touched the ground, and loaded into it the residual inertia from the retreat, the part that hadn't gone entirely into the previous strike.
+His second step back landed on a piece of a torn-out anchor, half a meter of rusted metal with a broken edge. Park grabbed it without breaking his motion, his hand closing on the metal as his foot touched down, and loaded into it the leftover inertia from the retreat.
 
-The chimera crossed the bowl toward him, the faces still reorganizing from the last dispersal.
+The chimera came at him, faces still reorganizing.
 
-Park threw the fragment without stopping, his wrist turning at the last instant so the broken edge went in first. He didn't aim for the center, he aimed at the zone where three faces overlapped, the point where the chimera's signature looked most unstable. The metal crossed the eight meters in a straight line and went into the shape with a sound that wasn't metal against flesh, more like metal against something still deciding what texture to have. The chimera contracted entirely around the point of impact, the faces collapsing inward for one full second.
+Park threw the fragment on the move, his wrist turning at the last instant so the broken edge went in first. He aimed for the zone where three faces overlapped, where the chimera's signature looked least stable. The metal crossed eight meters in a straight line and went into the shape with a sound like metal entering something still deciding what texture to have. The chimera contracted around the point of impact, the faces collapsing inward for one full second.
 
-A second Park had no time to use. The Elder was already coming back, that same speed with no transition, and this time Park didn't wait for the contact, he pivoted on his planted foot and let the Elder's arm pass a hand's width from his torso, close enough that he felt the heat of the Odem on his skin without direct contact. In the same turn he closed his hand around another piece of anchor, smaller, and drove it into the Elder's flank as it was still finishing its own motion, no loaded inertia this time, just the edge and the force of the turn. The metal sank into the dense core and stayed there, vibrating.
+A second Park couldn't use. The Elder was already back, with no transition, and this time Park didn't wait for contact. He pivoted on his planted foot and let the arm pass a hand's width from his torso, close enough to feel the Odem's heat on his skin. In the same turn he closed his hand around another piece of anchor, smaller, and drove it into the Elder's flank as it finished its own motion, no loaded inertia this time, just the edge and the force of the turn. The metal sank into the dense core and stayed there, vibrating.
 
-The Elder didn't seem to notice. But it stopped for half a second, enough time for Park to complete the turn and, loading inertia into the axis, release a kick into the dokkaebi's body. He felt the dokkaebi's heat biting into his skin, and at the precise instant, let the inertia go. A torrent of force caught the dokkaebi like a rag doll, and the creature rolled across the ground.
+The Elder didn't seem to notice. It did stop for half a second, enough for Park to complete the turn, load the axis, and drive a kick into its body. He felt its heat biting into his skin, and let the inertia go. The force caught the dokkaebi like a rag doll, and it rolled across the ground.
 
-The chimera, recomposed from the earlier fragment, closed from the flank in that same half second.
+The chimera, recomposed, closed from the flank in that same half second.
 
-Park absorbed the attack with his left forearm without having fully recovered his balance from the previous turn, the pain climbing straight up from the point of contact, and redirected it south without fine control, the chimera twisted, recomposed, and extended a limb that caught him by the torso. Park turned and released a hook from the abdomen that sent it flying. The creature struck a trunk, the faces losing themselves in the dispersal, but Park already knew that hadn't resolved it, only pushed it back a second.
+Park took the attack on his left forearm before he'd recovered his balance, the pain climbing straight from the point of contact, and redirected it south without fine control. The chimera twisted, recomposed, and put out a limb that caught him around the torso. Park turned and released a hook from the abdomen that sent it flying. The creature struck a trunk, its faces lost in the dispersal, and Park already knew that had only bought him a second.
 
-The Elder was coming again. That same speed, no transition.
+The Elder was coming again.
 
-Park had no time to think through a strategy, only to move. He threw himself toward the point where the Elder was going to arrive, not to wait for it but to hit first, and five meters out he concentrated every reserve he carried into his left fist, weeks of Chukgi, the clearing, the descent, more than he'd carried into Hartford, and released it all in a single strike, with no margin to calculate whether it was enough.
+There was no room for strategy, only movement. He threw himself at the point where the Elder would arrive, to hit first, and five meters out he gathered every reserve he carried into his left fist, weeks of Chukgi, the clearing, the descent, more than he'd brought to Hartford, and released it in a single strike with no margin to calculate whether it was enough.
 
 The floor of the bowl broke. His arm shook.
 
-A four-meter radius, the fractures radiating out from his push-off foot. Two trees gave and fell. The Elder went fifteen meters north, the core contracted, the edges losing definition. How much longer? Park asked himself. At this rate, managing his reserves was no longer an option. The fight had escalated drastically.
+A four-meter radius, the fractures running out from his push-off foot. Two trees gave and fell. The Elder was thrown north, its core contracted, its edges losing definition. *How much longer?* At this rate, rationing his reserves was no longer an option.
 
-There was no silence. And before he could find a solution, the chimera was already coming back from the south, faster than before, the faces reorganizing in motion without slowing its advance.
+Before he could find anything better, the chimera was coming back from the south, faster than before, its faces reorganizing without slowing it.
 
-The Elder still on the ground. Four seconds, maybe five, before it fully recomposed.
+The Elder still on the ground. Four seconds, maybe five, before it recomposed.
 
-Park used those seconds. One of the trees felled by his own strike had a branch broken off at shoulder height, a meter of wood with the tip splintered at an angle, not a spear, but it would serve as one. He tore it from the trunk in a single pull and loaded into it what little was left of the previous strike's inertia.
+Park used them. One of the trees his strike had felled had a branch snapped at shoulder height, a meter of wood with the tip splintered at an angle. It would serve as a spear. He tore it from the trunk in one pull and loaded into it what little was left of the strike's inertia.
 
 The chimera was ten meters off when he threw it.
 
-He didn't aim at the body, he aimed at a specific point, the face that had stayed stable longest in the current configuration, the one Park had seen repeat twice across different exchanges. The branch crossed the distance and went in right there. The chimera stopped dead, the whole shape trembling around the point of impact as if the blow had reached something deeper than the surface.
+He aimed for one face, the one that had held longest in the current configuration, the one Park had seen come back twice across different exchanges. The branch went in right there. The chimera stopped dead, the whole shape trembling around the wound.
 
-It lost two full seconds reorganizing. Park used them to put distance between them and read the Elder.
+It lost two full seconds reorganizing. Park used them to open distance and read the Elder.
 
-The Elder got up before Park could recover his left arm, the Class-R translucent to the max from the elbow down, the fist not answering clean, and there was no time to check if it was all right. It was coming again, faster than the previous two times, the shape more compact.
+The Elder was up before Park could recover his left arm. The Class-R had gone clear from the elbow down, the fist wasn't answering clean, and there was no time to check it. It came again, faster than the previous two times, the shape more compact.
 
-Park absorbed the impact with his right forearm and the force lifted him off the ground before he could decide to let it.
+Park took the impact on his right forearm and the force lifted him off the ground before he could decide to let it.
 
-Three meters up. No footing. Nothing under his feet.
+Three meters up. Nothing under his feet.
 
-He acted in the air with no time to plan, took the inertia still entering through his shoulder and redirected it south in a motion he'd never made before, not because he'd decided to but because there was no other way out. The trajectory bent. He came down eight meters south of where he should have landed, between the Elder and the chimera, his knees absorbing the impact of the landing before his body finished understanding it had worked.
+He acted in the air with no plan, took the inertia still coming in through his shoulder and turned it south in a motion he'd never made before, because there was no other way out. The trajectory bent. He came down eight meters south of where he should have landed, between the Elder and the chimera, his knees taking the landing before the rest of him understood it had worked.
 
-There was no second to stand still and assess. Both were already coming.
+There was no second to stand and assess. Both were coming.
 
-The Elder from the north, the chimera from the south, closing at the same time, and Park had no margin to absorb either one clean, reserves nearly spent, left arm barely functional, right arm carrying the cost of the last impact. One step. That was all he had time to do.
+The Elder from the north, the chimera from the south, closing together, and Park had no margin to absorb either one clean, reserves nearly spent, left arm barely working, right arm carrying the last impact. One step. That was all he had time for.
 
-He moved east, off the axis of both, at the last possible instant.
+He moved east, off both their axes, at the last possible instant.
 
-The two fields met where he'd been standing. The chimera's chaotic signature collided with the Elder's dense core, immediate interference, the Elder losing definition, the chimera losing coherence of faces, the shapes blending with no outline.
+The two fields met where he'd been standing. The chimera's chaotic signature collided with the Elder's dense core, and the interference was immediate, the Elder losing definition, the chimera losing its faces, the two shapes blending with no outline.
 
 Two seconds. No more.
 
-Park didn't think them through, he used them. He ran north with the last of what he had, no plan beyond getting the two entities to follow him out of the bowl, the vegetation closing in on the sides, the uphill trail underfoot.
+Park didn't think about them. He ran north with the last of what he had, no plan beyond drawing the two entities out of the bowl after him, vegetation closing in on both sides, the trail climbing underfoot.
 
-Behind him, the two were already recomposing and coming. The Elder slower than in the bowl but not stopping. The chimera with its faces still unstable, closing the distance all the same.
+Behind him they were already recomposing and coming. The Elder slower than in the bowl but not stopping. The chimera with its faces still unstable, closing the distance all the same.
 
-The trees on the trail gave way to Park's passage, the shift of Odem he carried in his body shaking shallow roots, the earth lifting at the edges of his path. A tree tilted ten degrees as he passed within two meters. The Elder crashed through it behind him and the whole tree came down, the trunk splitting halfway up, cutting the trail a second after Park had already passed.
+The trees along the trail shook as he passed, the Odem he carried rattling shallow roots, the earth lifting at the edges of his path. A tree tilted ten degrees as he went by within two meters of it. The Elder crashed through it behind him and the whole tree came down, the trunk splitting halfway up, cutting the trail a second after Park had cleared it.
 
-The trail destroyed behind him. The Elder and the chimera on it, following, not losing ground.
+The trail destroyed behind him. The Elder and the chimera on it, not losing ground.
 
 The vegetation opened.
 
-The edge of the interior. The entrance to the trail.
+The edge of the interior. The mouth of the trail.
 
-Ji-ho was there. Kiki to his right. Four agents from the base with units deployed in positions spread around the edge.
+Ji-ho was there. Kiki to his right. Four agents from the base with units deployed, spread around the edge.
 
-Nobody shouted. Nobody asked what was coming behind Park. The whole team moved at the same time, with no verbal order, the units orienting toward the trail before the Elder had even finished coming out of it, the kind of coordination you only get after seeing enough things come out of that same vegetation.
+Nobody shouted. Nobody asked what was coming behind Park. The whole team moved at once, with no verbal order, the units turning toward the trail before the Elder had finished coming out of it, the kind of coordination you only get after seeing enough things come out of that vegetation.
 
-Park didn't stop, he crossed the edge and turned to face the interior. The Elder came out of the trail eight meters behind him, slower than at any point in the fight, the surface still marked by the fracture from the first strike. The chimera emerged from the west flank, the faces trembling between configurations, more fragmented than before.
+Park crossed the edge and turned to face the interior. The Elder came out of the trail eight meters behind him, slower than it had been all fight, its surface still marked by the fracture from his strike. The chimera emerged from the west flank, its faces trembling between configurations, more fragmented than before.
 
 Still active. The fight went on.
 
-Kiki looked at Park for a second, she didn't ask how he was, she didn't need to, the left arm hanging with a delay said it all, and then looked past him, into the interior.
+Kiki looked at Park for a second. The left arm hanging a beat behind the rest of him told her what she needed. Then she looked past him, into the interior.
 
-Ji-ho looked at the reader in his hand. Not into the interior, north, toward the clearing and beyond. Something in the reading that wasn't the Elder or the chimera. Something coming from another direction, and from the way Ji-ho's face didn't change, Park understood he'd already known before looking at the screen.
+Ji-ho looked at the reader in his hand. Not at the interior. North, toward the clearing and beyond. Something in the reading that wasn't the Elder or the chimera, coming from another direction, and from the way Ji-ho's face didn't change, Park understood he'd known before he looked at the screen.
 
 "Kiki," he said.
 

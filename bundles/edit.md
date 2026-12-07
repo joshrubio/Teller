@@ -23,7 +23,7 @@ Ask:
 3. Load `themes/` section for that book
 4. Load character nodes present in the scene
 5. Read the manuscript file (path from chapters/index.md)
-6. Run the `prosa-viva` skill flow for rewrites and pruning: meter before, diagnosis (structure, over-explanation, tics, errors, what to protect), author material, edit, meter after.
+6. Run the `poda` skill flow for rewrites and pruning: meter before, what to protect, diagnosis (structure, over-explanation, generic summaries, interpreted silences, tics, errors), author material, edit, meter after.
 7. Edit. Mark ambiguous canon with `<!-- OPEN: [question] -->`
 
 ## After editing

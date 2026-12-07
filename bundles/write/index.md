@@ -26,7 +26,7 @@ Parent task. Infers sub-task from scene description, or user calls a sub-task di
 
 ## Prose quality (always)
 
-Follow the `prosa-viva` skill: ask the author for their scene material before drafting, discard the obvious version of each key beat, and run `meter.py` on the draft before delivering it (show the table).
+Follow the `escritura` skill, chapter level: ask the author for their material before drafting, discard the obvious version of each key beat, add one or two traits from `.claude/prosa/voz-autor.md`, and run `.claude/prosa/meter.py` on the draft before delivering it (show the table).
 
 ## Default context (always, no exceptions)
 
