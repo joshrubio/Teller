@@ -2,7 +2,7 @@
 
 ---
 
-They set out before dawn, in two unmarked vans, along a mountain road that kept narrowing until it dropped off every map Oliver had ever seen. When they climbed out, the air cut differently than it did at St. Gotthard, thinner, colder, with that particular silence of altitude where even a switched-off engine sounds out of place. Nobody talked much through the last hour of the drive.
+They set out before dawn, in two unmarked vans, along a mountain road that kept narrowing until it dropped off every map Oliver had ever seen. When they climbed out, the air cut differently than it did at St. Gotthard, thinner, colder, with that particular silence of altitude where even a switched-off engine sounds out of place. Nobody talked much through the last hour of the drive. On the dashboard of the lead van someone had once stuck a cartoon sun, and nobody at AMAT had bothered to peel it off.
 
 On Reber's maps, the wall was called the North Face of Pizzo Centrale. In everyone else's mouth, it was just "the wall." Seen from the starting esplanade, before the sun finished climbing, it was a gray mass eating half the horizon, fog still tangled in the first fifty meters and loose shreds unraveling higher up, where the wind had already taken hold.
 
@@ -12,11 +12,11 @@ Two hundred twenty meters of gray rock, three descent lines marked with reflecti
 
 Oliver looked at the rock. Clean Contours where nobody stood yet, no active signature except his own, dormant. Nothing anomalous. Not yet. Across the esplanade, Johanna's group was already warming up in formation, everyone's breath rising together into one small cloud over their heads.
 
-Eight days. Ever since Noa had put a hard number on the cycle, one full month, three attempts, nothing more, Oliver hadn't been able to stop counting. Eight days until a month passed since they'd arrived at St. Gotthard. No one in Valais had said it out loud yet, but today's exercise carried the specific weight of something done when there's no more room left to practice without it counting.
+Eight days. Ever since Noa had put a hard number on the cycle, one full month, three attempts, nothing more, Oliver hadn't been able to stop counting. Eight days until a month passed since they'd arrived at St. Gotthard. No one in Valais had said it out loud yet, but today's exercise carried the weight of something that would count.
 
 ---
 
-The first match wasn't on the wall. It came earlier, on the starting esplanade, where Reber announced that each team would put forward a "champion" to decide the descent order, whoever won got to choose the starting point, and the northernmost point meant less wind, less exposure, more margin. Valais chose without discussion. Riku stepped forward before anyone said his name.
+The first match came before the wall, on the starting esplanade, where Reber announced that each team would put forward a "champion" to decide the descent order, whoever won got to choose the starting point, and the northernmost point meant less wind, less exposure, more margin. Valais chose without discussion. Riku stepped forward before anyone said his name.
 
 On the other side, Johanna's group put forward Noa Shapira. No Domain, none needed, her feet already set, her weight already distributed before anyone gave the signal to start.
 
@@ -24,13 +24,13 @@ On the other side, Johanna's group put forward Noa Shapira. No Domain, none need
 
 "Always," Noa said.
 
-They stepped off to a square of packed dirt marked out in lime. Oliver stayed at the north edge, next to Pier. He saw Riku's field before Riku moved, a closed node over his left forearm, dense, still, not the usual diffuse interference, something concentrated, almost fist-sized.
+They stepped off to a square of packed dirt marked out in lime. Oliver stayed at the north edge, next to Pier. He saw Riku's field before Riku moved, a closed node over his left forearm, dense, still, concentrated where it was usually diffuse, almost fist-sized.
 
-Noa opened the match with no field to read, only body, measuring distance with the same economy she used when she spoke. Riku tested her first, a feint to the torso, not the real strike. She didn't bite. She just turned her shoulder two centimeters, just enough to clear the line of the real punch if it came, and waited.
+Noa opened the match with no field to read, only body, measuring distance with the economy she used when she spoke. Riku tested her first, a feint to the torso. She didn't bite. She just turned her shoulder two centimeters, just enough to clear the line of the real punch if it came, and waited.
 
 "I've seen that one before," Noa said, still moving. "Whole generations spent training people to fake a hit just to see what the other guy does."
 
-Riku didn't answer. He changed the angle mid-step and threw the real punch, his right fist loaded from the inside with the same Static he'd only ever used to interfere before, never to hit, straight to her side, where the feint had left her just barely open.
+Riku let that go. He changed the angle mid-step and threw the real punch, his right fist loaded from the inside with the Static he'd only ever used to interfere before, never to hit, straight to her side, where the feint had left her just barely open.
 
 It landed. It didn't look like much of a hit, but Noa felt it differently, she doubled over for half a second, the air cut off in her chest, and stumbled back two steps instead of one.
 
@@ -42,13 +42,13 @@ Noa didn't give him time to enjoy it. She closed the distance before Riku could 
 
 Riku couldn't break free. He slapped the ground twice with his free palm, the signal to submit, and Noa let go the instant he did.
 
-He didn't win the match. But when Riku got up, brushing the dirt off, he didn't wear the face of his other defeats. He wore the face of someone who'd just confirmed the path existed, even if he didn't know how to walk the whole length of it yet, and who'd learned, along the way, that a loaded punch wasn't enough on its own either, not against someone who knew exactly what to do with the wrist of the person throwing it.
+He didn't win the match. But when Riku got up, brushing the dirt off, he didn't wear the face of his other defeats. He wore the face of someone who'd just confirmed the path existed, even if he couldn't walk the whole length of it yet.
 
 "The starting point's still yours," Riku said, holding out a hand to Noa, who shook it without ceremony.
 
 "Try it again with your low guard fixed," she said. "That's where I tied you up."
 
-Pier, beside him, said nothing. But when Riku passed him on the way back to the line, he tapped his shoulder twice, brief, and Riku ducked his head so no one else would see him smile.
+Beside Oliver, Pier kept quiet. But when Riku passed him on the way back to the line, he tapped his shoulder twice, brief, and Riku ducked his head so no one else would see him smile.
 
 ---
 
@@ -58,9 +58,9 @@ They went down in three simultaneous rope teams. Pier with Riku on the center li
 
 "Let them be," Pier said.
 
-Oliver read the exchange without needing more context, Asha measured time, Pier measured margin. It wasn't the first time they'd disagreed like this, quietly, neither one giving ground. Across the wall, Johanna was calling short instructions with no pauses between them, every candidate knew exactly when to move before she finished the sentence. Command by anticipation, not by reaction.
+Oliver read the exchange without needing more context, Asha measured time, Pier measured margin. They'd disagreed like this before, quietly, neither one giving ground. Across the wall, Johanna was calling short instructions with no pauses between them, every candidate knew when to move before she finished the sentence. Command by anticipation, not by reaction.
 
-By the first forty meters, the gap between the two walls was already less than sixty seconds. Nadia found the reason before Oliver finished working it out himself, at every redirect point, unclipping one carabiner and clipping the next cost half a second too many, half a second multiplied across six points, across five people. She solved it her own way, a short pulse of Impulse pushed outward against her own body, kicking herself sideways to the next anchor without ever fully letting go of the rope, and in the same motion, without pausing, an inward discharge that killed her swing right before she landed, leaving her still at the exact point instead of having to correct afterward. The first time Oliver saw her do it, he thought it was a slip. The second time, he understood it was technique, repeatable, deliberate, something she'd been practicing in private, telling no one, until she found a real use for it.
+By the first forty meters, the gap between the two walls was already less than sixty seconds. Nadia found the reason before Oliver finished working it out himself, at every redirect point, unclipping one carabiner and clipping the next cost half a second too many, half a second multiplied across six points, across five people. She solved it her own way, a short pulse of Impulse pushed outward against her own body, kicking herself sideways to the next anchor without ever fully letting go of the rope, and in the same motion, without pausing, an inward discharge that killed her swing right before she landed, leaving her still on the anchor instead of having to correct afterward. The first time Oliver saw her do it, he thought it was a slip. The second time, he understood it was technique, repeatable, deliberate, something she'd been practicing in private, telling no one, until she found a real use for it.
 
 "That saves you three seconds a point," Oliver said over the radio, unable to stop himself from doing the math.
 
@@ -68,7 +68,7 @@ By the first forty meters, the gap between the two walls was already less than s
 
 With every redirect point, Johanna's lead shrank. By sixty meters, the formation on the other side wasn't descending as cleanly anymore, Oliver could hear Johanna correcting twice where she'd only corrected once before, the rhythm of her orders falling a little further behind the movements of her people. Pier noticed it too.
 
-"We're catching them," he said, his voice tight with concentration, not surprise. "Keep it up."
+"We're catching them," he said, his voice tight with concentration. "Keep it up."
 
 Eighty meters down, with a hundred forty still below them to the evacuation ledge, no net, nothing in between but bare rock and the narrow outcrop Oliver had barely registered until that moment as just another irregularity in the wall, Petra lost her anchor.
 
@@ -80,27 +80,27 @@ It lasted a little over a second, but it didn't feel that way, her whole body sp
 
 "Nobody moves from their point!" Pier's voice cut across the whole radio, loud but never cracking, a tone Oliver had never heard him use before. "Asha, hold what you've got. Riku, stay put. Nobody improvises a jump that leaves us with two people hanging instead of one."
 
-No one argued. The fear in Pier's voice was there, whole, underneath the control, Oliver heard it anyway, the way his breath caught between one sentence and the next, but the control won out, and that was why everyone followed his orders instead of their own instincts.
+No one argued. The fear in Pier's voice was there, whole, underneath the control, Oliver heard it anyway, the way his breath caught between one sentence and the next, but the control won out.
 
-Oliver didn't move. He wanted to, his whole body was begging him to let go, cross over, do something, and he couldn't find anything to do that wasn't exactly what Pier had just forbidden. He ran through every copied Domain in half a second, looking for one fast enough at that distance, and found nothing that qualified, Momentum wasn't enough, Impulse had no clean angle from where he stood. Whatever needed time to work was worthless with less than two seconds ahead of him. He stayed where he was, hands closed uselessly around his own rope, watching.
+Oliver didn't move. He wanted to, his whole body was begging him to let go, cross over, do something, and he couldn't find anything to do that wasn't what Pier had just forbidden. He ran through every copied Domain in half a second, looking for one fast enough at that distance, and found nothing that qualified, Momentum wasn't enough, Impulse had no clean angle from where he stood. Whatever needed time to work was worthless with less than two seconds ahead of him. He stayed where he was, hands closed uselessly around his own rope, watching.
 
-Petra didn't scream again. Her eyes searched for mass comparable enough to Swap into, the whole reflex of her Domain, and found nothing in time, the loose rope moved too fast to fix her eyes on, and the rock wasn't a valid target. Twisting her body to try to read a third point, her temple struck the rock, a glancing impact, not the one that would have killed her, but enough to black out her eyes halfway through the fall.
+Petra didn't scream again. Her eyes searched for mass comparable enough to Swap into, the whole reflex of her Domain, and found nothing in time, the loose rope moved too fast to fix her eyes on, and the rock wasn't a valid target. Twisting her body to try to read a third point, her temple struck the rock, a glancing impact, short of killing her, but enough to black out her eyes halfway through the fall.
 
 She was searching for nothing anymore by the time the wall threw her, limp, toward the rock outcrop eight meters below, the one point on the whole face where stopping was even possible, and only if something or someone got there before she did, because whatever came after the outcrop, if she overshot it, no longer had a technical name. Just distance.
 
-Pier, on the center line, turned his head toward the scream and could do nothing, no possible angle from where he stood, his hand closed around his own rope with nowhere to take it. For half a second, something crossed his face that had nothing to do with tactical calculation, he'd seen her the day before, sitting across from him in the rope room, still undecided about Vienna, and the thought arrived whole and ugly before he could push it away, that the question she hadn't finished answering for herself might no longer be hers to answer.
+On the center line, Pier turned his head toward the scream and could do nothing, his hand closed around his own rope with nowhere to take it. For half a second, something crossed his face that was a long way from tactical calculation; he'd seen her the day before, sitting across from him in the rope room, still undecided about Vienna, and the thought arrived whole and ugly before he could push it away, that the question she hadn't finished answering for herself might no longer be hers to answer.
 
 Dara was twelve meters south, halfway down her own rope, when she understood no one was going to make it in time, not Asha, not Pier, no one with rope of their own close enough. She couldn't let go either without falling herself. She didn't scream, didn't hesitate, didn't ask if anyone had a better idea. All she had was the Double, and she used it.
 
 ---
 
-She didn't think it through. Oliver, from his position, watched the Double take shape directly on the outcrop, already planted, legs spread and arms ready, in the same second Dara finished shouting the order, not falling to reach her, but already there, before Petra covered the last meters separating her from the rock.
+She didn't think it through. From his position, Oliver watched the Double take shape directly on the outcrop, already planted, legs spread and arms ready, in the same second Dara finished shouting the order, already there instead of falling to reach her, before Petra covered the last meters separating her from the rock.
 
 The catch wasn't clean. Eight meters of free fall doesn't stop without a cost, Petra's body, already unconscious, hit the Double at full speed, and the Double itself had to give ground with the impact to keep from shattering against the rock. No last-second reflex, no arm reaching to grab hold, just dead weight falling onto another body.
 
 It worked. And it wasn't enough.
 
-The outcrop was too narrow for two bodies and offered nothing to hold onto, no edge, no crack. Petra, unconscious, couldn't grab anything herself, and the momentum of the catch started tipping the Double toward the edge, in the exact instant Oliver mistakenly thought it was already over.
+The outcrop was too narrow for two bodies and offered nothing to hold onto, no edge, no crack. Unconscious, Petra couldn't grab anything herself, and the momentum of the catch started tipping the Double toward the edge, in the instant Oliver thought it was already over.
 
 The second Double didn't appear because of any decision made in advance, it appeared because the real problem didn't reveal itself until the first one was already occupied and running out. It took shape beside the broken anchor, eight meters above the outcrop, gripped the loose rope with both hands against the rock, and pulled until it found tension again, the same rope still tied to Petra's harness. The pull was sharp, with no room to cushion it, Petra's body, still unconscious, jerked against the harness, and her right shoulder gave way with a dull sound Oliver felt before he fully heard it. But it took the weight off the first Double that had been dragging it toward the edge.
 
@@ -108,7 +108,7 @@ Both dissolved almost together, seconds later, the effort exhausting whatever ke
 
 "I've got her!" Asha arrived two seconds later, pinning Petra to the wall with her own body while someone from the ground team secured a new rope from below. Her voice, over the radio, stayed steady. Her face, which Oliver managed to see once they finally crossed the same stretch of wall, didn't, one full second of something raw before she filed it back behind her usual composure.
 
-The real Dara hadn't moved from where she'd been hanging the whole time. Oliver saw her let go of the rope with one hand and bring it to her mouth, real nausea, her whole body shaking in a way that had nothing to do with the cold. A thin thread of blood ran from her left nostril, something Oliver had never seen on her before. Her voice, when she finally spoke over the radio, showed none of it.
+The real Dara hadn't moved from where she'd been hanging the whole time. Oliver saw her let go of the rope with one hand and bring it to her mouth, real nausea, her whole body shaking harder than the cold could explain. A thin thread of blood ran from her left nostril, something Oliver had never seen on her before. Her voice, when she finally spoke over the radio, showed none of it.
 
 "She's secure," she said, and nothing else, as if she needed to say it out loud just to believe it herself.
 
@@ -128,7 +128,7 @@ Pier didn't explain what he'd thought halfway through the fall. He stayed a mome
 
 "We were both right," Pier said. "She protected her people by stopping. I protected mine by not giving them time to think about what they'd just seen."
 
-Oliver, sitting next to Dara while she still worked to steady her breathing, said nothing. His hands were still closed the same useless way they'd been minutes earlier, and he didn't know how to tell anyone that the only thing he'd done through the whole fall was watch.
+Sitting next to Dara while she still worked to steady her breathing, Oliver said nothing. His hands were still closed the same useless way they'd been minutes earlier, and he didn't know how to tell anyone that the only thing he'd done through the whole fall was watch.
 
 "I didn't know I could," Dara said quietly, not looking at him. "I didn't even decide to."
 
@@ -138,7 +138,7 @@ Oliver, sitting next to Dara while she still worked to steady her breathing, sai
 
 Petra woke hours later, in St. Gotthard's infirmary, her shoulder splinted, the light overhead too white for whatever they'd given her. She didn't remember the impact. She remembered searching for something with her eyes, and then nothing, and then that light.
 
-"An accident," Asha said, sitting on the edge of the bed, before Petra finished asking. "The redirect carabiner. No one forced it, no one sabotaged it. It just opened."
+"An accident," Asha said, sitting on the edge of the bed, her climbing helmet still clipped to her belt, forgotten, before Petra finished asking. "The redirect carabiner. No one forced it, no one sabotaged it. It just opened."
 
 "How long have I been here?"
 
@@ -146,7 +146,7 @@ Petra woke hours later, in St. Gotthard's infirmary, her shoulder splinted, the 
 
 The two of them told her together, without dramatizing it more than necessary and without softening it either, the anchor, the fall, the outcrop, Dara's two Doubles. Petra listened without interrupting, her good hand closed over the sheet, and when they finished she lay looking at the ceiling a moment before speaking.
 
-"Two Doubles," she said, finally, and something in her face shifted toward something like real joy, clumsy with exhaustion but genuine. "That's huge, Dara. We should be celebrating that, not sitting here watching me sleep."
+"Two Doubles," she said, finally, and her face shifted toward something like real joy, clumsy with exhaustion but genuine. "That's huge, Dara. We should be celebrating that, not sitting here watching me sleep."
 
 "We'll celebrate once your shoulder isn't broken," Dara said, from the chair in the corner, not quite looking at her.
 

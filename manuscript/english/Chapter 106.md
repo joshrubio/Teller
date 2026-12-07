@@ -22,17 +22,17 @@ Riku didn't push. He turned over again, and at some point in the next few minute
 
 ---
 
-The dining hall, that morning, had a different sound, lower, less urgent, people eating slowly instead of calculating how many minutes they had left before the next summons. Dara was already sitting when Oliver arrived, with Asha and Pier, the three of them sharing a bowl of fruit that no one had ever stopped to look at with so much attention before.
+The dining hall, that morning, had a different sound, lower, less urgent, people eating slowly instead of calculating how many minutes they had left before the next summons. Dara was already sitting when Oliver arrived, with Asha and Pier, the three of them sharing a bowl of apples gone soft on one side and studying it with more attention than anyone had ever given it.
 
 "We were thinking of going to the equipment room, to check the gear before tomorrow," Pier said, not making it sound like a closed invitation. "Nothing urgent. Just so we're not showing up empty-handed."
 
-Oliver nodded without fully committing. He served himself something he had no intention of finishing and sat for a moment, listening more than talking. Nadia arrived after, tablet still in hand, though there was nothing to check on it that day, the gesture of holding it seemed to serve some purpose anyway, an anchor for her hands.
+Oliver nodded without fully committing. He served himself something he had no intention of finishing and sat for a moment, listening more than talking. Nadia arrived after, tablet still in hand, though there was nothing to check on it that day.
 
 "My dad called last night," she said, without anyone asking. "Didn't say anything important. Just called."
 
 No one asked her to explain further. Asha touched her shoulder for a second, brief, and went back to the fruit.
 
-Riku showed up last, his eye almost fully healed, just a yellowish shadow under the lid that no one mentioned anymore. He sat across from Oliver without saying much, his gaze lost somewhere on the table that wasn't really there. Oliver recognized the expression, the same one Riku had been wearing since the fight club, the one that appeared when he thought about Iker without saying so out loud. Not Noa, never Noa. With Noa he'd lost clean, something you could almost file away as a lesson learned. With Iker there was something older, harder to name, the kind of unfinished account that one technical bout was never going to settle.
+Riku showed up last, his eye almost fully healed, just a yellowish shadow under the lid that no one mentioned anymore. He sat across from Oliver without saying much and stared at the table. Oliver knew the look. Riku had worn it since the fight club whenever he thought about Iker without saying so. Not Noa, never Noa. With Noa he'd lost clean, something you could almost file away as a lesson learned. With Iker there was something older, an unfinished account that one technical bout was never going to settle.
 
 "Are you going to go after him?" Oliver asked, quietly, just for Riku.
 
@@ -56,7 +56,7 @@ He didn't catch up. He walked in the opposite direction the moment Dara's back w
 
 He found Yegor alone, sitting on a bench by the door of the converted storeroom, his right arm still wrapped in a rigid bandage that no longer seemed to be holding much, more habit than necessity, the kind of wrap someone keeps on a few extra days because taking it off feels like admitting something. Milan was a little further off, leaning against the wall, and two others Oliver didn't know by name were tossing a pair of worn tennis balls back and forth, with no real purpose beyond killing time, one standing, the other sitting on top of a closed wooden crate, legs dangling.
 
-Yegor saw him coming before Oliver said anything. He didn't jump up. He took his time, flexing the wrist of his bandaged arm with deliberate slowness, like someone who wants the other person to see he doesn't need to hurry for anyone.
+Yegor saw him coming before Oliver said anything. He didn't jump up. He took his time, flexing the wrist of his bandaged arm slowly, so Oliver could see he didn't need to hurry for anyone.
 
 "Look who decided to show up," he said, without quite raising his voice, the contempt colder than loud. "Alone. No people behind you, watching. This, interesting."
 
@@ -68,7 +68,7 @@ Yegor let out something like a laugh, short, no real humor in it.
 
 Milan pushed off the wall, his eyes going from Yegor to Oliver and back, saying nothing. No one called an instructor. No one even seemed to consider it.
 
-"The arm, doesn't hurt anymore," Yegor added, with the same contempt, as if the mere idea that Oliver might think otherwise was already an insult. "This you don't need to ask me. Sorry, also don't need from you."
+"The arm, doesn't hurt anymore," Yegor added, with the same contempt. "This you don't need to ask me. Sorry, also don't need from you."
 
 "I didn't come to forgive you for anything," Oliver said.
 
@@ -76,7 +76,7 @@ Milan pushed off the wall, his eyes going from Yegor to Oliver and back, saying 
 
 ---
 
-They moved to the open space between the stacked crates, three meters of bare concrete Oliver already knew from other times, though never from this side. Milan stepped back to one edge, not intervening, the same spectator's stillness Oliver already recognized from the whole fight club.
+They moved to the open space between the stacked crates, three meters of bare concrete Oliver already knew from other times, though never from this side. Milan stepped back to one edge, not intervening, with the spectator's stillness Oliver knew from the fight club.
 
 Yegor opened with the healthy arm, a quick testing jab. Oliver dodged it without effort, already reading the unevenly distributed weight, the bandaged arm hanging a little more protected than Yegor wanted to admit.
 
@@ -98,7 +98,7 @@ It connected. Yegor doubled over, the air cut out of him, but he didn't fall, an
 
 Oliver barely turned in time. The line opened on his cheek, thin and hot, a clean cut, not a blow.
 
-The Registry activated on its own, late. It wasn't the arm. It was the bandage itself, hardened until it behaved like a blade, and beneath that, something bigger. Yegor's entire signature reordering itself around any object it touched.
+The Registry activated on its own, late. Not the arm. The bandage itself, hardened until it behaved like a blade, and beneath that, something bigger. Yegor's entire signature reordering itself around any object it touched.
 
 *No wonder rank seven*, Oliver thought, with no real time to think it through.
 
@@ -122,33 +122,33 @@ Oliver understood, all at once, the three balls were still his, still charged, a
 
 Oliver didn't think. He swapped.
 
-He didn't know, in the moment, exactly what he'd done, only that his own wrist, caught a second before, ended up free, and that the taut bandage was now holding, uselessly, the corner of the wooden crate where the candidate had been sitting a second before. The kid jumped aside with a short yell, hitting the ground just as the three balls arrived together at the exact point where Oliver had just been standing, the whole crate exploding into splinters under the combined impact, with a dry sound that felt more like a small explosion than a strike. He'd never done it that way before, for real, under pressure, without thinking it through, he'd only ever practiced it alone, at night, without telling anyone. It worked anyway.
+He didn't know, in the moment, what he'd done, only that his own wrist, caught a second before, ended up free, and that the taut bandage was now holding, uselessly, the corner of the wooden crate where the candidate had been sitting a second before. The kid jumped aside with a short yell, hitting the ground just as the three balls arrived together at the point where Oliver had just been standing, the whole crate exploding into splinters under the combined impact, with a dry sound that felt more like a small explosion than a strike. He'd never done it that way before, for real, under pressure, without thinking it through, he'd only ever practiced it alone, at night, without telling anyone. It worked anyway.
 
-Yegor stayed still one second too long, pulling on a bandage that no longer held anything, looking at the remains of the crate without fully understanding what had just happened, and that second was enough. Oliver closed the distance with the last of his stored Momentum and threw the same strike as always, a point, small, under the ribs, in the exact same spot he'd already hit once that afternoon.
+Yegor stayed still one second too long, pulling on a bandage that no longer held anything, looking at the remains of the crate without fully understanding what had just happened, and that second was enough. Oliver closed the distance with the last of his stored Momentum and threw the strike he always threw, a point, small, under the ribs, in the spot he'd already hit once that afternoon.
 
 Yegor dropped to his knees, out of air.
 
-Oliver already had the next blow charged, fist closed, the rest of his reserve ready to release at a point he'd already chosen before consciously deciding to choose it. Yegor lifted his head in time to see it, to see exactly what was coming, with no strength left to stop it.
+Oliver already had the next blow charged, fist closed, the rest of his reserve ready to release at a point he'd already chosen before consciously deciding to choose it. Yegor lifted his head in time to see it, to see what was coming, with no strength left to stop it.
 
-Neither of them said anything. Oliver didn't let it fly.
+Nobody spoke. Oliver didn't let it fly.
 
-He didn't need to. Both of them already knew, the fight had ended before that fist, not after.
+He didn't need to. The fight had ended before that fist.
 
 No one counted. No one needed to count.
 
 ---
 
-Oliver stood for a moment in the center of the space, breathing hard, his cheek burning, without the satisfaction he'd come looking for. Yegor, sitting on the same bench again, held his ribs with his good hand, and still lifted his head to look at him with the same intact arrogance, as if losing hadn't taken anything real from him.
+Oliver stood for a moment in the center of the space, breathing hard, his cheek burning, without the satisfaction he'd come looking for. Yegor, sitting on the same bench again, held his ribs with his good hand, and still lifted his head to look at him with his arrogance intact.
 
 "Don't get used to this," Yegor said, spitting a little blood to one side without looking away. "Doesn't change what you are. Only what you know how to do, with the hands. And now you know. I have more than one."
 
-Oliver didn't answer. He didn't need to.
+Oliver let him have the last word.
 
 Milan said nothing when Oliver passed by him on the way back to the corridor. No one in the group called him back, no one asked him anything. He pressed his sleeve to the cut on his cheek, holding it until it stopped bleeding entirely, and didn't look at the bruises on his arm and side until much later, when no one else could see them.
 
 ---
 
-He found the rest in the equipment room, just as they'd said, Pier checking harnesses one by one with the same attention as always, Dara and Asha checking rations, Nadia sitting in a corner, tablet already forgotten on her knees. Riku showed up shortly after Oliver, without saying where he'd been, and no one asked.
+He found the rest in the equipment room, just as they'd said, Pier checking harnesses one by one, the way he checked everything, Dara and Asha checking rations, Nadia sitting in a corner, tablet already forgotten on her knees. Riku showed up shortly after Oliver, without saying where he'd been, and no one asked.
 
 "Where'd you go off to?" Dara said, no real suspicion, just passing curiosity.
 
@@ -166,11 +166,11 @@ It was Nadia who noticed, halfway through dinner, when the dining hall light hit
 
 "Nothing," Oliver said. "Scraped it on something in the equipment room."
 
-Nadia looked at him a moment too long, not quite buying it, but didn't push, the same silent agreement as the whole table, no one spending the day on questions no one really wanted answered. Pier, though, let his eyes rest a second longer than necessary on the cut, and something in his face said he could tell a scrape from a clean cut, even if he didn't say so either.
+Nadia looked at him a moment too long, not quite buying it, but didn't push, the same silent agreement as the whole table. Pier, though, let his eyes rest a second longer than necessary on the cut, and something in his face said he could tell a scrape from a clean cut, even if he didn't say so either.
 
 No one mentioned where they'd be going tomorrow. No one had a real name for it yet.
 
-Oliver ate slowly, present in the body, elsewhere in everything else, thinking about the blow under the ribs, about the taut bandage holding the air where his wrist had just been, about how much it had cost him to feel nothing after all that, and about how tomorrow, when there was an order stuck to the door again, that would be the first real data point he'd have about himself for whatever came next.
+Oliver ate slowly, his left leg stretched straight under the table because the thigh had stiffened where Yegor's knee had landed, present in the body, elsewhere in everything else, thinking about the blow under the ribs, about the taut bandage holding the air where his wrist had just been, about how much it had cost him to feel nothing after all that, and about how tomorrow, when there was an order stuck to the door again, that would be the first real data point he'd have about himself for whatever came next.
 
 "We should sleep early," Pier said, finally, when his plate was already empty. "Tomorrow we don't know what we're going to run into."
 

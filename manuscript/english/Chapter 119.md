@@ -2,7 +2,7 @@
 
 ---
 
-Of the night at the stadium, Oliver kept fragments, not a whole story.
+Of the night at the stadium, Oliver kept fragments.
 
 He kept the helicopter, two of them, really, one for the people who could still sit up on their own and a slower one for those who couldn't. He kept the white room they were herded into the moment they landed, somewhere nobody bothered to name, and a doctor's hands checking his pupils with a penlight while someone at the back read names off a list in a low voice, crossing them out. He kept having slept, truly slept, with no dreams he could recall, for what they told him afterward had been almost fourteen hours.
 
@@ -10,7 +10,7 @@ Above all, he kept never having seen St. Gotthard again.
 
 Nobody took him back to collect anything. A bag with his things turned up already packed at the foot of a bed that wasn't his, in a room that wasn't his either, and that was the whole of the explanation he got for the fact that the center where he'd spent a full month of his life had closed behind him without his noticing it shut.
 
-The transfer itself he remembered better than the rest, because by then he was awake enough to pay attention, a windowless van to a small airfield, a short flight, another car, and roads that dropped from the mountains toward something green and flat that none of the six of them recognized. No one explained the destination on the way. Someone, Hana, over the radio, the only institutional voice left on the other end of all this, said just a name, twice, as if repeating it would make it less strange the second time.
+The transfer itself he remembered better than the rest, because by then he was awake enough to pay attention, a windowless van to a small airfield, a short flight, another car, and roads that dropped from the mountains toward something green and flat that none of the six of them recognized. No one explained the destination on the way. Over the radio, Hana, the only institutional voice left on the other end of all this, said just a name, twice, as if repeating it would make it less strange the second time.
 
 The Quay.
 
@@ -22,7 +22,7 @@ The Valais group didn't fit that description, and all of them knew it from the f
 
 The Quay was emptying out, a little at a time, without announcements.
 
-Oliver noticed it first in the dining hall. On the first morning they'd had to wait for tables; by the fourth, there were empty seats at every one. Names disappeared from the board in the annex in small batches, two or three at a time, with a new label pasted over the old one, *reassigned*, always that word, never where to. No one said goodbye. People just stopped turning up at breakfast, and breakfast went on running exactly the same.
+Oliver noticed it first in the dining hall. On the first morning they'd had to wait for tables; by the fourth, there were empty seats at every one. Names disappeared from the board in the annex in small batches, two or three at a time, with a new label pasted over the old one, *reassigned*, always that word, never where to. No one said goodbye. People just stopped turning up at breakfast, and breakfast went on as before. The kitchen kept baking for the old numbers, and every morning a basket of rolls went back untouched.
 
 The six from Valais stayed on the list.
 
@@ -32,7 +32,7 @@ It was June. That was new too.
 
 In the Valais the cold had held until the end, and at St. Gotthard it was a condition of the place, part of the program like the schedules. Here the air was warm at seven in the morning. The grass on the south lawn ran down to the water with no fence and no painted line, and the lake was simply there all day, changing color with the hour, and nobody told you which hour to look at it.
 
-Nobody told you anything. That was the hard part.
+Nobody told you anything. That took getting used to.
 
 Oliver had been waking at five-thirty for so long that he no longer remembered deciding to, and now he stayed in bed, awake, listening to the building and waiting for something that didn't come. The first morning he went down anyway. He walked the perimeter of the gardens twice, found the dock, came back. Nobody stopped him. Nobody asked where he was going.
 
@@ -64,7 +64,7 @@ They sat like that for a while. Out on the water, past the grass, someone had ta
 
 "Nothing." Another bite. "It's not that it failed. I couldn't find where to start. I've spent two years steering that thing with my arms without realizing it was my arms doing it."
 
-She said it without self-pity, with the same precision she'd always used to recite her father's procedures. Oliver recognized the tone. It was the voice of someone cataloguing a problem so she wouldn't have to feel it yet.
+She said it without self-pity, in the voice she'd always used to recite her father's procedures.
 
 "You'll tell someone."
 
@@ -86,17 +86,17 @@ Oliver noticed it on the second day and said nothing until the fifth, when he fo
 
 "There's no one to ask."
 
-"Right." Riku dropped onto the grass without warning, the way he always did when a conversation started to matter to him. "It's weird, isn't it? Since I was fourteen, somebody's been telling me how far I can go. Literally. With paperwork. Approved level, maximum authorized radius, do not activate without direct supervision." He pulled up a blade of grass. "And now nobody's watching, and it turns out I'm still doing exactly the same drill I'd be doing if they were."
+"Right." Riku dropped onto the grass without warning, the way he always did when a conversation started to matter to him. "It's weird, isn't it? Since I was fourteen, somebody's been telling me how far I can go. Literally. With paperwork. Approved level, maximum authorized radius, do not activate without direct supervision." He pulled up a blade of grass. "And now nobody's watching, and it turns out I'm still doing the same drill I'd be doing if they were."
 
 "Maybe that means it's yours now."
 
-"Or that I don't know how to do anything else." He said it lightly, but it wasn't light, and they both knew it. "I owe it to someone who gave me a black eye, Oliver. I don't know where to put that, either."
+"Or that I don't know how to do anything else." He said it lightly, but it wasn't light. "I owe it to someone who gave me a black eye, Oliver. I don't know where to put that, either."
 
 ---
 
 Dara did go near the water. Dara practically lived in it.
 
-She swam twice a day, morning and last thing at night, always alone, always the same route, from the dock to the mooring buoy and back, again, again. Oliver watched her climb out one afternoon and sit on the planks of the dock with her legs hanging over the edge, dripping, with no towel, staring at the exact spot she'd just come back from.
+She swam twice a day, morning and last thing at night, always alone, always the same route, from the dock to the mooring buoy and back, again, again. Oliver watched her climb out one afternoon and sit on the planks of the dock with her legs hanging over the edge, dripping, with no towel, staring at the buoy she'd just come back from.
 
 "Two hundred forty meters there and back," she said, when she noticed him sitting down. "I counted. Three different times, in case I'd got it wrong."
 
@@ -146,7 +146,7 @@ She left before he could answer, the way she always did when the conversation wa
 
 Pier fished.
 
-He'd found a rod somewhere, Oliver never learned where, and suspected Pier wasn't going to explain, and from the third day on he sat at the end of the dock every afternoon on an overturned plastic crate, with the calm of someone who has done exactly this on other docks for decades.
+He'd found a rod somewhere, Oliver never learned where, and suspected Pier wasn't going to explain, and from the third day on he sat at the end of the dock every afternoon on an overturned plastic crate, with the calm of a man who'd done this on other docks for decades.
 
 "There's nothing here," Oliver said, sitting down on the planks.
 
@@ -172,7 +172,7 @@ He propped the rod against his knee.
 
 "It almost never does," Pier said. "That's not the same as not telling."
 
-And he went back to the water, without pressing, with the exact patience of someone who has spent his whole life waiting for something to bite.
+And he went back to the water, without pressing.
 
 ---
 
@@ -190,9 +190,9 @@ Nobody answered, but nobody moved to hide, either. The six of them stood watchin
 
 Oliver recognized them before the skids touched down, the signature didn't lie, even at that distance. Voss. Maren.
 
-"It's Voss," he said, and something in his own voice surprised him, relief, pure and unfiltered, the same one he felt run through the rest of the group at nearly the same moment, as if the simple fact that someone they knew had come for them were an answer in itself.
+"It's Voss," he said, and something in his own voice surprised him, relief, pure and unfiltered, and he felt it run through the rest of the group at nearly the same moment.
 
-They stood up. Someone, Dara, took a few steps toward the airstrip before the rest followed, all of them with the same held-in hurry of people who have spent ten days waiting for something, anything, to come and tell them what they were now.
+They stood up. Dara took a few steps toward the airstrip before the rest followed, all of them with the held-in hurry of people who have spent ten days waiting for something, anything, to come and tell them what they were now.
 
 The doors opened. Maren climbed down first, ducking her head under the still-turning blades.
 

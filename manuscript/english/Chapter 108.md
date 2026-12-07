@@ -4,7 +4,7 @@
 
 "Hiding is a tactic of the body," Anka had said, weeks earlier, in a windowless room in the massif. "A wall, a distance. Void is something else, shutting off the entire signature for anyone tracking you through Odem. The cost is that once you're off, there's nothing else you can turn on, no Registry, no Domain, until you come out of Void. And coming out has one instant of total vulnerability, before you get any other advantage back."
 
-At the time it had sounded like a theory exercise, one more technique on a list of four. Crouched by a park wall in Milan, his pulse still high from the run there, Oliver understood for the first time that Anka hadn't been teaching a class. She'd been giving a survival instruction weeks ahead of schedule.
+At the time it had sounded like a theory exercise, one more technique on a list of four. Crouched by a park wall in Milan, the stone still warm from the day under his palm, his pulse still high from the run there, Oliver understood for the first time that Anka hadn't been teaching a class. She'd been giving a survival instruction weeks ahead of schedule.
 
 "We're not the only spectators," Oliver whispered.
 
@@ -22,7 +22,7 @@ Oliver narrowed his eyes, letting the Registry settle over the whole clearing in
 
 The fight had already started by the time the answer arrived on its own.
 
-Dax had closed the distance with the first of the two nameless ones before the kid finished raising his arms, a short strike to the plexus that folded him forward, and Dax used that same fold to take him down with the shoulder, wasting no second movement on something the first one had already settled. The kid didn't get up. He was breathing, but badly, a sharp whistle every time his chest tried to fully expand.
+Dax had reached the first of the two nameless ones before the kid got his guard up, a short strike to the plexus that folded him forward, and Dax used that same fold to take him down with the shoulder, wasting no second movement on something the first one had already settled. The kid didn't get up. He was breathing, but badly, a sharp whistle every time his chest tried to fully expand.
 
 The silhouettes to the east and south didn't move an inch.
 
@@ -30,35 +30,35 @@ The silhouettes to the east and south didn't move an inch.
 
 "Unless they're not expecting to win," Oliver said, the idea taking shape as he said it. "They're waiting for someone to get tired."
 
-Riku didn't answer right away. When he did, his voice came out even lower, as if saying it out loud made it truer than he wanted.
+Riku's voice came out even lower.
 
 "Like the ones that circle a wounded herd. They don't hunt. They wait for the hunt to already be done, and take what's left."
 
-The second of Iker's group went for Dax's right flank, taking advantage of the exact second he still had his weight forward over the first one. Dax pivoted on his left heel, not away from the blow, into it, closing the angle before the fist fully extended, and intercepted it with his forearm. The impact sounded wrong, bone against bone with no flesh in between to absorb it, and the kid staggered back, cradling his wrist against his chest.
+The second of Iker's group went for Dax's right flank, taking advantage of the second he still had his weight forward over the first one. Dax pivoted on his left heel, not away from the blow, into it, closing the angle before the fist fully extended, and intercepted it with his forearm. The impact sounded wrong, bone against bone with no flesh in between to absorb it, and the kid staggered back, cradling his wrist against his chest.
 
-Iker still hadn't moved. He watched from the north edge of the clearing, arms loose at his sides, weight distributed evenly between both feet, not the stance of someone hesitating, but of someone waiting for the exact moment.
+Iker still hadn't moved. He watched from the north edge of the clearing, arms loose at his sides, weight distributed evenly between both feet, waiting for his moment.
 
 The third came from behind, and that was when something in Dax changed.
 
 There was no transformation, no flash, nothing an untrained eye could have named. But Oliver, with the Registry still open, saw the structure reorganize, Dax's awareness losing the periphery all at once, narrowing onto the kid approaching from behind as if the rest of the clearing had stopped existing. His stance dropped a degree, his shoulders a little further forward, his breathing long and even where a second before it had been short and fast.
 
-Dax turned and landed an elbow along the sternum before the third one completed the grab he was going for. The kid didn't scream. The air left him all at once, he dropped to his knees with his eyes wide and nothing coming out of his mouth, and an instant later Dax had already stepped back, his gaze still fixed on him one second too long, as if he needed to confirm something before letting it go completely.
+Dax turned and landed an elbow along the sternum before the third one completed the grab he was going for. The kid didn't scream. The air left him all at once, he dropped to his knees with his eyes wide and nothing coming out of his mouth, and an instant later Dax had already stepped back, his gaze still on him one second too long.
 
 "Did you see that?" Riku whispered.
 
 "I saw something change," Oliver said. "I don't know what."
 
-The fourth didn't even try. He stayed where he was, eight paces from Iker, and that stillness was all the information Oliver needed, it wasn't lack of will. It was already the lack of anyone willing to be next to test it.
+The fourth didn't even try. He stayed where he was, eight paces from Iker, and that stillness told Oliver everything. Nobody wanted to be next.
 
 ---
 
 Dax had seen them before Oliver finished counting the first silhouette among the trees.
 
-Not with his eyes, with something older, a weight in the air to the east and south that didn't match anyone he already had in front of him, the exact same feeling he'd spent half his life learning not to ignore. Four still points, keeping their distance, no intention of moving yet. Scavengers, he thought, without needing the full word to recognize the pattern, waiting for him to tire before deciding whether it was worth coming closer.
+Not with his eyes, with something older, a weight in the air to the east and south that didn't match anyone he already had in front of him, a feeling he'd spent half his life learning not to ignore. Four still points, keeping their distance, no intention of moving yet. Scavengers, he thought, without needing the full word to recognize the pattern, waiting for him to tire before deciding whether it was worth coming closer.
 
 That could wait. What was in front of him couldn't.
 
-Iker was still at the north edge of the clearing, not having moved an inch from the start, and for the first time that night Dax felt the real weight of who he was about to fight, not one of the two nameless ones, already on the ground or close to it, but the only one of the five who'd spent months studying him up close without Dax realizing how much.
+Iker was still at the north edge of the clearing, not having moved an inch from the start, and now Dax felt the real weight of who he was about to fight. Not the nameless ones, already on the ground or close to it. The only one of the five who'd spent months studying him up close without Dax realizing how much.
 
 "Finally going for real," Iker said, opening the channel for Static with his arms. His feet spread his weight, his stance closing the same way it had in that isolated room at St. Gotthard, when he'd faced Riku.
 
@@ -80,7 +80,7 @@ Riku looked at him as if the question needed translating twice before it made se
 
 Oliver didn't deny it.
 
-Riku didn't answer right away. He knew he could do it, it wasn't theoretical, he'd already practiced it, a field wide enough to drown any short-range frequency in a radius of a whole block, and he also knew, with the same clarity, what using it meant, no communicator, no way to call for help, no way for Asha or Nadia to know where they were or what had happened to them until they reappeared themselves.
+Riku knew he could do it. It wasn't theoretical; he'd already practiced it, a field wide enough to drown any short-range frequency in a radius of a whole block. He also knew, just as clearly, what using it meant, no communicator, no way to call for help, no way for Asha or Nadia to know where they were or what had happened to them until they reappeared themselves.
 
 "If I do this, we're really on our own," he said. "No turning back halfway."
 
@@ -104,19 +104,19 @@ Dax stepped back two paces, shaking his hand, and for the first time that night 
 
 "There it is," he said. "That's real."
 
-He switched modes again, Instinct, this time, his gaze opening back up to the whole clearing instead of narrowing on a single point, and went straight in, without the previous testing detour. He loaded the entire strike of Static into his fist and released it against Dax's chest in the exact instant Dax was completing his counterattack turn, giving him no time to redirect anything. Dax flew backward into a tree trunk that groaned without fully splitting. Bark torn away, splinters falling. The lowest branch broke off and hit the ground a meter from where Dax was getting back up, slower than the time before.
+He switched modes again, Instinct, this time, his gaze opening back up to the whole clearing instead of narrowing on a single point, and went straight in, without the previous testing detour. He loaded the entire strike of Static into his fist and released it against Dax's chest in the instant Dax was completing his counterattack turn, giving him no time to redirect anything. Dax flew backward into a tree trunk that groaned without fully splitting. Bark torn away, splinters falling. The lowest branch broke off and hit the ground a meter from where Dax was getting back up, slower than the time before.
 
 The whole clearing no longer looked like the one Oliver had seen when he walked in.
 
 ---
 
-Oliver approached the first silhouette to the east still in Void, no more noise than the grass giving under his exact weight, and for one full instant, the instant Anka had warned him would never fully disappear, he stopped being fully invisible before the blow landed.
+Oliver approached the first silhouette to the east still in Void, no more noise than the grass giving under his weight, and for one full instant, the instant Anka had warned him would never fully disappear, he stopped being fully invisible before the blow landed.
 
 The kid caught sight of him, eyes going wide, half a second before the belt crossed his throat from behind.
 
-He didn't drop clean. He fought back, hands scrabbling for the leather, and Oliver felt the whole pull of the struggle run up his arms, he loaded Momentum into the grip without thinking, the same reflex trained a thousand times in the secondary room, and the kid lost his balance all at once, yanked backward by a force that didn't match the size of whoever was applying it.
+He didn't drop clean. He fought back, hands scrabbling for the leather, and Oliver felt the whole pull of the struggle run up his arms, he loaded Momentum into the grip without thinking, a reflex trained a thousand times in the secondary room, and the kid lost his balance all at once, yanked backward by a force that didn't match the size of whoever was applying it.
 
-That was when Riku, finally reaching the exact spot where he'd seen them struggling, found no one.
+That was when Riku, finally reaching the spot where he'd seen them struggling, found no one.
 
 ---
 
@@ -128,7 +128,7 @@ Neither of them said anything. They charged each other almost simultaneously, Fo
 
 The ground started moving before either of them completed a third exchange.
 
-It wasn't a footstep tremor. It was something deeper, a wave rising from under the disturbed earth, and Oliver understood, a second too late to be cheap, that it wasn't coming from the kid in front of him. It was coming from the first one, the one from the belt and the throat, still on the ground among the roots a few meters off, hands sunk into the earth up to the wrist and his face twisted into something that wasn't pain.
+Not a footstep tremor. Something deeper, a wave rising from under the disturbed earth, and Oliver understood, a second too late to be cheap, that it wasn't coming from the kid in front of him. It was coming from the first one, the one from the belt and the throat, still on the ground among the roots a few meters off, hands sunk into the earth up to the wrist and his face twisted into something that wasn't pain.
 
 The ground didn't tremble. It burst.
 
@@ -148,7 +148,7 @@ It was someone else entirely, disoriented, blinking against the same broken ligh
 
 Riku had lost the trail between two identical rows of trees, the Static field still held around him in case someone else's comm trail gave him away, when he felt the change.
 
-It wasn't a sound. It was the field itself, a tiny interference crossing the air to his left at a speed nothing else in that park should have, and his body reacted before his mind finished processing why. He stepped half a pace aside.
+Not a sound. The field itself, a tiny interference crossing the air to his left at a speed nothing else in that park should have, and his body reacted before his mind finished processing why. He stepped half a pace aside.
 
 Where he'd been standing an instant before, still vibrating, stood an arrow made of something translucent that was neither glass nor metal, condensed Odem, he understood, without needing the Registry to know it.
 
@@ -164,7 +164,7 @@ It didn't let go, it simply stopped moving, frozen at half-pressure, as if the w
 
 The man didn't even scream. He stayed there, fixed, unable to react even to his own pain.
 
-A third arrow was already coming when Riku, still on his knees, saw Oliver crossing between the trees toward him at full speed, and understood, Anchor. He'd pinned the man in place like just another object, exactly long enough for the girl's arrows to find another target.
+A third arrow was already coming when Riku, still on his knees, saw Oliver crossing between the trees toward him at full speed, and understood, Anchor. He'd pinned the man in place like just another object, just long enough for the girl's arrows to find another target.
 
 A curt nod told him the rest of the plan without a word.
 
@@ -180,9 +180,9 @@ Riku turned, still with his fist closed, and found Oliver standing over the body
 
 ---
 
-They ran out of the park long before their bodies finished processing what they'd just done, laughter coming out almost without permission, the kind of laughter that has nothing to do with anything being funny.
+They ran out of the park long before their bodies finished processing what they'd just done, laughter coming out almost without permission. Oliver's side, where the ground had hit him, flared every time he laughed, and he kept laughing anyway.
 
-"Four badges," Riku said, breathless, shaking his head as if repeating it would make it more real. "Four. I can't believe it. I can't believe it."
+"Four badges," Riku said, breathless, shaking his head. "Four. I can't believe it. I can't believe it."
 
 "You didn't do too badly yourself," Oliver said, and the comment came out with a lightness he hadn't felt in weeks.
 

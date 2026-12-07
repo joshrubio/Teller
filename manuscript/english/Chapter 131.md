@@ -14,15 +14,15 @@ It was the third reading in under two minutes, 5.8. Strong enough by itself to f
 
 It wouldn't be the last aftershock, and Ji-ho knew it before he was fully on his feet.
 
-She didn't give him time to finish rising. She came in low, a sweep meant for the legs, not the torso, and Ji-ho read the feint in time not to commit to blocking with his hands, jumping over the arc instead of taking it. The jump put him, half a second later, exactly where she wanted him, in the air, with no purchase, the second blow already on its way.
+She didn't give him time to finish rising. She came in low, a sweep at the legs, and Ji-ho read the feint in time not to commit to blocking with his hands, jumping over the arc instead of taking it. The jump put him, half a second later, where she wanted him, in the air, with no purchase, the second blow already on its way.
 
-He couldn't redirect that one. He took it whole, the impact driving him backward into a facade that, like everything else on that street, had gone more years than it should without a real structural inspection. The facade gave first, and behind it something more, and behind that something more still. Ji-ho stopped trying to tell where one building ended and the next began, the whole city reduced, for a moment, to a single thing giving way around him.
+He couldn't redirect that one. He took it whole, the impact driving him backward into a facade that, like everything else on that street, had gone more years than it should without a real structural inspection. The facade gave first, and behind it something more, and behind that something more still. Ji-ho stopped trying to count the buildings, the whole city reduced, for a moment, to a single thing giving way around him.
 
 He rose with a bleeding mouth and something loose in his ribs that his own body was already repairing, slowly, spending a reserve that he knew, with the cold precision of thirty years of calculating his own margins, was not infinite. He looked at her across the street, between two buildings no longer the height they had been that same morning.
 
 He wasn't going to let the rest of the fight happen here.
 
-It wasn't a tactical decision, not entirely. It was something simpler, every second he kept her near that coast was another second of streets collapsing on people who had nothing to do with whatever he and she were settling between them. Ji-ho closed the distance, not to strike yet but to force her to move with him, a shoulder check calculated to displace, not to damage, that sent her back three steps inland, away from the first line of buildings.
+The decision was only partly tactical. Every second he kept her near that coast was another second of streets collapsing on people who had nothing to do with whatever he and she were settling between them. Ji-ho went in to force her to move with him, a shoulder check calculated to displace rather than damage, that sent her back three steps inland, away from the first line of buildings.
 
 She understood what he was doing. She smiled with the half of her mouth that still obeyed her.
 
@@ -30,15 +30,15 @@ She understood what he was doing. She smiled with the half of her mouth that sti
 
 "Less than it'll cost you," Ji-ho said, and hit her again, inland, toward the forest that began in the first hills behind the coast.
 
-The fourth blow came from both at once, a head-on collision in midair halfway between the coast and the hills, and the wave that meeting generated threw neither of them, it left them suspended an instant, both forces cancelling at the exact point of contact, before the slimmest imbalance in Ji-ho's favor brought them down together, entangled, toward a pine grove already scorched by the afternoon heat.
+The fourth blow came from both at once, a head-on collision in midair halfway between the coast and the hills, and the wave that meeting generated threw neither of them, it left them suspended an instant, both forces cancelling at the point of contact, before the slimmest imbalance in Ji-ho's favor brought them down together, entangled, toward a pine grove already scorched by the afternoon heat.
 
 They fell among the trees. The pines nearest the point of impact splintered, pulverized, the wave spreading in a circle that tore up by the roots everything still standing within forty meters.
 
-They rolled, separated by the impact itself, and got to their feet almost together. Far, at last, from anything that could come down on someone else.
+They rolled, separated by the impact itself, and got to their feet almost together. Far, at last, from anything that could come down on someone else. In the scorched branches overhead, a single cicada started up again.
 
 ---
 
-She was breathing differently now. Faster. Her good arm trembled visibly between blows, the kind of tremor Ji-ho recognized from hundreds of earlier enemies as the margin separating someone still dangerous from someone already spending reserves she wouldn't recover for the rest of the fight.
+She was breathing differently now. Faster. Her good arm trembled visibly between blows, the kind of tremor Ji-ho recognized from hundreds of earlier enemies as the margin separating someone still dangerous from someone already spending reserves she wouldn't get back.
 
 "Four aftershocks," Ji-ho said, not approaching yet. "And none has cost you as little as the first."
 
@@ -46,15 +46,15 @@ She was breathing differently now. Faster. Her good arm trembled visibly between
 
 ---
 
-The fifth exchange decided the rest of the fight, though neither of them knew it for certain at the moment it happened.
+The fifth exchange decided everything that followed.
 
-Ji-ho read, in the half second before she moved again, something he'd been unable to confirm for two aftershocks, she favored her good side even when there was no need, compensating for a wear her body could no longer hide completely however intact the will behind it remained. It wasn't the same reading of intent over gesture he had exploited in the first blow of the afternoon. It was simpler, and for that very reason more reliable, she was tired, and tiredness can't be wholly faked when the body has carried the weight of generating two real earthquakes in under a minute.
+Ji-ho read, in the half second before she moved again, something he'd been unable to confirm for two aftershocks, she favored her good side even when there was no need, compensating for a wear her body could no longer hide completely however intact the will behind it remained. It was simpler than the reading of intent over gesture he had exploited in the first blow of the afternoon, and for that very reason more reliable, she was tired, and tiredness can't be wholly faked when the body has carried the weight of generating two real earthquakes in under a minute.
 
 He feinted toward the good side. She moved to protect the good side, the reflex of something that no longer calculated fully, only protected what still worked.
 
 There was the datum he needed.
 
-He changed the angle mid-motion, the Mass gathering not in his fist but in his elbow, aimed not at the side she had just protected but at the shoulder of the already injured arm, the spot where the whole afternoon's accumulated damage had already left something loose. The blow landed clean.
+He shifted the angle halfway through, the Mass gathering in his elbow instead of his fist, aimed away from the side she had just protected, at the shoulder of the already injured arm, the spot where the whole afternoon's accumulated damage had already left something loose. The blow landed clean.
 
 Something gave. Not a bone, something larger, deeper, the kind of rupture Ji-ho felt travel up his own elbow as if he had struck hollow stone instead of flesh.
 
@@ -72,7 +72,7 @@ She backed away three steps among the splintered pines, holding what remained of
 
 She spat something dark onto the ground. The ground where it landed smoked for a second.
 
-"What are you?" Ji-ho said, not approaching yet.
+"What are you?" Ji-ho said, holding his distance.
 
 "You already know what I am," she said. "I'm what remains when the devotion of an entire region bends until it breaks. This land is mine. Not because I stole it, because it was claimed for me, generation after generation, and I did the only thing a god knows how to do with what's offered, grow."
 
@@ -80,7 +80,7 @@ She spat something dark onto the ground. The ground where it landed smoked for a
 
 "Both are true at once," she said, not denying it. She smiled, and the smile had something wrong in its symmetry, as if the body still hadn't finished deciding how to make the gesture. "And I'm not the only one. There are others like me at other points along this same line you call the Ring of Fire. What's happening today isn't the end of anything, Agent. It's only the beginning."
 
-The silence that followed was no rhetorical pause. It was Ji-ho deciding, in real time, how much of what he had just heard was true and how much was the last weapon left to something that, against all physical evidence, kept talking as though it had already won.
+In the silence that followed, Ji-ho decided, in real time, how much of what he had just heard was true and how much was the last weapon left to something that, against all physical evidence, kept talking like a winner.
 
 "You decide that by saying it," Ji-ho said at last. "It doesn't make it true."
 
@@ -94,7 +94,7 @@ She gathered what little she had left, not in either arm this time, the air itse
 
 It was calculated to interrupt.
 
-It landed on her chest, a broad impact rather than a pinpoint one, not seeking to break anything in particular but to scatter the charge before it finished forming. It worked. The attack she was about to release unraveled in midair, the accumulated pressure venting without direction, shaking the whole forest with a wave that finished felling what little the earlier fall had left standing.
+It landed on her chest, a broad impact rather than a pinpoint one, meant only to scatter the charge before it finished forming. It worked. The attack she had been charging unraveled in midair, the accumulated pressure venting without direction, shaking the whole forest with a wave that finished felling what little the earlier fall had left standing.
 
 It was barely a 4.1 at the seismological institute, the final signature of something that no longer had the strength to generate more than that.
 
@@ -118,7 +118,7 @@ He fell to his knees, his left hand clamped over what remained of his right shou
 
 And then he saw him truly.
 
-He recognized him. Not by the face, which still told him nothing he could name, but by everything else, the file, the trail he had followed longer than anyone in AMAT would have believed, and something older than any file, the cold certainty of having had him in front of him before, in other places, in other lives, always far away. Never there. Never on foot, between him and her, in that exact second. That, more than the arm itself, was what alarmed him most, thirty years of reading threats by the weight they left in the air, and this man didn't weigh like a threat. He weighed like any retiree, like someone who might be waiting for a bus, and yet he had just moved faster than Ji-ho had ever seen anything move in his entire career, without spending on the gesture a fraction of the effort it would have cost him. The line between what that man seemed to be and what he was, Ji-ho understood, with the little clear thought he had left, did not exist. It had been erased long ago, and no one had noticed it was missing.
+He recognized him. Not by the face, which still told him nothing he could name, but by everything else, the file, the trail he had followed longer than anyone in AMAT would have believed, and something older than any file, the cold certainty of having had him in front of him before, in other places, in other lives, always far away. Never there. Never on foot, between him and her, in that second. That, more than the arm itself, was what alarmed him most, thirty years of reading threats by the weight they left in the air, and this man didn't weigh like a threat. He weighed like any retiree, like someone who might be waiting for a bus, and yet he had just moved faster than Ji-ho had ever seen anything move in his entire career, without spending on the gesture a fraction of the effort it would have cost him. The line between what that man seemed to be and what he was, Ji-ho understood, with the little clear thought he had left, did not exist. It had been erased long ago, and no one had noticed it was missing.
 
 The man wasn't even looking at him. He was looking at María Lionza, on the ground, with an attention that left room for nothing else, not pride, not calculation, only the simple urgency of someone who has arrived a second too late for something that truly mattered to him.
 
@@ -126,13 +126,13 @@ The man wasn't even looking at him. He was looking at María Lionza, on the grou
 
 It was the only warning there was, and it wasn't aimed at Ji-ho.
 
-María Lionza, still on the ground, still with both useless arms hanging at impossible angles, had not spent the very last of what she had, she had only been saving it, with the same patience with which she had held back each earlier blow, for the one instant when someone else would hold the attention of the man who was killing her. That instant was this one. What came out of her passed through no arm, took no shape of gesture or warning, a last discharge of pure pressure, aimed not at Kaspar but at Ji-ho, kneeling, open, defenseless in the exact second when the pain of the lost arm still filled his whole body.
+María Lionza, still on the ground, both arms broken, had not spent the very last of what she had, she had only been saving it, with the patience she had shown holding back each earlier blow, for the one instant when someone else would hold the attention of the man who was killing her. That instant was this one. What came out of her passed through no arm, took no shape of gesture or warning, a last discharge of pure pressure, aimed not at Kaspar but at Ji-ho, kneeling, open, defenseless in the second when the pain of the lost arm still filled his whole body.
 
 Kaspar turned half a second late. He managed to see the gesture, not to stop it.
 
-Ji-ho didn't feel the second blow with the same clarity as the first. There was an instant of total pressure against his chest, a sound his own body made without his recognizing it as his, and then something that wasn't quite pain, more like the exact cold that enters through a wound before the wound finishes bleeding. Under the skin, where the blow had gone in, something dark began to move outward, slowly, finding his own veins like ink finding water. Ji-ho fell onto his back without ever deciding to, and the last thing he managed to think, before thought too went out, was that something in him, something that had spent thirty years giving, never receiving, had begun, for the first time, to flow in the opposite direction.
+Ji-ho didn't feel the second blow with the same clarity as the first. There was an instant of total pressure against his chest, a sound his own body made without his recognizing it as his, and then something that wasn't quite pain, more like the cold that enters through a wound before the wound finishes bleeding. Under the skin, where the blow had gone in, something dark began to move outward, slowly, finding his own veins like ink finding water. Ji-ho fell onto his back without ever deciding to, and the last thing he managed to think, before thought too went out, was that something in him, something that had spent thirty years giving, never receiving, had begun, for the first time, to flow in the opposite direction.
 
-Kaspar stood a moment without moving, looking at what had just happened, unrequested and not fully understood. He didn't know whether that man was still alive beneath the stain already climbing his neck, and had no way of finding out without coming closer than he was willing to risk that afternoon. He had nothing against him, hadn't even asked his name, and the idea of having killed him, even unintentionally, never fully settled; neither did the opposite. What he felt wasn't horror, nor anything like triumph, but something nearer to the strangeness of a man who opens a door looking for one thing and finds, unbidden, something entirely different waiting on the other side, not yet knowing whether that other thing is finished or only beginning. He didn't try to undo whatever he had done to him. He wouldn't have known how, and some part of him, in a corner he preferred not to examine that afternoon, didn't much want to try.
+Kaspar stood a moment without moving, looking at what had just happened, unrequested and not fully understood. He didn't know whether that man was still alive beneath the stain already climbing his neck, and had no way of finding out without coming closer than he was willing to risk that afternoon. He had nothing against him, hadn't even asked his name, and the idea of having killed him, even unintentionally, never fully settled; neither did the opposite. He felt neither horror nor anything like triumph. It was nearer to the strangeness of a man who opens a door looking for one thing and finds, unbidden, something entirely different waiting on the other side, not yet knowing whether that other thing is finished or only beginning. He didn't try to undo whatever he had done to him. He wouldn't have known how, and some part of him, in a corner he preferred not to examine that afternoon, didn't much want to try.
 
 He knelt beside María Lionza, brushed the hair from her face with a tenderness that fit nothing that same arm had just done twice in a row, and lifted her with no apparent effort, as one lifts something far lighter than it looks. He said nothing more. There was no one left awake to hear it.
 
@@ -140,6 +140,6 @@ He crossed the tree line on foot, quickly but without running, and somewhere bey
 
 ---
 
-No one who survived that afternoon on the coast ever came to know that the cause hadn't been wholly geological. The wave generated by Ji-ho's blows against the ground, and the one generated by each blow returned, did not stop in the forest where their fight ended. It traveled along the same fault that had been accumulating pressure for decades beneath the entire coastal strip, from Catia La Mar to Naiguatá, and found, at every kilometer of that coast, exactly the same kind of structure that had already given way beneath him in life, old construction, postponed inspections, a country without the resources to do anything but wait for the earth to decide to collect its debt.
+No one who survived that afternoon on the coast ever came to know that the cause hadn't been wholly geological. The wave generated by Ji-ho's blows against the ground, and the one generated by each blow returned, did not stop in the forest where their fight ended. It traveled along the same fault that had been accumulating pressure for decades beneath the entire coastal strip, from Catia La Mar to Naiguatá, and found, at every kilometer of that coast, the same kind of structure that had already given way beneath him in life, old construction, postponed inspections, a country without the resources to do anything but wait for the earth to decide to collect its debt.
 
 By the time they finished counting, days later, rescue teams on the coast would confirm more than fourteen hundred buildings destroyed along that stretch of shoreline, and tens of thousands more damaged along the whole coast. The death toll would climb for weeks, never fully closed, never fully counted. And in some archive in Geneva, much later, someone would have to open, in the box reserved for the Rank S agent who had spent thirty years as the last piece AMAT moved when it had no others left, a category that archive had never needed to open in all its history, because neither *deceased* nor *active* was enough to describe a man who went on, somehow, being there, while something inside him finished, slowly, leaving.

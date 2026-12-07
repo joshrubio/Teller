@@ -2,11 +2,11 @@
 
 ---
 
-Maren was waiting for them in a windowless room, smaller than the orientation room, with seven chairs arranged in a semicircle instead of rows, the first design decision since they'd arrived that seemed thought out for them in particular, not for the building in general.
+Maren was waiting for them in a windowless room, smaller than the orientation room, with seven chairs arranged in a semicircle instead of rows, the first design decision since they'd arrived that seemed thought out for them in particular. Two of the chairs didn't match the rest.
 
 "I know the welcome's been... economical," she said, once the seven of them were seated. "I'm going to try to make up for it a little."
 
-Beside her, standing with her arms crossed and a tablet she hadn't looked at once since Oliver walked in, was Hana, the same dry voice behind the vans and schedules that had made it possible for them to get here without anyone having to think about the logistics. Nothing about her had changed since the Valais Center. She had the same cutting calm as always, more used to things going wrong than to things going right, and the same habit of fixing it without making a show of it.
+Beside her, standing with her arms crossed and a tablet she hadn't looked at once since Oliver walked in, was Hana, the dry voice behind the vans and schedules that had gotten them here without anyone having to think about the logistics. Nothing about her had changed since the Valais Center. The cutting calm, more used to things going wrong than going right, and the habit of fixing them without making a show of it.
 
 "Both of us have been reassigned," Maren said. "We no longer cover the Valais Center. We cover this. Specifically, we cover you."
 
@@ -14,7 +14,7 @@ Beside her, standing with her arms crossed and a tablet she hadn't looked at onc
 
 "Just you," Hana said, no preamble. "There are over a hundred candidates in this complex. You're our responsibility specifically. That means if something goes wrong, we're the first ones they ask."
 
-Oliver noticed Riku, beside him, straighten a little in his chair at that, he didn't know yet whether it was relief or the added weight of two specific people carrying them.
+Oliver noticed Riku straighten a little in his chair at that. Relief, or the added weight of two specific people carrying them; Oliver couldn't tell which.
 
 "I want to be clear about one thing before we go on," Maren said. "This center isn't what you're probably imagining after this morning. It's not a classification-agent factory, it's not an official program with a name on any organizational chart you're going to find by looking. St. Gotthard trains people for the cases the normal system can't afford to handle through standard channels, too dangerous, too urgent to wait for the paperwork. Unofficial, in practice, even if nobody says that word out loud."
 
@@ -26,15 +26,15 @@ Nobody said anything for a moment. Pier was the first to break the silence.
 
 "Who decided that?" he said. "Voss?"
 
-"Voss proposed it," Hana said. "She didn't decide it alone. There's a council in Geneva that still hasn't approved anything definitively. Voss is there right now, fighting that part. We handle this one."
+"Voss proposed it," Hana said. "He didn't decide it alone. There's a council in Geneva that still hasn't approved anything definitively. Voss is there right now, fighting that part. We handle this one."
 
-Oliver felt something lodge itself in his head, a council, Geneva, something undecided, but he didn't say it out loud. He filed the information away the same way he filed a passive signature he still didn't fully know how to interpret.
+Oliver felt something lodge itself in his head, a council, Geneva, something undecided, but he didn't say it out loud. He filed it the way he filed a passive signature he still didn't know how to interpret.
 
 "And Yusuf?" Riku said. "We didn't see him get in the cars."
 
-Maren and Hana exchanged a brief look, the kind that confirms a question was already expected.
+Maren and Hana exchanged a brief look. They'd expected the question.
 
-"Yusuf is following a trail on his own," Maren said. "I can't give you more detail than that, not because we don't trust you, but because the fewer people who know exactly where he is, the less risk he runs. He's going to be off the program for a while."
+"Yusuf is following a trail on his own," Maren said. "I can't give you more detail than that, not because we don't trust you, but because the fewer people who know where he is, the less risk he runs. He's going to be off the program for a while."
 
 "How long is a while?" Nadia said.
 
@@ -42,7 +42,7 @@ Maren and Hana exchanged a brief look, the kind that confirms a question was alr
 
 "And if we decide we don't want to be managed this way?" Petra said, her voice controlled but with an edge underneath that Oliver recognized from the tense meetings at the Valais Center. "We saw the door this morning. They explained it in full detail."
 
-"Then you cross it," Hana said, without hesitating. "Nobody's going to talk you out of it, and it's not my job to try. My job is that if you stay, you stay knowing exactly what you're getting into. That's what we're doing right now."
+"Then you cross it," Hana said, without hesitating. "Nobody's going to talk you out of it, and it's not my job to try. My job is that if you stay, you stay knowing what you're getting into. That's what we're doing right now."
 
 "And if we leave?" Petra said. "What happens to the rest? To the ones who stay?"
 
@@ -54,15 +54,15 @@ Pier had been quiet since his question about Voss, arms crossed, the expression 
 
 "As long as you need," Maren said. "But the longer you wait, the more training you lose, and the training doesn't come back afterward. That's not a threat. It's arithmetic."
 
-Nobody answered that right away. Hana let the silence settle for a moment before continuing, as if she knew exactly how much silence it took for the information to sink in without anyone feeling pressured to fill it with one more question.
+Nobody answered that right away. Hana let the silence settle.
 
-The meeting ended without anyone announcing that it was ending, Hana looked at the tablet for the first time, said something about the next morning's schedule, and the group understood, with the same silent synchrony they were already starting to share without meaning to, that it was time to go.
+The meeting ended without anyone announcing that it was ending, Hana looked at the tablet for the first time, said something about the next morning's schedule, and the group understood that it was time to go.
 
 ---
 
 That night, Oliver stayed awake long after Riku stopped pretending he was still reading something on his phone with no signal.
 
-Room 12 was quiet, but not the empty quiet of the Valais Center, this one had texture, a constant background hum Oliver had stopped consciously noticing around the half-hour mark and that now, in the stillness of the night, made itself present again. He closed his eyes and let the Registry activate without running anything, just listening, Riku's passive signature, asleep, steady, no jolts; further out, something dense and constant that could only be the building itself, generations of accumulated Odem in stone that had spent decades absorbing whatever happened inside it. It wasn't an active reading. It was simply being awake in a place with more history than anyone had told him about yet.
+Room 12 was quiet, but not the empty quiet of the Valais Center, this one had texture, a constant background hum Oliver had stopped consciously noticing around the half-hour mark and that now, in the stillness of the night, made itself present again. He closed his eyes and let the Registry activate without running anything, just listening, Riku's passive signature, asleep, steady, no jolts; further out, something dense and constant that could only be the building itself, generations of accumulated Odem in stone that had spent decades absorbing whatever happened inside it. No active reading. Just being awake in a place with more history than anyone had told him about yet.
 
 The phone buzzed against the nightstand, once, a message that took a second to fully load because of the weak signal filtering in from some repeater the mountain couldn't quite block.
 
@@ -88,9 +88,9 @@ There was no explanation for why he was asking that particular night, or where h
 
 Weight shift. Torso rotation. Lateral change of stance.
 
-At first he felt nothing, and for a moment he wondered whether the copy had degraded over the weeks without practice, the way Voss said it did with copies nobody maintained. But at four or five minutes it arrived, exactly like the first time, not gradual, a point where the pattern crossed over from memory into something that began to load into him. The weight of his own body, half a second behind every movement. The lag recognizable, almost familiar this time, though the fear was still there, smaller, waiting to see if it had reason to grow.
+At first he felt nothing, and for a moment he wondered whether the copy had degraded over the weeks without practice, the way Voss said it did with copies nobody maintained. But at four or five minutes it arrived, as it had the first time, all at once, a point where the pattern crossed over from memory into something that began to load into him. On one rotation his knuckles grazed the closet door. The weight of his own body, half a second behind every movement. The lag recognizable, almost familiar this time, though the fear was still there, smaller, waiting to see if it had reason to grow.
 
-He counted the minutes without checking the clock, counting steps in its place, each repetition a number filed away without deciding to. At eight minutes, when the load began stratifying in earnest, he forced himself to stop, not at ten, at eight, with plenty of margin, exactly as Park had asked.
+He counted the minutes without checking the clock, counting steps in its place, each repetition a number filed away without deciding to. At eight minutes, when the load began stratifying in earnest, he forced himself to stop, not at ten, at eight, with plenty of margin, as Park had asked.
 
 He braced against the wall with a flat palm, waiting for the vibration.
 
@@ -100,9 +100,9 @@ He stood a moment longer, breath still high, something like pride mixed in with 
 
 *Eight minutes. Stopped before it got ugly,* he wrote.
 
-*Good,* Park answered, and added nothing else, which, coming from him, was the kind of approval Oliver had learned to value more than any long compliment.
+*Good,* Park answered, and added nothing else.
 
-He lay down with the phone still in his hand, not turning it fully off, as if some part of him wanted to leave the door open in case Park wrote again.
+He lay down with the phone still in his hand, not turning it fully off, in case Park wrote again.
 
 ---
 
@@ -124,17 +124,17 @@ An instructor different from the one at the pit, younger, with the kind of energ
 
 "I'm not asking for it to be fair," Hana said. "I'm asking for a real number for the report."
 
-Riku, beside him, had heard the same thing. Oliver noticed it in the way he kept stretching a second longer than necessary.
+Riku had heard it too. He kept stretching a second longer than necessary.
 
 "Half of what?" Riku murmured.
 
 "I don't know," Oliver said. "But I don't think it's a number we're going to like."
 
-Across the clearing, Dax's group finished their warm-up set with a synchrony that didn't look rehearsed, only learned through shared repetition, and for a second, before the instructor called them back to formation, Dax looked toward the Valais group with the same cold assessment from the mess hall, this time lingering an instant longer on Oliver than on anyone else.
+Across the clearing, Dax's group finished their warm-up set with a synchrony that didn't look rehearsed, only learned through shared repetition, and for a second, before the instructor called them back to formation, Dax looked toward the Valais group with the cold assessment from the mess hall, this time lingering an instant longer on Oliver than on anyone else.
 
 Oliver held the look. This time, he wasn't the first to break it.
 
-The young instructor gave a sharp clap, the signal to resume the set, and the moment dissolved without anyone else in the group seeming to notice. Dara, behind Oliver, was still trying to catch his breath from the previous round; Asha had her palms up on her knees, crouched, the same gesture as always, now with the vapor of her breath marking the rhythm in the cold air.
+The young instructor gave a sharp clap, the signal to resume the set, and the moment dissolved without anyone else in the group seeming to notice. Dara, behind Oliver, was still trying to catch her breath from the previous round; Asha had her palms up on her knees, crouched, the same gesture as always, now with the vapor of her breath marking the rhythm in the cold air.
 
 "Half," Riku repeated, more to himself than to Oliver, as they got back into position. "I mean, okay. It's information. We can work with information."
 

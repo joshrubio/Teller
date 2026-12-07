@@ -16,9 +16,9 @@ That afternoon, at more than one point on the Ring at once, something moved.
 
 Ji-ho had been awake nine hours when the command channel gave him the final position.
 
-He had spent them on a plane with no useful windows, listening to what was happening across the rest of the Ring over a channel no regional branch should have been authorized to share with another. New Zealand, a fault no one had cataloged as active, moving the same way. Fukushima, the exclusion zone under active containment protocol for the first time since 2011. Atacama, radio silence for almost an hour, and then a transmission no one aboard Ji-ho's plane wanted to repeat aloud.
+He had said his dawn prayer on the tarmac, as he did wherever he was, and spent the rest on a plane with no useful windows, listening to what was happening across the rest of the Ring over a channel no regional branch should have been authorized to share with another. New Zealand, a fault no one had cataloged as active, moving the same way. Fukushima, the exclusion zone under active containment protocol for the first time since 2011. Atacama, radio silence for almost an hour, and then a transmission no one aboard Ji-ho's plane wanted to repeat aloud.
 
-It wasn't an operation. It was a war on six fronts, and all of AMAT, every branch, every agent with real operational margin, was deployed on one of them. Ji-ho was on none. He was the one asset the command channel had decided not to spend containing anything. They were moving him toward the single point on the map where containment had already failed outright.
+This was a war on six fronts, and all of AMAT, every branch, every agent with real operational margin, was deployed on one of them. Ji-ho was on none. He was the one asset the command channel had decided not to spend containing anything. They were moving him toward the single point on the map where containment had already failed outright.
 
 "We lost contact with the joint force forty minutes ago," said the voice on the channel, a Geneva coordinator whose name Ji-ho didn't know. "Last transmission, 'it can't be contained, repeat, it can't be contained.' We need you to confirm it in person."
 
@@ -34,11 +34,11 @@ Seventy-three trained, armed people, backed by two governments, and the command 
 
 Thirty years of being the last piece AMAT moved when it had no others left. They had never told him so plainly as that afternoon, on a channel shared by six branches, while the rest of the organization fought at other points on the map and no one asked him to contain anything.
 
-They were asking him to kill her. That was the whole plan.
+They were asking him to kill her. There was no other plan.
 
 ---
 
-The helicopter cleared the last ridge before Sorte with the sun still high, the heat of mid-afternoon rising in waves from the tree canopy. The summit of the mountain was in flames, not a localized fire but a ring of fire of its own, fed by what remained of at least eight vehicles, two Black Hawks overturned, one split behind the cockpit; AMAT-Caribe trucks reduced to chassis; an American armored carrier with its turret torn off twenty meters from where it should have been. Among the wreckage, bodies, too many to count from the air.
+The helicopter cleared the last ridge before Sorte with the sun still high, the heat of mid-afternoon rising in waves from the tree canopy. The summit of the mountain was in flames, a ring of fire of its own, fed by what remained of at least eight vehicles, two Black Hawks overturned, one split behind the cockpit; AMAT-Caribe trucks reduced to chassis; an American armored carrier with its turret torn off twenty meters from where it should have been. Among the wreckage, bodies, too many to count from the air.
 
 At the center of all of it, still, stood she.
 
@@ -46,7 +46,7 @@ At the center of all of it, still, stood she.
 
 She was waiting. Ji-ho felt it before the pilot finished the sentence, the pressure he had felt as something ambient since they crossed the coast suddenly took on direction. Her body, oriented toward the helicopter, like a compass finding at last the north it had been searching for all afternoon.
 
-She wasn't waiting for something else to come out of the mountain. She was waiting for him.
+Not for anything else to come out of the mountain. For him.
 
 "Put me down here."
 
@@ -60,7 +60,7 @@ Ji-ho jumped.
 
 He dropped between two Black Hawks still burning, the Mass gathered in the soles of his feet absorbing the impact, his body registering nothing but the dry slap of his boots and the heat on both sides. There were no FAN guards, Roa's faction had ceased to exist months ago. The bodies ringing the clearing wore the uniforms of AMAT-Caribe and of an American unit, scattered as though the geometry of the fight hadn't given them a single second to regroup.
 
-She stood fifteen meters away, at the exact center of the clearing. She was no longer nine years old.
+She stood fifteen meters away, at the center of the clearing. She was no longer nine years old.
 
 The body had grown at a rate no human development could explain in six months, a young woman of sixteen or seventeen, tall, barefoot, the clothes someone had bought thinking of an ordinary little girl replaced by something she herself seemed to have woven from whatever lay at hand, dark cloth, bark, something that might have been human hair braided into the hem. Her hair reached mid-back, tangled with dry leaves that didn't stir in the wind that did stir the smoke around her.
 
@@ -108,7 +108,7 @@ He had no time to process the pain as more than a data point. She was already mo
 
 It was closer to two geological forces discovering, in real time, that they occupied the same space.
 
-Ji-ho closed the distance in three strides, each loaded with the acceleration he'd been accumulating since before the helicopter crossed the coast. The first blow was direct, no feint, against something that read intent before gesture, a feint was a waste of time.
+Ji-ho closed the distance in three strides, each loaded with the acceleration he'd been accumulating since the jump. The first blow was direct, no feint, against something that read intent before gesture, a feint was a waste of time.
 
 She blocked it with her forearm. The impact should have broken the bone. Instead, the ground beneath her feet gave way half a meter, absorbing part of the force in a way no human body could replicate.
 
@@ -124,7 +124,7 @@ The ground, somewhere in that exchange, stopped being solid ground. It began to 
 
 He read the shoulder before she moved again. She kept it half a degree lower when she expected to take a blow than when she was preparing to throw one, the same reading of intent over gesture that had failed Jun-ho six months before and that Ji-ho, with thirty more years of practice, did not miss. He feinted low, toward the ribs. She dropped her good shoulder to block.
 
-There was the datum. She wasn't defending her body. She was defending the posture she needed for her next attack.
+There was the datum. She was defending the posture she needed for her next attack, more than her body.
 
 He changed the angle mid-motion. He didn't aim at her body, he aimed at the earth beneath her feet, Mass concentrated in the sole of his right foot at a scale he hadn't needed in any operation of the past fifteen years. The impact didn't touch her directly. It didn't need to. The wave that rose from the ground struck her full on, with nothing to absorb the blow because it came from no angle a body knew how to block.
 
@@ -138,7 +138,7 @@ The impact came three seconds later, felt in the chest before it was heard. The 
 
 Ji-ho drew on part of the momentum he had built up since landing, moved the Mass through his whole body like someone drawing a stone back in a sling, and launched. A single arc, the mountainside falling away in the first half second.
 
-He reached Chivacoa in one leap. He landed on what remained of a main street, shutters down, a pole snapped, people coming out into the road not knowing whether the tremor had ended or was just beginning. The impact crater lay two blocks north. A row of single-story houses no longer had the shape of a row of houses. Through the dust, she was rising slowly, one arm hanging at an angle not yet quite a full fracture, but no longer far from one.
+He reached Chivacoa in one leap. He landed on what remained of a main street, shutters down, a pole snapped, people coming out into the road not knowing whether the tremor had ended or was just beginning, a woman in an apron with a wooden spoon still in her hand. The impact crater lay two blocks north. A row of single-story houses no longer had the shape of a row of houses. Through the dust, she was rising slowly, one arm hanging at an angle not yet quite a full fracture, but no longer far from one.
 
 "Now," she said, her voice lower, with something genuinely furious beneath it. "Now you've made me angry."
 
@@ -160,7 +160,7 @@ He rose out of the dust not yet knowing where the first building ended and the n
 
 Ji-ho hadn't chosen that place. Her blow had chosen it for him, and the whole city was paying, at that moment, the price of a fight that had nothing to do with its foundations.
 
-He had no time to take in the full scale. She was already on top of him.
+The full scale would have to wait. She was already on top of him.
 
 She had crossed the distance through the air, good arm first, and Ji-ho read her at half a second, the same old pattern, the gesture an instant ahead of the real intent. He had no room to retreat among the loose rubble beneath his feet, so he didn't retreat, he turned his body and let the blow push him instead of stopping it, redirecting the impact into the adjoining building instead of absorbing it whole.
 

@@ -2,7 +2,7 @@
 
 ---
 
-The heat arrived before the ground did, same as always. Daniel felt it seep through the helicopter door seconds before the wheels touched the same strip of packed earth as the last few times, the one someone, somewhere along the chain of favors holding all this together, still called a runway.
+The heat arrived before the ground did, same as always. Daniel felt it seep through the helicopter door seconds before the wheels touched the strip of packed earth from the last few visits, the one someone, somewhere along the chain of favors holding all this together, still called a runway.
 
 "Back so soon, Mr. Ashworth," said the usual man, stepping forward as the blades started losing power, the smile genuine this time, not the one practiced in a mirror. "We kept your usual spot in the shade."
 
@@ -14,17 +14,17 @@ No tower, no lights, no one in a reflective vest. The same four men as always, o
 
 "Fine. Word came that the school finally has a roof."
 
-Daniel nodded, filing the detail away with the same care he filed all the others. There were five sites like this one spread across three countries, each built with the same forty years of patience. He didn't need to visit them all with the same frequency. This one, by far, interested him most right now, not only for what Kaspar had built here, but for what the mountain, without Kaspar ever asking for it, had put within reach.
+Daniel nodded, filing the detail away with the others. There were five sites like this one spread across three countries, each built with forty years of patience. He didn't need to visit them all as often. This one interested him most right now, for what Kaspar had built here and for what the mountain, without Kaspar ever asking for it, had put within reach.
 
 ---
 
-The village appeared after forty minutes on a road with no pavement, the same mist as always climbing the hillside. Before they reached the clinic, Daniel saw a young woman cross the square without coming any closer, changing course just enough not to have to greet anyone. A somewhat younger man, his left arm still immobilized against his chest, watched her pass without trying to stop her this time, he seemed to have learned, at some point over the last few days, that insisting changed nothing.
+The village appeared after forty minutes on a road with no pavement, the usual mist climbing the hillside. Before they reached the clinic, Daniel saw a young woman cross the square without coming any closer, changing course just enough not to have to greet anyone. A somewhat younger man, his left arm still immobilized against his chest, watched her pass without trying to stop her this time, he seemed to have learned, at some point over the last few days, that insisting changed nothing.
 
 Kaspar was waiting on his feet by the clinic with no sign, alone, with the kind of stillness that isn't learned, it's inherited from something, or paid for with something, and Daniel had spent four visits without deciding which of the two it was.
 
-Nothing in Kaspar's face changed at the sight of him. That, more than anything else, was what Daniel found genuinely interesting about him, the total absence of surprise, in a man who'd spent forty years as the one person with real reasons to suspect everything that came near him. A man in his sixties with the face of thirty-five, with no surgery in the world capable of leaving that particular kind of trace, without a single drop of sweat despite the same heat that had already soaked through Daniel's shirt twice since he stepped off the helicopter. AMAT had gone four decades without finding him. Daniel understood exactly why, not because Kaspar hid well, but because no one, looking at him standing there, so calm, would think to look for what was actually there.
+Nothing in Kaspar's face changed at the sight of him. Daniel found that the most interesting thing about him, the total absence of surprise, in a man who'd spent forty years as the one person with real reasons to suspect everything that came near him. A man in his sixties with the face of thirty-five, with no surgery in the world capable of leaving that particular kind of trace, without a single drop of sweat despite the heat that had already soaked through Daniel's shirt twice since he stepped off the helicopter. AMAT had gone four decades without finding him. Daniel understood why. It had less to do with hiding than with the fact that no one, looking at him standing there, so calm, would think to look for what was actually there.
 
-"Daniel," Kaspar said, the same tone as always, neither warm nor cold.
+"Daniel," Kaspar said, in his usual tone, neither warm nor cold.
 
 "Kaspar." Daniel didn't offer his hand; they had enough history by now to skip that part. "How's everything here?"
 
@@ -42,7 +42,7 @@ Kaspar took a second before answering, looking toward where the woman had disapp
 
 ---
 
-They sat in the one room of the clinic with a door that closed all the way. Kaspar poured coffee neither of them drank, out of the same habit as always.
+They sat in the one room of the clinic with a door that closed all the way. Kaspar poured coffee neither of them drank, out of habit. Someone had taped a child's drawing of a helicopter to the cabinet door, the passenger colored in solid yellow, which was meant to be the suit.
 
 "Hesperia first," Daniel said. "The second round of funding cleared this week. The chief engineer is still complaining about the cement supply, but that's not my problem anymore, it's yours now."
 
@@ -60,7 +60,7 @@ Kaspar nodded, without further comment, and for a moment the silence settled bet
 
 "No," Kaspar said, and something like a smile crossed his face, brief, never quite settling. "I just read the news, like everyone else."
 
-Daniel didn't press. He didn't need to. There was a satisfaction on the table that neither of them was going to name out loud, Kaspar with the quiet certainty of someone who's just reminded another person exactly how much they're worth, Daniel with the patience of someone letting that certainty grow a little more before he needed it.
+Daniel didn't press. There was a satisfaction on the table that neither of them was going to name out loud, Kaspar with the quiet certainty of someone who's just reminded another person how much they're worth, Daniel with the patience of someone letting that certainty grow a little more before he needed it.
 
 ---
 
@@ -86,7 +86,7 @@ Daniel leaned forward slightly over the table, the gesture of someone deciding t
 
 "A girl," Daniel said. "Newborn. Someone decided she'd serve for something bigger than raising her."
 
-Kaspar said nothing, waiting for the rest with the same patience he applied to everything.
+Kaspar waited for the rest.
 
 "Animals, at first," Daniel went on, each sentence shorter than the last, as if giving up less at a time were the only way to keep giving up anything at all. "Then it stopped being enough."
 
@@ -106,7 +106,7 @@ Kaspar said nothing, waiting for the rest with the same patience he applied to e
 
 "Still loose. If she's still that, she's still loose," Daniel said. "What's left of the general's people keeps feeding her, in the shadows, with no one left to tell them when to stop."
 
-Kaspar looked at him for a long moment.
+Kaspar studied him.
 
 "That's a lot of detail for someone who says it never touched him directly."
 
@@ -138,7 +138,7 @@ Kaspar looked at him for a long moment, the kind of look Daniel imagined precede
 
 ---
 
-They spent the rest of the afternoon without talking business. Kaspar took him to see the new generator, proud in a way that had nothing to do with the money it had cost, and afterward they sat in the clinic's back patio eating something Marlene had left ready before heading out, arepas stuffed with whatever there was, real coffee this time, served without the ceremony of the earlier meeting. Kaspar talked about the region's coffee harvest, about a boy who'd learned to read that year thanks to the teacher the village no longer remembered not having, about nothing that resembled Hesperia or Hunger or the forty years he'd spent being someone else. Daniel listened most of the time, and when he spoke it was about things just as small, a delayed flight, a boring meeting in Geneva, with the same ease of someone who also knows, when it suits him, how to let the weight of everything else rest.
+They spent the rest of the afternoon without talking business. Kaspar took him to see the new generator, proud in a way that had nothing to do with the money it had cost, and made him stand there a full minute listening to it idle, and afterward they sat in the clinic's back patio eating something Marlene had left ready before heading out, arepas stuffed with whatever there was, real coffee this time, served without the ceremony of the earlier meeting. Kaspar talked about the region's coffee harvest, about a boy who'd learned to read that year thanks to the teacher the village no longer remembered not having, about nothing that resembled Hesperia or Hunger or the forty years he'd spent being someone else. Daniel listened most of the time, and when he spoke it was about things just as small, a delayed flight, a boring meeting in Geneva, with the ease of someone who also knows, when it suits him, how to let the weight of everything else rest.
 
 ---
 
@@ -152,7 +152,7 @@ Daniel stopped halfway.
 
 "Fine. Cooks for the second settlement. No one's come looking for him again."
 
-"Good," Daniel said, and something in the exact way he said it didn't sound like a donor running down a list. It sounded like something else, closer to genuine relief, the kind that isn't practiced in a mirror before it's shown.
+"Good," Daniel said, and it didn't sound like a donor running down a list. It sounded closer to relief, the kind nobody practices in a mirror.
 
 "Why that one, out of everyone who's come through here in four years?"
 
@@ -164,7 +164,7 @@ Kaspar said nothing for a long moment.
 
 "No," Daniel said. "But it's the only thing I have to offer you that resembles a real promise."
 
-Daniel climbed into the truck without another word. Kaspar stood by the clinic, watching the lights recede toward the clearing where the helicopter waited, not quite coming close enough to see him off, the same distance he always kept, neither hostile nor warm, measured with the same care he applied to everything else in his life.
+Daniel climbed into the truck without another word. Kaspar stood by the clinic, watching the lights recede toward the clearing where the helicopter waited, not quite coming close enough to see him off, keeping the distance he always kept.
 
 The helicopter took off, leaving behind a village, a hillside holding something neither of them had finished naming out loud, and Kaspar, standing there, with the satisfied certainty of having finally collected something real for four years of patience, the same certainty, Daniel thought as the village shrank beneath the helicopter until it disappeared, that Kaspar probably felt every time he convinced someone new that he'd finally found someone who saw him as a person and not a resource.
 

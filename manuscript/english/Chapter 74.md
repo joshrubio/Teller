@@ -4,7 +4,7 @@
 
 Sisi's room had the desk by the window, the bed unmade to one side, and a small backpack on the floor.
 
-Sisi was sitting on the edge of the desk, not the chair. Coat on. She swept the room with her eyes, the walls, the window, the backpack, the gesture of someone taking a last inventory of what she's leaving behind.
+Sisi was sitting on the edge of the desk, not the chair. Coat on. She swept the room with her eyes, the walls, the window, the backpack. A last inventory.
 
 When she finished, she looked at him.
 
@@ -20,15 +20,13 @@ She hadn't been in the corridor. But she knew.
 
 "The protocol isn't going to change. Not right now." Oliver waited a second before continuing. "There's a working group in Geneva. He proposed it. Nine months without an approved methodology."
 
-Sisi nodded. A small movement, no irony. She looked toward the window and let it land, the weight of it, the distance between what existed and what she'd need, all of it without separating one from the other.
+Sisi nodded. A small movement, no irony. She looked toward the window and let it land.
 
 "Nine months," she said, to the glass.
 
-Oliver waited.
-
 "Nine months waiting for a system to learn how to read something that already exists. Fourteen, too, since someone first proposed trying. A year, six months, and eleven days."
 
-She didn't say it as an accusation. She said it as a tally, exactly what it was. Then she looked at him again.
+She didn't say it as an accusation. She said it as a tally. Then she looked at him again.
 
 "How long have you known what was going to happen tonight?"
 
@@ -36,7 +34,7 @@ She didn't say it as an accusation. She said it as a tally, exactly what it was.
 
 "And you?"
 
-Sisi didn't answer right away.
+Sisi took her time.
 
 "I had doubts," she said finally. "That's why I wanted to ask you."
 
@@ -44,7 +42,7 @@ Oliver said nothing.
 
 "If you were leaving," she said, "it would mean something different. You've been watching this longer than I have. So, you?"
 
-He knew she already knew. Not the outcome, she knew which part of him was going to give, and toward what. She'd read it the same way she'd read Kaspar, the same way she'd read him the first time. Still, she asked. She needed to hear it.
+He knew she already knew which part of him was going to give, and toward what. She'd read it the way she'd read Kaspar, the way she'd read him the first time. Still, she asked. She needed to hear it.
 
 "I'm staying," he said.
 
@@ -62,7 +60,7 @@ Kaspar stood in the main hallway of the residential wing, hands in his pockets, 
 
 Sisi stopped in front of Kaspar.
 
-It was the first time she'd seen him without the filter of what she read. She'd had him in her radius for days, she'd felt the architecture of what he thought, the way he'd spent forty years being the same thing with no internal contradictions that suggested imposture. Now she had him in front of her. He was old. More than the body let on.
+It was the first time she'd seen him without the filter of what she read. She'd had him in her radius for days, she'd felt the architecture of what he thought, the way he'd spent forty years being the same thing with no internal contradictions that suggested imposture. Now she had him in front of her. He was old. Older than the body let on.
 
 "You have a question," Kaspar said. Not a question.
 
@@ -72,13 +70,13 @@ Kaspar waited.
 
 "What's wrong with me?"
 
-It wasn't a question about the plan or the exit route. It was the question AMAT hadn't been able to answer in nine months, the only one that mattered.
+Not the plan, not the exit route. The question AMAT hadn't been able to answer in nine months, the only one that mattered.
 
 Kaspar looked at her for a second.
 
 "I don't know," he said.
 
-Sisi didn't answer.
+Sisi kept her eyes on him.
 
 "I know what you do. I know you've been doing it for years, and that the cost isn't in the body but somewhere else, in the weight of what you touch, in what happens after every time you use it. I know the system you're in has no name for what you are because it has nothing external to measure." He didn't say it as criticism or as a promise. "But what you actually are, no. Nobody knows that yet."
 
@@ -86,7 +84,7 @@ Sisi didn't answer.
 
 "I can help you find out without a protocol deciding first whether you've earned the right to try."
 
-Sisi looked down. Not with doubt, with the gesture of someone letting something land before going on.
+Sisi looked down and let that land too.
 
 "You've been out forty years," she said.
 
@@ -102,7 +100,7 @@ Kaspar didn't look away.
 
 "Some live better outside. Some don't. That's true too."
 
-It was the honest answer. Sisi had known it before he said it, she'd read it before it existed in words, but hearing it changed something in its weight. A man who'd come to convince her would have found a way to soften it.
+Sisi had known it before he said it, she'd read it before it existed in words, but hearing it changed its weight. A man who'd come to convince her would have found a way to soften it.
 
 "And me?" she said.
 
@@ -120,7 +118,7 @@ He stayed at the top of it for as long as it took to do the count. Park in the n
 
 Not AMAT. People inside AMAT.
 
-That had always been different. He simply hadn't seen it clearly enough until now.
+He hadn't seen the difference clearly enough until now.
 
 He decided he wasn't going to stand still.
 
@@ -128,7 +126,8 @@ He crossed the residential corridor toward the main wing with the Registry open,
 
 He passed Lev's room.
 
-The door was ajar. The room, empty.
+The door was ajar. The room, empty. The desk lamp was still on.
+
 Oliver stopped for two steps.
 
 Then he kept going.
@@ -143,7 +142,7 @@ He pressed his hand against the stone.
 
 The Domain opened.
 
-It wasn't perception in the usual sense. It was knowledge, the whole building accessible as a system of catalogued components, every block in its position, every beam at its angle, every wall carrying the exact weight it had carried for four centuries. He'd learned it in his first weeks, walking the corridors with his hand on the old stone, piece by piece, the way someone learns the blueprint of something they intend to operate.
+What came was closer to knowledge than to sight, the whole building accessible as a system of catalogued components, every block in its position, every beam at its angle, every wall carrying the weight it had carried for four centuries. He'd learned it in his first weeks, walking the corridors with his hand on the old stone, piece by piece, the way someone learns the blueprint of something they intend to operate.
 
 He saw three signatures moving toward the north access.
 
@@ -151,7 +150,7 @@ He started working.
 
 He shifted the side wall of the north corridor, not bending it, not deforming it, moving it. Four blocks running toward the center, smooth, silent, sealing off the direct access.
 
-Tomás reached the wall. He passed through it without stopping, inorganic matter didn't exist for him, had never existed. On the other side he turned, leaned back through the stone as if it were butter, and emerged in the hallway where Kaspar and Sisi were waiting.
+Tomás reached the wall. He passed through it without stopping; inorganic matter didn't exist for him, had never existed. On the other side he turned, leaned back through the stone as if it were butter, and emerged in the hallway where Kaspar and Sisi were waiting.
 
 Kaspar took one hand. Sisi took the other.
 
@@ -165,15 +164,15 @@ Kaspar looked at Tomás, his breathing high, his body holding up something that 
 
 "You need to rest," Kaspar said, without raising his voice.
 
-Tomás didn't answer. They kept going.
+Tomás shook his head once. They kept going.
 
 ---
 
 In the east wing, three fronts were converging.
 
-Pier saw them arrive from the crossing corridor, it was the colony, advancing at different angles with no visible coordination between them. Small groups, six or seven units, moving in parallel toward the same corridor by different routes.
+Pier saw them arrive from the crossing corridor, the colony, advancing at different angles with no visible coordination between them. Small groups, six or seven units, moving in parallel toward one corridor by different routes.
 
-They weren't going for containment. They were going for dispersal.
+They were going for dispersal.
 
 "Northeast," Pier said. "Nadia, south. Asha, the floor at the crossing."
 
@@ -181,11 +180,11 @@ Nadia was already watching the south corridor. Impulse shot out straight, a wall
 
 "They're still coming," Nadia said.
 
-Pier didn't answer. He opened the Domain over the northeast corridor and multiplied the local weight, five times normal gravity. The creatures in the cluster flattened against the floor, their movement reduced to a crawl.
+Pier opened the Domain over the northeast corridor and multiplied the local weight, five times normal gravity. The creatures in the cluster flattened against the floor, their movement reduced to a crawl.
 
 Then the corridor changed.
 
-Not like a crack, not like a fault line, the movement too controlled for anything those things could do. Four blocks from the north wall ran toward the center, smooth, silent, and the northeast corridor shrank to half its width. The creatures Pier had pinned to the floor were now in a different volume than the one he'd calculated. The field lost half the cluster.
+No crack, no fault line; the movement was too controlled for anything those things could do. Four blocks from the north wall ran toward the center, smooth, silent, and the northeast corridor shrank to half its width. The creatures Pier had pinned to the floor were now in a different volume than the one he'd calculated. The field lost half the cluster.
 
 Pier recognized the movement. Someone was operating the building from inside.
 
@@ -193,11 +192,11 @@ Pier recognized the movement. Someone was operating the building from inside.
 
 Nobody answered.
 
-Asha had her palm on the stone at the crossing. She tightened the tension of the material under the central corridor, the stone responded by compressing on itself, the ground hostile before anything even reached it. The fragments from the south trying to cross it met a resistance that wasn't physical. Some fell back.
+Asha had her palm on the stone at the crossing. She tightened the tension of the material under the central corridor; the stone responded by compressing on itself, the ground hostile before anything even reached it. The fragments from the south trying to cross it met a resistance that wasn't physical. Some fell back.
 
 Then she felt the stone move under her hand.
 
-It wasn't her Domain. It was the building. Another block shifting two corridors away, the tension she'd applied to the floor losing coherence because the floor was no longer the same piece it had been ten seconds ago.
+The building was moving. Another block shifting two corridors away, the tension she'd applied to the floor losing coherence because the floor was no longer the piece it had been ten seconds ago.
 
 "The south corridor's going to change," Asha said.
 
@@ -211,13 +210,15 @@ Three seconds. The Double held three seconds before the first fragment tore thro
 
 It dissolved.
 
-At that moment the colony lost orientation. Not because of the Double, because of something happening elsewhere in the building. The angles the clusters were arriving from no longer matched any corridor they'd registered. Three seconds of drift.
+At that moment the colony lost orientation. Something was happening elsewhere in the building. The angles the clusters were arriving from no longer matched any corridor they'd registered. Three seconds of drift.
 
 "Petra," Dara said.
 
 Petra had the target in range. The reconstructed south cluster, eight units, mass comparable to the equipment crate in the storeroom by the east access. Swap. The cluster appeared on the other side of the sealed door. The crate appeared in the hallway.
 
 The south corridor stood empty.
+
+"Somebody's going to want that crate back," Petra said.
 
 Pier recalibrated the gravity field to the northeast corridor's new volume. The creatures that had escaped when the hallway changed were coming back, uncoordinated, still disoriented, but coming back.
 
@@ -231,11 +232,11 @@ In the east wing, the colony lost orientation for several seconds, the angles it
 
 Voss didn't see Park or Riku. He saw the space they occupied, the pressure the colony was exerting against the architecture, the volume each unit claimed at its various points. He also saw Kaspar's signature in the north wing, ancient, without precedent in anything the Architecture Domain had ever encountered, occupying space in a way that matched no human body he knew.
 
-He slid the angular block at the north corner, three tons of stone rotating on its axis until it sealed the access corridor from within. A piece that had sat at that exact angle for four hundred years, and now sat at another.
+He slid the angular block at the north corner, three tons of stone rotating on its axis until it sealed the access corridor from within. A piece that had sat at one angle for four hundred years, and now sat at another.
 
 Tomás didn't wait. He grabbed both of them wherever he could and carried them to the other side.
 
-The building had stood for four centuries. It was Voss's natural element, every component in its place for structural reasons he knew with the same clarity Oliver used to read Odem. And he could reorganize them. Not all at once, not indefinitely, but enough, in the right order, to make the path outside a different problem every time Tomás solved it.
+The building had stood for four centuries. It was Voss's natural element, every component in its place for structural reasons he knew as clearly as Oliver read Odem. And he could reorganize them. Not all at once, not indefinitely, but enough, in the right order, to make the path outside a different problem every time Tomás solved it.
 
 The problem was Tomás. Voss could block Kaspar and Sisi. He couldn't block someone for whom inorganic matter didn't exist. But he could multiply the number of times Tomás needed to extend the Domain past himself, three bodies instead of one, at every crossing, every new wall.
 

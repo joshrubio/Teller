@@ -8,19 +8,19 @@ Of those thirty-eight, not all of them were still standing when the clock struck
 
 The field no longer looked anything like a field. Irregular craters where Yegor's Arsenal had brought down hundreds of seats and stretches of railing, the grass torn up in long strips by bodies that had rolled or been thrown, wreckage of twisted metal glinting under floodlights nobody had turned off. In a few places the churned earth was still smoking, fine dust lifting every time the wind crossed from one end of the empty stands to the other. Nothing was left of the ground they'd started the night on.
 
-Oliver opened his eyes to a starless sky, the same one Dax had looked up at hours earlier from the same grass, and for a second he didn't know whether he was still standing or whether his whole body had simply stopped answering him.
+Oliver opened his eyes to a starless sky, the one Dax had looked up at hours earlier from this same grass, and for a second he didn't know whether he was still standing or whether his whole body had simply stopped answering him.
 
 He didn't remember falling.
 
-The last thing he had, clear, was the step forward, the distance between him and Dax closing in an instant, everything he had left riding on that exchange, and then nothing. A clean cut, like someone switching off the light mid-sentence. Between that and the sky above him now, there was a gap his head couldn't fill.
+The last thing he had, clear, was the step forward, the distance between him and Dax closing in an instant, everything he had left riding on that exchange, and then nothing. A clean cut, like someone switching off the light mid-sentence. Between that and the sky above him now, there was a gap his head couldn't fill. His right hand was closed around a fistful of torn grass, and he didn't remember grabbing it.
 
-Someone filled it in for him, later, once he could sit up. Conti had appeared out of nowhere, between the two of them, in the exact instant the exam's clock hit 00:00, not a second before, not one after, as if he'd been waiting for that exact number to move. He hadn't said anything anyone remembered clearly. He was just there, and then Oliver wasn't standing anymore.
+Someone filled it in for him, later, once he could sit up. Conti had appeared out of nowhere, between the two of them, at the instant the exam's clock hit 00:00, not a second before, not one after. He hadn't said anything anyone remembered clearly. He was just there, and then Oliver wasn't standing anymore.
 
-How much time had passed since then, he didn't know. Enough for the raw chaos of the fight to have settled into something else, slower, more ordered, the kind of calm that only arrives once something has truly ended.
+How much time had passed since then, he didn't know. Enough for the raw chaos of the fight to have settled into something else, slower, more ordered.
 
-Around him, what was left of the night moved slowly. Someone, he didn't recognize the face under the vest, was pressing a makeshift bandage against Nadia's arm. She was still sitting where she'd fallen, both arms useless and hanging at her sides, her gaze lost somewhere in the sky, conscious but with no strength left for anything else. A little farther off, Pier was breathing, flat on his back, someone kneeling beside him counting out loud every time his chest rose. Riku was sitting up, head in his hands, letting someone check his temple without protest. Dara was still unconscious, already on a makeshift stretcher, two people carrying her through the debris toward some point off the field Oliver couldn't quite see. Asha had gotten up on her own, leaning against what was left of a stand, waving off with one hand any help that got too close.
+Around him, what was left of the night moved slowly. Someone whose face he didn't recognize under the vest was pressing a makeshift bandage against Nadia's arm. She was still sitting where she'd fallen, both arms useless and hanging at her sides, her gaze lost somewhere in the sky, conscious but with no strength left for anything else. A little farther off, Pier was breathing, flat on his back, someone kneeling beside him counting out loud every time his chest rose. Riku was sitting up, head in his hands, letting someone check his temple without protest. Dara was still unconscious, already on a makeshift stretcher, two people carrying her through the debris toward some point off the field Oliver couldn't quite see. Asha had gotten up on her own, leaning against what was left of a stand, waving off with one hand any help that got too close.
 
-Lukas was still stretched out where he'd fallen, his arm at an angle nobody had dared touch yet. Yegor, a few meters off, already sitting up, his gaze fixed on nothing, looking for neither a fight nor company.
+Lukas was still stretched out where he'd fallen, his arm at an angle nobody had dared touch yet. A few meters off, Yegor was already sitting up, his gaze fixed on nothing, looking for neither a fight nor company.
 
 Johanna was nowhere in sight. Oliver didn't ask.
 
@@ -48,15 +48,15 @@ Anka lowered her gaze, almost ashamed. A silence passed.
 
 Oliver squinted, a lash of pain shooting from behind his eyes all the way down to his neck.
 
-It was when he opened them again that he saw him, on the far side of the field, almost outside the reach of the floodlights, Father Conti, still, hands folded in front of him, watching all of it with the same calm he'd watched Oliver's free fall days earlier.
+It was when he opened them again that he saw him, on the far side of the field, almost outside the reach of the floodlights, Father Conti, still, hands folded in front of him, watching all of it with the calm he'd worn through Oliver's free fall.
 
-Oliver remembered, without meaning to, the last thing Conti had told him before letting him go in the air over Milan. Now, watching Conti's motionless figure across the crater, the question came back with the same force it had the first time, without his ever deciding to think it.
+Oliver remembered, without meaning to, the last thing Conti had told him before letting him go in the air over Milan. Now, watching Conti's motionless figure across the crater, the question came back without his deciding to think it.
 
 "Voss told me something once, about how to use this thing I carry inside me," Oliver said, his voice lower than he meant it to be. "Would you... choose to stay again?"
 
 Anka didn't answer right away. She tilted her head toward him, and for a moment it looked like she actually would, cleanly, no dodging, for the first time since Oliver had known her.
 
-"That's the question I've spent twenty years not asking myself out loud," she said, finally. "Not because I don't know the answer. Because I know exactly what it is, and some days that weighs more than not knowing."
+"That's the question I've spent twenty years not asking myself out loud," she said, finally. "Not because I don't know the answer. Because I know what it is, and some days that weighs more than not knowing."
 
 Oliver weighed that for a couple of seconds, and sighed.
 
@@ -72,19 +72,19 @@ She walked off through the debris, and Oliver was left with her answer still han
 
 The Board updated for the last time a little after two in the morning, projected onto the devices each of them still carried. No one shouted. No one celebrated, by that point, all anyone wanted was to see the final number and sit down.
 
-Dax closed out the top, first, with the same lead he'd carried all week, intact despite everything taken from him that night. Oliver, second, exactly where he'd been since before the final round even started. Johanna came in third despite the loss.
+Dax closed out the top, first, with the same lead he'd carried all week, intact despite everything taken from him that night. Oliver, second, where he'd been since before the final round even started. Johanna came in third despite the loss.
 
 What actually made Oliver stare at the screen longer than he needed to came after that. Asha, eighteen. Pier, twenty. Riku, twenty-three. Nadia, twenty-four. Dara, still at twenty-two, unmoved from the spot she'd already held before the night began.
 
 All six. All six inside the cut, for the first time all week.
 
-Nobody said it out loud. No one needed to.
+Nobody said it out loud.
 
 ---
 
 In Geneva, at that same hour, the vote was already underway.
 
-Voss saw it coming before it started, the same calculation he always ran, silently, while Furrer finished laying out the motion. AMAT-JP and the two branches Marcus Hale had spent years cultivating from the shadows would vote in favor, out of self-interest more than conviction. The Spanish branch, with Hana's mother on its delegation, probably too, a small social debt, paid off with a gesture that cost nothing real. The four branches that had aligned with Furrer since before Voss ever set foot in this room would vote against it, without needing to hear it twice. That left the rest, the ones who owed nobody anything in particular. Those were always the ones who decided, and always the ones he could predict least.
+Voss saw it coming before it started, running the calculation he always ran in silence while Furrer finished laying out the motion. The water jugs along the table each held a slice of lemon, sunk to the bottom by now, and nobody had poured a glass. AMAT-JP and the two branches Marcus Hale had spent years cultivating from the shadows would vote in favor, out of self-interest more than conviction. The Spanish branch, with Hana's mother on its delegation, probably too, a small social debt, paid off with a gesture that cost nothing real. The four branches that had aligned with Furrer since before Voss ever set foot in this room would vote against it, without needing to hear it twice. That left the rest, the ones who owed nobody anything in particular. Those were always the ones who decided, and always the ones he could predict least.
 
 He stopped counting when he reached the middle of the table. There was no point finishing the tally if the outcome no longer depended on anything he could still change.
 
@@ -108,7 +108,7 @@ Marcus Hale wore the same suit that never wrinkled, the same smile calculated to
 
 "What do you want?"
 
-"Your Valais candidates." Hale said it with the same lightness he used for everything else, which fooled no one who'd been listening to him long enough. "AMAT-NA is claiming them immediately."
+"Your Valais candidates." Hale said it with the lightness he used for everything, which fooled no one who'd listened to him long enough. "AMAT-NA is claiming them immediately."
 
 "For what, exactly?"
 
@@ -120,7 +120,7 @@ Voss looked at him.
 
 "It's not a scheme. It's a contract with an expiration date." Hale didn't elaborate, and the fact that he didn't was, in itself, the elaboration. "Some finish it quickly. Others never do. The branch that runs it doesn't publish retention statistics, and not for lack of data."
 
-Voss processed it slowly, piece by piece, the same way he processed anything that changed the shape of a situation completely. Risk with no published figure. Retention with no statistic. An internal name Voss had seen once, years before, in a memo he'd never fully been cleared to read, *Wardogs*, filed away back then as another branch's jargon, irrelevant to his own work.
+Voss processed it slowly, piece by piece, the way he processed anything that changed the shape of a situation. Risk with no published figure. Retention with no statistic. An internal name Voss had seen once, years before, in a memo he'd never fully been cleared to read, *Wardogs*, filed away back then as another branch's jargon, irrelevant to his own work.
 
 It wasn't anymore.
 
@@ -132,7 +132,7 @@ It wasn't anymore.
 
 "That's true. But AMAT still is." Hale's expression split into something closer to accusation than complicity. "And you're the only one with the power to point them toward the one way out they've got, or to leave them adrift in a system that doesn't see them for what they are. People." And for a second, Voss believed him.
 
-Hale was already turning to leave when he added, almost in passing, in the same tone people use to offer something that costs them nothing to give.
+Hale was already turning to leave when he added, almost in passing, in the tone people use for offers that cost them nothing.
 
 "There's an open post in the unit that oversees the program. Coordination, not fieldwork. If you want to keep eyes on them, it's yours with one phone call." A thin smile. "I'm not offering it out of generosity, Viktor. A supervisor who already knows the subjects saves me weeks of transition. But it's still a real offer."
 

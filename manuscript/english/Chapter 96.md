@@ -4,15 +4,15 @@
 
 The order arrived the same way it had the first time, taped to the door before breakfast, dead lift, full repetition, the whole center at once. Nadia recognized it right away, and recognized too, with a little surprise, that her stomach didn't clench the way it had the last time.
 
-"Better this time," Riku said, without much conviction, tying his laces in the hallway. "Or I hope so. I don't want to hear that comment about calling me dead again."
+"Better this time," Riku said, without much conviction, zipping his jacket in the hallway. "Or I hope so. I don't want to hear that comment about calling me dead again."
 
 Nobody laughed, but nobody argued either.
 
 ---
 
-The east wall clearing was as crowded as Nadia remembered it, sandbags, cones, the slope waiting, the same uneasy overlap between groups that normally didn't even greet each other. Reber didn't repeat the whole speech, he pointed at the slope and said, with no embellishment, that the clock ran the same for everyone.
+The east wall clearing was as crowded as Nadia remembered it, sandbags, cones, one of them run over at some point and leaning for good, the slope waiting, the uneasy overlap between groups that normally didn't even greet each other. Reber didn't repeat the whole speech, he pointed at the slope and said, with no embellishment, that the clock ran the same for everyone.
 
-It went better this time, without being spectacular. Nadia, her collarbone fully healed now, carried the full sack without anyone needing to correct her. Dara wasn't last, Asha was, for the first time, and she took it with the same calm as always. Riku improved enough not to repeat last time's joke, though the eye still yellowed and the lip still not fully healed made clear where part of that improvement had come from.
+It went better this time, without being spectacular. Nadia, her collarbone fully healed now, carried the full sack without anyone needing to correct her. Dara wasn't last, Asha was, for the first time, and she took it calmly. Riku improved enough not to repeat last time's joke, though the eye still yellowed and the lip still not fully healed made clear where part of that improvement had come from.
 
 Nobody talked about numbers afterward. The Board barely moved that afternoon, the effort had been real, but the system measured something else in this test.
 
@@ -20,11 +20,11 @@ What did catch Nadia's attention, somewhere between the fifth and sixth repetiti
 
 ---
 
-Noa Shapira, from Johanna's group, the candidate she'd barely exchanged more than a greeting with since they'd arrived. Black hair pulled back so tight it didn't loosen even halfway up the slope, skin tanned by real sun, not a gym, a compact build with nothing to spare, the body of someone trained not to waste. Today she didn't move like that.
+Noa Shapira, from Johanna's group, the candidate she'd barely exchanged more than a greeting with since they'd arrived. Black hair pulled back so tight it didn't loosen even halfway up the slope, skin tanned by real sun, a compact build with nothing to spare, the body of someone trained not to waste. Today she didn't move like that.
 
-She didn't move differently in technique than any other day, but the usual administrative calm had been replaced by something close to contained rage against the slope itself. Every climb cost her more than her body should have allowed, and she didn't stop where anyone else would have.
+Her technique was the same as any other day, but the usual administrative calm had been replaced by something close to contained rage against the slope itself. Every climb cost her more than her body should have allowed, and she didn't stop where anyone else would have.
 
-On the thirteenth climb, her footing gave out all at once, not a clean stumble, the kind of failure that comes when the body stops negotiating with the head. She went down on her knees halfway up, the sack rolling to one side, her breathing wrong from every angle.
+On the thirteenth climb, her footing gave out all at once, the kind of failure that comes when the body stops negotiating with the head. She went down on her knees halfway up, the sack rolling to one side, her breathing wrong from every angle.
 
 She wasn't the only one who fell, with two hundred people on the east wall, half a dozen fell every afternoon without anyone making a scene of it. What made Noa's different was how long help took to arrive, and how long she stayed down afterward.
 
@@ -34,23 +34,23 @@ Riku got there first, without thinking about it, a water bottle from a nearby ro
 
 "I know," Riku said. "That's why we did."
 
-Noa looked at him for a moment, something close to a smile crossing her exhausted face, and didn't say anything else until her breathing settled back to normal.
+Noa looked at him for a moment, something close to a smile crossing her exhausted face, and saved the rest until her breathing settled.
 
 ---
 
-They sat against the wall together, later. Johanna didn't join them, she was still further down the slope, finishing her sets with the same regularity as always. Neither did Dax, working his own row further north.
+They sat against the wall together, later. Johanna didn't join them, she was still further down the slope, finishing her sets with her usual regularity. Neither did Dax, working his own row further north.
 
 "Why do you push yourself like that?" Nadia asked, the question coming out more direct than she'd planned. "Nobody was asking you to."
 
-Noa took a moment to answer, still holding the water bottle. When she spoke, it didn't sound like a confession, it sounded like someone reciting an administrative fact she'd had to explain for years to people who'd never lived it themselves.
+Noa took a moment to answer, still holding the water bottle, peeling the label off in one long strip. When she spoke, it sounded less like a confession than like someone reciting an administrative fact she'd had to explain for years to people who'd never lived it.
 
 "Because this is my second attempt at classifying. A month and change here, at St. Gotthard. Before that, almost six years split between two different centers, one in Israel and one already in Europe. My family's been with AMAT for generations. It's not that I have more time than I need. It's that I don't have room to get it wrong even once." She kept going without anyone asking, her eyes fixed on the figure still climbing and descending the slope without pause. "Johanna's on her third attempt. Two months and change here, three years before that at a center in Germany without ever getting past this phase. Her first month at St. Gotthard, she didn't even make the top hundred. The second, she reached the final exam and lost it. If this one goes wrong, there's no fourth."
 
-Nadia looked toward the slope, toward the figure that wouldn't stop, and understood all at once why Johanna hadn't come to sit with them. It wasn't pride. It was that sitting, even for a moment, meant admitting the body could stop before the clock demanded it.
+Nadia looked toward the slope, toward the figure that wouldn't stop, and understood all at once why Johanna hadn't come to sit with them. Sitting, even for a moment, meant admitting the body could stop before the clock demanded it.
 
-Dax arrived then, unannounced. Riku had his own bottle in hand, turning it over absently, and Dax took it from him without a word, with the same calm as always, and went back to his row without ever opening his mouth.
+Dax arrived then, unannounced. Riku had his own bottle in hand, turning it over absently, and Dax took it from him without a word and went back to his row without ever opening his mouth.
 
-Riku stood staring at his empty hand as if he still didn't fully understand what had just happened.
+Riku stared at his empty hand.
 
 "He stole my bottle. Mine."
 
@@ -60,13 +60,13 @@ Nadia laughed for real, the first genuine laugh of the whole afternoon, and even
 
 "That's his way," Noa said, once the laughter died down. "I've never heard him string two sentences together outside a fight. Six months here, from what I've heard, and nobody knows it from him directly, he's under review, special case, something administrative nobody explains fully. He's not competing to classify. He already did, a while back. He's still here for some other reason he doesn't share with anyone."
 
-Riku and Nadia glanced at each other for a second, the kind of silence that gives away that neither of them had ever thought of Dax as someone with his own clock running, different from everyone else's.
+Riku and Nadia glanced at each other. Neither of them had ever thought of Dax as someone with his own clock running, different from everyone else's.
 
-Riku's hand rose toward his still-yellowed eye without meaning to, before he lowered it himself. He didn't need to ask anything, Noa saw it anyway, the kind of look that already knew where the gesture came from.
+Riku's hand rose toward his still-yellowed eye without meaning to, before he lowered it himself. He didn't need to ask anything; Noa saw it anyway.
 
 "Yegor's been here over a year," she said, without anyone asking. "He should have been reassigned a long time ago, with the cycles he's burned through without classifying. But he's still here. Another special case, just on the side nobody likes to look at closely, there's no review holding him with honors, nobody's just signed the paper that gets him out yet. There's more people like him than the new group tends to imagine. For some, this stopped being a camp a while ago. It's where they got stuck, with nobody deciding what to do about them."
 
-Neither Riku nor Nadia said anything. Noa seemed to notice the gap the silence left, the lack of real urgency on both their faces, the look of someone who still hadn't done the math, and went on, this time without needing any gesture to invite her to.
+Noa looked from one face to the other, saw two people who still hadn't done the math, and went on.
 
 "A month per cycle. That's the standard frame across the whole system, not just here. Intensive training, evaluation, result. If you don't classify, you start over, if you've got attempts left. Three attempts total. If all three run out, reassignment, it's not a punishment, you just stop being on the field track. You're still useful to AMAT, some other way."
 
@@ -80,9 +80,9 @@ Oliver heard all of it the next morning, secondhand, sitting on the edge of his 
 
 "I was going to tell you last night," Riku said, not looking up from the laces. "But by the time I got back you weren't there, and this morning it was already too late for it to sound urgent."
 
-"I was training," Oliver said, though they both knew he didn't need to say it. Every night since Val Tremola he'd gone back to the secondary room to build Momentum, a little longer each time, until he'd lost exact count of how much he already had stored, something past half an hour, and still climbing without him pushing it much.
+"I was training," Oliver said, though they both knew he didn't need to say it. Every night since Val Tremola he'd gone back to the secondary room to build Momentum, a little longer each time, until he'd lost count of how much he already had stored, something past half an hour, and still climbing without him pushing it much.
 
-Riku told him fast, without dramatizing it, Noa falling on the slope, the exact month of each cycle, the three attempts, Dax under review with nobody knowing why, Yegor unclassified and unreassigned, stuck somewhere he could no longer name properly. Oliver listened to all of it without saying a word until the end.
+Riku told him fast, without dramatizing it, Noa falling on the slope, the month per cycle, the three attempts, Dax under review with nobody knowing why, Yegor unclassified and unreassigned, stuck somewhere he could no longer name properly. Oliver listened to all of it without saying a word until the end.
 
 "That's messed up," he said, finally. "The thing with Yegor, especially."
 
@@ -92,7 +92,7 @@ Oliver thought about that more than he let show. He didn't feel the same weight 
 
 "Then we climb as much as we can, while we can," he said.
 
-Riku looked at him for a second, something like doubt crossing his face, before nodding without much conviction.
+Riku hesitated, something like doubt crossing his face, before nodding without much conviction.
 
 "Yeah. I guess so."
 
@@ -102,11 +102,11 @@ The order for individual duels arrived before noon, taped next to the previous d
 
 Riku went first, against a candidate from Johanna's group who limped slightly on one ankle, nothing as bad as Riku's still-yellowed eye or his still-unhealed lip, but enough that neither of them started with a clean advantage. Riku won fast, needing no more than two well-placed Static exchanges, and stepped out of the pit without the smile Oliver expected to find on him, only something like relief, as if beating someone who was also damaged didn't fully count as a win.
 
-Nadia faced Noa shortly after. It lasted longer than Oliver expected, Nadia measuring distance carefully, not giving ground fast, something she'd spent days watching Asha do under pressure. It wasn't enough. Noa read the whole exchange before Nadia finished setting up the second one, and closed the fight with the same cold economy she brought to everything, a short wrist lock, no need for extra force. Nadia took a moment to tap out, holding on longer than expected before hitting the ground with her palm, and when she stood up she wore the same face Riku had worn in the previous day's exercise, someone who'd lost, but confirmed something real in the process.
+Nadia faced Noa shortly after. It lasted longer than Oliver expected, Nadia measuring distance carefully, not giving ground fast, something she'd spent days watching Asha do under pressure. It wasn't enough. Noa read the whole exchange before Nadia finished setting up the second one, and closed the fight with the cold economy she brought to everything, a short wrist lock, no need for extra force. Nadia took a moment to tap out, holding on longer than expected before hitting the ground with her palm, and when she stood up she wore the face Riku had worn in the previous day's exercise, someone who'd lost, but confirmed something real in the process.
 
 "You're still a problem for someone faster than you," Noa told her, without contempt. "That's not nothing."
 
-Asha won hers with the same economy as always, wasting no extra movement. Pier did the same, slower but just as final, and stepped away from the pit without needing anyone to confirm the result. Dara lost hers clearly, against a candidate from Dax's group who gave her no room to think, and returned to the line with her jaw tight, something like frustration in her eyes. Petra, matched against a woman from Johanna's group younger than her but with real years of military training behind her, faced the same choice Oliver had already watched her make once before, in that same pit, a nearby object, comparable mass, the easy way out served on a plate, and once again decided against it. She lost with her fists, clean, no trick, and when she passed Oliver on her way to the edge, she didn't say anything. She didn't need to.
+Asha won hers without wasting a movement. Pier did the same, slower but just as final, and stepped away from the pit without needing anyone to confirm the result. Dara lost hers clearly, against a candidate from Dax's group who gave her no room to think, and returned to the line with her jaw tight, something like frustration in her eyes. Petra, matched against a woman from Johanna's group younger than her but with real years of military training behind her, faced the same choice Oliver had already watched her make once before, in that same pit, a nearby object, comparable mass, the easy way out served on a plate, and once again decided against it. She lost with her fists, clean, no trick, and when she passed Oliver on her way to the edge, she only nodded.
 
 ---
 
@@ -114,13 +114,13 @@ Oliver drew a candidate he didn't know by name, military, shorter than him, sitt
 
 They took their places at opposite ends of the pit, three meters of concrete between them. Oliver waited to read the other man's weight before each step, the habit that had worked for him against half a dozen bodies trained the same way. It didn't help here, the candidate didn't walk in a straight line, moving diagonally, a short turn that left him two steps off from where he should have been, and turning again before Oliver could correct the angle.
 
-This wasn't a fight of blows waiting to be read. It was constant motion, nothing still long enough to fix a tell.
+It was constant motion, nothing still long enough to fix a tell.
 
-The first contact wasn't a strike, a low sweep, the consequence of where the man's foot had landed after a turn, not a calculated attack. Oliver felt it late, his leg giving a centimeter, and only the habit of keeping his center low, whole days of night training, one after another, kept him from falling.
+The first contact was a low sweep, the consequence of where the man's foot had landed after a turn more than a calculated attack. Oliver felt it late, his leg giving a centimeter, and only the habit of keeping his center low, whole days of night training, one after another, kept him from falling.
 
 "Standing still won't get you a read on me," the candidate said, already turning again, his voice arriving from a different angle than expected.
 
-Oliver stopped trying to anticipate the next move and did the only thing he could actually control, every glancing touch, an elbow, a shoulder brushing past on a turn, the edge of a foot, he absorbed instead of dodging, adding it to the reserve building up inside him. These weren't blows meant to hurt. They were noise, the kind of wear an acrobatic body used against someone trained to fight standing still.
+Oliver stopped trying to anticipate the next move and did the only thing he could actually control, every glancing touch, an elbow, a shoulder brushing past on a turn, the edge of a foot, he absorbed instead of dodging, adding it to the reserve building up inside him. None of it was meant to hurt. It was noise, the kind of wear an acrobatic body used against someone trained to fight standing still.
 
 The noise built up anyway.
 
@@ -138,7 +138,7 @@ The two of them stood facing each other, no longer turning, both breathing hard 
 
 "Neither did I," Oliver said.
 
-The instructor cut the fight there, not letting either of them risk their whole body over an advantage that didn't exist yet. Neither protested. They separated with the same cold courtesy Oliver had already seen from Dax and Johanna days earlier, and somewhere, without either of them seeing it happen, someone must have written down the word they already knew by heart, draw.
+The instructor cut the fight there, not letting either of them risk their whole body over an advantage that didn't exist yet. Neither protested. They separated with the cold courtesy Oliver had already seen from Dax and Johanna days earlier, and somewhere, without either of them seeing it happen, someone must have written down the word they already knew by heart, draw.
 
 Oliver stayed a moment in the center of the pit, his breathing still full, without the euphoria he'd expected to feel. He thought about Riku, winning without smiling. About Nadia, losing with something closer to pride than defeat. About Petra, deciding again against the easy way.
 

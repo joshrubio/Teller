@@ -4,15 +4,13 @@
 
 A harsh, grating sound rolled down from high in the stands, like an entire instrument snapping all its strings at once, carrying something that wasn't music and had no interest in becoming any.
 
-"DAAAX!" Yegor's scream arrived a second later, from the exact spot where he'd landed after flying backward, wind churning around him under the pressure of his own Odem, too much of it, all at once, for a single body to hold.
+"DAAAX!" Yegor's scream arrived a second later, from where he'd landed after flying backward, wind churning around him under the pressure of his own Odem, more of it than a single body should hold.
 
 Oliver caught it first with the Registry, and only after that with his eyes, an amount of Odem spreading over the entire stands like water covering sand, faster than anything Yegor had shown all night. A roar climbed up behind it, hundreds of pieces of metal bending and giving way at once, folding seats and stretches of railing tearing loose from their anchors around the whole perimeter of the stadium.
 
-That was when Oliver understood what was about to happen.
-
 "No," slipped out of him, one foot already a step ahead of the other, mid-stride toward nowhere useful.
 
-There was no time to run. Hundreds of seats, chunks of railing, loose pieces of the structure itself lifted off the stands all at once, and an instant later started raining down across the whole field like a storm Yegor himself was steering, every fragment charged, every one with a destination of its own.
+There was no time to run. Hundreds of seats, chunks of railing, loose pieces of the structure itself lifted off the stands, and an instant later started raining down over the field like a storm Yegor himself was steering, every fragment charged, every one with a destination of its own.
 
 Oliver didn't think.
 
@@ -32,7 +30,7 @@ In the middle of the collision, a force Oliver recognized instantly shoved both 
 
 "NOW!" The voice was hoarse, torn from somewhere deep in his throat.
 
-Instantly, Asha and Riku leapt, one from each side. Their bodies charged with Odem for a second, and the weight over the area vanished, the exact instant their strikes landed, clean, on both targets. Yegor's body flew off, tracing a curve through the air. Dax's didn't.
+Asha and Riku leapt, one from each side. Their bodies charged with Odem for a second, and the weight over the area vanished the instant their strikes landed, clean, on both targets. Yegor's body flew off, tracing a curve through the air. Dax's didn't.
 
 Asha's expression changed faster than her stance did, her jaw clenching. The fist, faster than she could have anticipated, a hook, and the crackle came through the cloud of dust.
 
@@ -40,9 +38,9 @@ The hook landed right on the liver, charged with electricity. It was Riku. Dax's
 
 Dax smiled, and whatever should have frozen him for a couple of seconds turned out not to be enough.
 
-The same strike he'd charged a second earlier for the enemy in front of him turned into something else. Something closer to a whip caught Riku, Dax's arm blurred, struck him with the back of his hand, Odem focused into the exact point of contact, and Riku's body went flying into the grass, tumbling several meters before momentum finished its work. Enough of an opening for Asha to land a second strike against his jaw, a third to the body, a fourth to the forearm, a fifth straight at the man's hand, a sixth at the free one. Both his arms pinned.
+The same strike he'd charged a second earlier for the enemy in front of him turned into something else. Something closer to a whip caught Riku, Dax's arm blurred, struck him with the back of his hand, Odem focused into the point of contact, and Riku's body went flying into the grass, tumbling several meters before momentum finished its work. Enough of an opening for Asha to land a second strike against his jaw, a third to the body, a fourth to the forearm, a fifth straight at the man's hand, a sixth at the free one. Both his arms pinned.
 
-"Well played," Dax said, slamming his forehead into hers, the strength draining out of her body all at once.
+"Well played," Dax said, slamming his forehead into hers, the strength draining out of her body.
 
 Asha went down without finishing the seventh strike, the hand that had been reaching for Dax's wrist an instant before going slack against the grass.
 
@@ -52,7 +50,7 @@ Oliver watched all of it from the edge of the crater the metal rain had left beh
 
 He ran for the center, arriving just as Nadia did the same from the opposite side, Impulse in a straight line, straight for Dax's side, no angle, no feint, only the hope that speed would work where technique already hadn't.
 
-Dax absorbed the hit by turning with it, the same economy as always, and answered with an elbow Nadia barely managed to block with her forearm, the bone held, but the whole arm went numb at once, hanging useless for a second before she decided to keep fighting with the other one.
+Dax absorbed the hit by turning with it and answered with an elbow Nadia barely managed to block with her forearm, the bone held, but the whole arm went numb, hanging useless for a second before she decided to keep fighting with the other one.
 
 "DARA!" Oliver shouted. She was already at a dead run. Her eyes locked onto the target. Dax barely managed to turn, not fast enough.
 
@@ -60,19 +58,19 @@ Dax absorbed the hit by turning with it, the same economy as always, and answere
 
 Dara came from behind, and not once. Two Doubles and Dara herself closed on Dax from three angles at once, the same trick that had worked in the Sant'Ambrogio parking garage, except Dax wasn't some ordinary candidate blinded by a flash of light. He read all three shapes in the same instant, discarded the two fakes on something none of them ever caught, a detail of posture, of weight, something a Double couldn't quite copy, and went straight for the real Dara. One single instant, the Odem in his feet doing all the work, a strike to the plexus landed before she could read the whole movement, and left her on her knees, gasping for air. One of the copies wrapped around Dax's back in a lock, the other around his legs, trying to bring him down. The real Dara's face strained against it, her consciousness barely holding on.
 
-Pier tried once more what had already worked against Yegor, he weighted the ground under Dax's feet, the mass multiplying all at once. Dax didn't sink.
+Pier tried once more what had already worked against Yegor, he weighted the ground under Dax's feet, the mass multiplying. Dax didn't sink.
 
-Oliver was the last to reach real range. Anchor first, Dax's body stopped fighting the pull for a second, the same genuine surprise crossing his face that Oliver had already seen once before. He charged both fists with Odem, one and then the other, both blows snapping Dax's head back like a punching bag. A line of blood welled up from his mouth, the smile still there.
+Oliver was the last to reach real range. Anchor first, Dax's body stopped fighting the pull for a second, the surprise Oliver had seen on it once before crossing his face again. He charged both fists with Odem, one and then the other, both blows snapping Dax's head back like a punching bag. A line of blood welled up from his mouth, the smile still there.
 
 Oliver's expression twisted, something like anger crossing his face. He drew back a third strike, but before he could land it, both of Dax's hands had already closed around his clothes.
 
 "Wh..." He didn't get to finish the word before he understood, both copies were unraveling. Dara had lost consciousness. And by then it was already too late.
 
-Dax's knee caught him in the stomach, driving out every bit of air, and for a second he was back in the fight against him in the pit. The hit landed hard enough that for a second he thought he was going to bring up what little he had in his stomach.
+Dax's knee caught him in the stomach, driving out every bit of air, and he was back in the pit, in the fight against him. The hit landed hard enough that he thought he was going to bring up what little he had in his stomach.
 
-He staggered for a second, clumsy steps backward, Dax watching him from above with something like amusement.
+He staggered, clumsy steps backward, Dax watching him from above with something like amusement.
 
-"Give me more, yes! Keep it coming!" Dax said, almost giddy. It was the first time Oliver had seen him like this. And right then, he noticed something he hadn't caught before. Dax's eyes were full of an almost bloody glow, the canines in his mouth slightly longer than before.
+"Give me more, yes! Keep it coming!" Dax said, almost giddy. Oliver had never seen him like this. And right then, he noticed something he hadn't caught before. Dax's eyes were full of an almost bloody glow, the canines in his mouth slightly longer than before.
 
 And in that moment he felt his own body weigh ten times as much, driving him toward the ground. It was Pier.
 
@@ -84,11 +82,11 @@ The two men collided, arms leading, bone against bone wrapped in something more 
 
 The first exchange came down to momentum alone, two weighted bodies meeting mid-charge, neither able to turn aside in time. The impact made a sound that no impact should make, and both of them fell back half a step, Pier with his whole arm numb, Dax with his jaw clenched.
 
-Pier didn't give him time to fully catch his breath. He loaded his own fist with extra weight, the same principle he used against other people's footing, turned now on his own hand, and threw a short hook that Dax blocked with his forearm. The bone held, but the impact drove him back a full step, something no strike from Asha or Nadia had managed all night.
+Pier didn't let him catch his breath. He loaded his own fist with extra weight, the same principle he used against other people's footing, turned now on his own hand, and threw a short hook. Dax took it on his forearm and still lost a full step, something no strike from Asha or Nadia had managed all night.
 
 "That," Dax said, almost to himself, something like respect crossing his face, "just like that."
 
-He didn't get time to say anything else. Riku came in from the flank, half his face swollen and caked in dirt, the push off the ground driving him straight into his side with a charged strike that dug into the point of contact just like the first one of the night. Oliver, still tasting bile in his mouth, closed off the other flank almost at the same time, his fists this time loaded with built-up Momentum.
+He didn't get time to say anything else. Riku came in from the flank, half his face swollen and caked in dirt, the push off the ground driving him straight into Dax's side with a charged strike, like the first one of the night. Still tasting bile, Oliver closed off the other flank almost at the same time, his fists this time loaded with built-up Momentum.
 
 The three of them struck almost together.
 
@@ -96,7 +94,7 @@ Dax took all three hits without going down, his whole body absorbing what no bod
 
 Dax answered the triple with a double.
 
-Pier caught it first, a single blow to the chest loaded with something that was no longer just physical force. He flew back several meters, the weight he'd been holding on himself vanishing all at once as he lost consciousness mid-flight. Riku came next, Dax's leg aimed straight at his face mid-spin. He jumped, his feet loaded with Static.
+Pier caught it first, a single blow to the chest loaded with something that was no longer just physical force. He flew back several meters, the weight he'd been holding on himself vanishing as he lost consciousness mid-flight. Riku came next, Dax's leg aimed straight at his face mid-spin. He jumped, his feet loaded with Static.
 
 Oliver caught the last one, the failed attack against Riku, reused. He held it off with both arms, the strain plain on his face.
 
@@ -110,11 +108,11 @@ The two of them stood facing each other for a moment, Riku's face bruised, Olive
 
 ---
 
-Yegor limped back on his own, his face tight with pain. Lukas arrived from the other end of the field almost at the same moment, breathing hard, the only one of his own group still standing, and from the way the two of them looked at each other for a second before moving, neither needed to say it out loud. Two sides that had spent the whole week without exchanging a word now landed on the same cold math at the same time, alone, neither of them was getting anywhere. Together, there was still something left to take from tonight.
+Yegor limped back on his own, his face tight with pain. Lukas arrived from the other end of the field almost at the same moment, breathing hard, the only one of his own group still standing, and the two of them looked at each other for a second before moving. They hadn't exchanged a word all week, and now they landed on the same cold math, alone, neither of them was getting anywhere. Together, there was still something left to take from tonight.
 
 They went straight for what was left of Valais, not for Dax.
 
-Lukas was the first to find his prey. Pier, still on his knees from Dax's last hit, saw him coming from a distance. Bare fists, nothing charged yet. It didn't do him much good. Lukas absorbed the first hit with his shoulder and locked his arms around Pier before he could pull back, a full hold that drove the air out of his lungs at once.
+Lukas was the first to find his prey. Still on his knees from Dax's last hit, Pier saw him coming from a distance. Bare fists, nothing charged yet. It didn't do him much good. Lukas absorbed the first hit with his shoulder and locked his arms around Pier before he could pull back, a full hold that drove the air out of his lungs at once.
 
 Pier triggered Ballast on his own body, everything he had left, turning himself into dead weight multiplied tenfold in Lukas's arms, a real crack, tendon strained past what it was built to take, and Lukas's grip loosened a degree without fully letting go.
 
@@ -122,7 +120,7 @@ Riku was the first to notice, and moved before Oliver understood why. Nadia reac
 
 They arrived together, Riku struck first, a sharp punch to Lukas's forearm where the tendon was already cracking, and Nadia drove her elbow into his side with all the weight she could gather from one good arm. Lukas took both without breaking his hold, jaw clenched, Pier's still-multiplied weight hanging off his arms like a sentence.
 
-A few meters off, when Oliver turned, Yegor's feint was already halfway there. Oliver read it almost on reflex and braced against a cross that never actually came, Yegor followed up low with the other arm instead, a short shot to the ribs that drove the air out of him. Oliver didn't go down. He answered with an elbow, straight to the temple, and Yegor turned just enough that the blow split his eyebrow instead of putting him on the ground.
+A few meters off, when Oliver turned, Yegor's feint was already halfway there. Oliver read it almost on reflex and braced against a cross that never actually came, Yegor followed up low with the other arm instead, a short shot to the ribs that emptied him. Oliver didn't go down. He answered with an elbow at Yegor's head, and Yegor turned just enough that the blow split his eyebrow instead of putting him on the ground.
 
 "Yegor," Oliver said, almost surprised.
 
@@ -132,7 +130,7 @@ Riku went back to the same arm, the second punch landing right where the first h
 
 Oliver took a second hit from Yegor in the same instant, the fist landing square on his cheekbone, and he tasted blood before he'd even decided to answer it, a short hook, charged with Odem, that sent Yegor stumbling back.
 
-Riku, alone against Lukas now, loaded the last push he had left in him and threw himself at the same arm a third time, a strike charged with electricity aimed straight at the point where the tendon had already given once. This time Lukas's whole arm came apart, unable to hold anything, and Pier dropped to the ground between them, unconscious before he touched the grass, his whole body slack, with no one ever quite sure whether it was the hit, the lack of air, or simply that he had nothing left to stay conscious with.
+Alone against Lukas now, Riku loaded the last push he had left in him and threw himself at the same arm a third time, a strike charged with electricity aimed straight at the point where the tendon had already given once. This time Lukas's whole arm came apart, unable to hold anything, and Pier dropped to the ground between them, unconscious before he touched the grass, his whole body slack, with no one ever quite sure whether it was the hit, the lack of air, or simply that he had nothing left to stay conscious with.
 
 Lukas stayed on his feet, the arm hanging wrong, breath ragged, but on his feet.
 
@@ -146,7 +144,7 @@ Nadia saw both of them coming at once and didn't freeze. She blocked Yegor's fir
 
 Nadia's good arm, the only whole one she had left, gave with the same sound Lukas's had a moment before, and she went down unable to raise either one. Both legs buckled with the pain.
 
-Riku and Oliver converged on Lukas in the same instant, without needing to say so, Riku loading the last push he had left, Oliver releasing all the Momentum he'd built up through the whole exchange with Yegor into one concentrated strike.
+Riku and Oliver converged on Lukas in the same instant, without needing to say so, Riku with whatever push was still in his legs, Oliver releasing all the Momentum he'd built up through the whole exchange with Yegor into one concentrated strike.
 
 Riku's hit landed first, straight to the already-broken arm. Lukas roared, but he didn't fall, planted his feet, the useless arm hanging, and threw the good one blind, pure instinct, no technique left in it. Riku barely dodged it. It was Oliver's fist that closed the account, all his Momentum released at once against the jaw. Lukas folded backward and didn't move again, his whole body slack before it touched the grass. The ground cracked a second later.
 
@@ -154,20 +152,20 @@ Yegor was alone now.
 
 He turned toward the two of them, breath ragged, one arm hanging worse than the other, and still he didn't retreat, he read the distance between Riku and Oliver, the angle between them, and something in his expression shifted, calculating.
 
-Oliver triggered Swap without warning, Riku's position and Yegor's trading places at once, he'd meant to land it behind him, but he'd miscalculated, half a step off, just enough for Yegor to turn in time to block. It didn't matter much. Oliver, the only one who knew in advance where Yegor would materialize, already had his fist charged and waiting at the exact spot, the strike landed clean on his side, a second before the Russian finished turning around.
+Oliver triggered Swap without warning, Riku's position and Yegor's trading places at once, he'd meant to land it behind him, but he'd miscalculated, half a step off, just enough for Yegor to turn in time to block. It didn't matter much. Oliver, the only one who knew in advance where Yegor would materialize, already had his fist charged and waiting where he'd appear, the strike landed clean on his side, a second before the Russian finished turning around.
 
-Yegor stumbled back, and Oliver didn't give him time to recover his balance. He triggered Swap on himself, his position and Yegor's inverted in a blink, and reappeared with his fist already halfway there, the only one of the three who knew in advance exactly where he'd be standing. The blow sank into the man's ribs, and Riku closed in from the other flank in the same instant, a short jolt that tore a hoarse scream out of him.
+Yegor stumbled back, and Oliver didn't give him time to recover his balance. He triggered Swap on himself, his position and Yegor's inverted in a blink, and reappeared with his fist already halfway there. The blow sank into the man's ribs, and Riku closed in from the other flank in the same instant, a short jolt that tore a hoarse scream out of him.
 
 Yegor didn't stay put. He read the pattern, two hits in a row, always right after a swap, and instead of waiting for the third, he loaded the last of his Arsenal into the ground under his own feet, a blast that launched him out of both their reach, gaining real distance for the first time in the whole fight.
 
-It didn't do him much good. Oliver was already running at him, and halfway there he vanished again, Swap, his position for Yegor's once more, and reappeared already turned, his fist charged before the swap had even finished closing. Yegor took the hit full on, no time to read it this time, and the impact left him open just long enough for Riku to arrive from behind, his whole push off the ground released in one strike to the chest that lifted him off the ground.
+It bought him nothing. Oliver was already running at him, and halfway there he vanished again, Swap, his position for Yegor's once more, and reappeared already turned, his fist charged before the swap had even finished closing. Yegor took the hit full on, no time to read it this time, and the impact left him open just long enough for Riku to arrive from behind, his whole push off the ground released in one strike to the chest that lifted him off the ground.
 
 Yegor dropped to his knees, but not all the way down.
 
-And when Oliver triggered Swap once more to put Riku right on top of him and finish it up close, Yegor was already waiting for it. He'd read the pattern backward, not where Oliver would appear, but when the follow-up strike would land. His fist caught him mid-swap, in the exact instant Riku's body finished materializing and hadn't yet found its balance, a sharp blow, straight to the temple, and this time Riku actually went down, none of the flickers of trying to get back up that he'd shown every other time that night.
+And when Oliver triggered Swap once more to put Riku right on top of him and finish it up close, Yegor was already waiting for it. He'd read the pattern backward, not where Oliver would appear, but when the follow-up strike would land. His fist caught him mid-swap, in the instant Riku's body finished materializing and hadn't yet found its balance, a sharp blow, straight to the temple, and this time Riku actually went down, none of the flickers of trying to get back up that he'd shown every other time that night.
 
-Oliver saw Riku fall and didn't stop to process it. He triggered Swap, his position for Yegor's once more, the man, still on his knees, didn't even have time to raise his good arm. The final strike closed his eyes before his body finished tipping sideways onto the grass, a punch to the jaw that shook his whole frame, already unconscious, against the ground.
+Oliver saw Riku fall and didn't stop to process it. He triggered Swap one last time, and the man, still on his knees, didn't even have time to raise his good arm. The final strike closed his eyes before his body finished tipping sideways onto the grass, a punch to the jaw that shook his whole frame, already unconscious, against the ground.
 
-Oliver stood there alone, his lungs burning, and looked around, Asha, Nadia, Dara, Pier, Riku, Lukas, Yegor, all of them down, in varying degrees of consciousness, none of them able to get up in time for anything anymore.
+Oliver stood there, his lungs burning, and looked around, Asha, Nadia, Dara, Pier, Riku, Lukas, Yegor, all of them down, in varying degrees of consciousness, none of them able to get up in time for anything anymore. At his feet, one of the folding seats had landed upright on the grass, ready for someone to sit in it.
 
 He was alone.

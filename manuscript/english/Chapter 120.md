@@ -8,7 +8,7 @@ Lev broke the well ice every morning with the same splintered-handled mallet, an
 
 He cut the firewood without the Domain's help, that he saved for things that actually needed it. The roof, for instance. Every two or three days he'd climb up in spiked boots and pull the heat gathered under the south-facing shingles, the heat that half-melted the snow and let it turn into a sheet of ice heavy enough to snap a beam under its own weight if nobody did anything. He'd concentrate it at one point in the gutter, release it all at once, and twenty meters of soft snow would come down in a single dull sigh. Halvard's reindeer, in the neighboring pen, had stopped spooking at the noise. They'd gotten used to him before any person had.
 
-He knew exactly how much he could take from a thing without ruining it, how much cold to pull from a pipe before the metal itself started to give, how much heat to steal from a river stone before it cracked from the inside without warning. That calculation, more than the strength, was the part nobody in the valley would have known how to name if they'd seen it. They didn't need to know. It was enough that the well kept giving water and the roof stayed standing.
+He knew how much he could take from a thing without ruining it, how much cold to pull from a pipe before the metal itself started to give, how much heat to steal from a river stone before it cracked from the inside without warning. That calculation, more than the strength, was the part nobody in the valley would have known how to name if they'd seen it. They didn't need to know. It was enough that the well kept giving water and the roof stayed standing.
 
 He ate alone, radio off most of the day because the news from beyond the valley never changed what he had to do that afternoon. At midday he'd sit for a while on the front step, no coat, letting the weak February sun touch his face while the fog of his own breath dissolved without him having to do anything about it, the one moment of the day he wasn't touching anything, fixing anything, carrying the weight of any body besides his own.
 
@@ -26,15 +26,15 @@ The channel opened into a wide backwater there, after three kilometers of narrow
 
 "I know," Park said.
 
-He didn't add anything else, and Marc didn't push, though he lingered a second too long looking at him before heading back to his post. There was something different in the way Park held the silence that night, not the usual calculated calm, but something closer to certainty, a certainty with no new data behind it. Elena had noticed too, without saying so. Sofia, the scar still pulling under her sleeve, was the only one who held his gaze a moment before taking position, as if she expected Park to explain where that confidence came from and already knew, in advance, that he wouldn't.
+He didn't add anything else, and Marc didn't push, though he lingered a second too long looking at him before heading back to his post. Park held the silence differently that night, closer to certainty than to his usual calculated calm, a certainty with no new data behind it. Elena had noticed too, without saying so. Sofia, the scar still pulling under her sleeve, was the only one who held his gaze a moment before taking position.
 
-The real odds of them showing up exactly there, Park calculated without telling anyone, didn't reach one in four. He took his post anyway, on the stretch of bank closest to the water, and waited with the kind of patience that doesn't invite discussion.
+The real odds of them showing up there, Park calculated without telling anyone, didn't reach one in four. He took his post anyway, on the stretch of bank closest to the water, and waited with the kind of patience that doesn't invite discussion.
 
-The river carried more noise there than it let on from the bridge, water against stone, against root, against the team's own silence spread through the dark. Elena checked the map by a half-covered light, jaw tight the way it gets after three days of reading an ever-staler trail. Sofia hadn't moved from her spot since they arrived, hand near the scar without touching it, watching the black water as if she expected it to hand back something different from what it had taken from her on that loading dock. Nobody mentioned the smoking gap in the canal wall, or the two shapes swimming for the far bank faster than exhaustion should have allowed. No one needed to. They were all carrying the same tally without saying it out loud.
+The river carried more noise there than it let on from the bridge, water against stone, against root, against the team's own silence spread through the dark. Elena checked the map by a half-covered light, jaw tight the way it gets after three days of reading an ever-staler trail. Sofia hadn't moved from her spot since they arrived, hand near the scar without touching it, watching the black water like it had owed her something since the loading dock. Upriver a dog barked at intervals, always three times, and nobody in the village seemed inclined to stop it. Nobody mentioned the smoking gap in the canal wall, or the two shapes swimming for the far bank faster than exhaustion should have allowed. They were all carrying the same tally without saying it out loud.
 
 ---
 
-He found him before dawn, and it wasn't the perimeter that did it. It was chance, Park walking the edge of a bend that wasn't his to cover, following an instinct he didn't bother naming even to himself.
+He found him before dawn, and chance did it, Park walking the edge of a bend that wasn't his to cover, following an instinct he didn't bother naming even to himself.
 
 Lev came out of the water alone, on all fours in the mud, clothes plastered to his body and hair hanging over his face. He didn't run at the sight of Park. He had nothing left to run with. He stayed there, half risen, turning his head to both sides of the bank with a panic that looked nothing like a fleeing man's, the panic of someone searching for something and unable to find even the right spot to start looking.
 
@@ -42,13 +42,13 @@ Lev came out of the water alone, on all fours in the mud, clothes plastered to h
 
 "You're alone," Park said.
 
-That was enough to make Lev truly see him, and what crossed his face wasn't recognition of danger. It was something older, something he'd already been carrying before he ever left the water.
+That was enough to make Lev truly see him, and what crossed his face was older than any recognition of danger, something he'd been carrying before he ever left the water.
 
 He lunged with no plan behind it, a closed-fist swing Park blocked without real effort, and felt, in the same instant of contact, Lev trying to pull something out of the air between them, a half-formed tug of heat, clumsy, incomplete, that came apart before it turned into anything. There was no reserve left to draw from. A month of running had taken that first, before the strength in his arms, before his voice.
 
 Up close, in the gray light starting to filter through the trees, Lev looked nothing like his file. Knuckles split and not fully healed. Lips cracked in two separate places, one of them bleeding again with the effort. Under the soaked shirt, the outline of ribs more visible than they'd ever been in the Valais photographs. He smelled of river mud and something older, sour, the smell of a body that had spent weeks burning through whatever it no longer had to spare.
 
-Lev swung again, no heat behind it this time, just body against body, and Park let the weight of the impact land exactly where his Domain had been quietly accumulating for half an hour without anyone noticing. The impact sounded wrong, a dry crack that should have dropped Park and instead bent Lev's wrist back against his own chest with a wet snap, and the sound he made wasn't rage.
+Lev swung again, no heat behind it this time, just body against body, and Park let the weight of the impact land where his Domain had been quietly accumulating for half an hour without anyone noticing. The impact sounded wrong, a dry crack that should have dropped Park and instead bent Lev's wrist back against his own chest with a wet snap, and the sound he made wasn't rage.
 
 There was no elegance in what followed. Lev bounced off the mud like he'd hit something weighing three times what it looked like, got up once more on pure reflex, the wrist already useless at his side, and didn't try a third time. He stayed down, face half-sunk in the mud, swallowing more of it than air, shoulders shaking with a tremor that wasn't cold.
 
@@ -64,7 +64,7 @@ He lay there a moment, breathing mud more than air, and then said it again, quie
 
 ---
 
-Park thought of Zoltán Báthory, on the bridge, the exact second he'd let the Grillete's strike through on purpose so he could send it back multiplied, the cleanest decision he'd ever made, because there was nothing in Zoltán that deserved anything else. And he thought of Oliver, long before any of this, a collapse on an eighth floor and a decision not to treat him as a case file when every protocol said he should. The other cleanest decision he'd ever made, for the exact opposite reason.
+Park thought of Zoltán Báthory, on the bridge, the second he'd let the Grillete's strike through on purpose so he could send it back multiplied, the cleanest decision he'd ever made, because there was nothing in Zoltán that deserved anything else. And he thought of Oliver, long before any of this, a collapse on an eighth floor and a decision not to treat him as a case file when every protocol said he should. The other cleanest decision he'd ever made, for the opposite reason.
 
 Two ways of looking at someone on the ground in front of him. Never the same, and yet every time he had to choose between them he caught himself asking the same question, what did this particular person deserve, not what the file said they deserved. Lev wasn't Zoltán. He wasn't Oliver either. He was something without a name yet, halfway between the two decisions, and Park was going to have to invent a third with no real precedent to hold it up.
 
@@ -86,11 +86,11 @@ Lev lifted his head for the first time since he'd gone down, something like hope
 
 "Are you going to..."
 
-"I can swim faster than you can swim right now," Park said. "And I know exactly where this current ends before it opens into the lake. You don't."
+"I can swim faster than you can swim right now," Park said. "And I know where this current ends before it opens into the lake. You don't."
 
-It wasn't entirely true, and Park knew it as he said it. What he knew with the same certainty, and didn't say, was that if Sabine really had gone under where Lev believed, there was no one, not him, not Lev, not the whole team, who could change the outcome now. He said it anyway, in exactly the tone it needed to sound like a promise and not something else.
+It wasn't entirely true, and Park knew it as he said it. What he knew with the same certainty, and didn't say, was that if Sabine really had gone under where Lev believed, there was no one, not him, not Lev, not the whole team, who could change the outcome now. He said it anyway, in the tone that would make it sound like a promise.
 
-Lev pulled himself up however he could, staggering, and turned back toward the water without Park making any move to stop him. He stood on the bank a moment, watching him wade back into the current with arms that barely answered him anymore, and didn't move again until Lev's head disappeared past the first bend.
+Lev pulled himself up however he could, staggering, and turned back toward the water without Park making any move to stop him. Park stood on the bank a moment, watching him wade back into the current with arms that barely answered him anymore, and didn't move again until Lev's head disappeared past the first bend.
 
 ---
 
@@ -112,7 +112,7 @@ Nobody said out loud what all three were thinking at the same time, because sayi
 
 "Or explain what's happened to him," Sofia said.
 
-Neither of them finished the sentence that came after that. Marc bagged Park's phone without anyone asking him to, the exact gesture of someone who's already seen how something without a name yet gets documented. Elena stayed looking at the footprints in the mud, Park's clear, the others dragged, as if trying to read in them the same kind of irregular texture she'd spent three days reading in Lev and Sabine's trail, without finding anything that looked like an answer.
+Neither of them finished the sentence that came after that. Marc bagged Park's phone without anyone asking him to, like someone who'd seen this kind of thing get documented before. Elena stayed looking at the footprints in the mud, Park's clear, the others dragged, reading them the way she'd read Lev and Sabine's trail for three days, and finding nothing that looked like an answer.
 
 ---
 
@@ -120,7 +120,7 @@ The call came in before they could decide who'd take the first step toward the o
 
 It was Park.
 
-The hospital smelled of disinfectant and the damp of three people who'd spent the night in the water. Park stood by the doorway of the room, mud still cracking dry on his shirt, looking toward the gurney where Lev lay unconscious, an IV in his arm, chest rising and falling with a machine's forced rhythm.
+The hospital smelled of disinfectant and the damp of three people who'd spent the night in the water. Park stood by the doorway of the room, mud still cracking dry on his shirt, looking toward the gurney where Lev lay unconscious, an IV in his arm, chest rising and falling with a machine's forced rhythm. The television in the corner was on with the sound off, a weather map nobody was watching.
 
 In the chair by the window, eyes swollen from crying and an emergency blanket over shoulders that had stopped shaking, Sabine watched him without saying anything. She had a makeshift bandage on her forearm, superficial, nothing that would have needed a hospital on its own. Someone had given her dry clothes from somewhere. No one, yet, had asked her what she remembered from the hours before Park found her, lying on the ground and covered in mud.
 
