@@ -6,7 +6,7 @@ Habían salido a las 02:15. Seo al frente, Kim y Bak detrás, una distancia de t
 
 A los veinte minutos, Seo levantó el puño.
 
-La gwisin estaba en el claro, a unos doce metros. De pie, quieta. Seo había visto gwisin en Korea desde los diecinueve años y llevaba doce semanas en esta isla específica, y todavía había algo en los del sector dos que le costaba un segundo absorber, la cara era demasiado cara. No una aproximación de cara humana, los rasgos de una persona concreta, el tipo de nariz, las líneas alrededor de los ojos, el peso específico de la mandíbula. Llevaba ropa de los años cincuenta, tela oscura de lana, y la ropa también era demasiado ropa, los pliegues caían donde los pliegues caen, el dobladillo tenía el deshilachado del uso. La primera vez que Seo había visto una en esta zona, había tardado tres segundos en activar el protocolo porque su cerebro estaba intentando encontrar a la persona detrás de la forma. No había persona. Eso era precisamente el problema.
+La gwisin estaba en el claro, a unos doce metros. De pie, quieta. Seo había visto gwisin en Korea desde los diecinueve años y llevaba doce semanas en esta isla específica, y todavía había algo en los del sector dos que le costaba un segundo absorber, la cara era demasiado cara. No una aproximación de cara humana, los rasgos de una persona concreta, el tipo de nariz, las líneas alrededor de los ojos, el peso específico de la mandíbula. Llevaba ropa de los años cincuenta. La primera vez que Seo había visto una en esta zona, había tardado tres segundos en activar el protocolo porque su cerebro estaba intentando encontrar a la persona detrás de la forma. No había persona. Eso era precisamente el problema.
 
 La gwisin no se movió. Miraba.
 
@@ -16,7 +16,7 @@ El segundo apareció a la izquierda.
 
 Quince metros, entre dos árboles. La misma ropa de los cincuenta, diferente cara, esta de hombre, mayor, con las manos colgando a los lados. No miraba a la primera gwisin. Los miraba a ellos.
 
-Bak lo vio cuando Seo ya estaba contando. Sector dos, territorio de gwisin individuales, patrón de presencia conocido. Dos en proximidad era raro pero no inaudito si compartían zona de origen. Seo estaba a punto de dar la señal para continuar con la primera cuando el lector pitó.
+Bak lo vio cuando Seo ya estaba contando. Dos en proximidad era raro pero no inaudito si compartían zona de origen. Seo estaba a punto de dar la señal para continuar con la primera cuando el lector pitó.
 
 El tercero estaba detrás. Treinta metros. Entre el equipo y el camino de vuelta.
 
@@ -28,7 +28,7 @@ El aparato cerró. Lectura en la pantalla, Nivel 3.
 
 El sector marcaba Nivel 2.
 
-Los otros dos se movieron. No rápido, el movimiento de un gwisin era el de algo que se desplaza sin usar las piernas para desplazarse, presencia que cambia de posición más que cuerpo que avanza. Pero la dirección era hacia ellos y los ángulos que Seo había querido romper se estaban cerrando de todas formas. Bak interpuso el cuerpo entre Seo y el más cercano, el hombre mayor, el que tenía las manos colgando, y el gwisin pasó a través del espacio de Bak sin detenerse.
+Los otros dos se movieron. No rápido, el movimiento de un gwisin no era rápido de entrada, aparecían y desaparecían. Sin anunciar nada.
 
 Pasó a través del espacio de Bak.
 

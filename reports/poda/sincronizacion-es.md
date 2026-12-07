@@ -59,4 +59,4 @@ No hay que llevarlas: ya están en español y en inglés.
 | 11 | Poda ligera, sin cortes de trama | — |
 | 59 (afina) | Escena de Voss a solas fundida en la de Park; ediciones del autor de RR en el diálogo Voss–Park (espejo, "on the record", Grayhaven); diálogos aclarados, ver `reports/afina/en-cap-59.md` | — |
 | varios (oficio) | Analogías informáticas del Oliver anterior al retcon sustituidas en ES y EN a la vez, ver `reports/afina/oficio-oliver.md`; ya sincronizado | — |
-| 22 (autor) | Ediciones del autor en RR: fuera la frase de la ropa demasiado ropa, fuera "Sector two was territory of individual gwisin...", el movimiento de los gwisin reescrito ("Not fast... they appeared and disappeared"), "It passed through the space Bak occupied" | Pendiente de llevar al ES |
+| 22 (autor) | Ediciones del autor en RR: fuera la frase de la ropa demasiado ropa, fuera "Sector two was territory of individual gwisin...", el movimiento de los gwisin reescrito ("Not fast... they appeared and disappeared"), "It passed through the space Bak occupied" | Llevado al ES |
