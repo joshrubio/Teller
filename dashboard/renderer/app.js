@@ -32,6 +32,29 @@ const ICONS = {
   shield: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4',
   folder: 'M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z',
   'arrow-left': 'M19 12H5M12 19l-7-7 7-7',
+  users: 'M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75',
+  zap: 'M13 2L3 14h9l-1 8 10-12h-9l1-8z',
+  link: 'M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7',
+  mic: 'M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3zM19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8',
+  heart: 'M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z',
+  bug: 'M8 2l1.9 1.9M16 2l-1.9 1.9M9 7.1V6a3 3 0 0 1 6 0v1.1M12 20a6 6 0 0 1-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3a6 6 0 0 1-6 6zM12 20v-9M6.5 13H2M17.5 13H22M3 21c0-2.1 1.7-3.9 3.8-4M20.9 21c0-2.1-1.7-3.9-3.8-4',
+  file: 'M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8',
+  terminal: 'M4 17l6-6-6-6M12 19h8',
+  sun: 'M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4',
+  moon: 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z',
+  chevron: 'M9 18l6-6-6-6',
+  'arrow-right': 'M5 12h14M12 5l7 7-7 7',
+  edit: 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z',
+  search: 'M21 21l-4.3-4.3M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16z',
+  check: 'M20 6L9 17l-5-5',
+  x: 'M18 6L6 18M6 6l12 12',
+  flag: 'M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7',
+  compass: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM16 8l-2 6-6 2 2-6z',
+  play: 'M5 3l14 9-14 9V3z',
+  clipboard: 'M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 2h6v4H9z',
+  globe2: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18',
+  save: 'M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2zM17 21v-8H7v8M7 3v5h8',
+  cpu: 'M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2M6 5h12a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM9 9h6v6H9z',
   tag: 'M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8zM7 7h.01',
 };
 function icon(name, size) {
@@ -57,32 +80,32 @@ const fmt = n => n.toLocaleString('es');
 const proj = () => state.data.projects.find(p => p.id === state.project);
 
 /* ---------- terminal ---------- */
-let term, fit, termStarted = false;
+let term, fit, termStarted = false, claudeOn = false;
 function initTerm() {
-  term = new Terminal({ fontSize: 13, fontFamily: 'Consolas, monospace', theme: { background: '#0f1519' }, cursorBlink: true });
+  term = new Terminal({ fontSize: 13, fontFamily: 'Consolas, monospace', theme: termTheme(), cursorBlink: true });
   fit = new FitAddon.FitAddon();
   term.loadAddon(fit);
   term.open($('#term'));
   term.onData(d => window.teller.term.input(d));
   window.teller.term.onData(d => term.write(d));
-  window.teller.term.onExit(() => { termStarted = false; term.write('\r\n[terminal cerrada]\r\n'); });
+  window.teller.term.onExit(() => { termStarted = false; claudeOn = false; term.write('\r\n[terminal cerrada]\r\n'); });
   new ResizeObserver(() => doFit()).observe($('#term'));
 }
 function doFit() {
   if (!term || $('#dock').classList.contains('hidden')) return;
-  try { fit.fit(); window.teller.term.resize(term.cols, term.rows); } catch { /* sin tamaño aún */ }
+  try { const d = fit.proposeDimensions(); if (d) term.resize(d.cols, Math.max(2, d.rows - 1)); window.teller.term.resize(term.cols, term.rows); } catch { /* sin tamaño aún */ }
 }
 function setDock(open) {
   $('#dock').classList.toggle('hidden', !open);
   $('#dock-resize').classList.toggle('hidden', !open);
-  $('#btn-term').classList.toggle('on', open);
+  document.querySelectorAll('.btn-term').forEach(b => b.classList.toggle('on', open));
   localStorage.setItem('dock', open ? '1' : '0');
   if (open) ensureTerm(); else doFit();
 }
 function ensureTerm() {
   $('#dock').classList.remove('hidden');
   $('#dock-resize').classList.remove('hidden');
-  $('#btn-term').classList.add('on');
+  document.querySelectorAll('.btn-term').forEach(b => b.classList.add('on'));
   if (!termStarted) { termStarted = true; doFit(); window.teller.term.start(term.cols, term.rows); }
   doFit();
 }
@@ -92,6 +115,15 @@ function sendText(text, enter) {
   setTimeout(() => { window.teller.term.input(text + (enter ? '\r' : '')); term.focus(); }, wasStarted ? 0 : 900);
 }
 function prompt(text) { sendText(text, false); }
+function startClaude() { claudeOn = true; sendText('claude', true); }
+/* Escribe la petición en la terminal sin enviarla. Si Claude aún no está abierto, la deja como argumento de `claude`. */
+function askClaude(text) {
+  const t = text.replace(/\s+/g, ' ').trim();
+  if (claudeOn) { prompt(t); return; }
+  claudeOn = true;
+  prompt(`claude '${t.replace(/'/g, "''")}'`);
+}
+function askBtn(label, text, cls) { return h('button', { class: cls || '', onclick: e => { e.stopPropagation(); askClaude(text); } }, label); }
 
 /* ---------- datos ---------- */
 function chapterStatus(c) {
@@ -141,7 +173,7 @@ function fillProjectSelect() {
 
 /* ---------- vistas ---------- */
 const nav = { stack: [], last: null, restoring: false };
-const snap = () => ({ view: state.view, project: state.project, arc: state.arc, chapter: state.chapter, vChapter: state.vChapter, vLang: state.vLang, vMode: state.vMode, node: state.node, tag: state.tag });
+const snap = () => ({ view: state.view, project: state.project, arc: state.arc, chapter: state.chapter, vChapter: state.vChapter, vLang: state.vLang, vMode: state.vMode, node: state.node, tag: state.tag, mod: state.mod });
 const snapKey = s => JSON.stringify(s);
 function goBack() {
   const prev = nav.stack.pop();
@@ -164,49 +196,39 @@ function renderNow() {
   document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('on', b.dataset.view === state.view));
   const v = $('#view');
   const scroll = v.scrollTop;
-  const fn = { resumen: viewResumen, obra: viewObra, sistema: viewSistema, nodos: viewNodos, versiones: viewVersiones, auditoria: viewAuditoria }[state.view];
-  const back = h('button', { class: 'back', disabled: nav.stack.length ? null : 'disabled', title: 'Volver (Alt+←)', onclick: goBack }, icon('arrow-left', 16), 'Atrás');
-  v.replaceChildren(h('div', { class: 'topbar' }, back), fn());
+  const fn = { resumen: viewResumen, obra: viewObra, sistema: viewSistema, nodos: viewNodos, versiones: viewVersiones, auditoria: viewAuditoria, traducir: viewTraducir }[state.view];
+  const out = fn();
+  const detail = out.querySelector ? out.querySelector(':scope .detail') : null;
+  if (detail) detail.remove();
+  const drawer = $('#drawer');
+  if (detail) { drawer.replaceChildren(detail); drawer.classList.add('open'); } else { drawer.classList.remove('open'); }
+  v.classList.toggle('has-drawer', !!detail);
+  v.replaceChildren(topbar(), h('div', { class: 'page' }, out));
   v.scrollTop = scroll;
 }
-
-function viewResumen() {
-  const p = proj();
-  const written = p.chapters.filter(c => c.es || c.en);
-  const words = written.reduce((a, c) => a + ((c.es || c.en).words || 0), 0);
-  const both = p.chapters.filter(c => c.es && c.en).length;
-  const onlyEs = p.chapters.filter(c => c.es && !c.en).length;
-  const last = [...written].sort((a, b) => Math.max(b.es?.mtime || 0, b.en?.mtime || 0) - Math.max(a.es?.mtime || 0, a.en?.mtime || 0)).slice(0, 6);
-  const books = p.structure?.books || [];
-  return h('div', {},
-    h('h1', {}, p.title),
-    h('div', { class: 'sub' }, p.parent ? 'Obra hija de ' + p.parent : 'Proyecto principal'),
-    h('div', { class: 'cards' },
-      card(fmt(written.length), 'capítulos escritos', 'book'),
-      card(fmt(words), 'palabras (ES si existe, si no EN)', 'type'),
-      card(both + ' / ' + written.length, 'con ES y EN', 'globe', 'en'),
-      card(onlyEs, 'solo en español, sin traducir', 'alert', 'warn'),
-      card(p.nodes.length, 'nodos de canon', 'layers'),
-    ),
-    h('h2', {}, 'Estado del proyecto'),
-    h('div', { class: 'status-text' }, p.stateStatus || '(sin línea Status en state.md)'),
-    h('div', { class: 'sub', style: 'margin-top:6px' }, 'state.md actualizado ' + (p.updated || '—')),
-    books.length ? h('h2', {}, 'Libros') : null,
-    h('div', { class: 'cards' }, books.map(b => {
-      const bs = { from: b.from, to: b.to };
-      const st = arcStats(p, bs);
-      const pct = Math.round(100 * st.written / Math.max(1, b.to != null ? b.to - b.from + 1 : st.written));
-      return h('div', { class: 'card book-card', style: 'cursor:pointer', onclick: () => { state.view = 'obra'; state.arc = b.arcs[b.arcs.length - 1].id; render(); } },
-        h('div', { class: 'bk-top' }, tile('book', b.status === 'complete' ? '' : 'warn'), b.to != null ? h('span', { class: 'ringwrap' }, ring(pct, 44), h('b', {}, pct)) : null),
-        h('div', { class: 'big' }, b.title.es),
-        h('div', { class: 'lbl' }, `Cap ${b.from}–${b.to ?? '…'} · ${b.arcs.length} arcos`),
-        h('div', { class: 'lbl' }, `${st.written} escritos · ${fmt(st.words)} palabras`),
-        h('span', { class: 'pill ' + (b.status === 'complete' ? 'ok' : 'warn') }, b.status === 'complete' ? 'completo' : 'en progreso'));
-    })),
-    last.length ? h('h2', {}, 'Últimos capítulos tocados') : null,
-    h('div', { class: 'chips' }, last.map(c => chip(c))),
-  );
+function topbar() {
+  const back = h('button', { class: 'tbtn', disabled: nav.stack.length ? null : 'disabled', title: 'Volver (Alt+←)', onclick: goBack }, icon('arrow-left', 16), 'Atrás');
+  const dark = document.documentElement.dataset.theme === 'dark';
+  const theme = h('button', { class: 'tbtn icon', title: dark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro', onclick: toggleTheme }, icon(dark ? 'sun' : 'moon', 16));
+  const open = !$('#dock').classList.contains('hidden');
+  const term = h('button', { class: 'tbtn btn-term' + (open ? ' on' : ''), title: 'Mostrar u ocultar la terminal (Ctrl+`)', onclick: () => setDock($('#dock').classList.contains('hidden')) }, icon('terminal', 16), 'Terminal');
+  return h('div', { class: 'topbar' }, back, h('div', { class: 'tb-right' }, theme, term));
 }
+function applyTheme(mode) {
+  document.documentElement.dataset.theme = mode;
+  localStorage.setItem('theme', mode);
+  if (term) term.options.theme = termTheme();
+}
+function toggleTheme() { applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'); render(); }
+function termTheme() {
+  const cs = getComputedStyle(document.documentElement), g = n => cs.getPropertyValue(n).trim();
+  const dark = document.documentElement.dataset.theme === 'dark';
+  const ansi = dark
+    ? { black: '#2a343c', red: '#f0737c', green: '#3ee0b7', yellow: '#e6c15c', blue: '#6db3f2', magenta: '#c49cf0', cyan: '#5fd3e0', white: '#dbe5ea', brightBlack: '#6b7a85', brightRed: '#ff8c94', brightGreen: '#6df0cd', brightYellow: '#f3d684', brightBlue: '#92c8f7', brightMagenta: '#d7b8f6', brightCyan: '#8be4ee', brightWhite: '#ffffff' }
+    : { black: '#1d2830', red: '#c62f3a', green: '#0b7f5f', yellow: '#946200', blue: '#1f66c2', magenta: '#8f43b8', cyan: '#0f7d8c', white: '#5b6872', brightBlack: '#8b979f', brightRed: '#d94a54', brightGreen: '#0e9a76', brightYellow: '#b57a00', brightBlue: '#3a80d8', brightMagenta: '#a65ccc', brightCyan: '#1996a8', brightWhite: '#1d2830' };
+  return { background: g('--term-bg'), foreground: g('--term-fg'), cursor: g('--acc'), cursorAccent: g('--term-bg'), selectionBackground: g('--term-sel'), ...ansi };
+}
+
 function card(big, lbl, ic, tone) { return h('div', { class: 'card' }, tile(ic || 'book', tone), h('div', { class: 'big' }, big), h('div', { class: 'lbl' }, lbl)); }
 
 function chip(c) {
@@ -242,20 +264,17 @@ function viewObra() {
           const st = arcStats(p, a);
           const span = (a.to ?? (a.from + Math.max(st.written, 1) - 1)) - a.from + 1;
           return h('div', { class: 'seg' + (a.id === state.arc ? ' on' : ''), style: `flex:${span} 1 0`, onclick: () => { state.arc = a.id; state.chapter = null; render(); } },
-            h('div', { class: 'seg-in' }, h('div', {}, h('div', { class: 't' }, a.title.es), h('div', { class: 'r' }, `${a.from}–${a.to ?? '…'} · ${st.written}/${st.total}`)), a.to != null ? ring(Math.round(100 * st.written / Math.max(st.total, 1)), 26) : null));
+            h('div', { class: 'seg-in' }, h('div', { class: 'seg-txt' }, h('div', { class: 't', title: a.title.es }, a.title.es), h('div', { class: 'r' }, `${a.from}–${a.to ?? '…'} · ${st.written}/${st.total}`)), a.to != null ? h('span', { class: 'ringsvg' }, ring(Math.round(100 * st.written / Math.max(st.total, 1)), 26)) : null));
         })));
     }),
     h('div', { class: 'legend' },
       legend('both', 'ES + EN'), legend('es', 'solo ES'), legend('en', 'solo EN'), legend('none', 'sin escribir'), legend('disc', 'descartado')),
     arcPanel(p, bookSel, arcSel),
   );
-  return h('div', {}, h('h1', {}, 'Obra'), h('div', { class: 'sub' }, 'Libros, arcos y tramos desde plot/structure.yml. Haz clic en un arco y luego en un capítulo.'),
-    h('div', { class: 'split' }, left, ch ? chapterDetail(p, ch) : h('div', { class: 'detail' }, h('div', { class: 'kv' }, 'Selecciona un capítulo para ver su detalle.'))));
+  return h('div', {}, h('h1', {}, 'Obra'), h('div', { class: 'sub' }, 'Libros, arcos y tramos desde plot/structure.yml. Elige un arco y luego un capítulo: su ficha se abre a la derecha.'),
+    left, ch ? chapterDetail(p, ch) : null);
 }
-function legend(cls, text) {
-  const colors = { both: '#dff5ec', es: '#fdf0d6', en: '#e1eefb', none: 'transparent', disc: '#ccc' };
-  return h('span', {}, h('i', { style: `background:${colors[cls]}${cls === 'none' ? ';border-style:dashed' : ''}` }), text);
-}
+function legend(cls, text) { return h('span', {}, h('i', { class: cls }), text); }
 
 function arcPanel(p, book, arc) {
   const st = arcStats(p, arc);
@@ -277,6 +296,7 @@ function chapterDetail(p, c) {
   const written = c.es || c.en;
   const wc = x => x ? `${fmt(x.words)} palabras · ${new Date(x.mtime).toLocaleString('es')}` : '—';
   return h('div', { class: 'detail' },
+    h('button', { class: 'close', title: 'Cerrar', onclick: () => { state.chapter = null; render(); } }, icon('x', 14)),
     h('h4', {}, `Cap ${c.n}${c.title ? ' — ' + c.title : ''}`),
     c.titleEn && c.titleEn !== c.title ? h('div', { class: 'kv' }, c.titleEn) : null,
     h('div', { class: 'kv' }, 'Arco: ' + (arc ? arc.title.es : '—')),
@@ -470,58 +490,6 @@ function viewAuditoria() {
         h('td', { class: Math.abs(r.dev) > 0.2 ? 'minus' : 'kv' }, r.a.ratio.toFixed(2)), h('td', { class: r.a.gaps ? 'minus' : 'kv' }, r.a.gaps), h('td', { class: r.a.lens ? 'plus' : 'kv', style: r.a.lens ? 'color:var(--warn)' : '' }, r.a.lens), h('td', {}, r.score.toFixed(1)))))));
 }
 
-function viewSistema() {
-  const d = state.data;
-  return h('div', {},
-    h('h1', {}, 'Sistema'),
-    h('div', { class: 'sub' }, 'Carpetas de Teller, bundles que carga cada tarea, y los comandos y skills disponibles.'),
-    h('h2', {}, 'Estructura de carpetas'),
-    h('div', { class: 'tree' }, d.folders.map(f => h('div', {},
-      h('div', { class: 'row' }, h('span', { class: 'n mono' }, f.name + (f.kind === 'dir' ? '/' : '')), h('span', { class: 'kv' }, f.kind === 'dir' ? `${fmt(f.files)} archivos` : `${fmt(f.size)} B`)),
-      f.children && f.children.length ? h('div', { class: 'kids' }, f.children.map(k => h('div', { class: 'row' }, h('span', { class: 'n mono' }, k.name + '/'), h('span', { class: 'kv' }, `${fmt(k.files)} archivos`)))) : null))),
-    h('h2', {}, 'Bundles'),
-    h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Bundle'), h('th', {}, 'Tarea'), h('th', {}, 'Actualizado'), h('th', {}, 'Menciona'))),
-      h('tbody', {}, d.bundles.map(b => h('tr', { class: 'click', onclick: () => window.teller.reveal(b.path) },
-        h('td', { class: 'mono' }, b.path.replace('bundles/', '')), h('td', {}, b.task), h('td', {}, b.updated || '—'),
-        h('td', { class: 'kv' }, b.loads.length ? b.loads.join(', ') : '—'))))),
-    h('div', { class: 'grid2' },
-      h('div', {}, h('h2', {}, 'Comandos'), h('table', {}, h('tbody', {}, d.tools.commands.map(c => h('tr', {}, h('td', { class: 'mono' }, c.name), h('td', { class: 'kv' }, c.description)))))),
-      h('div', {}, h('h2', {}, 'Skills'), h('table', {}, h('tbody', {}, d.tools.skills.map(s => h('tr', {}, h('td', { class: 'mono' }, s.name), h('td', { class: 'kv' }, s.description))))))),
-  );
-}
-
-function viewNodos() {
-  const p = proj();
-  const q = state.q.toLowerCase();
-  const tagCount = new Map();
-  for (const n of p.nodes) for (const t of n.tags) tagCount.set(t, (tagCount.get(t) || 0) + 1);
-  const tags = [...tagCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 40);
-  const list = p.nodes.filter(n => (!state.tag || n.tags.includes(state.tag)) && (!q || (n.path + ' ' + (n.title || '') + ' ' + n.tags.join(' ')).toLowerCase().includes(q)));
-  const sel = state.node ? p.nodes.find(n => n.path === state.node) : null;
-  const backlinks = sel ? p.nodes.filter(n => n !== sel && (n.loadWith.some(l => l.replace(/\.md$/, '') === sel.path.replace(/\.md$/, '')) || n.relations.includes(sel.id))) : [];
-  const search = h('input', { type: 'search', placeholder: 'Buscar por ruta, título o tag', value: state.q });
-  search.addEventListener('input', () => { state.q = search.value; const pos = search.selectionStart; render(); const s = $('#view input'); s.focus(); s.setSelectionRange(pos, pos); });
-  return h('div', {},
-    h('h1', {}, 'Nodos'),
-    h('div', { class: 'sub' }, `${p.nodes.length} nodos de ${p.title}. Los tags salen del frontmatter de cada archivo.`),
-    search,
-    h('div', { style: 'margin:10px 0' }, tags.map(([t, n]) => h('span', { class: 'tag' + (state.tag === t ? ' on' : ''), onclick: () => { state.tag = state.tag === t ? null : t; render(); } }, `${t} ${n}`))),
-    h('div', { class: 'split' },
-      h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Nodo'), h('th', {}, 'Tipo'), h('th', {}, 'Tags'), h('th', {}, 'Act.'))),
-        h('tbody', {}, list.slice(0, 400).map(n => h('tr', { class: 'click', onclick: () => { state.node = n.path; render(); } },
-          h('td', { class: 'mono' }, n.path), h('td', { class: 'kv' }, n.type || '—'), h('td', { class: 'kv' }, n.tags.slice(0, 4).join(', ')), h('td', { class: 'kv' }, n.updated || ''))))),
-      h('div', { class: 'detail' }, sel ? [
-        h('h4', {}, sel.title || sel.path),
-        h('div', { class: 'kv mono' }, sel.path),
-        h('div', { class: 'kv' }, 'Tags: ' + (sel.tags.join(', ') || '—')),
-        h('div', { class: 'kv' }, 'Carga con: ' + (sel.loadWith.join(', ') || '—')),
-        h('div', { class: 'kv' }, 'Relaciones: ' + (sel.relations.join(', ') || '—')),
-        h('div', { class: 'kv' }, 'Referenciado por: ' + (backlinks.map(b => b.path).join(', ') || '—')),
-        h('div', { class: 'actions' }, h('button', { onclick: () => window.teller.reveal('projects/' + p.id + '/' + sel.path) }, 'Mostrar en carpeta')),
-      ] : h('div', { class: 'kv' }, 'Selecciona un nodo.'))),
-  );
-}
-
 /* ---------- arranque ---------- */
 function addFeed(files) {
   const t = new Date().toLocaleTimeString('es');
@@ -531,43 +499,3 @@ function addFeed(files) {
   const l = $('#live'); l.classList.remove('pulse'); void l.offsetWidth; l.classList.add('pulse');
 }
 
-document.addEventListener('DOMContentLoaded', async () => {
-  initTerm();
-  const navIcons = { resumen: 'home', obra: 'timeline', versiones: 'git', auditoria: 'shield', sistema: 'folder', nodos: 'tag' };
-  document.querySelectorAll('#nav button').forEach(b => { const t = b.textContent; b.replaceChildren(icon(navIcons[b.dataset.view], 18), t); });
-  $('#nav').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.view = b.dataset.view; render(); } });
-  $('#project').addEventListener('change', e => { state.project = e.target.value; state.arc = null; state.chapter = null; state.node = null; render(); });
-  $('#btn-claude').addEventListener('click', () => sendText('claude', true));
-  $('#btn-dock').addEventListener('click', () => setDock(false));
-  $('#btn-term').addEventListener('click', () => setDock($('#dock').classList.contains('hidden')));
-  document.addEventListener('mouseup', e => { if (e.button === 3) { e.preventDefault(); goBack(); } });
-  document.addEventListener('keydown', e => { if (e.altKey && e.key === 'ArrowLeft') { e.preventDefault(); goBack(); } });
-  document.addEventListener('keydown', e => { if (e.ctrlKey && e.key === '`') { e.preventDefault(); setDock($('#dock').classList.contains('hidden')); } });
-  const saved = parseInt(localStorage.getItem('dockw'), 10);
-  if (saved) document.documentElement.style.setProperty('--dockw', saved + 'px');
-  $('#dock-resize').addEventListener('mousedown', e => {
-    e.preventDefault();
-    const handle = $('#dock-resize'); handle.classList.add('drag');
-    const move = ev => {
-      const w = Math.min(Math.max(window.innerWidth - ev.clientX, 300), Math.round(window.innerWidth * 0.7));
-      document.documentElement.style.setProperty('--dockw', w + 'px');
-    };
-    const up = () => {
-      handle.classList.remove('drag');
-      document.removeEventListener('mousemove', move); document.removeEventListener('mouseup', up);
-      localStorage.setItem('dockw', parseInt(getComputedStyle(document.documentElement).getPropertyValue('--dockw'), 10));
-      doFit();
-    };
-    document.addEventListener('mousemove', move); document.addEventListener('mouseup', up);
-  });
-  if (localStorage.getItem('dock') === '0') { $('#dock').classList.add('hidden'); $('#dock-resize').classList.add('hidden'); }
-  else setTimeout(() => setDock(true), 50);
-  let t;
-  window.teller.onChanged(files => { addFeed(files); clearTimeout(t); t = setTimeout(() => refresh(files), 250); });
-  const t0 = Date.now();
-  await refresh();
-  const p = proj();
-  const w = p.chapters.filter(c => c.es || c.en);
-  $('#sp-msg').textContent = `${p.title} · ${w.length} capítulos · ${fmt(w.reduce((a, c) => a + ((c.es || c.en).words || 0), 0))} palabras`;
-  setTimeout(() => $('#splash').classList.add('out'), Math.max(900, 1700 - (Date.now() - t0)));
-});

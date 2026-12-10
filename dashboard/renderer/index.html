@@ -17,16 +17,17 @@
     <button data-view="obra">Obra</button>
     <button data-view="versiones">Versiones</button>
     <button data-view="auditoria">Auditoría ES/EN</button>
+    <button data-view="traducir">Traducir</button>
     <button data-view="sistema">Sistema</button>
     <button data-view="nodos">Nodos</button>
   </nav>
   <div class="feed-title">Cambios en vivo</div>
   <ul id="feed"></ul>
-  <button id="btn-term" class="term-toggle">Terminal <kbd>Ctrl+`</kbd></button>
   <div class="side-foot"><span id="scanned"></span></div>
 </aside>
 <main id="main">
   <section id="view"></section>
+  <aside id="drawer"></aside>
 </main>
 <div id="dock-resize" title="Arrastra para cambiar el ancho"></div>
 <aside id="dock" class="dock">
@@ -41,5 +42,10 @@
 <script src="../node_modules/@xterm/xterm/lib/xterm.js"></script>
 <script src="../node_modules/@xterm/addon-fit/lib/addon-fit.js"></script>
 <script src="app.js"></script>
+<script src="views/resumen.js"></script>
+<script src="views/sistema.js"></script>
+<script src="views/nodos.js"></script>
+  <script src="views/traducir.js"></script>
+<script src="boot.js"></script>
 </body>
 </html>

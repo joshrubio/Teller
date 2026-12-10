@@ -128,7 +128,7 @@ function selfShot(spec) {
   win.webContents.once('did-finish-load', async () => {
     await new Promise(r => setTimeout(r, process.env.TELLER_SPLASH ? 600 : 3000));
     const js = `document.querySelector('#nav [data-view="${view || 'resumen'}"]').click();${extra || ''}`;
-    try { console.log('JSRESULT', await win.webContents.executeJavaScript(`(()=>{try{${js};return 'view='+state.view+' html='+document.querySelector('#view').innerHTML.length}catch(e){return 'ERR '+e.stack}})()`)); } catch (e) { console.error('selfShot js', e.message); }
+    try { console.log('JSRESULT', await win.webContents.executeJavaScript(`(()=>{try{${js};return 'view='+state.view+' html='+document.querySelector('#view').innerHTML.length+(window.__diag?' DIAG '+window.__diag():'')}catch(e){return 'ERR '+e.stack}})()`)); } catch (e) { console.error('selfShot js', e.message); }
     await new Promise(r => setTimeout(r, process.env.TELLER_SPLASH ? 100 : 2500));
     const img = await win.webContents.capturePage();
     fs.writeFileSync(out, img.toPNG());

@@ -150,6 +150,16 @@ function scanManuscript(root) {
   return chapters;
 }
 
+function nodeSummary(text) {
+  const lines = body(text).split(/\r?\n/);
+  for (const l of lines) {
+    const t = l.trim();
+    if (!t || /^(#|\||>|<|-{3,}|[-*]\s|\d+\.\s|```)/.test(t)) continue;
+    return plain(t).slice(0, 200);
+  }
+  return '';
+}
+
 function scanNodes(root, projectId) {
   const pdir = path.join(root, 'projects', projectId);
   const nodes = [];
@@ -167,6 +177,7 @@ function scanNodes(root, projectId) {
       loadWith: Array.isArray(fm['load-with']) ? fm['load-with'].map(String) : [],
       updated: fm.updated ? String(fm.updated).slice(0, 10) : null,
       title: firstHeading(text),
+      summary: nodeSummary(text),
     });
   }
   return nodes;
@@ -214,24 +225,50 @@ function scanTools(root) {
   return out;
 }
 
+function dirTree(p, depth) {
+  const kids = [];
+  if (depth <= 0) return kids;
+  let entries;
+  try { entries = fs.readdirSync(p, { withFileTypes: true }); } catch { return kids; }
+  for (const k of entries) {
+    if (!k.isDirectory() || SKIP_DIRS.has(k.name)) continue;
+    const full = path.join(p, k.name);
+    kids.push({ name: k.name, files: countFiles(full), children: dirTree(full, depth - 1) });
+  }
+  return kids.sort((a, b) => a.name.localeCompare(b.name));
+}
+
 function scanFolders(root) {
   const out = [];
   for (const e of fs.readdirSync(root, { withFileTypes: true })) {
     if (e.name === '.git' || e.name === 'node_modules' || e.name === 'dashboard') continue;
     const p = path.join(root, e.name);
     if (e.isDirectory()) {
-      const kids = [];
-      try {
-        for (const k of fs.readdirSync(p, { withFileTypes: true })) {
-          if (k.isDirectory() && !SKIP_DIRS.has(k.name)) kids.push({ name: k.name, files: countFiles(path.join(p, k.name)) });
-        }
-      } catch { /* ilegible */ }
-      out.push({ name: e.name, kind: 'dir', files: countFiles(p), children: kids });
+      out.push({ name: e.name, kind: 'dir', files: countFiles(p), children: dirTree(p, e.name === 'projects' ? 3 : 2) });
     } else {
       out.push({ name: e.name, kind: 'file', size: fs.statSync(p).size });
     }
   }
   return out.sort((a, b) => (a.kind === b.kind ? a.name.localeCompare(b.name) : a.kind === 'dir' ? -1 : 1));
+}
+
+function parseStateReport(text) {
+  const fields = {};
+  for (const m of text.matchAll(/^\|\s*\*\*(.+?)\*\*\s*\|\s*(.+?)\s*\|\s*$/gm)) fields[m[1].trim()] = plain(m[2]).slice(0, 2400);
+  const threads = [];
+  const lines = text.split(/\r?\n/);
+  const start = lines.findIndex(l => /^open threads/i.test(l.trim()));
+  if (start >= 0) {
+    for (let i = start + 1; i < lines.length; i++) {
+      const l = lines[i];
+      if (/^(---|#)/.test(l)) break;
+      if (!/^-\s+/.test(l)) continue;
+      const t = plain(l.replace(/^-\s+/, ''));
+      const m = /^(.{2,48}?):\s+(.*)$/.exec(t);
+      threads.push(m ? { name: m[1], text: m[2].slice(0, 480) } : { name: t.split(' ').slice(0, 4).join(' '), text: t.slice(0, 480) });
+    }
+  }
+  return { fields, threads };
 }
 
 function readState(root, projectId) {
@@ -240,7 +277,7 @@ function readState(root, projectId) {
   let status = '';
   const m = /\|\s*\*\*Status\*\*\s*\|\s*(.+?)\s*\|\s*$/m.exec(text);
   if (m) status = plain(m[1]);
-  return { fm, status, updated: fm.updated ? String(fm.updated).slice(0, 10) : null };
+  return { fm, status, updated: fm.updated ? String(fm.updated).slice(0, 10) : null, report: parseStateReport(text) };
 }
 
 function loadStructure(root, projectId) {
@@ -290,6 +327,7 @@ function scan(root) {
       title: firstHeading(read(path.join(projectsDir, id, 'state.md')) || '')?.replace(/^Project State\s*[—–-]\s*/i, '') || id,
       parent: state.fm['parent-project'] || null,
       stateStatus: state.status,
+      report: state.report,
       updated: state.updated,
       structure,
       chapters,
