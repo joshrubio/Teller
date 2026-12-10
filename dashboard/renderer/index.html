@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>Teller</title>
+<link rel="stylesheet" href="../node_modules/@xterm/xterm/css/xterm.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash"><div class="sp-in"><img src="../assets/icon.svg" alt=""><div class="sp-name">Teller</div><div class="sp-tag">Sesión de escritura</div><div class="sp-bar"><i></i></div><div id="sp-msg" class="sp-msg">Leyendo proyectos…</div></div></div>
+<aside id="side">
+  <div class="brand"><img src="../assets/icon.svg" alt="">Teller<span id="live" class="live" title="Vigilando cambios en disco"></span></div>
+  <select id="project"></select>
+  <nav id="nav">
+    <button data-view="resumen" class="on">Resumen</button>
+    <button data-view="obra">Obra</button>
+    <button data-view="versiones">Versiones</button>
+    <button data-view="auditoria">Auditoría ES/EN</button>
+    <button data-view="sistema">Sistema</button>
+    <button data-view="nodos">Nodos</button>
+  </nav>
+  <div class="feed-title">Cambios en vivo</div>
+  <ul id="feed"></ul>
+  <button id="btn-term" class="term-toggle">Terminal <kbd>Ctrl+`</kbd></button>
+  <div class="side-foot"><span id="scanned"></span></div>
+</aside>
+<main id="main">
+  <section id="view"></section>
+</main>
+<div id="dock-resize" title="Arrastra para cambiar el ancho"></div>
+<aside id="dock" class="dock">
+    <div id="dock-bar">
+      <span>Terminal</span>
+      <button id="btn-claude">Iniciar claude</button>
+      <span class="grow"></span>
+      <button id="btn-dock">Ocultar</button>
+    </div>
+    <div id="term"></div>
+  </aside>
+<script src="../node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="../node_modules/@xterm/addon-fit/lib/addon-fit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,2 +1,5 @@
 _roadmap.md
 launch/
+
+/dashboard/node_modules/
+/dashboard/dist/

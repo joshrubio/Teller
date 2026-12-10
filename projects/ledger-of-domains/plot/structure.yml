@@ -1,0 +1,91 @@
+# Fuente estructurada de libros, arcos y tramos. La lee el dashboard (dashboard/).
+# Los rangos de capítulo usan la numeración fusionada real (Capitulo N.md).
+# `to: null` significa que el arco sigue abierto. Mantener en paso con plot/structure.md.
+project: ledger-of-domains
+books:
+  - id: libro-1
+    n: 1
+    title: { es: Libro 1, en: Book 1 }
+    from: 1
+    to: 57
+    status: complete
+    arcs:
+      - id: el-cobro
+        title: { es: El Cobro, en: The Toll }
+        from: 1
+        to: 10
+        detail: plot/arc-el-cobro.md
+      - id: aprendiz-agente
+        title: { es: El Aprendiz y el Agente, en: The Apprentice and the Agent }
+        from: 11
+        to: 57
+        detail: plot/arc-aprendiz-agente.md
+        stretches:
+          - { id: hartford, title: Hartford, from: 12, to: 17 }
+          - { id: seoul, title: Seoul / Isla Jeollanam-do, from: 20, to: 26 }
+          - { id: lisboa, title: Lisboa, from: 29, to: 35 }
+          - { id: budapest, title: Budapest, from: 39, to: 46 }
+          - { id: venezuela, title: Venezuela, from: 50, to: 56 }
+  - id: libro-2
+    n: 2
+    title: { es: Libro 2, en: Book 2 }
+    from: 58
+    to: 122
+    status: complete
+    lines:
+      A: Oliver / Valais
+      B: Yusuf / Kaspar
+      C: Voss / Ginebra
+      D: Park / Lev-Sabine
+    arcs:
+      - id: valais
+        title: { es: Valais, en: Valais }
+        from: 58
+        to: 75
+        detail: plot/arc-valais.md
+      - id: training
+        title: { es: Entrenamiento, en: Training Arc }
+        from: 76
+        to: 105
+        detail: plot/arc-training.md
+      - id: examen-final
+        title: { es: Examen Final, en: Final Exam }
+        from: 106
+        to: 118
+        detail: plot/arc-final-exam.md
+      - id: la-oferta
+        title: { es: La Oferta, en: The Offer }
+        from: 119
+        to: 122
+        detail: plot/arc-cierre-lineas.md
+  - id: libro-3
+    n: 3
+    title: { es: Libro 3, en: Book 3 }
+    from: 123
+    to: null
+    status: in-progress
+    arcs:
+      - id: origen-kaspar
+        title: { es: El Origen de Kaspar, en: "Kaspar's Origin" }
+        from: 123
+        to: 129
+        detail: plot/arc-kaspar-origen.md
+      - id: cataclismo
+        title: { es: Evento Cataclísmico, en: Cataclysm Event }
+        from: 130
+        to: 148
+        detail: plot/arc-cataclysm-event.md
+      - id: secuelas
+        title: { es: Secuelas, en: Aftermath }
+        from: 149
+        to: 154
+      - id: hesperia
+        title: { es: Hesperia, en: Hesperia }
+        from: 155
+        to: null
+        detail: plot/arc-hesperia.md
+        stretches:
+          - { id: reconocimiento, title: Reconocimiento, from: 155, to: 157 }
+          - { id: operacion, title: Operación, from: 158, to: 162 }
+          - { id: llegada, title: Llegada y Convergencia, from: 163, to: 171 }
+          - { id: asalto, title: Asalto, from: 172, to: null }
